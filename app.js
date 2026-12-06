@@ -183,7 +183,8 @@ const PARAMS = ["innovation", "graphics", "sound", "story", "gameplay"];
 
 const GENRES = {
   rpg: { es: "RPG", en: "RPG" },
-  platform: { es: "Plataformas", en: "Platformer" }
+  platform: { es: "Plataformas", en: "Platformer" },
+  fps: { es: "FPS", en: "FPS" }
 };
 
 let lang = localStorage.getItem(LANG_KEY) === "en" ? "en" : "es";

@@ -78,5 +78,39 @@ const GAMES = [
         review: []
       }
     }
+  },
+  {
+    id: "robocop-rogue-city",
+    title: "RoboCop: Rogue City",
+    year: 2023,
+    developer: "Teyon",
+    platforms: "PC, PlayStation 5, Xbox Series X/S",
+    genres: ["fps"],
+    aka: "robocop rogue city",
+    metacritic: {
+      platform: "PC",
+      critic: 76,
+      criticCount: 33,
+      user: 7.8,
+      userCount: 180,
+      url: "https://www.metacritic.com/game/robocop-rogue-city/?platform=pc"
+    },
+    scores: {
+      innovation: 6,
+      graphics: 8,
+      sound: 7,
+      story: 7,
+      gameplay: 8
+    },
+    text: {
+      es: {
+        verdict: "",
+        review: []
+      },
+      en: {
+        verdict: "",
+        review: []
+      }
+    }
   }
 ];
