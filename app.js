@@ -77,7 +77,7 @@ const I18N = {
     "review.score": "Nota final sincera, sobre 10",
     "review.pending": "Nota final sincera pendiente, sobre 10",
     "review.short": "Pequeña reseña",
-    "meta.title": "Metacritic (PC)",
+    "meta.title": "Metacritic ({platform})",
     "meta.critic": "Crítica",
     "meta.users": "Usuarios",
     "meta.note": "No es la nota de esta página.",
@@ -159,7 +159,7 @@ const I18N = {
     "review.score": "Honest final score, out of 10",
     "review.pending": "Honest final score pending, out of 10",
     "review.short": "Short review",
-    "meta.title": "Metacritic (PC)",
+    "meta.title": "Metacritic ({platform})",
     "meta.critic": "Critics",
     "meta.users": "Users",
     "meta.note": "This is not this page's score.",
@@ -182,7 +182,8 @@ const I18N = {
 const PARAMS = ["innovation", "graphics", "sound", "story", "gameplay"];
 
 const GENRES = {
-  rpg: { es: "RPG", en: "RPG" }
+  rpg: { es: "RPG", en: "RPG" },
+  platform: { es: "Plataformas", en: "Platformer" }
 };
 
 let lang = localStorage.getItem(LANG_KEY) === "en" ? "en" : "es";
@@ -528,7 +529,7 @@ function openReview(game, opener) {
     link.href = game.metacritic.url;
     link.target = "_blank";
     link.rel = "noreferrer";
-    link.textContent = t("meta.title");
+    link.textContent = t("meta.title", { platform: game.metacritic.platform });
     meta.append(link);
     const critic = el("p", "breakdown-row");
     critic.append(

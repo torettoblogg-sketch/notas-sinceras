@@ -44,5 +44,39 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "donkey-kong-bananza",
+    title: "Donkey Kong Bananza",
+    year: 2025,
+    developer: "Nintendo",
+    platforms: "Nintendo Switch 2",
+    genres: ["platform"],
+    aka: "dk bananza",
+    metacritic: {
+      platform: "Nintendo Switch 2",
+      critic: 91,
+      criticCount: 143,
+      user: 8.9,
+      userCount: 3733,
+      url: "https://www.metacritic.com/game/donkey-kong-bananza/"
+    },
+    scores: {
+      innovation: 7,
+      graphics: 6,
+      sound: 6,
+      story: 6,
+      gameplay: 7
+    },
+    text: {
+      es: {
+        verdict: "",
+        review: []
+      },
+      en: {
+        verdict: "",
+        review: []
+      }
+    }
   }
 ];
