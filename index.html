@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Índice · Notas sinceras</title>
+  <meta name="description" content="Notas de videojuegos del 0 al 10. Una sola nota, sin suavizar el fallo.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314110f'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia' font-size='16' fill='%23ff4d3a'%3E7%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=6">
+</head>
+<body>
+  <a class="skip" href="#lista" data-i18n="skip">Saltar al listado</a>
+  <a class="contact" href="mailto:torettoblogg@gmail.com">
+    <span data-i18n="contact">Contacto</span>
+    torettoblogg@gmail.com
+  </a>
+  <header class="masthead">
+    <nav class="lang" data-i18n-aria="lang.label" aria-label="Idioma">
+      <button type="button" class="lang-button" data-lang="es">Español</button>
+      <button type="button" class="lang-button" data-lang="en">English</button>
+    </nav>
+    <p class="kicker" data-i18n="kicker">Proyecto personal · 35 años en esto</p>
+    <div class="masthead-row">
+      <div>
+        <h1 data-i18n="heading">Índice</h1>
+        <p class="deck" data-i18n="deck">Notas sinceras que reflejan la realidad, sin tener por medio compromisos con ninguna empresa de videojuegos.</p>
+      </div>
+      <div class="average" aria-live="polite">
+        <p class="average-label" data-i18n="average.label">Mi media</p>
+        <p class="average-value" id="average">–</p>
+        <p class="average-note" id="average-note"></p>
+      </div>
+    </div>
+  </header>
+
+  <section class="browser" aria-labelledby="lista-titulo">
+    <div class="browser-head">
+      <h2 id="lista-titulo" data-i18n="entries">Entradas</h2>
+      <p id="count" aria-live="polite"></p>
+    </div>
+    <form class="filters" id="filters">
+      <label>
+        <span data-i18n="search">Buscar</span>
+        <input id="q" type="search" name="q" data-i18n-placeholder="search.placeholder" placeholder="Título o estudio" autocomplete="off">
+      </label>
+      <label>
+        <span data-i18n="genre">Género</span>
+        <select id="genre" name="genre"></select>
+      </label>
+      <label>
+        <span data-i18n="band">Tramo</span>
+        <select id="band" name="band">
+          <option value="all" data-i18n="filter.all">Todos</option>
+          <option value="alta" data-i18n="band.alta">8,5 o más</option>
+          <option value="buena" data-i18n="band.buena">7 a 8,4</option>
+          <option value="correcta" data-i18n="band.correcta">5,5 a 6,9</option>
+          <option value="floja" data-i18n="band.floja">4 a 5,4</option>
+          <option value="no" data-i18n="band.no">Menos de 4</option>
+        </select>
+      </label>
+      <label>
+        <span data-i18n="sort">Orden</span>
+        <select id="sort" name="sort">
+          <option value="score-desc" data-i18n="sort.desc">Nota, de mayor a menor</option>
+          <option value="score-asc" data-i18n="sort.asc">Nota, de menor a mayor</option>
+          <option value="year-desc" data-i18n="sort.year">Año, más reciente</option>
+          <option value="title" data-i18n="sort.title">Título</option>
+        </select>
+      </label>
+      <button type="button" id="reset" class="text-button" data-i18n="clear">Limpiar</button>
+    </form>
+    <div id="lista"></div>
+  </section>
+
+  <section class="params" aria-labelledby="params-title">
+    <h2 id="params-title" data-i18n="params.title">Parámetros de la nota</h2>
+    <ol class="param-list">
+      <li data-i18n="params.innovation">Innovación</li>
+      <li data-i18n="params.graphics">Gráficos</li>
+      <li data-i18n="params.sound">Sonido</li>
+      <li data-i18n="params.story">Historia</li>
+      <li data-i18n="params.gameplay">Gameplay</li>
+    </ol>
+    <p class="params-note" data-i18n="params.reality">Si un juego es bueno tendrá buena nota, si es mediocre tendrá una nota mediocre y si es malo tendrá mala nota. Las notas se ajustarán a la realidad. La nota final sincera es la media de estas cinco.</p>
+  </section>
+
+  <section class="scale" aria-labelledby="criterio-titulo">
+    <h2 id="criterio-titulo" data-i18n="scale.title">Qué significa la nota</h2>
+    <ol class="scale-list">
+      <li><strong>9–10</strong> <span data-i18n="scale.9">Juego excelente</span></li>
+      <li><strong>7–8,9</strong> <span data-i18n="scale.7">Juego notable. Sin ser perfecto, es un juegazo.</span></li>
+      <li><strong>5,5–6,9</strong> <span data-i18n="scale.55">Se puede pasar. No lo recomendaríamos a ciegas.</span></li>
+      <li><strong>4–5,4</strong> <span data-i18n="scale.4">Los fallos pesan más que los aciertos.</span></li>
+      <li><strong>0–3,9</strong> <span data-i18n="scale.0">No merece las horas.</span></li>
+    </ol>
+    <div class="hist" id="hist" aria-hidden="true"></div>
+  </section>
+
+  <footer class="colophon">
+    <p data-i18n="footer">Notas de un jugador, no de una redacción ni de un anuncio. Los comentarios se guardan en este navegador.</p>
+  </footer>
+
+  <dialog id="review" aria-labelledby="review-title">
+    <article id="review-card"></article>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">Esta página necesita JavaScript para mostrar el listado.</p>
+  </noscript>
+  <script src="games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
