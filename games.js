@@ -102,18 +102,32 @@ const GAMES = [
     scores: {
       innovation: 6,
       graphics: 8,
-      sound: 7,
+      sound: 8,
       story: 7,
-      gameplay: 8
+      gameplay: 7
     },
     text: {
       es: {
         verdict: "",
-        review: []
+        review: [
+          "RoboCop es un juego clásico. Coge un personaje icónico y lo pone en su mundo. Entra bien si te gustan los juegos en primera persona, y se disfruta especialmente si conoces al personaje, porque es un homenaje a RoboCop: la música, la ambientación y los sonidos. Todo eso se aprecia si conoces la obra. Si no, no sé si te va a gustar.",
+          "Precisamente este juego no intenta innovar. Es un FPS de manual, tirando hacia un corte clásico que ya no se ve tanto.",
+          "Gráficamente es muy potente. La presentación del mundo, y también la de los personajes, merecen un notable. Los tiros y las explosiones en pantalla te hacen sentir como en la película. Con los ajustes al máximo, el juego resulta espectacular.",
+          "La banda sonora y los doblajes son los de la película. No hay mucho más que decir.",
+          "La historia no está mal. Es como un episodio más de la película, aunque no es una historia que vayas a recordar de por vida.",
+          "El gameplay es sencillo. Un juego de tiros bien hecho, pero sin demasiada innovación. Es divertido ser un tanque como RoboCop y, especialmente, reventar a los malos con la pipa."
+        ]
       },
       en: {
         verdict: "",
-        review: []
+        review: [
+          "RoboCop is a classic game. It takes an iconic character and puts him in his world. It works if you like first-person games, and it is especially enjoyable if you know the character, because it is a tribute to RoboCop: the music, the atmosphere and the sounds. All of that comes through if you know the work. If you don't, I'm not sure you will like it.",
+          "This game, precisely, does not try to innovate. It is a by-the-book FPS, leaning toward a classic style you don't see so often anymore.",
+          "Graphically it is very strong. The presentation of the world, and of the characters too, deserves a high mark. The gunfire and the explosions on screen make you feel like you are in the movie. At the highest settings, the game looks spectacular.",
+          "The soundtrack and the voices are those of the film. There isn't much more to say.",
+          "The story is not bad. It is like one more episode of the movie, though it is not a story you will remember for the rest of your life.",
+          "The gameplay is simple. A well-made shooter, but without much innovation. It is fun to be a tank like RoboCop and, especially, to blast the bad guys with his gun."
+        ]
       }
     }
   }
