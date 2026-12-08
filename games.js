@@ -73,11 +73,25 @@ const GAMES = [
     text: {
       es: {
         verdict: "",
-        review: []
+        review: [
+          "El nuevo juego de plataformas de Donkey Kong es un buen juego de plataformas, pero personalmente me hubiese gustado más uno en 2D, como los anteriores. Para mí no parece tanto un Donkey Kong.",
+          "En cuanto a innovación, es un juego de plataformas en 3D que tiene como principal novedad la rotura del escenario. Es una dinámica que está bien, pero para mi gusto no se aprovecha del todo. Podría haber luchas con jefes finales más espectaculares, por ejemplo, en las que el escenario se notase más destruido aún. También, a veces, los puzles se basan en esta destrucción, pero igualmente creo que se podría haber aprovechado más.",
+          "Sin más: un juego de plataformas sencillo, con unos gráficos que cumplen. A mi parecer, los mundos a veces son demasiado coloridos y parecidos entre sí, pero bueno, simplemente no está mal.",
+          "La banda sonora es muy personal. El juego hace mucho para que el sonido y la jugabilidad vayan de la mano, pero a mí me parece un poco peculiar y no me ha gustado tanto.",
+          "La historia es sencilla. No busquemos aquí un juego que te vaya a presentar un lore exagerado. Simplemente cumple. Eso sí, es simpática y bonita.",
+          "El gameplay es lo mejor del juego. Las dinámicas con las diferentes Bananzas hacen que podamos afrontar las cosas de diferentes maneras y que lleguemos a divertirnos bastante mientras tratamos de cumplir algún objetivo."
+        ]
       },
       en: {
         verdict: "",
-        review: []
+        review: [
+          "The new Donkey Kong platformer is a good platform game, but personally I would have liked a 2D one more, like the earlier games. To me it does not feel all that much like a Donkey Kong.",
+          "As for innovation, it is a 3D platformer whose main novelty is breaking the scenery. It is a mechanic that works, but to my taste it is not used to the full. There could have been more spectacular final boss fights, for example ones where the scenery looked even more destroyed. The puzzles sometimes rely on this destruction too, but I still think it could have been put to better use.",
+          "Nothing more than that: a simple platformer, with graphics that do the job. To my mind the worlds are sometimes too colorful and too alike, but well, it simply is not bad.",
+          "The soundtrack is very personal. The game does a lot so that the sound and the gameplay go hand in hand, but to me it feels a bit peculiar and I did not like it as much.",
+          "The story is simple. Do not look here for a game that is going to present an exaggerated lore. It simply does the job. That said, it is charming and pretty.",
+          "The gameplay is the best part of the game. The mechanics of the different Bananzas let us approach things in different ways, and we can have a pretty good time while trying to complete some objective."
+        ]
       }
     }
   },
