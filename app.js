@@ -14,7 +14,7 @@ const LANG_KEY = "notas-sinceras-lang";
 
 const I18N = {
   es: {
-    title: "Índice · Notas sinceras",
+    title: "Índice · CriticGaming.com",
     "lang.label": "Idioma",
     contact: "Contacto",
     "nav.label": "Secciones",
@@ -24,7 +24,7 @@ const I18N = {
     skip: "Saltar al listado",
     kicker: "Proyecto personal · 35 años en esto",
     heading: "Índice",
-    deck: "Notas sinceras que reflejan la realidad, sin tener por medio compromisos con ninguna empresa de videojuegos.",
+    deck: "refleja la realidad, sin tener por medio compromisos con ninguna empresa de videojuegos.",
     "average.label": "Mi media",
     "average.missing": "Falta mi nota.",
     "average.empty": "Todavía no hay juegos terminados",
@@ -100,7 +100,7 @@ const I18N = {
     remove: "Borrar"
   },
   en: {
-    title: "Index · Honest scores",
+    title: "Index · CriticGaming.com",
     "lang.label": "Language",
     contact: "Contact",
     "nav.label": "Sections",
@@ -110,7 +110,7 @@ const I18N = {
     skip: "Skip to the list",
     kicker: "Personal project · 35 years at this",
     heading: "Index",
-    deck: "Honest scores that reflect reality, with no commitments to any video game company.",
+    deck: "reflects reality, with no commitments to any video game company.",
     "average.label": "My average",
     "average.missing": "My score is missing.",
     "average.empty": "No finished games yet",
@@ -410,6 +410,15 @@ function renderList() {
       el("p", "meta", `${game.developer} · ${game.genres.map(genreName).join(", ")}`),
       comments
     );
+    if (game.image) {
+      button.classList.add("has-cover");
+      const cover = document.createElement("img");
+      cover.className = "cover";
+      cover.src = game.image;
+      cover.alt = "";
+      if (game.coverPosition) cover.style.objectPosition = game.coverPosition;
+      button.append(cover);
+    }
     button.append(
       el("span", "num", String(index + 1).padStart(2, "0")),
       copy,

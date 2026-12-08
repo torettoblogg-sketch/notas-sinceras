@@ -7,6 +7,7 @@ const GAMES = [
     platforms: "PC, PlayStation, Xbox",
     genres: ["rpg"],
     aka: "night city phantom liberty",
+    image: "images/cyberpunk.jpg",
     metacritic: {
       platform: "PC",
       critic: 86,
@@ -53,6 +54,7 @@ const GAMES = [
     platforms: "Nintendo Switch 2",
     genres: ["platform"],
     aka: "dk bananza",
+    image: "images/donkey-kong-bananza.jpg",
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 91,
@@ -87,6 +89,8 @@ const GAMES = [
     platforms: "PC, PlayStation 5, Xbox Series X/S",
     genres: ["fps"],
     aka: "robocop rogue city",
+    image: "images/robocop-rogue-city.jpg",
+    coverPosition: "center",
     metacritic: {
       platform: "PC",
       critic: 76,
