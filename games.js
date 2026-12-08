@@ -19,8 +19,8 @@ const GAMES = [
     scores: {
       innovation: 9.5,
       graphics: 9.5,
-      sound: 9.5,
-      story: 9.9,
+      sound: 9,
+      story: 9,
       gameplay: 9
     },
     text: {
