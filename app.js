@@ -60,7 +60,7 @@ const I18N = {
     "params.sound": "Sonido",
     "params.story": "Historia",
     "params.gameplay": "Gameplay",
-    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Los comentarios y tu acuerdo se guardan en este navegador.",
+    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Los comentarios se guardan en este navegador. Los pulgares suman cada vez que se pulsan.",
     "stance.label": "¿De acuerdo con la nota?",
     "stance.agree": "De acuerdo",
     "stance.disagree": "En desacuerdo",
@@ -150,7 +150,7 @@ const I18N = {
     "params.sound": "Sound",
     "params.story": "Story",
     "params.gameplay": "Gameplay",
-    footer: "Scores from a player, not a newsroom or an ad. Comments and your agree or disagree stay in this browser.",
+    footer: "Scores from a player, not a newsroom or an ad. Comments stay in this browser. The thumbs add one each time they are pressed.",
     "stance.label": "Agree with this score?",
     "stance.agree": "Agree",
     "stance.disagree": "Disagree",
@@ -377,6 +377,52 @@ function icon(kind) {
   return svg;
 }
 
+const COUNTER_NS = "criticgaming.com";
+const counts = {};
+
+function counterKey(gameId, vote) {
+  return `${gameId}-${vote}`;
+}
+
+async function readCount(gameId, vote) {
+  const response = await fetch(`https://abacus.jasoncameron.dev/get/${COUNTER_NS}/${counterKey(gameId, vote)}`);
+  if (response.status === 404) return 0;
+  if (!response.ok) throw new Error("count");
+  const data = await response.json();
+  return Number(data.value) || 0;
+}
+
+async function addCount(gameId, vote) {
+  const response = await fetch(`https://abacus.jasoncameron.dev/hit/${COUNTER_NS}/${counterKey(gameId, vote)}`);
+  if (!response.ok) throw new Error("count");
+  const data = await response.json();
+  return Number(data.value) || 0;
+}
+
+function paintCounts() {
+  document.querySelectorAll(".stance-button").forEach((button) => {
+    const value = counts[button.dataset.countKey];
+    const node = button.querySelector(".stance-count");
+    const shown = value == null ? "–" : String(value);
+    if (node) node.textContent = shown;
+    const name = t(`stance.${button.dataset.vote}`);
+    button.setAttribute("aria-label", value == null ? name : `${name}, ${shown}`);
+  });
+}
+
+function loadCounts() {
+  GAMES.forEach((game) => {
+    ["agree", "disagree"].forEach((vote) => {
+      readCount(game.id, vote)
+        .then((value) => {
+          counts[counterKey(game.id, vote)] = value;
+          paintCounts();
+        })
+        .catch(() => {});
+    });
+  });
+}
+
 function paintStance(group) {
   const current = stanceFor(group.dataset.stanceFor);
   group.querySelectorAll(".stance-button").forEach((button) => {
@@ -384,14 +430,6 @@ function paintStance(group) {
     button.classList.toggle("is-on", on);
     button.setAttribute("aria-pressed", on ? "true" : "false");
   });
-}
-
-function saveStance(gameId, value) {
-  const data = loadStance();
-  if (value) data[gameId] = value;
-  else delete data[gameId];
-  localStorage.setItem(STANCE_KEY, JSON.stringify(data));
-  document.querySelectorAll(`[data-stance-for="${CSS.escape(gameId)}"]`).forEach(paintStance);
 }
 
 function stanceGroup(gameId, withLabel) {
@@ -403,11 +441,25 @@ function stanceGroup(gameId, withLabel) {
     const button = el("button", "stance-button");
     button.type = "button";
     button.dataset.vote = vote;
-    button.append(icon(vote));
+    button.dataset.countKey = counterKey(gameId, vote);
+    const count = el("span", "stance-count", "–");
+    button.append(icon(vote), count);
     if (withLabel) button.append(document.createTextNode(t(`stance.${vote}`)));
-    else button.setAttribute("aria-label", t(`stance.${vote}`));
-    button.addEventListener("click", () => {
-      saveStance(gameId, stanceFor(gameId) === vote ? "" : vote);
+    button.addEventListener("click", async () => {
+      if (button.disabled) return;
+      button.disabled = true;
+      try {
+        counts[counterKey(gameId, vote)] = await addCount(gameId, vote);
+        const data = loadStance();
+        data[gameId] = vote;
+        localStorage.setItem(STANCE_KEY, JSON.stringify(data));
+        document.querySelectorAll(`[data-stance-for="${CSS.escape(gameId)}"]`).forEach(paintStance);
+        paintCounts();
+      } catch {
+        paintCounts();
+      } finally {
+        button.disabled = false;
+      }
     });
     group.append(button);
   });
@@ -709,6 +761,7 @@ function applyLanguage() {
   renderGenres();
   renderList();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
+  paintCounts();
 }
 
 document.querySelectorAll(".lang-button").forEach((button) => {
@@ -720,3 +773,4 @@ document.querySelectorAll(".lang-button").forEach((button) => {
 });
 
 applyLanguage();
+loadCounts();
