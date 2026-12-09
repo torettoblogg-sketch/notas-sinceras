@@ -270,5 +270,45 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "ocarina-of-time",
+    title: "The Legend of Zelda: Ocarina of Time",
+    year: 2026,
+    developer: "Nintendo",
+    platforms: "Nintendo Switch 2",
+    genres: ["adventure"],
+    aka: "zelda hyrule remake ocarina switch 2 1998",
+    scores: {
+      innovation: 10,
+      graphics: 10,
+      sound: 10,
+      story: 10,
+      gameplay: 10
+    },
+    text: {
+      es: {
+        verdict: "Hay juegos excelentes, hay grandes remakes y luego está esto. Nintendo ha logrado lo que parecía imposible: coger el juego más influyente de la historia y convertirlo en una experiencia moderna, vibrante y técnicamente impecable en Switch 2. Un 10 redondo sin ningún género de dudas.",
+        review: [
+          "Volver a Hyrule con el remake de The Legend of Zelda: Ocarina of Time en Nintendo Switch 2 es, sencillamente, una de las mejores experiencias que he vivido nunca con un mando en las manos. Nintendo no se ha limitado a lavar la cara al clásico de 1998: lo ha reconstruido desde cero con un mimo enfermizo, respetando cada acorde y cada emoción de la obra maestra original mientras la trae al presente por la puerta grande.",
+          "En 1998 este juego inventó las reglas de la aventura moderna en 3D (el fijado de objetivos Z-Targeting, el ciclo día-noche, el diseño de mazmorras tridimensionales). En este remake, Nintendo moderniza la fórmula con una inteligencia brillante: introduce una cámara libre controlada con el stick derecho, un botón dedicado para saltar y correr con fluidez, acceso rápido al inventario sin romper el ritmo y funciones exclusivas de Switch 2 como la posibilidad de tararear melodías de la ocarina directamente al micrófono integrado de la consola. Todo suma sin traicionar ni un ápice el espíritu del original.",
+          "Es, sin exagerar, uno de los juegos más espectaculares que he visto correr en Nintendo Switch 2. Reconstruido sobre una evolución del motor de Breath of the Wild y Tears of the Kingdom, cada rincón —desde el Bosque Kokiri hasta el Templo del Tiempo o el Valle Gerudo— desborda vida, iluminación volumétrica y detalle artesanal. En lo técnico, el salto respecto a los 20 fps de Nintendo 64 o los 30 fps de 3DS es abismal: en modo Dock alcanza una resolución dinámica de entre 1080p y 1440p a unos 60 fps rock-solid (con soporte para VRR en televisores compatibles), mientras que en modo portátil se mueve entre 720p y 1080p manteniendo también los 60 fps clavados. Aunque usa FSR1 en lugar de DLSS y tiene algún ligero ajuste de distancia de dibujado al sacarlo de la base, ver Hyrule así de fluido y sin pantallas de carga al entrar en edificios o en la Ciudadela deja sin palabras.",
+          "Piel de gallina desde la pantalla de título. Toda la banda sonora de Koji Kondo ha sido reorquestada de forma sinfónica con una sensibilidad extraordinaria, conservando la magia íntima de las melodías de la ocarina y elevando los temas épicos a otro nivel. Además, el nuevo diseño de efectos ambientales y la incorporación de cinemáticas con nuevas líneas de diálogo dobladas al español terminan de redondear un apartado sonoro de ensueño.",
+          "El viaje de Link a través de dos épocas sigue siendo el estándar de oro de la narrativa aventurera en los videojuegos. El contraste entre la inocencia de la infancia en el bosque y la desolación de un Hyrule adulto gobernado por Ganondorf sigue golpeando con la misma fuerza, ahora potenciado por expresiones faciales muchísimo más expresivas y nuevos diálogos que enriquecen el trasfondo de personajes tan icónicos como Zelda, Sheik, Saria o Darunia.",
+          "Es la perfección hecha videojuego. El diseño de sus templos —con el Templo del Bosque, el del Espíritu o un Templo del Agua mucho más ágil gracias al cambio rápido de botas— sigue siendo una clase magistral de diseño de niveles. Sumar el control de cámara moderno, el salto manual y el apuntado por giroscopio a una base jugable que ya era irrepetible hace que explorar cada secreto y enfrentarse a cada jefe a 60 fotogramas por segundo sea pura gloria."
+        ]
+      },
+      en: {
+        verdict: "There are excellent games, there are great remakes, and then there is this. Nintendo has done what seemed impossible: take the most influential game in history and turn it into a modern, vibrant, technically impeccable experience on Switch 2. A clean 10, without any doubt.",
+        review: [
+          "Returning to Hyrule with the remake of The Legend of Zelda: Ocarina of Time on Nintendo Switch 2 is, simply, one of the best experiences I have ever had with a controller in my hands. Nintendo has not merely given the 1998 classic a fresh coat of paint: it has rebuilt it from scratch with obsessive care, respecting every chord and every emotion of the original masterpiece while bringing it into the present through the front door.",
+          "In 1998 this game invented the rules of the modern 3D adventure: Z-targeting, the day-night cycle, the design of three-dimensional dungeons. In this remake, Nintendo modernizes the formula with brilliant intelligence: a free camera on the right stick, a dedicated button for jumping and running with fluidity, quick inventory access that does not break the pace, and Switch 2 exclusives such as humming ocarina melodies straight into the console's built-in microphone. Everything adds to it without betraying the spirit of the original in the slightest.",
+          "It is, without exaggeration, one of the most spectacular games I have seen running on Nintendo Switch 2. Rebuilt on an evolution of the Breath of the Wild and Tears of the Kingdom engine, every corner —from Kokiri Forest to the Temple of Time or Gerudo Valley— overflows with life, volumetric lighting, and handcrafted detail. Technically, the leap from the Nintendo 64's 20 fps or the 3DS's 30 fps is enormous: docked it reaches a dynamic resolution between 1080p and 1440p at a rock-solid 60 fps, with VRR support on compatible televisions, while handheld it moves between 720p and 1080p and still holds a locked 60 fps. It uses FSR1 rather than DLSS, and there is a slight draw-distance adjustment when you take it off the dock, but seeing Hyrule this fluid, with no loading screens when entering buildings or the castle town, leaves you speechless.",
+          "Goosebumps from the title screen. Koji Kondo's entire score has been reorchestrated for a symphony orchestra with extraordinary sensitivity, keeping the intimate magic of the ocarina melodies and lifting the epic themes to another level. The new environmental effects and the cutscenes with new lines of dialogue dubbed into Spanish finish off a dream of a sound mix.",
+          "Link's journey across two eras is still the gold standard of adventure storytelling in video games. The contrast between the innocence of childhood in the forest and the desolation of an adult Hyrule ruled by Ganondorf still hits with the same force, now strengthened by far more expressive faces and new dialogue that enriches the background of icons such as Zelda, Sheik, Saria, and Darunia.",
+          "It is perfection made into a video game. The design of its temples —the Forest Temple, the Spirit Temple, or a much nimbler Water Temple thanks to the quick boot swap— is still a masterclass in level design. Adding modern camera control, a manual jump, and gyroscope aiming to a playable foundation that was already unrepeatable makes exploring every secret and facing every boss at 60 frames per second pure glory."
+        ]
+      }
+    }
   }
 ];
