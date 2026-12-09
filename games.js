@@ -279,6 +279,7 @@ const GAMES = [
     platforms: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "zelda hyrule remake ocarina switch 2 1998",
+    image: "images/ocarina-of-time.jpg",
     scores: {
       innovation: 10,
       graphics: 10,
