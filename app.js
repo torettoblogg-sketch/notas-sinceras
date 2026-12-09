@@ -9,7 +9,6 @@ const sortEl = document.querySelector("#sort");
 const queryEl = document.querySelector("#q");
 const dialog = document.querySelector("#review");
 const reviewCard = document.querySelector("#review-card");
-const COMMENTS_KEY = "notas-sinceras-comments";
 const STANCE_KEY = "notas-sinceras-stance-2";
 const LANG_KEY = "notas-sinceras-lang";
 
@@ -60,7 +59,7 @@ const I18N = {
     "params.sound": "Sonido",
     "params.story": "Historia",
     "params.gameplay": "Gameplay",
-    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Los comentarios se guardan en este navegador. Cada juego se vota una vez, y solo una opción.",
+    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Las reseñas de los lectores son públicas. Cada juego se vota una vez, y solo una opción.",
     "stance.label": "¿De acuerdo con la nota?",
     "stance.agree": "De acuerdo",
     "stance.disagree": "En desacuerdo",
@@ -78,9 +77,9 @@ const I18N = {
     "judge.ok": "Se puede pasar",
     "judge.low": "Los fallos pesan",
     "judge.no": "No merece las horas",
-    "comments.none": "Sin comentarios",
-    "comments.one": "1 comentario",
-    "comments.many": "{n} comentarios",
+    "comments.none": "Sin reseñas",
+    "comments.one": "1 reseña",
+    "comments.many": "{n} reseñas",
     "hist.caption": "Dónde caen las notas",
     "hist.count": "{n} juegos",
     "review.score": "Nota final sincera, sobre 10",
@@ -94,14 +93,19 @@ const I18N = {
     "meta.ratings": "{n} votos",
     "params.reality": "Si un juego es bueno tendrá buena nota, si es mediocre tendrá una nota mediocre y si es malo tendrá mala nota. Las notas se ajustarán a la realidad. La nota final sincera es la media de estas cinco.",
     close: "Cerrar",
-    comments: "Comentarios",
-    "comments.empty": "Nadie ha comentado esta reseña.",
-    "comments.of": "Comentarios de {title}",
+    comments: "Reseñas de lectores",
+    "comments.empty": "Todavía no hay reseñas de lectores.",
+    "comments.of": "Reseñas de lectores de {title}",
+    "comments.public": "Al publicar se abre GitHub. La reseña queda pública.",
+    "comments.github": "Ver en GitHub",
+    "comments.load": "No se han podido cargar las reseñas.",
     name: "Nombre",
     anonymous: "Anónimo",
-    "comment.label": "Comentario sobre la reseña",
+    "comment.label": "Tu reseña",
+    "comment.score": "Tu nota",
     publish: "Publicar",
-    "comment.required": "Escribe un comentario.",
+    "comment.required": "Escribe la reseña.",
+    "comment.score.required": "Pon una nota del 0 al 10.",
     remove: "Borrar"
   },
   en: {
@@ -150,7 +154,7 @@ const I18N = {
     "params.sound": "Sound",
     "params.story": "Story",
     "params.gameplay": "Gameplay",
-    footer: "Scores from a player, not a newsroom or an ad. Comments stay in this browser. Each game can be voted once, and only one option.",
+    footer: "Scores from a player, not a newsroom or an ad. Reader reviews are public. Each game can be voted once, and only one option.",
     "stance.label": "Agree with this score?",
     "stance.agree": "Agree",
     "stance.disagree": "Disagree",
@@ -168,9 +172,9 @@ const I18N = {
     "judge.ok": "You can get through it",
     "judge.low": "The faults weigh more",
     "judge.no": "Not worth the hours",
-    "comments.none": "No comments",
-    "comments.one": "1 comment",
-    "comments.many": "{n} comments",
+    "comments.none": "No reviews",
+    "comments.one": "1 review",
+    "comments.many": "{n} reviews",
     "hist.caption": "Where the scores land",
     "hist.count": "{n} games",
     "review.score": "Honest final score, out of 10",
@@ -184,14 +188,19 @@ const I18N = {
     "meta.ratings": "{n} ratings",
     "params.reality": "If a game is good, it gets a good score. If it is mediocre, it gets a mediocre score. If it is bad, it gets a bad score. Scores will be adjusted to reality. The honest final score is the average of these five.",
     close: "Close",
-    comments: "Comments",
-    "comments.empty": "Nobody has commented on this review.",
-    "comments.of": "Comments on {title}",
+    comments: "Reader reviews",
+    "comments.empty": "No reader reviews yet.",
+    "comments.of": "Reader reviews of {title}",
+    "comments.public": "Publishing opens GitHub. The review is public.",
+    "comments.github": "View on GitHub",
+    "comments.load": "The reviews could not be loaded.",
     name: "Name",
     anonymous: "Anonymous",
-    "comment.label": "Comment on the review",
+    "comment.label": "Your review",
+    "comment.score": "Your score",
     publish: "Publish",
-    "comment.required": "Write a comment.",
+    "comment.required": "Write the review.",
+    "comment.score.required": "Enter a score from 0 to 10.",
     remove: "Delete"
   }
 };
@@ -318,22 +327,57 @@ function matches(game) {
   return haystack.includes(normalize(state.q));
 }
 
-function loadComments() {
-  try {
-    const parsed = JSON.parse(localStorage.getItem(COMMENTS_KEY) || "{}");
-    return parsed && typeof parsed === "object" ? parsed : {};
-  } catch {
-    return {};
-  }
-}
-
-function saveComments(data) {
-  localStorage.setItem(COMMENTS_KEY, JSON.stringify(data));
-}
+const REVIEWS_REPO = "torettoblogg-sketch/notas-sinceras";
+let readerReviews = {};
+let reviewsLoaded = false;
+let reviewsFailed = false;
 
 function commentsFor(gameId) {
-  const items = loadComments()[gameId];
+  const items = readerReviews[gameId];
   return Array.isArray(items) ? items : [];
+}
+
+function parseReviewIssue(issue) {
+  const body = issue.body || "";
+  const game = body.match(/^Juego:\s*(\S+)/m);
+  if (!game || !GAMES.some((item) => item.id === game[1])) return null;
+  const scoreMatch = body.match(/^Nota:\s*([0-9]+(?:[.,][0-9]+)?)/m);
+  const nameMatch = body.match(/^Nombre:\s*(.+)$/m);
+  const text = body.replace(/^Juego:\s*\S+\s*\nNota:\s*.+\s*\nNombre:\s*.+\s*\n+/, "").trim();
+  const score = scoreMatch ? Number(scoreMatch[1].replace(",", ".")) : null;
+  return {
+    id: issue.number,
+    gameId: game[1],
+    score: Number.isFinite(score) ? score : null,
+    name: nameMatch ? nameMatch[1].trim() : "",
+    text,
+    at: issue.created_at,
+    url: issue.html_url
+  };
+}
+
+async function loadReaderReviews() {
+  try {
+    const response = await fetch(`https://api.github.com/repos/${REVIEWS_REPO}/issues?state=open&labels=${encodeURIComponent("reseña")}&per_page=100`, {
+      headers: { Accept: "application/vnd.github+json" }
+    });
+    if (!response.ok) throw new Error("reviews");
+    const issues = await response.json();
+    const next = {};
+    issues.forEach((issue) => {
+      const review = parseReviewIssue(issue);
+      if (!review) return;
+      if (!next[review.gameId]) next[review.gameId] = [];
+      next[review.gameId].push(review);
+    });
+    readerReviews = next;
+    reviewsFailed = false;
+  } catch {
+    reviewsFailed = true;
+  }
+  reviewsLoaded = true;
+  renderList();
+  if (openGame && dialog.open) openReview(openGame, lastOpener);
 }
 
 function commentLabel(count) {
@@ -577,25 +621,26 @@ function mountComments(game, host) {
   const draw = () => {
     host.replaceChildren(el("h3", "comments-title", t("comments")));
     const items = commentsFor(game.id);
-    if (!items.length) {
-      host.append(el("p", "review-kicker", t("comments.empty")));
-    }
+    if (!reviewsLoaded) host.append(el("p", "review-kicker", "…"));
+    else if (reviewsFailed) host.append(el("p", "comment-error", t("comments.load")));
+    else if (!items.length) host.append(el("p", "review-kicker", t("comments.empty")));
     items.forEach((comment) => {
       const article = el("article", "comment");
-      article.append(
-        el("p", "comment-meta", `${comment.name} · ${formatWhen(comment.at)}`),
-        el("p", "comment-text", comment.text)
-      );
-      const remove = el("button", "text-button", t("remove"));
-      remove.type = "button";
-      remove.addEventListener("click", () => {
-        const data = loadComments();
-        data[game.id] = commentsFor(game.id).filter((item) => item.id !== comment.id);
-        saveComments(data);
-        setCommentCount(game.id);
-        draw();
-      });
-      article.append(remove);
+      const head = el("div", "comment-head");
+      if (hasScore(comment.score)) head.append(el("p", "reader-score", formatScore(comment.score)));
+      const meta = `${comment.name || t("anonymous")} · ${formatWhen(comment.at)}`;
+      head.append(el("p", "comment-meta", meta));
+      article.append(head);
+      if (comment.text) article.append(el("p", "comment-text", comment.text));
+      if (comment.url) {
+        const link = document.createElement("a");
+        link.className = "text-button";
+        link.href = comment.url;
+        link.target = "_blank";
+        link.rel = "noreferrer";
+        link.textContent = t("comments.github");
+        article.append(link);
+      }
       host.append(article);
     });
 
@@ -607,6 +652,17 @@ function mountComments(game, host) {
     nameInput.autocomplete = "nickname";
     nameInput.placeholder = t("anonymous");
     nameLabel.append(nameInput);
+
+    const scoreLabel = el("label", "score-field", t("comment.score"));
+    const scoreInput = document.createElement("input");
+    scoreInput.name = "score";
+    scoreInput.type = "number";
+    scoreInput.required = true;
+    scoreInput.min = "0";
+    scoreInput.max = "10";
+    scoreInput.step = "0.1";
+    scoreInput.inputMode = "decimal";
+    scoreLabel.append(scoreInput);
 
     const textLabel = el("label", null, t("comment.label"));
     const textInput = document.createElement("textarea");
@@ -620,30 +676,32 @@ function mountComments(game, host) {
     error.hidden = true;
     const submit = el("button", "close-button", t("publish"));
     submit.type = "submit";
-    form.append(nameLabel, textLabel, error, submit);
+    const note = el("p", "review-kicker", t("comments.public"));
+    form.append(nameLabel, scoreLabel, textLabel, error, note, submit);
     form.addEventListener("submit", (event) => {
       event.preventDefault();
       const text = textInput.value.trim();
-      const name = nameInput.value.trim();
+      const name = nameInput.value.trim() || t("anonymous");
+      const score = Number(String(scoreInput.value).trim().replace(",", "."));
       if (!text) {
         error.hidden = false;
         error.textContent = t("comment.required");
         textInput.focus();
         return;
       }
-      const data = loadComments();
-      data[game.id] = [
-        ...commentsFor(game.id),
-        {
-          id: crypto.randomUUID?.() || `${Date.now()}`,
-          name: name || t("anonymous"),
-          text,
-          at: new Date().toISOString()
-        }
-      ];
-      saveComments(data);
-      setCommentCount(game.id);
-      draw();
+      if (!Number.isFinite(score) || score < 0 || score > 10) {
+        error.hidden = false;
+        error.textContent = t("comment.score.required");
+        scoreInput.focus();
+        return;
+      }
+      const body = `Juego: ${game.id}\nNota: ${score}\nNombre: ${name}\n\n${text}`;
+      const url = new URL(`https://github.com/${REVIEWS_REPO}/issues/new`);
+      url.searchParams.set("labels", "reseña");
+      url.searchParams.set("title", `Reseña: ${game.title}`);
+      url.searchParams.set("body", body);
+      window.open(url.toString(), "_blank", "noopener");
+      error.hidden = true;
     });
     host.append(form);
   };
@@ -779,3 +837,4 @@ document.querySelectorAll(".lang-button").forEach((button) => {
 
 applyLanguage();
 loadCounts();
+loadReaderReviews();

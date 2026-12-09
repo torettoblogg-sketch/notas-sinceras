@@ -713,6 +713,23 @@ input::placeholder, textarea::placeholder { color: #8a8174; }
   margin-top: 1rem;
 }
 
+.comment-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+}
+
+.reader-score {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 2rem;
+  line-height: 0.9;
+  color: var(--stamp);
+  font-weight: 560;
+}
+
+.score-field input { max-width: 6rem; }
+
 .comment {
   margin-top: 1rem;
   padding-top: 0.9rem;
