@@ -736,12 +736,23 @@ function openReview(game, opener) {
   const text = copyOf(game);
   const comments = el("section");
   comments.setAttribute("aria-label", t("comments.of", { title: game.title }));
-  const parts = [
-    top,
+  const head = el("div", "review-head");
+  const identity = el("div");
+  identity.append(
     el("h2", null, game.title),
     el("p", "review-kicker", `${game.developer} · ${game.year} · ${game.platforms}`)
-  ];
-  if (text.verdict) parts.push(el("p", "review-verdict", text.verdict));
+  );
+  if (text.verdict) identity.append(el("p", "review-verdict", text.verdict));
+  if (game.image) {
+    const cover = document.createElement("img");
+    cover.className = "review-cover";
+    cover.src = game.image;
+    cover.alt = "";
+    if (game.coverPosition) cover.style.objectPosition = game.coverPosition;
+    head.append(cover);
+  }
+  head.append(identity);
+  const parts = [top, head];
   parts.push(stanceGroup(game.id, true), breakdown);
   if (game.metacritic) {
     const meta = el("section", "metacritic");

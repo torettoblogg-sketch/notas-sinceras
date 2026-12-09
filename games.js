@@ -187,5 +187,45 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "rise-of-the-tomb-raider",
+    title: "Rise of the Tomb Raider",
+    year: 2015,
+    developer: "Aspyr",
+    platforms: "Nintendo Switch 2",
+    genres: ["adventure"],
+    aka: "20 year celebration lara croft siberia switch 2 crystal dynamics blood ties",
+    scores: {
+      innovation: 7.5,
+      graphics: 7.5,
+      sound: 8.5,
+      story: 8,
+      gameplay: 8.5
+    },
+    text: {
+      es: {
+        verdict: "Se siente como un salto adelante en escala, ambición y diseño respecto al título de 2013, y en Switch 2 conserva el contenido extra a 1080p y 30 fps estables.",
+        review: [
+          "Volviendo a Siberia con Rise of the Tomb Raider: 20 Year Celebration en Nintendo Switch 2, queda claro por qué esta segunda entrega de la trilogía moderna se siente como un salto adelante en escala, ambición y diseño respecto al título de 2013, manteniendo todo el contenido adicional y los modos extra de serie.",
+          "Más allá de ampliar la fórmula del primer reboot con zonas semiabiertas mucho más grandes, un sistema de crafteo sobre la marcha y tumbas de desafío con puzles físicos mucho más elaborados, esta versión incluye la expansión Lazos de sangre en la Mansión Croft, La pesadilla de Lara, Baba Yaga y los modos de resistencia. En Switch 2 añade además el esquema de control tipo ratón con los Joy-Con 2 (ya pulido tras las actualizaciones para evitar congelaciones y variaciones de sensibilidad), aunque se sigue echando en falta un apuntado por giroscopio nativo más redondo.",
+          "A diferencia del primer juego, Aspyr apostó aquí por priorizar la fidelidad visual frente a la tasa de fotogramas. El título se mueve a 1080p y 30 fps bloqueados tanto en modo portátil como en modo Dock, con un acabado visual muy cercano al de las versiones de PS4 y Xbox One (incluyendo la física del cabello, efectos de nieve deformable y una iluminación atmosférica muy cuidada). En portátil la nitidez y el detalle en los paisajes nevados entran por los ojos; en televisión se echa de menos un modo a 60 fps o un reescalado por DLSS hacia 1440p/4K, pero tras el parche 1.0.2 se eliminaron casi todas las caídas puntuales en zonas exigentes como el Valle Geotérmico o Kitezh, dejando unos 30 fps muy estables.",
+          "El diseño sonoro es impecable. El crujir de la nieve bajo las botas de Lara, el silbido de las ventiscas siberianas y la acústica dentro de las cavernas crean una inmersión total. La banda sonora de Bobby Tahouri acompaña con épica y tensión en los momentos clave, y el doblaje al castellano vuelve a rayar a gran nivel.",
+          "La búsqueda de la ciudad perdida de Kitezh y el legado del padre de Lara dan lugar a una trama con más trasfondo mitológico e intriga que la primera entrega. Aunque la organización Trinidad sigue teniendo villanos algo arquetípicos, la relación de Lara con Jonah y los documentos coleccionables enriquecen muchísimo el universo del juego.",
+          "Es el gran punto fuerte de esta entrega. La exploración en el Valle Geotérmico y la Instalación Soviética tiene un ritmo adictivo, el combate permite alternar con total fluidez entre el sigilo con arco, la fabricación rápida de flechas especiales o cócteles molotov y los tiroteos directos, y las tumbas opcionales ofrecen los mejores rompecabezas de toda la trilogía. A pesar de ir a 30 fps, el control responde con soltura y precisión."
+        ]
+      },
+      en: {
+        verdict: "It feels like a step up in scale, ambition, and design from the 2013 game, and on Switch 2 it keeps the extra content at a stable 1080p and 30 fps.",
+        review: [
+          "Going back to Siberia with Rise of the Tomb Raider: 20 Year Celebration on Nintendo Switch 2 makes clear why this second entry in the modern trilogy feels like a step forward in scale, ambition, and design from the 2013 game, while keeping all the additional content and the extra modes.",
+          "Beyond expanding the first reboot's formula with much larger semi-open areas, crafting on the fly, and challenge tombs with far more elaborate physical puzzles, this version includes the Blood Ties expansion in Croft Manor, Lara's Nightmare, Baba Yaga, and the endurance modes. On Switch 2 it also adds Joy-Con 2 mouse-style controls, already polished after the updates that fixed freezes and sensitivity swings, though a more rounded native gyroscope aim is still missed.",
+          "Unlike the first game, Aspyr chose visual fidelity over frame rate here. The game runs at a locked 1080p and 30 fps both handheld and docked, with a finish very close to the PS4 and Xbox One versions, including hair physics, deformable snow, and carefully handled atmospheric lighting. Handheld, the sharpness and the detail in the snowy landscapes are a pleasure to look at. On a television a 60 fps mode or a DLSS upscale toward 1440p or 4K is missed, but after patch 1.0.2 almost all the occasional drops in demanding areas such as the Geothermal Valley or Kitezh are gone, leaving a very stable 30 fps.",
+          "The sound design is impeccable. Snow crunching under Lara's boots, the whistle of the Siberian blizzards, and the acoustics inside the caves create total immersion. Bobby Tahouri's score brings epic scale and tension to the key moments, and the Spanish dub is once again at a very high level.",
+          "The search for the lost city of Kitezh and the legacy of Lara's father make for a plot with more mythological background and intrigue than the first entry. Trinity still has somewhat archetypal villains, but Lara's relationship with Jonah and the collectible documents enrich the game's world a great deal.",
+          "This is the great strength of the entry. Exploration in the Geothermal Valley and the Soviet Installation has an addictive pace, combat lets you move with complete fluidity between bow stealth, quickly crafting special arrows or Molotov cocktails, and direct firefights, and the optional tombs offer the best puzzles in the whole trilogy. Even at 30 fps, the controls respond with ease and precision."
+        ]
+      }
+    }
   }
 ];

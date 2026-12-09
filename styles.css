@@ -654,8 +654,22 @@ dialog::backdrop { background: rgba(28, 25, 21, 0.46); }
   font-size: 0.95rem;
 }
 
+.review-head {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  margin-top: 1.1rem;
+}
+
+.review-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 #review-title {
-  margin: 0.9rem 0 0;
+  margin: 0;
   font-family: var(--serif);
   font-size: clamp(2.2rem, 4vw, 3.1rem);
   font-weight: 560;
@@ -828,6 +842,8 @@ input::placeholder, textarea::placeholder { color: #8a8174; }
 
 
   #review-card { padding: 1.2rem 1.1rem 1.4rem; }
+
+  .review-head { grid-template-columns: 7.2rem minmax(0, 1fr); gap: 0.9rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
