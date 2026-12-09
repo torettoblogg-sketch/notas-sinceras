@@ -25,7 +25,7 @@ const GAMES = [
     },
     text: {
       es: {
-        verdict: "",
+        verdict: "Es de los mejores que se han hecho. El mundo está poco vivo, y aun así da el pego.",
         review: [
           "Es el primer juego que he analizado, así que a partir de ahora es el estándar. El análisis se ha hecho en 2026, no en el lanzamiento. Es uno de los mejores que se han hecho, y por eso la nota es alta.",
           "Es innovador. Coge varios tipos de juego y los mezcla de manera excelente. Tanto las opciones de rol como las de acción son divertidas, se complementan bien y resultan muy gratificantes.",
@@ -35,7 +35,7 @@ const GAMES = [
         ]
       },
       en: {
-        verdict: "",
+        verdict: "One of the best ever made. The world is not very alive, and it still holds up.",
         review: [
           "This is the first game I have reviewed, so from now on it is the standard. The review was written in 2026, not at launch. It is one of the best ever made, and that is why the score is high.",
           "It is innovative. It takes several kinds of games and mixes them excellently. The role-playing options and the action options are fun, they complement each other, and they are very rewarding.",
@@ -72,7 +72,7 @@ const GAMES = [
     },
     text: {
       es: {
-        verdict: "",
+        verdict: "Buen juego de plataformas, aunque un 2D habría sido más Donkey Kong.",
         review: [
           "El nuevo juego de plataformas de Donkey Kong es un buen juego de plataformas, pero habría encajado mejor uno en 2D, como los anteriores. No parece tanto un Donkey Kong.",
           "En cuanto a innovación, es un juego de plataformas en 3D que tiene como principal novedad la rotura del escenario. Es una dinámica que está bien, pero no se aprovecha del todo. Podría haber luchas con jefes finales más espectaculares, por ejemplo, en las que el escenario se notase más destruido aún. También, a veces, los puzles se basan en esta destrucción, pero igualmente se podría haber aprovechado más.",
@@ -83,7 +83,7 @@ const GAMES = [
         ]
       },
       en: {
-        verdict: "",
+        verdict: "A good platformer, though a 2D one would have felt more like Donkey Kong.",
         review: [
           "The new Donkey Kong platformer is a good platform game, but a 2D one, like the earlier games, would have fit better. It does not feel all that much like a Donkey Kong.",
           "As for innovation, it is a 3D platformer whose main novelty is breaking the scenery. It is a mechanic that works, but it is not used to the full. There could have been more spectacular final boss fights, for example ones where the scenery looked even more destroyed. The puzzles sometimes rely on this destruction too, but it could still have been put to better use.",
@@ -122,7 +122,7 @@ const GAMES = [
     },
     text: {
       es: {
-        verdict: "",
+        verdict: "Un homenaje en primera persona. Si conoces al personaje, entra solo.",
         review: [
           "RoboCop es un juego clásico. Coge un personaje icónico y lo pone en su mundo. Entra bien si te gustan los juegos en primera persona, y se disfruta especialmente si conoces al personaje, porque es un homenaje a RoboCop: la música, la ambientación y los sonidos. Todo eso se aprecia si conoces la obra. Si no, cuesta que entre.",
           "Precisamente este juego no intenta innovar. Es un FPS de manual, tirando hacia un corte clásico que ya no se ve tanto.",
@@ -133,7 +133,7 @@ const GAMES = [
         ]
       },
       en: {
-        verdict: "",
+        verdict: "A first-person tribute. If you know the character, it lands on its own.",
         review: [
           "RoboCop is a classic game. It takes an iconic character and puts him in his world. It works if you like first-person games, and it is especially enjoyable if you know the character, because it is a tribute to RoboCop: the music, the atmosphere and the sounds. All of that comes through if you know the work. If you don't, it is harder for it to land.",
           "This game, precisely, does not try to innovate. It is a by-the-book FPS, leaning toward a classic style you don't see so often anymore.",

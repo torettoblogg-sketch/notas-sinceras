@@ -24,7 +24,7 @@ const I18N = {
     skip: "Saltar al listado",
     kicker: "Proyecto personal · críticas reales",
     heading: "Índice",
-    deck: "refleja la realidad, sin tener por medio compromisos con ninguna empresa de videojuegos.",
+    deck: "La nota es la media de cinco parámetros. Si el juego falla, la nota falla con él.",
     "average.label": "Mi media",
     "average.missing": "Falta mi nota.",
     "average.empty": "Todavía no hay juegos terminados",
@@ -77,6 +77,7 @@ const I18N = {
     "comments.none": "Sin comentarios",
     "comments.one": "1 comentario",
     "comments.many": "{n} comentarios",
+    "hist.caption": "Dónde caen las notas",
     "hist.count": "{n} juegos",
     "review.score": "Nota final sincera, sobre 10",
     "review.pending": "Nota final sincera pendiente, sobre 10",
@@ -110,7 +111,7 @@ const I18N = {
     skip: "Skip to the list",
     kicker: "Personal project · real criticism",
     heading: "Index",
-    deck: "reflects reality, with no commitments to any video game company.",
+    deck: "The score is the average of five criteria. If the game fails, the score fails with it.",
     "average.label": "My average",
     "average.missing": "My score is missing.",
     "average.empty": "No finished games yet",
@@ -163,6 +164,7 @@ const I18N = {
     "comments.none": "No comments",
     "comments.one": "1 comment",
     "comments.many": "{n} comments",
+    "hist.caption": "Where the scores land",
     "hist.count": "{n} games",
     "review.score": "Honest final score, out of 10",
     "review.pending": "Honest final score pending, out of 10",
@@ -341,7 +343,10 @@ function formatWhen(iso) {
 
 function setCommentCount(gameId) {
   const node = listEl.querySelector(`[data-comments="${gameId}"]`);
-  if (node) node.textContent = commentLabel(commentsFor(gameId).length);
+  if (!node) return;
+  const count = commentsFor(gameId).length;
+  node.hidden = count === 0;
+  node.textContent = commentLabel(count);
 }
 
 function renderSummary() {
@@ -362,8 +367,8 @@ function renderSummary() {
   histEl.replaceChildren();
   BANDS.forEach((band, index) => {
     const column = el("div", "hist-col");
-    const bar = el("div", "hist-bar");
-    bar.style.height = `${Math.max(8, (counts[index] / max) * 88)}px`;
+    const bar = el("div", counts[index] ? "hist-bar" : "hist-bar is-empty");
+    bar.style.height = counts[index] ? `${Math.max(14, (counts[index] / max) * 72)}px` : "2px";
     bar.title = t("hist.count", { n: counts[index] });
     column.append(bar, el("span", "hist-label", `${t(`band.${band.id}`)} · ${counts[index]}`));
     histEl.append(column);
@@ -402,14 +407,18 @@ function renderList() {
     const button = el("button", "game");
     button.type = "button";
     button.setAttribute("aria-haspopup", "dialog");
-    const comments = el("p", "meta", commentLabel(commentsFor(game.id).length));
+    const count = commentsFor(game.id).length;
+    const comments = el("p", "meta", count ? commentLabel(count) : "");
     comments.dataset.comments = game.id;
+    comments.hidden = count === 0;
     const copy = el("span", "copy");
     copy.append(
       el("h3", null, game.title),
-      el("p", "meta", `${game.developer} · ${game.genres.map(genreName).join(", ")}`),
-      comments
+      el("p", "meta", `${game.developer} · ${game.genres.map(genreName).join(", ")}`)
     );
+    const verdict = copyOf(game).verdict;
+    if (verdict) copy.append(el("p", "verdict", verdict));
+    copy.append(comments);
     if (game.image) {
       button.classList.add("has-cover");
       const cover = document.createElement("img");
@@ -538,9 +547,10 @@ function openReview(game, opener) {
   const parts = [
     top,
     el("h2", null, game.title),
-    el("p", "review-kicker", `${game.developer} · ${game.year} · ${game.platforms}`),
-    breakdown
+    el("p", "review-kicker", `${game.developer} · ${game.year} · ${game.platforms}`)
   ];
+  if (text.verdict) parts.push(el("p", "review-verdict", text.verdict));
+  parts.push(breakdown);
   if (game.metacritic) {
     const meta = el("section", "metacritic");
     const link = document.createElement("a");

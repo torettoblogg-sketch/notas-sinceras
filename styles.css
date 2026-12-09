@@ -41,24 +41,6 @@ body {
   background: var(--paper);
 }
 
-.cg-banner {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: var(--ink);
-  padding: 0.85rem 1.25rem;
-  border-bottom: 1px solid var(--ink);
-}
-
-.cg-banner-mark {
-  font-family: var(--serif);
-  font-weight: 650;
-  font-size: clamp(2.6rem, 7vw, 4.6rem);
-  line-height: 0.9;
-  letter-spacing: 0.08em;
-  color: #e10600;
-}
-
 .site-bar {
   width: min(var(--content), calc(100% - 3rem));
   margin-inline: auto;
@@ -313,17 +295,37 @@ h2 {
   font-weight: 560;
 }
 
+.hist-caption {
+  margin: 1.6rem 0 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
 .hist {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  gap: 0.7rem;
-  margin-top: 1.4rem;
-  align-items: start;
+  gap: 0.85rem;
+  align-items: end;
 }
 
-.hist-col { display: flex; flex-direction: column; gap: 0.4rem; }
+.hist-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  min-height: 6.75rem;
+}
 
-.hist-bar { display: none; }
+.hist-bar {
+  display: block;
+  width: 100%;
+  background: var(--stamp);
+}
+
+.hist-bar.is-empty { background: var(--line); }
 
 .hist-label {
   color: var(--muted);
@@ -484,7 +486,11 @@ input:focus, select:focus, button:focus-visible, .game:focus-visible, a:focus-vi
 .meta { margin: 0.25rem 0 0; font-size: 0.98rem; }
 
 .verdict {
-  margin: 0.35rem 0 0;
+  margin: 0.45rem 0 0;
+  max-width: 40rem;
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  line-height: 1.35;
   color: var(--ink);
 }
 
@@ -667,7 +673,6 @@ input::placeholder, textarea::placeholder { color: #8a8174; }
   .masthead-row,
   .essay,
   .filters,
-  .hist,
   .colophon { grid-template-columns: 1fr; }
 
   .site-nav { order: 2; }
