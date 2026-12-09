@@ -229,5 +229,45 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "shadow-of-the-tomb-raider",
+    title: "Shadow of the Tomb Raider",
+    year: 2018,
+    developer: "Aspyr",
+    platforms: "Nintendo Switch 2",
+    genres: ["adventure"],
+    aka: "definitive edition lara croft paititi switch 2 eidos montreal",
+    scores: {
+      innovation: 8,
+      graphics: 8,
+      sound: 9,
+      story: 8.5,
+      gameplay: 9
+    },
+    text: {
+      es: {
+        verdict: "Aunque vuelve a conformarse con los 30 fps y margen de mejora en Dock, su apuesta por la exploración, el diseño brillante de sus tumbas y una ambientación absorbente convierten a Shadow of the Tomb Raider en el broche más redondo de la trilogía en Nintendo Switch 2.",
+        review: [
+          "Con Shadow of the Tomb Raider: Definitive Edition en Nintendo Switch 2, Aspyr cierra la trilogía del origen de Lara Croft ofreciendo la entrega más ambiciosa en atmósfera, exploración y diseño de tumbas, junto con todas sus expansiones y tumbas de desafío incluidas de base.",
+          "Más que revolucionar la fórmula, esta entrega la depura centrándose en la exploración pura, la verticalidad con el rápel y el sigilo en la jungla —con mecánicas como cubrirse de barro o esconderse en paredes de vegetación—. Además, permite ajustar por separado la dificultad del combate, la exploración y los puzles (eliminando pistas visuales), algo que eleva mucho la inmersión. En Switch 2 incorpora los controles tipo ratón con los Joy-Con 2 y todas las misiones adicionales de la Definitive Edition.",
+          "A nivel visual, la ambientación de las selvas sudamericanas, las ruinas mayas y la ciudad oculta de Paititi sigue siendo espectacular, con una iluminación densa y un nivel de detalle en la vegetación muy notable para ser una versión híbrida. En el plano técnico, el port repite la apuesta por priorizar el detalle frente a los fotogramas: apunta a 1080p en modo Dock y la misma resolución en modo portátil, manteniendo 30 fps en ambos modos (con alguna caída puntual en transiciones de escena). En la pantalla de la consola luce muy resultón y con poco pop-in, aunque en televisión se echa en falta el uso de DLSS o un modo a 40 o 60 fps que le habría sentado de lujo.",
+          "Probablemente sea el mejor apartado técnico del juego. La banda sonora de Brian D’Oliveira, repleta de instrumentos precolombinos y percusiones orgánicas, encaja como un guante con la atmósfera opresiva de las tumbas. El sonido ambiente de la selva, las tormentas y el eco bajo el agua alcanzan un nivel sobresaliente, acompañado de un gran doblaje al castellano.",
+          "El cierre del arco narrativo de Lara muestra su faceta más obsesiva y humana al desatar por error un apocalipsis maya mientras intenta frenar a Trinidad. Aunque el ritmo decae un poco durante las horas en Paititi debido a las misiones secundarias, el tono más oscuro, la relación con Jonah y los momentos de tensión mantienen el interés hasta el final.",
+          "Es la entrega más equilibrada y gratificante para los fans clásicos de la saga. Reduce la cantidad de tiroteos frente a Rise para dar todo el protagonismo al plataformeo técnico, los tramos acuáticos claustrofóbicos y las tumbas de desafío, que aquí alcanzan el pico de calidad de toda la trilogía. El sigilo táctico a lo depredador en la jungla funciona de maravilla."
+        ]
+      },
+      en: {
+        verdict: "It settles again for 30 fps, with room to improve when docked, but the focus on exploration, the brilliant tomb design, and an absorbing atmosphere make Shadow of the Tomb Raider the most complete close to the trilogy on Nintendo Switch 2.",
+        review: [
+          "With Shadow of the Tomb Raider: Definitive Edition on Nintendo Switch 2, Aspyr closes the trilogy of Lara Croft's origin by offering the most ambitious entry in atmosphere, exploration, and tomb design, with every expansion and challenge tomb included from the start.",
+          "More than revolutionizing the formula, this entry refines it by focusing on pure exploration, verticality with the rappel, and stealth in the jungle, with mechanics such as covering yourself in mud or hiding in walls of vegetation. It also lets you set the difficulty of combat, exploration, and puzzles separately, including the option to remove visual hints, which raises the immersion a great deal. On Switch 2 it adds Joy-Con 2 mouse-style controls and every extra mission from the Definitive Edition.",
+          "Visually, the South American jungles, the Mayan ruins, and the hidden city of Paititi are still spectacular, with dense lighting and a level of vegetation detail that is very notable for a hybrid version. Technically, the port repeats the bet on detail over frame rate: it targets 1080p docked and the same resolution handheld, holding 30 fps in both modes, with the occasional dip during scene transitions. On the console's screen it looks very strong, with little pop-in, though on a television DLSS or a 40 or 60 fps mode would have suited it beautifully.",
+          "This is probably the game's best technical side. Brian D'Oliveira's score, full of pre-Columbian instruments and organic percussion, fits the oppressive atmosphere of the tombs perfectly. The ambient sound of the jungle, the storms, and the echo underwater reach an outstanding level, paired with a great Spanish dub.",
+          "The close of Lara's narrative arc shows her most obsessive and human side, as she accidentally unleashes a Mayan apocalypse while trying to stop Trinity. The pace dips a little during the hours in Paititi because of the side missions, but the darker tone, the relationship with Jonah, and the moments of tension hold the interest through to the end.",
+          "It is the most balanced and rewarding entry for classic fans of the series. It cuts back the amount of gunfights compared with Rise to give the spotlight to technical platforming, claustrophobic underwater stretches, and the challenge tombs, which here reach the quality peak of the whole trilogy. Predator-style tactical stealth in the jungle works wonderfully."
+        ]
+      }
+    }
   }
 ];
