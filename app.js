@@ -10,6 +10,7 @@ const queryEl = document.querySelector("#q");
 const dialog = document.querySelector("#review");
 const reviewCard = document.querySelector("#review-card");
 const COMMENTS_KEY = "notas-sinceras-comments";
+const STANCE_KEY = "notas-sinceras-stance";
 const LANG_KEY = "notas-sinceras-lang";
 
 const I18N = {
@@ -59,7 +60,10 @@ const I18N = {
     "params.sound": "Sonido",
     "params.story": "Historia",
     "params.gameplay": "Gameplay",
-    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Los comentarios se guardan en este navegador.",
+    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Los comentarios y tu acuerdo se guardan en este navegador.",
+    "stance.label": "¿De acuerdo con la nota?",
+    "stance.agree": "De acuerdo",
+    "stance.disagree": "En desacuerdo",
     "col.num": "Nº",
     "col.game": "Juego",
     "col.year": "Año",
@@ -146,7 +150,10 @@ const I18N = {
     "params.sound": "Sound",
     "params.story": "Story",
     "params.gameplay": "Gameplay",
-    footer: "Scores from a player, not a newsroom or an ad. Comments stay in this browser.",
+    footer: "Scores from a player, not a newsroom or an ad. Comments and your agree or disagree stay in this browser.",
+    "stance.label": "Agree with this score?",
+    "stance.agree": "Agree",
+    "stance.disagree": "Disagree",
     "col.num": "No.",
     "col.game": "Game",
     "col.year": "Year",
@@ -341,6 +348,73 @@ function formatWhen(iso) {
   return date.toLocaleString(locale(), { dateStyle: "medium", timeStyle: "short" });
 }
 
+function loadStance() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(STANCE_KEY) || "{}");
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function stanceFor(gameId) {
+  const value = loadStance()[gameId];
+  return value === "agree" || value === "disagree" ? value : "";
+}
+
+function icon(kind) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("aria-hidden", "true");
+  const paths = kind === "agree"
+    ? ["M7 10v12", "M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"]
+    : ["M17 14V2", "M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"];
+  paths.forEach((d) => {
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute("d", d);
+    svg.append(path);
+  });
+  return svg;
+}
+
+function paintStance(group) {
+  const current = stanceFor(group.dataset.stanceFor);
+  group.querySelectorAll(".stance-button").forEach((button) => {
+    const on = button.dataset.vote === current;
+    button.classList.toggle("is-on", on);
+    button.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+}
+
+function saveStance(gameId, value) {
+  const data = loadStance();
+  if (value) data[gameId] = value;
+  else delete data[gameId];
+  localStorage.setItem(STANCE_KEY, JSON.stringify(data));
+  document.querySelectorAll(`[data-stance-for="${CSS.escape(gameId)}"]`).forEach(paintStance);
+}
+
+function stanceGroup(gameId, withLabel) {
+  const group = el("div", withLabel ? "stance stance-labeled" : "stance");
+  group.dataset.stanceFor = gameId;
+  group.setAttribute("role", "group");
+  group.setAttribute("aria-label", t("stance.label"));
+  ["agree", "disagree"].forEach((vote) => {
+    const button = el("button", "stance-button");
+    button.type = "button";
+    button.dataset.vote = vote;
+    button.append(icon(vote));
+    if (withLabel) button.append(document.createTextNode(t(`stance.${vote}`)));
+    else button.setAttribute("aria-label", t(`stance.${vote}`));
+    button.addEventListener("click", () => {
+      saveStance(gameId, stanceFor(gameId) === vote ? "" : vote);
+    });
+    group.append(button);
+  });
+  paintStance(group);
+  return group;
+}
+
 function setCommentCount(gameId) {
   const node = listEl.querySelector(`[data-comments="${gameId}"]`);
   if (!node) return;
@@ -404,7 +478,8 @@ function renderList() {
   [t("col.num"), t("col.game"), t("col.year"), t("col.score")].forEach((label) => head.append(el("span", null, label)));
   wrap.append(head);
   visible.forEach((game, index) => {
-    const button = el("button", "game");
+    const row = el("div", "game");
+    const button = el("button", "game-open");
     button.type = "button";
     button.setAttribute("aria-haspopup", "dialog");
     const count = commentsFor(game.id).length;
@@ -420,7 +495,7 @@ function renderList() {
     if (verdict) copy.append(el("p", "verdict", verdict));
     copy.append(comments);
     if (game.image) {
-      button.classList.add("has-cover");
+      row.classList.add("has-cover");
       const cover = document.createElement("img");
       cover.className = "cover";
       cover.src = game.image;
@@ -435,7 +510,8 @@ function renderList() {
       el("span", "score", formatScore(finalScore(game)))
     );
     button.addEventListener("click", () => openReview(game, button));
-    wrap.append(button);
+    row.append(button, stanceGroup(game.id, false));
+    wrap.append(row);
   });
   listEl.append(wrap);
 }
@@ -550,7 +626,7 @@ function openReview(game, opener) {
     el("p", "review-kicker", `${game.developer} · ${game.year} · ${game.platforms}`)
   ];
   if (text.verdict) parts.push(el("p", "review-verdict", text.verdict));
-  parts.push(breakdown);
+  parts.push(stanceGroup(game.id, true), breakdown);
   if (game.metacritic) {
     const meta = el("section", "metacritic");
     const link = document.createElement("a");
