@@ -238,6 +238,7 @@ const GAMES = [
     platforms: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "definitive edition lara croft paititi switch 2 eidos montreal",
+    image: "images/shadow-of-the-tomb-raider.png",
     scores: {
       innovation: 8,
       graphics: 8,
