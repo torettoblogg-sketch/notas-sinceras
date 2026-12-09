@@ -153,6 +153,7 @@ const GAMES = [
     platforms: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "definitive edition lara croft reboot switch 2 crystal dynamics",
+    image: "images/tomb-raider.webp",
     scores: {
       innovation: 7.5,
       graphics: 7.5,
