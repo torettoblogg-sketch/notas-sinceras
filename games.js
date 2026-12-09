@@ -144,5 +144,47 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "tomb-raider",
+    title: "Tomb Raider",
+    year: 2013,
+    developer: "Aspyr",
+    platforms: "Nintendo Switch 2",
+    genres: ["adventure"],
+    aka: "definitive edition lara croft reboot switch 2 crystal dynamics",
+    scores: {
+      innovation: 7.5,
+      graphics: 7.5,
+      sound: 8.5,
+      story: 8,
+      gameplay: 8.5
+    },
+    text: {
+      es: {
+        verdict: "Con el parche del TressFX y los 1080p a 60 fps clavados, esta edición es una opción fantástica para jugar una de las mejores aventuras de Lara Croft en Nintendo Switch 2.",
+        review: [
+          "Rejugar el reboot de Tomb Raider (2013) en su Definitive Edition portado por Aspyr a Nintendo Switch 2 deja claro por qué esta entrega sigue funcionando tan bien más de una década después, especialmente tras el parche 1.0.4 que corrigió una de las ausencias más comentadas de su lanzamiento.",
+          "Revisamos una de las mejores entregas de nuestra arqueóloga favorita aún con 13 años a su espalda.",
+          "En su día supuso un reinicio valiente para Lara Croft, apostando por un enfoque mucho más crudo, cinematográfico y de supervivencia inspirado en los grandes juegos de acción narrativa de aquella generación, pero sin perder la exploración de tumbas y el componente metroidvania ligero al desbloquear equipo. Hoy ya no sorprende como en 2013, pero como adaptación a Switch 2 cumple con añadir el modo ratón de los Joy-Con 2 para apuntar, un detalle curioso aunque no imprescindible, también tiene compatibilidad con la pantalla táctil para ver el mapa.",
+          "Aquí es donde el port de Aspyr ha ganado enteros con el paso de los meses. En su estreno se echó mucho en falta el cabello realista (y fue muy polémico), pero con la actualización que incorpora TressFX 1.0 en Switch 2, Lara recupera ese movimiento pelo a pelo que fue la base de lo que hoy llamaríamos pelo realista en los videojuegos, y también optimizando la carga de texturas, la iluminación y una resolución algo más nítida. A nivel técnico, el juego se mueve a 1080p nativos y 60 fps muy sólidos tanto en modo portátil como en modo Dock. En portátil luce de maravilla y va como la seda; en televisión también da la talla, siendo prácticamente la misma edición definitiva que en su día se lanzó para PS4. Consejo rápido si lo instaláis: borrad y descargad de cero tras actualizar para que ocupe unos 18 GB en lugar de inflarse por encima de los 38 GB.",
+          "El apartado sonoro sigue siendo sobresaliente. La banda sonora de Jason Graves acompaña la tensión con percusiones metálicas e instrumentos creados a medida, mientras que los efectos ambientales —el viento, la lluvia, el crujir de la madera o el tensado del arco— meten de lleno en la isla. Además, conserva un doblaje al castellano muy sólido y convincente.",
+          "La transformación de una joven arqueóloga inexperta en una superviviente nata sigue enganchando desde el primer naufragio. Aunque algunos personajes secundarios caen en tópicos y el ritmo de la evolución de Lara pasa rápido del miedo a la acción pura, la ambientación oscura y misteriosa de la isla de Yamatai mantiene el interés de principio a fin y no da lugar al aburrimiento. 13 años han pasado sí, pero se disfruta como el primer día sin envidiar a ningún juego de la era actual.",
+          "Es el pilar que mejor ha envejecido. El control con el arco, el sigilo, las coberturas dinámicas, la verticalidad con el piolet y la progresión de habilidades resultan ágiles y muy satisfactorios a 60 fotogramas por segundo. Es directo, variado y apenas tiene tiempos muertos. El modo multijugador sigue presente, pero ha sido algo más secundario que otra cosa, aunque un añadido adicional para quien decida probarlo."
+        ]
+      },
+      en: {
+        verdict: "With the TressFX patch and a locked 1080p at 60 fps, this edition is a fantastic way to play one of Lara Croft's best adventures on Nintendo Switch 2.",
+        review: [
+          "Replaying the Tomb Raider reboot (2013) in its Definitive Edition, ported by Aspyr to Nintendo Switch 2, makes clear why this entry still works so well more than a decade later, especially after patch 1.0.4, which fixed one of the most talked-about absences of its launch.",
+          "We are looking again at one of the best entries for our favorite archaeologist, even with 13 years behind it.",
+          "In its day it was a brave restart for Lara Croft, betting on a much rawer, more cinematic, survival-minded approach inspired by the big narrative action games of that generation, without losing the tomb exploration or the light metroidvania thread of unlocking gear. It no longer surprises the way it did in 2013, but as a Switch 2 adaptation it does add Joy-Con 2 mouse aiming, a curious detail rather than an essential one, and touchscreen support for checking the map.",
+          "This is where Aspyr's port has gained ground over the months. At launch the realistic hair was badly missed, and it was very controversial, but the update that brings TressFX 1.0 to Switch 2 gives Lara back that strand-by-strand movement, the basis of what we would now call realistic video-game hair, while also improving texture loading, lighting, and a somewhat sharper resolution. Technically the game runs at native 1080p and a very solid 60 fps both handheld and docked. Handheld it looks wonderful and runs like silk; on a television it also holds up, and it is practically the same definitive edition that launched for PS4. Quick tip if you install it: delete it and download it again after updating, so it takes about 18 GB instead of swelling past 38 GB.",
+          "The sound remains outstanding. Jason Graves's score carries the tension with metallic percussion and instruments built for the game, while the environmental effects —wind, rain, wood creaking, or the bow being drawn— put you on the island. It also keeps a very solid, convincing Spanish dub.",
+          "The change from an inexperienced young archaeologist into a born survivor still hooks you from the first shipwreck. Some secondary characters fall into cliché, and Lara's shift from fear to pure action comes quickly, but the dark, mysterious setting of Yamatai Island holds the interest from start to finish and never turns dull. Thirteen years have passed, yes, but it plays like the first day, with nothing to envy in the games of the current era.",
+          "This is the pillar that has aged best. Bow control, stealth, dynamic cover, verticality with the climbing axe, and the skill progression feel agile and very satisfying at 60 frames per second. It is direct, varied, and almost free of dead time. The multiplayer mode is still there, but it has been more of a side feature than anything else, an extra for anyone who decides to try it."
+        ]
+      }
+    }
   }
 ];
