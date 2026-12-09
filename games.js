@@ -162,7 +162,7 @@ const GAMES = [
     },
     text: {
       es: {
-        verdict: "Con el parche del TressFX y los 1080p a 60 fps clavados, esta edición es una opción fantástica para jugar una de las mejores aventuras de Lara Croft en Nintendo Switch 2.",
+        verdict: "Aunque al principio Aspyr hizo un trabajo que dejaba mucho que desear, el parche con el TressFX y los 1080p a 60 fps clavados convierten esta edición en una opción fantástica para disfrutar de una de las mejores aventuras de Lara Croft en Nintendo Switch 2.",
         review: [
           "Rejugar el reboot de Tomb Raider (2013) en su Definitive Edition portado por Aspyr a Nintendo Switch 2 deja claro por qué esta entrega sigue funcionando tan bien más de una década después, especialmente tras el parche 1.0.4 que corrigió una de las ausencias más comentadas de su lanzamiento.",
           "Revisamos una de las mejores entregas de nuestra arqueóloga favorita aún con 13 años a su espalda.",
@@ -174,7 +174,7 @@ const GAMES = [
         ]
       },
       en: {
-        verdict: "With the TressFX patch and a locked 1080p at 60 fps, this edition is a fantastic way to play one of Lara Croft's best adventures on Nintendo Switch 2.",
+        verdict: "Aspyr's first pass left a lot to be desired, but the TressFX patch and a locked 1080p at 60 fps make this edition a fantastic way to enjoy one of Lara Croft's best adventures on Nintendo Switch 2.",
         review: [
           "Replaying the Tomb Raider reboot (2013) in its Definitive Edition, ported by Aspyr to Nintendo Switch 2, makes clear why this entry still works so well more than a decade later, especially after patch 1.0.4, which fixed one of the most talked-about absences of its launch.",
           "We are looking again at one of the best entries for our favorite archaeologist, even with 13 years behind it.",
