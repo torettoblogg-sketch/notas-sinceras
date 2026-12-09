@@ -439,80 +439,6 @@ input:focus, select:focus, button:focus-visible, .game-open:focus-visible, a:foc
 
 .game-open:hover h3 { text-decoration: underline; text-underline-offset: 0.12em; }
 
-.stance {
-  grid-column: 2;
-  grid-row: 2;
-  align-self: start;
-  justify-self: start;
-  z-index: 1;
-  display: flex;
-  gap: 1rem;
-  margin-top: 0.55rem;
-}
-
-.game.has-cover .stance { grid-column: 3; }
-
-.stance-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.28rem;
-  width: auto;
-  height: auto;
-  padding: 0.1rem 0.15rem;
-  border: 0;
-  background: transparent;
-  color: #b7ad9e;
-  cursor: pointer;
-  font: inherit;
-  font-size: 1rem;
-}
-
-.stance-button:disabled { cursor: default; }
-
-.stance-button:disabled:not(.is-on) { opacity: 0.4; }
-
-.stance-count {
-  font-family: var(--serif);
-  font-size: 1.45rem;
-  line-height: 1;
-  font-weight: 560;
-  color: var(--ink);
-  font-variant-numeric: tabular-nums;
-}
-
-.stance-button svg {
-  width: 1.2rem;
-  height: 1.2rem;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.75;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.stance-button.is-on[data-vote="agree"] { color: var(--ink); }
-
-.stance-button.is-on[data-vote="disagree"] { color: var(--stamp); }
-
-.stance-labeled {
-  grid-column: auto;
-  grid-row: auto;
-  position: static;
-  justify-self: start;
-  margin-top: 1rem;
-  gap: 1.1rem;
-}
-
-.stance-labeled .stance-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  width: auto;
-  height: auto;
-  font: inherit;
-  font-size: 0.98rem;
-}
-
 .num { display: none; }
 
 .year,
@@ -809,16 +735,6 @@ input::placeholder, textarea::placeholder { color: #8a8174; }
 
   .game:not(.has-cover),
   .game:not(.has-cover) .game-open { grid-template-columns: 4.4rem minmax(0, 1fr); }
-
-  .stance,
-  .game.has-cover .stance {
-    grid-column: 3;
-    grid-row: 2;
-    justify-self: start;
-    margin-top: 0.35rem;
-  }
-
-  .game:not(.has-cover) .stance { grid-column: 2; }
 
   .cover {
     grid-column: 2;

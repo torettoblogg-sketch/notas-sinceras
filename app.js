@@ -9,7 +9,6 @@ const sortEl = document.querySelector("#sort");
 const queryEl = document.querySelector("#q");
 const dialog = document.querySelector("#review");
 const reviewCard = document.querySelector("#review-card");
-const STANCE_KEY = "notas-sinceras-stance-2";
 const LANG_KEY = "notas-sinceras-lang";
 
 const I18N = {
@@ -59,10 +58,7 @@ const I18N = {
     "params.sound": "Sonido",
     "params.story": "Historia",
     "params.gameplay": "Gameplay",
-    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Las reseñas de los lectores son públicas. Cada juego se vota una vez, y solo una opción.",
-    "stance.label": "¿De acuerdo con la nota?",
-    "stance.agree": "De acuerdo",
-    "stance.disagree": "En desacuerdo",
+    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Las reseñas de los lectores son públicas.",
     "col.num": "Nº",
     "col.game": "Juego",
     "col.year": "Año",
@@ -154,10 +150,7 @@ const I18N = {
     "params.sound": "Sound",
     "params.story": "Story",
     "params.gameplay": "Gameplay",
-    footer: "Scores from a player, not a newsroom or an ad. Reader reviews are public. Each game can be voted once, and only one option.",
-    "stance.label": "Agree with this score?",
-    "stance.agree": "Agree",
-    "stance.disagree": "Disagree",
+    footer: "Scores from a player, not a newsroom or an ad. Reader reviews are public.",
     "col.num": "No.",
     "col.game": "Game",
     "col.year": "Year",
@@ -393,130 +386,6 @@ function formatWhen(iso) {
   return date.toLocaleString(locale(), { dateStyle: "medium", timeStyle: "short" });
 }
 
-function loadStance() {
-  try {
-    const parsed = JSON.parse(localStorage.getItem(STANCE_KEY) || "{}");
-    return parsed && typeof parsed === "object" ? parsed : {};
-  } catch {
-    return {};
-  }
-}
-
-function stanceFor(gameId) {
-  const value = loadStance()[gameId];
-  return value === "agree" || value === "disagree" ? value : "";
-}
-
-function icon(kind) {
-  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  svg.setAttribute("viewBox", "0 0 24 24");
-  svg.setAttribute("aria-hidden", "true");
-  const paths = kind === "agree"
-    ? ["M7 10v12", "M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"]
-    : ["M17 14V2", "M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"];
-  paths.forEach((d) => {
-    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    path.setAttribute("d", d);
-    svg.append(path);
-  });
-  return svg;
-}
-
-const COUNTER_NS = "criticgaming.com";
-const counts = {};
-
-function counterKey(gameId, vote) {
-  return `${gameId}-${vote}-2`;
-}
-
-async function readCount(gameId, vote) {
-  const response = await fetch(`https://abacus.jasoncameron.dev/get/${COUNTER_NS}/${counterKey(gameId, vote)}`);
-  if (response.status === 404) return 0;
-  if (!response.ok) throw new Error("count");
-  const data = await response.json();
-  return Number(data.value) || 0;
-}
-
-async function addCount(gameId, vote) {
-  const response = await fetch(`https://abacus.jasoncameron.dev/hit/${COUNTER_NS}/${counterKey(gameId, vote)}`);
-  if (!response.ok) throw new Error("count");
-  const data = await response.json();
-  return Number(data.value) || 0;
-}
-
-function paintCounts() {
-  document.querySelectorAll(".stance-button").forEach((button) => {
-    const value = counts[button.dataset.countKey];
-    const node = button.querySelector(".stance-count");
-    const shown = value == null ? "–" : String(value);
-    if (node) node.textContent = shown;
-    const name = t(`stance.${button.dataset.vote}`);
-    button.setAttribute("aria-label", value == null ? name : `${name}, ${shown}`);
-  });
-}
-
-function loadCounts() {
-  GAMES.forEach((game) => {
-    ["agree", "disagree"].forEach((vote) => {
-      readCount(game.id, vote)
-        .then((value) => {
-          counts[counterKey(game.id, vote)] = value;
-          paintCounts();
-        })
-        .catch(() => {});
-    });
-  });
-}
-
-const pendingVotes = new Set();
-
-function paintStance(group) {
-  const current = stanceFor(group.dataset.stanceFor);
-  group.querySelectorAll(".stance-button").forEach((button) => {
-    const on = button.dataset.vote === current;
-    button.classList.toggle("is-on", on);
-    button.disabled = Boolean(current);
-    button.setAttribute("aria-pressed", on ? "true" : "false");
-  });
-}
-
-function stanceGroup(gameId, withLabel) {
-  const group = el("div", withLabel ? "stance stance-labeled" : "stance");
-  group.dataset.stanceFor = gameId;
-  group.setAttribute("role", "group");
-  group.setAttribute("aria-label", t("stance.label"));
-  ["agree", "disagree"].forEach((vote) => {
-    const button = el("button", "stance-button");
-    button.type = "button";
-    button.dataset.vote = vote;
-    button.dataset.countKey = counterKey(gameId, vote);
-    const count = el("span", "stance-count", "–");
-    button.append(icon(vote), count);
-    if (withLabel) button.append(document.createTextNode(t(`stance.${vote}`)));
-    button.addEventListener("click", async () => {
-      if (stanceFor(gameId) || pendingVotes.has(gameId)) return;
-      pendingVotes.add(gameId);
-      button.disabled = true;
-      try {
-        counts[counterKey(gameId, vote)] = await addCount(gameId, vote);
-        const data = loadStance();
-        data[gameId] = vote;
-        localStorage.setItem(STANCE_KEY, JSON.stringify(data));
-        document.querySelectorAll(`[data-stance-for="${CSS.escape(gameId)}"]`).forEach(paintStance);
-        paintCounts();
-      } catch {
-        button.disabled = false;
-        paintCounts();
-      } finally {
-        pendingVotes.delete(gameId);
-      }
-    });
-    group.append(button);
-  });
-  paintStance(group);
-  return group;
-}
-
 function setCommentCount(gameId) {
   const node = listEl.querySelector(`[data-comments="${gameId}"]`);
   if (!node) return;
@@ -612,7 +481,7 @@ function renderList() {
       el("span", "score", formatScore(finalScore(game)))
     );
     button.addEventListener("click", () => openReview(game, button));
-    row.append(button, stanceGroup(game.id, false));
+    row.append(button);
     wrap.append(row);
   });
   listEl.append(wrap);
@@ -753,7 +622,7 @@ function openReview(game, opener) {
   }
   head.append(identity);
   const parts = [top, head];
-  parts.push(stanceGroup(game.id, true), breakdown);
+  parts.push(breakdown);
   if (game.metacritic) {
     const meta = el("section", "metacritic");
     const link = document.createElement("a");
@@ -836,7 +705,6 @@ function applyLanguage() {
   renderGenres();
   renderList();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
-  paintCounts();
 }
 
 document.querySelectorAll(".lang-button").forEach((button) => {
@@ -848,5 +716,4 @@ document.querySelectorAll(".lang-button").forEach((button) => {
 });
 
 applyLanguage();
-loadCounts();
 loadReaderReviews();
