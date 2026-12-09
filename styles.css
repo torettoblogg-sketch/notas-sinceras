@@ -440,16 +440,17 @@ input:focus, select:focus, button:focus-visible, .game-open:focus-visible, a:foc
 .game-open:hover h3 { text-decoration: underline; text-underline-offset: 0.12em; }
 
 .stance {
-  grid-column: 3;
-  grid-row: 1;
-  align-self: end;
-  justify-self: end;
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  justify-self: start;
   z-index: 1;
   display: flex;
-  gap: 0.35rem;
+  gap: 1rem;
+  margin-top: 0.55rem;
 }
 
-.game.has-cover .stance { grid-column: 4; }
+.game.has-cover .stance { grid-column: 3; }
 
 .stance-button {
   display: inline-flex;
@@ -470,8 +471,10 @@ input:focus, select:focus, button:focus-visible, .game-open:focus-visible, a:foc
 
 .stance-count {
   font-family: var(--serif);
-  font-size: 1.05rem;
+  font-size: 1.45rem;
   line-height: 1;
+  font-weight: 560;
+  color: var(--ink);
   font-variant-numeric: tabular-nums;
 }
 
