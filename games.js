@@ -196,6 +196,8 @@ const GAMES = [
     platforms: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "20 year celebration lara croft siberia switch 2 crystal dynamics blood ties",
+    image: "images/rise-of-the-tomb-raider.jpg",
+    coverPosition: "center",
     scores: {
       innovation: 7.5,
       graphics: 7.5,
