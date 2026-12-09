@@ -60,7 +60,7 @@ const I18N = {
     "params.sound": "Sonido",
     "params.story": "Historia",
     "params.gameplay": "Gameplay",
-    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Los comentarios se guardan en este navegador. Los pulgares suman cada vez que se pulsan.",
+    footer: "Notas de un jugador, no de una redacción ni de un anuncio. Los comentarios se guardan en este navegador. Cada juego se vota una vez, y solo una opción.",
     "stance.label": "¿De acuerdo con la nota?",
     "stance.agree": "De acuerdo",
     "stance.disagree": "En desacuerdo",
@@ -150,7 +150,7 @@ const I18N = {
     "params.sound": "Sound",
     "params.story": "Story",
     "params.gameplay": "Gameplay",
-    footer: "Scores from a player, not a newsroom or an ad. Comments stay in this browser. The thumbs add one each time they are pressed.",
+    footer: "Scores from a player, not a newsroom or an ad. Comments stay in this browser. Each game can be voted once, and only one option.",
     "stance.label": "Agree with this score?",
     "stance.agree": "Agree",
     "stance.disagree": "Disagree",
@@ -423,11 +423,14 @@ function loadCounts() {
   });
 }
 
+const pendingVotes = new Set();
+
 function paintStance(group) {
   const current = stanceFor(group.dataset.stanceFor);
   group.querySelectorAll(".stance-button").forEach((button) => {
     const on = button.dataset.vote === current;
     button.classList.toggle("is-on", on);
+    button.disabled = Boolean(current);
     button.setAttribute("aria-pressed", on ? "true" : "false");
   });
 }
@@ -446,7 +449,8 @@ function stanceGroup(gameId, withLabel) {
     button.append(icon(vote), count);
     if (withLabel) button.append(document.createTextNode(t(`stance.${vote}`)));
     button.addEventListener("click", async () => {
-      if (button.disabled) return;
+      if (stanceFor(gameId) || pendingVotes.has(gameId)) return;
+      pendingVotes.add(gameId);
       button.disabled = true;
       try {
         counts[counterKey(gameId, vote)] = await addCount(gameId, vote);
@@ -456,9 +460,10 @@ function stanceGroup(gameId, withLabel) {
         document.querySelectorAll(`[data-stance-for="${CSS.escape(gameId)}"]`).forEach(paintStance);
         paintCounts();
       } catch {
+        button.disabled = false;
         paintCounts();
       } finally {
-        button.disabled = false;
+        pendingVotes.delete(gameId);
       }
     });
     group.append(button);

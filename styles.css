@@ -467,7 +467,9 @@ input:focus, select:focus, button:focus-visible, .game-open:focus-visible, a:foc
   font-size: 1rem;
 }
 
-.stance-button:disabled { cursor: wait; }
+.stance-button:disabled { cursor: default; }
+
+.stance-button:disabled:not(.is-on) { opacity: 0.4; }
 
 .stance-count {
   font-family: var(--serif);
