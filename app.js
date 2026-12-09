@@ -10,7 +10,7 @@ const queryEl = document.querySelector("#q");
 const dialog = document.querySelector("#review");
 const reviewCard = document.querySelector("#review-card");
 const COMMENTS_KEY = "notas-sinceras-comments";
-const STANCE_KEY = "notas-sinceras-stance";
+const STANCE_KEY = "notas-sinceras-stance-2";
 const LANG_KEY = "notas-sinceras-lang";
 
 const I18N = {
@@ -381,7 +381,7 @@ const COUNTER_NS = "criticgaming.com";
 const counts = {};
 
 function counterKey(gameId, vote) {
-  return `${gameId}-${vote}`;
+  return `${gameId}-${vote}-2`;
 }
 
 async function readCount(gameId, vote) {
