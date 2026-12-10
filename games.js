@@ -311,5 +311,45 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "doom-the-dark-ages",
+    title: "Doom: The Dark Ages",
+    year: 2025,
+    developer: "id Software",
+    platforms: "PC, PlayStation 5, Xbox Series X/S",
+    genres: ["fps"],
+    aka: "doom dark ages slayer id software the dark ages",
+    image: "images/doom-the-dark-ages.jpg",
+    scores: {
+      graphics: 8,
+      sound: 7,
+      story: 8.5,
+      gameplay: 9.5
+    },
+    text: {
+      es: {
+        verdict: "",
+        review: [
+          "Bienvenido, Slayer. Rip and tear, until it is done. El tercero en la nueva saga y con nuevos planteamientos jugables. ¿Qué tal le habrán sentado los cambios a este FPS de corte clásico?",
+          "Cuando lo juegas piensas que no hay cosa más clásica que un Doom, pero todo esto te va dando la vuelta conforme lo vas jugando. El juego te propone sus nuevas mecánicas, las cuales son un game changer. Si vienes de jugar al anterior te darás cuenta de que no tiene nada que ver. Ahora serás un tanque pesado.",
+          "El motor gráfico de Doom es notable. Se nota el salto gráfico respecto al anterior. Lógicamente hay una disminución del rendimiento, siendo este muy bueno aún. Aparte, tendremos el uso de todas las nuevas tecnologías de Nvidia y AMD. Los gráficos y el diseño artístico en Doom son muy buenos. En este caso, sobre todo en la representación de los escenarios y personajes.",
+          "Los sonidos son muy buenos, como en los anteriores, pero la banda sonora ha cambiado a peor. No tiene esos temas reconocibles de la saga.",
+          "Curiosamente, la historia es muy buena. Es una historia que da ganas de seguir, y eso que el mismo juego intenta hacer que la historia no tenga demasiada importancia. Pero realmente los momentos tan espectaculares que vas a vivir con el Slayer no los vas a vivir en muchos más juegos.",
+          "¿Qué decir del gameplay? Es lo mejor del juego. Vas a disfrutar mucho con las mecánicas que te ofrece Doom. Tanto el combate mano a mano como con las diferentes armas que te va a ofrecer el Slayer. La sincronía está decidida. Tú y tu mando vais a reventar a todos esos hijos de puta."
+        ]
+      },
+      en: {
+        verdict: "",
+        review: [
+          "Welcome, Slayer. Rip and tear, until it is done. The third in the new saga, and with new gameplay ideas. How have the changes sat with this classic-style FPS?",
+          "When you play it you think there is nothing more classic than a Doom, but all of this turns you around as you keep playing. The game offers its new mechanics, which are a game changer. If you come from the previous one you will realize it has nothing to do with it. Now you will be a heavy tank.",
+          "Doom's graphics engine is notable. The graphical leap from the previous one is clear. Logically there is a drop in performance, though it is still very good. Besides, we get all the new Nvidia and AMD technologies. The graphics and the art direction in Doom are very good. In this case, especially in how the settings and the characters are shown.",
+          "The sounds are very good, as in the previous games, but the soundtrack has changed for the worse. It does not have those recognizable themes from the series.",
+          "Curiously, the story is very good. It is a story you want to keep following, even though the game itself tries to keep the story from mattering too much. But the spectacular moments you are going to live through with the Slayer are not ones you will live through in many other games.",
+          "What is there to say about the gameplay? It is the best part of the game. You are going to enjoy the mechanics Doom offers a great deal. Both the hand-to-hand combat and the different weapons the Slayer is going to give you. The sync is settled. You and your controller are going to blow all those sons of bitches away."
+        ]
+      }
+    }
   }
 ];
