@@ -131,7 +131,8 @@ const GAMES = [
           "Gráficamente es muy potente. La presentación del mundo, y también la de los personajes, merecen un notable. Los tiros y las explosiones en pantalla te hacen sentir como en la película. Con los ajustes al máximo, el juego resulta espectacular.",
           "La banda sonora y los doblajes son los de la película. No hay mucho más que decir.",
           "La historia no está mal. Es como un episodio más de la película, aunque no es una historia que vayas a recordar de por vida.",
-          "El gameplay es sencillo. Un juego de tiros bien hecho, pero sin demasiada innovación. Es divertido ser un tanque como RoboCop y, especialmente, reventar a los malos con la pipa."
+          "El gameplay es sencillo. Un juego de tiros bien hecho, pero sin demasiada innovación. Es divertido ser un tanque como RoboCop y, especialmente, reventar a los malos con la pipa.",
+          "Juego recomendado para los amantes de RoboCop. Si no eres un amante de RoboCop, puede ser que te guste, pero especialmente recomendaremos a los fans del personaje."
         ]
       },
       en: {
@@ -142,7 +143,8 @@ const GAMES = [
           "Graphically it is very strong. The presentation of the world, and of the characters too, deserves a high mark. The gunfire and the explosions on screen make you feel like you are in the movie. At the highest settings, the game looks spectacular.",
           "The soundtrack and the voices are those of the film. There isn't much more to say.",
           "The story is not bad. It is like one more episode of the movie, though it is not a story you will remember for the rest of your life.",
-          "The gameplay is simple. A well-made shooter, but without much innovation. It is fun to be a tank like RoboCop and, especially, to blast the bad guys with his gun."
+          "The gameplay is simple. A well-made shooter, but without much innovation. It is fun to be a tank like RoboCop and, especially, to blast the bad guys with his gun.",
+          "Recommended for RoboCop fans. If you are not a RoboCop fan, you might still like it, but we especially recommend it to fans of the character."
         ]
       }
     }
