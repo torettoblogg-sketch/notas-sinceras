@@ -350,5 +350,46 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "resident-evil-2",
+    title: "Resident Evil 2",
+    year: 2019,
+    developer: "Capcom",
+    platforms: "Nintendo Switch 2",
+    genres: ["horror"],
+    aka: "remake deluxe biohazard raccoon city leon claire switch 2 re2",
+    image: "images/resident-evil-2.jpg",
+    scores: {
+      innovation: 7.5,
+      graphics: 7.5,
+      sound: 8.5,
+      story: 8.5,
+      gameplay: 8
+    },
+    text: {
+      es: {
+        verdict: "Aunque su resolución interna contenida y la ausencia de un modo gráfico alternativo se dejan notar en pantalla grande, esta versión nativa de Resident Evil 2 para Nintendo Switch 2 cumple con creces al ofrecer un survival horror tenso, completo y con una fluidez muy superior a la de la generación PS4/Xbox One.",
+        review: [
+          "Jugar al remake de Resident Evil 2 en Nintendo Switch 2 es, por fin, tener una versión nativa a la altura del juego en la consola de Nintendo, dejando atrás la etapa de la versión en la nube de Switch 1. Capcom ha apostado por la fluidez en esta adaptación, aunque el camino hacia los 60 fotogramas por segundo deja luces y sombras en el apartado técnico.",
+          "El remake ya redefinió el survival horror clásico en 2019 cambiando la cámara fija por una perspectiva al hombro con el RE Engine, un sistema de daños persistentes en los zombis y las campañas paralelas de Leon y Claire. En Switch 2 el salto no viene por nuevas mecánicas de juego, sino por traer por fin una ejecución nativa a la consola con opciones de ajuste visual —como cambiar entre perfiles de color sRGB y Rec.709 o activar un punto central en pantalla—, aunque se echa en falta un modo calidad a 30 fps o apuntado por giroscopio nativo para redondear el paquete.",
+          "Según los análisis técnicos y pruebas de rendimiento recogidos tras su llegada a Switch 2 (como los reportes de Digital Foundry y comparativas de rendimiento), el juego prioriza un objetivo cercano a los 60 fps tanto en modo Dock como en modo portátil, con caídas puntuales en zonas cargadas o transiciones de sala y un rendimiento mucho más estable que en la PS4 base. A cambio, la resolución interna es comedida y se apoya en reescalado (en torno a los 540p internos reescalados a 1080p en Dock, y en portátil con reconstrucción), lo que deja cierta suavidad o grano en cabello, iluminación volumétrica y detalles lejanos, además de recortes propios de la generación anterior frente a sistemas actuales. En portátil la imagen resulta muy apañada; en Dock se nota que Capcom ha preferido asegurar la tasa de refresco antes que apuntar a resoluciones superiores.",
+          "El diseño de audio sigue siendo una de las mejores herramientas de terror del título. La mezcla binaural, los pasos de Mr. X resonando por los pasillos de la comisaría de Raccoon City, los gruñidos en la oscuridad y el acompañamiento musical tenso mantienen una atmósfera asfixiante tanto con auriculares en portátil como en el equipo del salón.",
+          "La pesadilla de Leon S. Kennedy y Claire Redfield en una Raccoon City desbordada por el virus G funciona igual de bien que el primer día. La estrecha comisaría, los personajes secundarios y el cruce de caminos entre ambas campañas sostienen el pulso narrativo con un ritmo agobiante y muy bien medido.",
+          "La gestión de munición, hierbas y pólvora, el tenso intercambio entre disparar a las piernas o aturdir y correr, y la presión constante de los enemigos hacen que el bucle jugable siga siendo redondo. Moverse y apuntar cerca de los 60 fps en Switch 2 le sienta de maravilla al control, aunque se agradece calibrar bien el brillo y el espacio de color al principio para que los pasillos oscuros no pierdan contraste."
+        ]
+      },
+      en: {
+        verdict: "Its modest internal resolution and the lack of an alternate graphics mode show on a big screen, but this native Nintendo Switch 2 version of Resident Evil 2 more than delivers: a tense, complete survival horror with fluidity well above the PS4 and Xbox One generation.",
+        review: [
+          "Playing the Resident Evil 2 remake on Nintendo Switch 2 is, at last, having a native version worthy of the game on Nintendo's console, leaving behind the cloud version of Switch 1. Capcom has bet on fluidity in this adaptation, though the road to 60 frames per second leaves lights and shadows on the technical side.",
+          "The remake already redefined classic survival horror in 2019, swapping the fixed camera for an over-the-shoulder view with the RE Engine, a persistent damage system on the zombies, and the parallel campaigns of Leon and Claire. On Switch 2 the leap does not come from new gameplay mechanics, but from finally bringing a native version to the console, with visual options such as switching between sRGB and Rec.709 color profiles or turning on a center-screen dot. A 30 fps quality mode or native gyroscope aiming is still missed if the package is to be rounded out.",
+          "According to the technical analyses and performance tests gathered after its arrival on Switch 2, such as the Digital Foundry reports and performance comparisons, the game aims for close to 60 fps both docked and handheld, with occasional drops in busy areas or room transitions and performance much more stable than on the base PS4. In exchange, the internal resolution is modest and leans on upscaling, around 540p internal upscaled to 1080p when docked, and with reconstruction handheld. That leaves a certain softness or grain in hair, volumetric lighting, and distant detail, plus cuts typical of the previous generation compared with current systems. Handheld, the image looks very decent. Docked, it is clear Capcom preferred to secure the refresh rate rather than aim for higher resolutions.",
+          "The audio design remains one of the title's best tools of terror. The binaural mix, Mr. X's footsteps echoing through the halls of the Raccoon City police station, the growls in the dark, and the tense musical accompaniment keep a suffocating atmosphere both with headphones in handheld and on the living-room setup.",
+          "The nightmare of Leon S. Kennedy and Claire Redfield in a Raccoon City overrun by the G-virus works just as well as on day one. The cramped police station, the secondary characters, and the crossing paths of both campaigns keep the narrative pulse with a suffocating, very well measured pace.",
+          "Managing ammunition, herbs, and gunpowder, the tense choice between shooting the legs or stunning and running, and the constant pressure of the enemies keep the gameplay loop as solid as ever. Moving and aiming near 60 fps on Switch 2 suits the controls beautifully, though it helps to calibrate brightness and color space at the start so the dark corridors do not lose contrast."
+        ]
+      }
+    }
   }
 ];

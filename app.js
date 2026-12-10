@@ -204,7 +204,8 @@ const GENRES = {
   rpg: { es: "RPG", en: "RPG" },
   platform: { es: "Plataformas", en: "Platformer" },
   fps: { es: "FPS", en: "FPS" },
-  adventure: { es: "Aventura", en: "Adventure" }
+  adventure: { es: "Aventura", en: "Adventure" },
+  horror: { es: "Terror", en: "Horror" }
 };
 
 let lang = localStorage.getItem(LANG_KEY) === "en" ? "en" : "es";
