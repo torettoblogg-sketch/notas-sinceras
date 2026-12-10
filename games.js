@@ -330,9 +330,8 @@ const GAMES = [
     },
     text: {
       es: {
-        verdict: "",
+        verdict: "Bienvenido, Slayer. Rip and tear, until it is done. El tercero en la nueva saga y con nuevos planteamientos jugables. ¿Qué tal le habrán sentado los cambios a este FPS de corte clásico?",
         review: [
-          "Bienvenido, Slayer. Rip and tear, until it is done. El tercero en la nueva saga y con nuevos planteamientos jugables. ¿Qué tal le habrán sentado los cambios a este FPS de corte clásico?",
           "Cuando lo juegas piensas que no hay cosa más clásica que un Doom, pero todo esto te va dando la vuelta conforme lo vas jugando. El juego te propone sus nuevas mecánicas, las cuales son un game changer. Si vienes de jugar al anterior te darás cuenta de que no tiene nada que ver. Ahora serás un tanque pesado.",
           "El motor gráfico de Doom es notable. Se nota el salto gráfico respecto al anterior. Lógicamente hay una disminución del rendimiento, siendo este muy bueno aún. Aparte, tendremos el uso de todas las nuevas tecnologías de Nvidia y AMD. Los gráficos y el diseño artístico en Doom son muy buenos. En este caso, sobre todo en la representación de los escenarios y personajes.",
           "Los sonidos son muy buenos, como en los anteriores, pero la banda sonora ha cambiado a peor. No tiene esos temas reconocibles de la saga.",
@@ -341,9 +340,8 @@ const GAMES = [
         ]
       },
       en: {
-        verdict: "",
+        verdict: "Welcome, Slayer. Rip and tear, until it is done. The third in the new saga, and with new gameplay ideas. How have the changes sat with this classic-style FPS?",
         review: [
-          "Welcome, Slayer. Rip and tear, until it is done. The third in the new saga, and with new gameplay ideas. How have the changes sat with this classic-style FPS?",
           "When you play it you think there is nothing more classic than a Doom, but all of this turns you around as you keep playing. The game offers its new mechanics, which are a game changer. If you come from the previous one you will realize it has nothing to do with it. Now you will be a heavy tank.",
           "Doom's graphics engine is notable. The graphical leap from the previous one is clear. Logically there is a drop in performance, though it is still very good. Besides, we get all the new Nvidia and AMD technologies. The graphics and the art direction in Doom are very good. In this case, especially in how the settings and the characters are shown.",
           "The sounds are very good, as in the previous games, but the soundtrack has changed for the worse. It does not have those recognizable themes from the series.",
