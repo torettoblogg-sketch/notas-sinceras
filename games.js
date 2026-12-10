@@ -578,5 +578,34 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "marathon",
+    title: "Marathon",
+    year: 2026,
+    developer: "Bungie",
+    platforms: "PC, PlayStation 5, Xbox Series X/S",
+    genres: ["fps"],
+    aka: "bungie extraction shooter tau ceti runner shell",
+    image: "images/marathon.jpg",
+    metacritic: {
+      platform: "PC",
+      critic: 81,
+      criticCount: 47,
+      user: 6.5,
+      userCount: 1148,
+      url: "https://www.metacritic.com/game/marathon/?platform=pc"
+    },
+    scores: {},
+    text: {
+      es: {
+        verdict: "Ese Marathon, el juego que nos han vendido tan malo, hoy lo sabremos, con nuestro análisis.",
+        review: []
+      },
+      en: {
+        verdict: "That Marathon, the game they sold us as so bad: today we will find out, with our review.",
+        review: []
+      }
+    }
   }
 ];
