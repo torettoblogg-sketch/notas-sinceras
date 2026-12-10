@@ -81,6 +81,7 @@ const I18N = {
     "review.score": "Nota final sincera, sobre 10",
     "review.pending": "Nota final sincera pendiente, sobre 10",
     "review.short": "Pequeña reseña",
+    "review.verdict": "Veredicto",
     "meta.title": "Metacritic ({platform})",
     "meta.critic": "Crítica",
     "meta.users": "Usuarios",
@@ -173,6 +174,7 @@ const I18N = {
     "review.score": "Honest final score, out of 10",
     "review.pending": "Honest final score pending, out of 10",
     "review.short": "Short review",
+    "review.verdict": "Verdict",
     "meta.title": "Metacritic ({platform})",
     "meta.critic": "Critics",
     "meta.users": "Users",
@@ -655,6 +657,11 @@ function openReview(game, opener) {
     const body = el("div", "review-body");
     text.review.forEach((paragraph) => body.append(el("p", null, paragraph)));
     parts.push(el("h3", "comments-title", t("review.short")), body);
+  }
+  if (text.closing) {
+    const closing = el("div", "review-body");
+    closing.append(el("p", "review-verdict", text.closing));
+    parts.push(el("h3", "comments-title", t("review.verdict")), closing);
   }
   parts.push(comments);
   reviewCard.append(...parts);
