@@ -469,5 +469,46 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "resident-evil-requiem",
+    title: "Resident Evil Requiem",
+    year: 2026,
+    developer: "Capcom",
+    platforms: "Nintendo Switch 2",
+    genres: ["horror"],
+    aka: "biohazard requiem grace ashcroft leon kennedy switch 2 re9",
+    image: "images/resident-evil-requiem.jpg",
+    scores: {
+      innovation: 9,
+      graphics: 9,
+      sound: 9,
+      story: 9,
+      gameplay: 9
+    },
+    text: {
+      es: {
+        verdict: "Aunque todavía conserva pequeños compromisos técnicos propios del formato híbrido en escenas muy cargadas, Resident Evil Requiem demuestra el verdadero potencial de Nintendo Switch 2 con una entrega tensa, ambiciosa y técnicamente muy por encima de los ports anteriores de la franquicia.",
+        review: [
+          "Adentrarse en Resident Evil Requiem en Nintendo Switch 2 es comprobar hasta dónde puede llegar Capcom cuando diseña una entrega pensada de verdad para exprimir el nuevo hardware híbrido de Nintendo. A diferencia de los ports anteriores de la saga, aquí se siente un salto de ambición en atmósfera, escala y puesta en escena que lo coloca directamente entre lo mejor del catálogo de la consola.",
+          "Más allá de volver a cruzar los caminos de Leon S. Kennedy con la nueva protagonista, Grace Ashcroft —aportando dos ritmos muy distintos entre la investigación opresiva en primera persona y la acción táctica en tercera—, el título destaca por cómo integra las funciones de Switch 2 sin resultar artificial. La posibilidad de alternar perspectivas según la situación, el uso de herramientas de análisis forense en escenarios oscuros y la compatibilidad con el apuntado por giroscopio afinado hacen que la exploración se sienta fresca y muy bien medida.",
+          "Aquí es donde Resident Evil Requiem marca distancias respecto a los ports de entregas previas en Switch 2. Construido sobre una evolución más moderna del RE Engine y aprovechando el reescalado por hardware de la consola, el juego ofrece una iluminación volumétrica densa, reflejos muy convincentes y un nivel de detalle facial sobresaliente. En modo Dock apunta a una salida de 1080p–1440p reescalados desde una base interna dinámica (típicamente entre 720p y 900p, a verificar según escena) manteniendo 60 fps muy sólidos en la mayor parte de la aventura, mientras que en modo portátil se mueve en torno a los 720p–1080p reescalados a 60 fps, con algún recorte puntual en sombras lejanas o densidad de partículas en los tramos más abiertos. En portátil entra por los ojos desde el primer minuto y en televisión aguanta el tipo con mucha solvencia.",
+          "El apartado sonoro roza la matrícula de honor. El diseño de audio espacial aprovecha cada crujido estructural, el eco en pasillos inundados y los cambios dinámicos de la banda sonora para mantener la tensión al límite sin abusar de sustos fáciles. Tanto con auriculares en modo portátil como en un sistema envolvente en Dock, el trabajo de mezclas y el doblaje al castellano rayan a un nivel altísimo.",
+          "La trama conecta con heridas abiertas del pasado de Raccoon City desde una perspectiva más madura e inquietante. El contraste entre la vulnerabilidad inicial de Grace y la veteranía de Leon funciona de maravilla para dosificar el misterio, con un ritmo narrativo que apenas tiene altibajos y sabe cuándo frenar para dejar respirar la investigación.",
+          "Es el equilibrio más redondo que ha logrado la saga en los últimos años. Combina la gestión tensa de recursos, puzles con peso real y exploración interconectada con un combate ágil, contundente y lleno de opciones tácticas. Controlarlo a 60 fotogramas por segundo en Switch 2, ya sea en el sofá o fuera de casa, ofrece una respuesta inmediata y tremendamente satisfactoria."
+        ]
+      },
+      en: {
+        verdict: "It still keeps small technical compromises of the hybrid format in very busy scenes, but Resident Evil Requiem shows the real potential of Nintendo Switch 2 with a tense, ambitious entry, technically well above the earlier ports of the franchise.",
+        review: [
+          "Stepping into Resident Evil Requiem on Nintendo Switch 2 is seeing how far Capcom can go when it designs an entry truly meant to push Nintendo's new hybrid hardware. Unlike the earlier ports in the series, this one feels like a leap in ambition in atmosphere, scale, and staging, which places it directly among the best of the console's catalog.",
+          "Beyond crossing Leon S. Kennedy's path again with the new protagonist, Grace Ashcroft —bringing two very different paces, oppressive first-person investigation and tactical third-person action—, the title stands out for how it folds in Switch 2 features without feeling artificial. Being able to switch perspectives depending on the situation, using forensic analysis tools in dark settings, and the support for finely tuned gyroscope aiming make exploration feel fresh and very well measured.",
+          "This is where Resident Evil Requiem pulls away from the ports of earlier entries on Switch 2. Built on a more modern evolution of the RE Engine and taking advantage of the console's hardware upscaling, the game offers dense volumetric lighting, very convincing reflections, and an outstanding level of facial detail. Docked it aims for a 1080p–1440p output upscaled from a dynamic internal base, typically between 720p and 900p, to be checked scene by scene, holding a very solid 60 fps through most of the adventure, while handheld it sits around 720p–1080p upscaled at 60 fps, with the occasional cut in distant shadows or particle density in the more open stretches. Handheld it is a pleasure from the first minute, and on a television it holds up with real assurance.",
+          "The sound comes close to top marks. The spatial audio design uses every structural creak, the echo in flooded corridors, and the dynamic shifts in the score to keep the tension at the limit without leaning on easy scares. Both with headphones in handheld and on a surround system when docked, the mix and the Spanish dub reach a very high level.",
+          "The plot connects with open wounds from Raccoon City's past from a more mature, unsettling perspective. The contrast between Grace's initial vulnerability and Leon's experience works wonderfully to pace the mystery, with a narrative rhythm that barely dips and knows when to slow down so the investigation can breathe.",
+          "It is the most complete balance the series has achieved in recent years. It combines tense resource management, puzzles with real weight, and interconnected exploration with agile, forceful combat full of tactical options. Controlling it at 60 frames per second on Switch 2, whether on the sofa or away from home, offers an immediate and tremendously satisfying response."
+        ]
+      }
+    }
   }
 ];
