@@ -685,7 +685,7 @@ const GAMES = [
           "En cuanto a los gráficos, un 7. El apartado gráfico es bastante correcto. Lo único es que los personajes son muy bonitos, los coches son muy bonitos y los escenarios son preciosos.",
           "En cuanto al sonido, un 9. En cuanto al sonido del juego es muy, muy, es excelente. Con una banda sonora que acompaña perfectamente a todo el juego. Es un homenaje a todos los demás Super Mario Karts y es un homenaje a muchos más juegos de Nintendo."
         ],
-        closing: "Nota orientativa 8 de media (solo notas numéricas; sin historia porque el juego no la tiene). Si quieres el Mario Kart de esta generación, con mapa abierto y partidas grandes, es compra clara. Si solo buscabas pistas cerradas al estilo 8 Deluxe, el free roam te puede sobrar, pero el núcleo de carreras sigue siendo excelente."
+        closing: "Pendiente de dictado."
       },
       en: {
         verdict: "Switch 2 Mario Kart opens the map and stays pure chaos. Indicative score: 8.",
@@ -698,7 +698,7 @@ const GAMES = [
           "As for the graphics, a 7. The graphics side is pretty solid. The only thing is that the characters are really nice, the cars are really nice, and the stages are gorgeous.",
           "As for the sound, a 9. As for the game's sound, it is very, very — it is excellent. With a soundtrack that accompanies the whole game perfectly. It is a tribute to all the other Super Mario Karts and a tribute to many more Nintendo games."
         ],
-        closing: "Indicative score 8 on average (numeric scores only; no story because the game does not have one). If you want this generation's Mario Kart, with an open map and big matches, it is a clear buy. If you only wanted closed tracks in the 8 Deluxe style, free roam may feel like extra, but the racing core is still excellent."
+        closing: "Pending dictation."
       }
     }
   }
