@@ -685,7 +685,7 @@ const GAMES = [
           "En cuanto a los gráficos, un 7. El apartado gráfico es bastante correcto. Lo único es que los personajes son muy bonitos, los coches son muy bonitos y los escenarios son preciosos.",
           "En cuanto al sonido, un 9. En cuanto al sonido del juego es muy, muy, es excelente. Con una banda sonora que acompaña perfectamente a todo el juego. Es un homenaje a todos los demás Super Mario Karts y es un homenaje a muchos más juegos de Nintendo."
         ],
-        closing: "Pendiente de dictado."
+        closing: "Mario Kart World es un juego divertido, es un juego para todos los amantes de los juegos de Mario, y para todos los amantes de los juegos de coches, especialmente cuando juegas a karts."
       },
       en: {
         verdict: "Switch 2 Mario Kart opens the map and stays pure chaos. Indicative score: 8.",
@@ -698,7 +698,7 @@ const GAMES = [
           "As for the graphics, a 7. The graphics side is pretty solid. The only thing is that the characters are really nice, the cars are really nice, and the stages are gorgeous.",
           "As for the sound, a 9. As for the game's sound, it is very, very — it is excellent. With a soundtrack that accompanies the whole game perfectly. It is a tribute to all the other Super Mario Karts and a tribute to many more Nintendo games."
         ],
-        closing: "Pending dictation."
+        closing: "Mario Kart World is a fun game, a game for every fan of Mario games, and for every fan of car games, especially when you play karts."
       }
     }
   }
