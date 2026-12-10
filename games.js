@@ -648,5 +648,55 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "stellar-blade",
+    title: "Stellar Blade",
+    year: 2024,
+    developer: "Shift Up",
+    platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
+    genres: ["action"],
+    aka: "shift up eve naytiba sony hack slash switch 2",
+    image: "images/stellar-blade.jpg",
+    metacritic: {
+      platform: "PlayStation 5",
+      critic: 81,
+      criticCount: 134,
+      user: 9.1,
+      userCount: 8828,
+      url: "https://www.metacritic.com/game/stellar-blade/?platform=playstation-5"
+    },
+    scores: {
+      innovation: 7,
+      graphics: 8,
+      sound: 9,
+      story: 7,
+      gameplay: 9
+    },
+    text: {
+      es: {
+        verdict: "Stellar Blade llega a Nintendo Switch 2 en formato físico completo en cartucho, sin recurrir a una tarjeta llave (Game-Key Card) ni depender de descargas obligatorias para arrancar. El título de Shift Up traslada su acción de ciencia ficción a la consola apostando por la contundencia del combate y la comodidad del formato híbrido, aunque con una propuesta más clásica en su base que en otros apartados.",
+        review: [
+          "Stellar Blade apuesta por un hack-and-slash de acción exigente y ritmo rápido más que por reinventar el género desde cero, apoyándose en la lectura de patrones enemigos, el desvío perfecto (parry), las esquivas precisas y el uso de habilidades Beta y ráfagas para romper defensas. En Nintendo Switch 2, su mayor baza diferencial pasa por aprovechar el formato híbrido y la comodidad de alternar entre juego portátil y sobremesa, aunque su núcleo jugable sigue siendo más clásico y directo que experimental.",
+          "En Nintendo Switch 2, Stellar Blade apunta a 60 FPS combinando DLSS de Nvidia para el escalado de imagen y FSR 3.1 de AMD para la generación/interpolación de fotogramas, con resoluciones de 720p en modo portátil y 1080p reescalados en el dock. Además, el juego permite desactivar la generación de fotogramas (Frame Generation) para fijar la tasa en 30 FPS, una opción útil para reducir artefactos visuales en movimiento rápido a costa de una menor fluidez y pequeños tirones en momentos puntuales. Todo ello sostiene el diseño artístico de personajes, las animaciones y el contraste entre entornos industriales y zonas más abiertas del motor original.",
+          "El apartado sonoro es uno de los pilares más reconocibles del juego: combina una banda sonora electrónica y ambiental muy marcada —con piezas vocales y temas de corte cinemático que acompañan tanto la exploración como los jefes— con efectos de impacto contundentes y retroalimentación clara en golpes, bloqueos y esquivas. Tanto con auriculares en modo portátil como en un equipo de salón en modo televisor, la claridad de las señales auditivas ayuda a leer los tiempos del combate.",
+          "La trama plantea un relato de ciencia ficción postapocalíptica centrado en EVE, una integrante de un escuadrón aéreo enviado a recuperar la Tierra frente a los Naytiba, en una humanidad desplazada a la colonia espacial. Aunque el trasfondo y el misterio sobre el estado del mundo despiertan interés y tienen giros relevantes, el desarrollo narrativo y el peso dramático de los personajes secundarios resultan más irregulares que su jugabilidad, dejando la acción y el mundo por delante del guion.",
+          "Aquí reside el mayor atractivo de Stellar Blade: el combate cuerpo a cuerpo es ágil, preciso y gratificante cuando se dominan los tiempos de bloqueo, esquiva y contraataque, complementado con progresión de habilidades, mejoras de equipo y exploración de áreas conectadas con secretos y misiones secundarias. Su exigencia y respuesta inmediata hacen que el bucle jugable enganche con facilidad, pese a que en ciertos tramos de exploración o plataformas el ritmo sea más pausado que en los enfrentamientos principales."
+        ],
+        closing: "Con su lanzamiento en cartucho completo en Nintendo Switch 2 y un combate tan sólido como adictivo, Stellar Blade brilla por su puesta en escena y banda sonora; las irregularidades narrativas y las concesiones propias de su configuración de rendimiento dejan el conjunto en un notable 8/10."
+      },
+      en: {
+        verdict: "Stellar Blade arrives on Nintendo Switch 2 as a full physical cartridge, with no Game-Key Card and no mandatory downloads to start. Shift Up's science-fiction action moves to the console betting on hard-hitting combat and the comfort of the hybrid format, though with a more classic foundation than in other areas.",
+        review: [
+          "Stellar Blade bets on a demanding, fast-paced action hack-and-slash more than on reinventing the genre from scratch, relying on reading enemy patterns, perfect parries, precise dodges, and Beta skills and bursts to break defenses. On Nintendo Switch 2, its biggest differential is making the most of the hybrid format and the ease of switching between handheld and docked play, though its core remains more classic and direct than experimental.",
+          "On Nintendo Switch 2, Stellar Blade aims for 60 FPS combining Nvidia DLSS for image upscaling and AMD FSR 3.1 for frame generation/interpolation, with 720p handheld and 1080p upscaled when docked. The game also lets you turn off Frame Generation to lock the rate at 30 FPS, useful to reduce visual artifacts in fast motion at the cost of less fluidity and small stutters at times. All of that supports the character art direction, the animations, and the contrast between industrial spaces and more open areas from the original engine.",
+          "Sound is one of the game's most recognizable pillars: it combines a strongly marked electronic and ambient score —with vocal pieces and cinematic themes that carry both exploration and boss fights— with forceful impact effects and clear feedback on hits, blocks, and dodges. Both with headphones handheld and on a living-room setup on a television, the clarity of the audio cues helps you read combat timing.",
+          "The plot sets out a post-apocalyptic science-fiction story centered on EVE, a member of an air squad sent to reclaim Earth from the Naytiba, with humanity displaced to a space colony. Though the background and the mystery of the world's state spark interest and have relevant twists, the narrative development and the dramatic weight of secondary characters are more uneven than the gameplay, leaving the action and the world ahead of the script.",
+          "This is where Stellar Blade's greatest appeal sits: the melee combat is agile, precise, and rewarding when you master the timing of blocks, dodges, and counters, complemented by skill progression, gear upgrades, and exploration of connected areas with secrets and side missions. Its demand and immediate response make the gameplay loop easy to get hooked on, even if in some exploration or platforming stretches the pace is more measured than in the main fights."
+        ],
+        closing: "With its full-cartridge launch on Nintendo Switch 2 and combat as solid as it is addictive, Stellar Blade shines through its staging and soundtrack; the narrative unevenness and the trade-offs of its performance setup leave the whole package at a solid 8/10."
+      }
+    }
   }
 ];
