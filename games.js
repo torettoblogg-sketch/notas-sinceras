@@ -596,7 +596,9 @@ const GAMES = [
       userCount: 1148,
       url: "https://www.metacritic.com/game/marathon/?platform=pc"
     },
-    scores: {},
+    scores: {
+      innovation: 4
+    },
     text: {
       es: {
         verdict: "Ese Marathon, el juego que nos han vendido tan malo, hoy lo sabremos, con nuestro análisis.",
