@@ -322,6 +322,7 @@ const GAMES = [
     aka: "doom dark ages slayer id software the dark ages",
     image: "images/doom-the-dark-ages.jpg",
     scores: {
+      innovation: 8,
       graphics: 8,
       sound: 7,
       story: 8.5,
