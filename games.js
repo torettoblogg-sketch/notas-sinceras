@@ -600,7 +600,8 @@ const GAMES = [
       innovation: 4,
       graphics: 5,
       sound: 6,
-      story: 2
+      story: 2,
+      gameplay: 7
     },
     text: {
       es: {
