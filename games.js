@@ -397,12 +397,12 @@ const GAMES = [
     aka: "remake deluxe biohazard raccoon city leon claire switch 2 re2",
     image: "images/resident-evil-2.jpg",
     metacritic: {
-      platform: "PlayStation 4",
-      critic: 91,
-      criticCount: 85,
-      user: 8.9,
-      userCount: 9903,
-      url: "https://www.metacritic.com/game/resident-evil-2/?platform=playstation-4"
+      platform: "Nintendo Switch 2",
+      critic: 93,
+      criticCount: 18,
+      user: 8.7,
+      userCount: 394,
+      url: "https://www.metacritic.com/game/resident-evil-2-deluxe-edition/?platform=nintendo-switch-2"
     },
     scores: {
       innovation: 7.5,
@@ -495,12 +495,12 @@ const GAMES = [
     aka: "remake leon ashley graham separate ways village switch 2 biohazard re4",
     image: "images/resident-evil-4.jpg",
     metacritic: {
-      platform: "PlayStation 5",
-      critic: 93,
-      criticCount: 126,
-      user: 9,
-      userCount: 11249,
-      url: "https://www.metacritic.com/game/resident-evil-4/?platform=playstation-5"
+      platform: "Nintendo Switch 2",
+      critic: 89,
+      criticCount: 19,
+      user: 9.2,
+      userCount: 309,
+      url: "https://www.metacritic.com/game/resident-evil-4-gold-edition/?platform=nintendo-switch-2"
     },
     scores: {
       innovation: 8,
