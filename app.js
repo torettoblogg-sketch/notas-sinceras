@@ -623,7 +623,6 @@ function openReview(game, opener) {
   }
   head.append(identity);
   const parts = [top, head];
-  parts.push(breakdown);
   if (game.metacritic) {
     const meta = el("section", "metacritic");
     const link = document.createElement("a");
@@ -651,6 +650,7 @@ function openReview(game, opener) {
     meta.append(el("p", "review-kicker", t("meta.note")));
     parts.push(meta);
   }
+  parts.push(breakdown);
   if (text.review.length) {
     const body = el("div", "review-body");
     text.review.forEach((paragraph) => body.append(el("p", null, paragraph)));

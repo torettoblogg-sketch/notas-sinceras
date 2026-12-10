@@ -253,7 +253,11 @@ h1 {
   line-height: 1.45;
 }
 
-.metacritic { margin-top: 1.6rem; }
+.metacritic {
+  margin-top: 1.25rem;
+  padding: 0.85rem 0 0.2rem;
+  border-top: 1px solid var(--line);
+}
 
 .metacritic a {
   color: var(--stamp);
@@ -263,6 +267,15 @@ h1 {
 }
 
 .metacritic a:hover { text-decoration: underline; }
+
+.metacritic .breakdown-row {
+  font-size: 1.05rem;
+}
+
+.metacritic .breakdown-row span:last-child {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
 
 .breakdown {
   list-style: none;
