@@ -79,7 +79,8 @@ const GAMES = [
           "Sin más: un juego de plataformas sencillo, con unos gráficos que cumplen. Los mundos a veces son demasiado coloridos y parecidos entre sí, pero bueno, simplemente no está mal.",
           "La banda sonora es muy personal. El juego hace mucho para que el sonido y la jugabilidad vayan de la mano, pero resulta un poco peculiar y no convence tanto.",
           "La historia es sencilla. No busquemos aquí un juego que te vaya a presentar un lore exagerado. Simplemente cumple. Eso sí, es simpática y bonita.",
-          "El gameplay es lo mejor del juego. Las dinámicas con las diferentes Bananzas hacen que podamos afrontar las cosas de diferentes maneras y que lleguemos a divertirnos bastante mientras tratamos de cumplir algún objetivo."
+          "El gameplay es lo mejor del juego. Las dinámicas con las diferentes Bananzas hacen que podamos afrontar las cosas de diferentes maneras y que lleguemos a divertirnos bastante mientras tratamos de cumplir algún objetivo.",
+          "Este juego es para los amantes de plataformas, no para todo el mundo. Si te gustan mucho las plataformas 3D, es posible que te guste el juego, especialmente si eres amante de Donkey Kong."
         ]
       },
       en: {
@@ -90,7 +91,8 @@ const GAMES = [
           "Nothing more than that: a simple platformer, with graphics that do the job. The worlds are sometimes too colorful and too alike, but well, it simply is not bad.",
           "The soundtrack is very personal. The game does a lot so that the sound and the gameplay go hand in hand, but it feels a bit peculiar and it does not land as well.",
           "The story is simple. Do not look here for a game that is going to present an exaggerated lore. It simply does the job. That said, it is charming and pretty.",
-          "The gameplay is the best part of the game. The mechanics of the different Bananzas let us approach things in different ways, and we can have a pretty good time while trying to complete some objective."
+          "The gameplay is the best part of the game. The mechanics of the different Bananzas let us approach things in different ways, and we can have a pretty good time while trying to complete some objective.",
+          "This game is for platforming fans, not for everyone. If you really like 3D platformers, you might like the game, especially if you are a Donkey Kong fan."
         ]
       }
     }
