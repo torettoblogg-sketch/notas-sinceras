@@ -391,5 +391,46 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "resident-evil-3",
+    title: "Resident Evil 3",
+    year: 2020,
+    developer: "Capcom",
+    platforms: "Nintendo Switch 2",
+    genres: ["horror"],
+    aka: "remake nemesis jill valentine carlos oliveira biohazard switch 2 re3",
+    image: "images/resident-evil-3.jpg",
+    scores: {
+      innovation: 7.5,
+      graphics: 7.5,
+      sound: 8,
+      story: 8,
+      gameplay: 8.5
+    },
+    text: {
+      es: {
+        verdict: "Aunque su resolución interna baja en Dock y la brevedad de la campaña le restan peso, esta versión nativa de Resident Evil 3 para Nintendo Switch 2 ofrece una experiencia de acción y terror fluida, directa y muy disfrutable tanto en portátil como en el televisor.",
+        review: [
+          "Volver a las calles de Raccoon City con el remake de Resident Evil 3 en Nintendo Switch 2 es apostar por un survival horror mucho más directo, cinematográfico y cargado de acción que el de Resident Evil 2, ahora por fin en formato nativo y sin depender de la nube. Capcom entrega un port muy jugable y fluido, aunque arrastra un techo visual y de contenido similar al del original de 2020.",
+          "El remake de 2020 ya apostó por acercar la cámara un poco más a la acción, añadir un movimiento de esquiva con ventana de contragolpe y enfocar la persecución de Némesis desde un ángulo más explosivo y guiado que el clásico de PlayStation. En Switch 2 la gran novedad es la ejecución nativa con opciones visuales heredadas —como los perfiles de color o el marcador central—, pero vuelve a quedarse corta en extras como el apuntado por giroscopio nativo o un modo centrado en mayor resolución.",
+          "En el apartado técnico, la versión de Switch 2 sigue la misma filosofía de priorizar la fluidez: busca 60 fps tanto en modo Dock como en modo portátil, con un comportamiento ágil y más limpio en tasa de fotogramas que en las consolas base de la pasada generación, aunque con caídas puntuales en momentos de mayor carga o humo/iluminación densa. A cambio, la resolución interna vuelve a moverse en cifras discretas mediante reescalado (en torno a los 540p internos reescalados a 1080p en Dock, y en portátil), lo que deja cierta borrosidad en texturas lejanas, cabello y efectos volumétricos. En portátil se defiende con soltura; en Dock se nota el límite de resolución frente a una pantalla grande.",
+          "El sonido cumple con nota alta para sostener la tensión de la huida. Las explosiones, los disparos, la respiración agitada de Jill Valentine y los pasos o rugidos de Némesis destacan con claridad, sobre todo jugando con cascos, aunque la banda sonora reimaginada es menos recordada que la de otras entregas de la saga.",
+          "La escapada de Jill Valentine y Carlos Oliveira por una Raccoon City en pleno colapso funciona como una montaña rusa directa al grano. Es una campaña intensa y entretenida, pero se siente más corta y recortada en tramos icónicos respecto al Resident Evil 3 original de 1999, dejando menos margen para respirar o explorar con calma.",
+          "Aquí es donde mejor brilla su ritmo. La esquiva, la rapidez para alternar armas, los encuentros más ágiles y la sensación de ir siempre a contrarreloj encajan muy bien con la apuesta por los 60 fps en Switch 2. Eso sí, el juego se pasa rápido y, al no incluir el modo asimétrico Resistance, el rejugable depende sobre todo de subir dificultad o desbloquear extras."
+        ]
+      },
+      en: {
+        verdict: "Its low internal resolution when docked and the short campaign take some weight off it, but this native Nintendo Switch 2 version of Resident Evil 3 offers a fluid, direct, and very enjoyable action-horror experience both handheld and on a television.",
+        review: [
+          "Returning to the streets of Raccoon City with the Resident Evil 3 remake on Nintendo Switch 2 means betting on a survival horror much more direct, cinematic, and loaded with action than Resident Evil 2, now at last in a native format and no longer dependent on the cloud. Capcom delivers a very playable, fluid port, though it carries a visual and content ceiling similar to that of the 2020 original.",
+          "The 2020 remake already bet on pulling the camera a little closer to the action, adding a dodge with a counter window, and framing the Nemesis pursuit from a more explosive, guided angle than the PlayStation classic. On Switch 2 the big novelty is the native version, with inherited visual options such as the color profiles or the center marker, but it again falls short on extras such as native gyroscope aiming or a mode focused on higher resolution.",
+          "On the technical side, the Switch 2 version follows the same philosophy of prioritizing fluidity: it aims for 60 fps both docked and handheld, with agile behavior and a cleaner frame rate than the base consoles of the previous generation, though with occasional drops in moments of heavier load or dense smoke and lighting. In exchange, the internal resolution again sits at modest figures through upscaling, around 540p internal upscaled to 1080p when docked, and handheld too, which leaves a certain blur in distant textures, hair, and volumetric effects. Handheld it holds up with ease. Docked, the resolution limit shows against a large screen.",
+          "The sound earns a high mark for holding the tension of the escape. The explosions, the gunfire, Jill Valentine's labored breathing, and the footsteps or roars of Nemesis stand out clearly, especially with headphones, though the reimagined soundtrack is less memorable than those of other entries in the series.",
+          "The escape of Jill Valentine and Carlos Oliveira through a Raccoon City in full collapse works as a roller coaster that gets straight to the point. It is an intense, entertaining campaign, but it feels shorter and trimmed in iconic stretches compared with the original Resident Evil 3 from 1999, leaving less room to breathe or explore at ease.",
+          "This is where its pace shines most. The dodge, the speed of swapping weapons, the more agile encounters, and the feeling of always being against the clock fit very well with the bet on 60 fps on Switch 2. That said, the game is over quickly and, without the asymmetrical Resistance mode, replay value depends above all on raising the difficulty or unlocking extras."
+        ]
+      }
+    }
   }
 ];
