@@ -376,7 +376,8 @@ const GAMES = [
           "El motor gráfico de Doom es notable. Se nota el salto gráfico respecto al anterior. Lógicamente hay una disminución del rendimiento, siendo este muy bueno aún. Aparte, tendremos el uso de todas las nuevas tecnologías de Nvidia y AMD. Los gráficos y el diseño artístico en Doom son muy buenos. En este caso, sobre todo en la representación de los escenarios y personajes.",
           "Los sonidos son muy buenos, como en los anteriores, pero la banda sonora ha cambiado a peor. No tiene esos temas reconocibles de la saga.",
           "Curiosamente, la historia es muy buena. Es una historia que da ganas de seguir, y eso que el mismo juego intenta hacer que la historia no tenga demasiada importancia. Pero realmente los momentos tan espectaculares que vas a vivir con el Slayer no los vas a vivir en muchos más juegos.",
-          "¿Qué decir del gameplay? Es lo mejor del juego. Vas a disfrutar mucho con las mecánicas que te ofrece Doom. Tanto el combate mano a mano como con las diferentes armas que te va a ofrecer el Slayer. La sincronía está decidida. Tú y tu mando vais a reventar a todos esos hijos de puta."
+          "¿Qué decir del gameplay? Es lo mejor del juego. Vas a disfrutar mucho con las mecánicas que te ofrece Doom. Tanto el combate mano a mano como con las diferentes armas que te va a ofrecer el Slayer. La sincronía está decidida. Tú y tu mando vais a reventar a todos esos hijos de puta.",
+          "Doom Dark Ages es un muy buen juego de Doom, que añade mecánicas nuevas y hace muy divertido jugarlo. Recomendado para cualquier jugador que le gusten tanto los primera persona como los juegos clásicos de Doom."
         ]
       },
       en: {
@@ -386,7 +387,8 @@ const GAMES = [
           "Doom's graphics engine is notable. The graphical leap from the previous one is clear. Logically there is a drop in performance, though it is still very good. Besides, we get all the new Nvidia and AMD technologies. The graphics and the art direction in Doom are very good. In this case, especially in how the settings and the characters are shown.",
           "The sounds are very good, as in the previous games, but the soundtrack has changed for the worse. It does not have those recognizable themes from the series.",
           "Curiously, the story is very good. It is a story you want to keep following, even though the game itself tries to keep the story from mattering too much. But the spectacular moments you are going to live through with the Slayer are not ones you will live through in many other games.",
-          "What is there to say about the gameplay? It is the best part of the game. You are going to enjoy the mechanics Doom offers a great deal. Both the hand-to-hand combat and the different weapons the Slayer is going to give you. The sync is settled. You and your controller are going to blow all those sons of bitches away."
+          "What is there to say about the gameplay? It is the best part of the game. You are going to enjoy the mechanics Doom offers a great deal. Both the hand-to-hand combat and the different weapons the Slayer is going to give you. The sync is settled. You and your controller are going to blow all those sons of bitches away.",
+          "Doom Dark Ages is a very good Doom game, which adds new mechanics and makes it a lot of fun to play. Recommended for any player who likes both first-person games and the classic Doom titles."
         ]
       }
     }
