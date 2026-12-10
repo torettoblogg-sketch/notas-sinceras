@@ -670,14 +670,14 @@ const GAMES = [
     scores: {
       innovation: 7,
       graphics: 7,
-      sound: 9,
-      gameplay: 9
+      sound: 9
     },
     text: {
       es: {
-        verdict: "El Mario Kart de Switch 2 abre el mapa y sigue siendo caos puro. Nota orientativa: 8.",
+        verdict: "El Mario Kart de Switch 2 abre el mapa y sigue siendo caos puro. Nota orientativa: 7,67.",
         review: [
-          "Bienvenidas de nuevo a Mario Kart. Ese es el mejor juego de Mario Kart visto hasta la fecha, ahora lo sabremos. Es el lanzamiento estrella de Nintendo Switch 2 y, en jugabilidad, sigue siendo Mario Kart de libro: derrapes, objetos injustos, persecuciones de último segundo y esa sensación de que cualquiera puede ganar. La conducción se siente más suelta que en 8 Deluxe, con saltos cargados, wall riding y un parkour que encaja muy bien con las rutas entre circuitos. Con 24 corredores la partida es más densa, a veces hasta excesiva, pero el ritmo no se cae.",
+          "Bienvenidas de nuevo a Mario Kart. Ese es el mejor juego de Mario Kart visto hasta la fecha, ahora lo sabremos.",
+          "En cuanto a la jugabilidad. Pendiente de dictado.",
           "En cuanto a innovación, un 7. El salto está claro: mundo abierto, circuitos conectados, Knockout Tour y free roam. Eso basta para decir que es el Mario Kart más nuevo de la saga y, a día de hoy, el mejor visto hasta la fecha. No reinventa el género por completo —sigue siendo el mismo caos con un mapa más grande—, y el open world a veces se nota más como escaparate que como idea llevada al límite, pero el empujón es real. En esta ocasión han intentado innovar con diferentes modos de juego, pero no lo han conseguido hacer del todo.",
           "El mundo abierto es la gran apuesta. Todo está conectado: sales de un circuito y el trayecto hasta el siguiente forma parte de la carrera. El free roam deja explorar, cazar misiones con interruptores P y hacer fotos, y funciona como escaparate del hardware nuevo. No es un mundo vivo al estilo Rockstar: hay tramos bonitos y otros más vacíos, y a veces sientes que el mapa está pensado para rellenarse con actualizaciones. Aun así, cruzar llanuras, ciudades y volcanes en kart es una novedad que la saga necesitaba.",
           "El modo batalla no es el gran titular del marketing, pero está mejor de lo que muchos esperaban. Los mapas aprovechan trozos del mundo abierto y el parkour, y con tantos jugadores el caos escala de verdad. No supera al mejor Battle de la saga en pureza, pero tampoco es el apeadero flojo de otras entregas: aquí hay motivos para volver a él.",
@@ -688,9 +688,10 @@ const GAMES = [
         closing: "Mario Kart World es un juego divertido, es un juego para todos los amantes de los juegos de Mario, y para todos los amantes de los juegos de coches, especialmente cuando juegas a karts. Muy divertido. No dispone de modo historia, por lo cual no lo hemos analizado."
       },
       en: {
-        verdict: "Switch 2 Mario Kart opens the map and stays pure chaos. Indicative score: 8.",
+        verdict: "Switch 2 Mario Kart opens the map and stays pure chaos. Indicative score: 7.67.",
         review: [
-          "Welcome back to Mario Kart. That is the best Mario Kart game seen to date — now we will find out. It is the flagship Nintendo Switch 2 launch title and, in gameplay, it is still Mario Kart by the book: drifts, unfair items, last-second chases, and that feeling that anyone can win. Driving feels looser than in 8 Deluxe, with charged jumps, wall riding, and parkour that fits the routes between courses very well. With 24 racers the match is denser, sometimes even excessive, but the pace does not fall apart.",
+          "Welcome back to Mario Kart. That is the best Mario Kart game seen to date — now we will find out.",
+          "As for gameplay. Pending dictation.",
           "As for innovation, a 7. The leap is clear: open world, connected courses, Knockout Tour, and free roam. That is enough to call it the newest Mario Kart in the series and, today, the best seen to date. It does not reinvent the genre completely — it is still the same chaos with a bigger map — and the open world sometimes feels more like a showcase than an idea pushed to the limit, but the push is real. This time they tried to innovate with different game modes, but they did not quite manage to pull it off all the way.",
           "The open world is the big bet. Everything is connected: you leave a course and the trip to the next one is part of the race. Free roam lets you explore, chase P-Switch missions, and take photos, and it works as a showcase for the new hardware. It is not a living world in the Rockstar sense: there are pretty stretches and emptier ones, and sometimes you feel the map is built to be filled in with updates. Even so, crossing plains, cities, and volcanoes in a kart is a novelty the series needed.",
           "Battle mode is not the big marketing headline, but it is better than many expected. The maps use pieces of the open world and the parkour, and with so many players the chaos really scales. It does not beat the best Battle mode in the series for purity, but it is not the weak side mode of other entries either: there are reasons to come back to it.",
