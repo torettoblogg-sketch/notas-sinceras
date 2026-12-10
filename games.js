@@ -432,5 +432,42 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "resident-evil-4",
+    title: "Resident Evil 4",
+    year: 2023,
+    developer: "Capcom",
+    platforms: "Nintendo Switch 2",
+    genres: ["horror"],
+    aka: "remake leon ashley graham separate ways village switch 2 biohazard re4",
+    image: "images/resident-evil-4.jpg",
+    scores: {
+      innovation: 8,
+      graphics: 7.5,
+      sound: 9,
+      story: 9,
+      gameplay: 9
+    },
+    text: {
+      es: {
+        verdict: "Aunque su resolución interna baja en Dock y las caídas puntuales de framerate impiden que brille como en otras plataformas, la calidad de su campaña, su ritmo impecable y un combate adictivo elevan a Resident Evil 4 en Nintendo Switch 2 hasta un merecido 8,5 sobre 10.",
+        review: [
+          "A nivel técnico, esta versión de Switch 2 busca mantener un ritmo cercano a los 60 fps tanto en modo portátil como en modo Dock, con tramos muy ágiles y mejor base de framerate que en la generación pasada, pero con caídas perceptibles en zonas abiertas, lluvia o momentos de mucha carga de enemigos y efectos. Para sostener ese rendimiento, recurre generalmente a una resolución interna contenida y reescalado (en torno a 540p internos reescalados a 1080p en Dock, y rangos bajos en portátil), lo que se traduce en menor nitidez en follaje, pelo y texturas lejanas. En portátil resulta bastante resultón; en Dock, sobre un televisor grande, se nota ese margen de mejora en nitidez y estabilidad.",
+          "El apartado sonoro es de primer nivel y ayuda muchísimo a meterte en la tensión de la España rural y el castillo. Los gritos de los ganados, el sonido metálico de las paradas con el cuchillo, el zumbido de las plagas o el motor de la motosierra destacan con nitidez, manteniendo un doblaje al castellano muy bien trabajado.",
+          "La misión de Leon S. Kennedy para rescatar a Ashley Graham funciona con un ritmo estupendo, equilibrando el misterio de Los Iluminados, la tensión con Luis Serra y las apariciones de Ada Wong. Tiene un tono más sombrío y humano que el original de 2005 sin perder su gancho de película de acción y terror.",
+          "Es el gran motivo para seguir dándole vueltas. Alternar entre disparos precisos, patadas, sigilo, paradas con el cuchillo y la gestión del maletín mantiene el pulso alto en todo momento, y la campaña principal junto a Separate Ways ofrecen horas de sobra. Cuando el framerate se mantiene cerca de los 60 fps la respuesta es muy buena, aunque los tirones puntuales en escenas densas restan algo de finura en los momentos más exigentes."
+        ]
+      },
+      en: {
+        verdict: "Its low internal resolution when docked and the occasional frame-rate drops keep it from shining the way it does on other platforms, but the quality of its campaign, its impeccable pace, and addictive combat lift Resident Evil 4 on Nintendo Switch 2 to a deserved 8.5 out of 10.",
+        review: [
+          "On the technical side, this Switch 2 version aims to hold a pace close to 60 fps both handheld and docked, with very agile stretches and a better frame-rate floor than the previous generation, but with noticeable drops in open areas, rain, or moments with a heavy load of enemies and effects. To hold that performance it generally uses a modest internal resolution and upscaling, around 540p internal upscaled to 1080p when docked, and low ranges handheld, which means less sharpness in foliage, hair, and distant textures. Handheld it looks quite strong. Docked, on a large television, that room for improvement in sharpness and stability shows.",
+          "The sound is first-rate and does a great deal to put you inside the tension of rural Spain and the castle. The cries of the ganados, the metallic sound of the knife parries, the buzz of the plagas, or the chainsaw engine stand out with clarity, and the Spanish dub is very well done.",
+          "Leon S. Kennedy's mission to rescue Ashley Graham moves at an excellent pace, balancing the mystery of Los Iluminados, the tension with Luis Serra, and the appearances of Ada Wong. It has a darker, more human tone than the 2005 original without losing its action-horror movie pull.",
+          "This is the great reason to keep coming back. Alternating precise shots, kicks, stealth, knife parries, and attache-case management keeps the pulse high the whole way, and the main campaign together with Separate Ways offers hours to spare. When the frame rate stays near 60 fps the response is very good, though the occasional stutters in dense scenes take a little finesse out of the most demanding moments."
+        ]
+      }
+    }
   }
 ];
