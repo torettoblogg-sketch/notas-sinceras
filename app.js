@@ -82,6 +82,7 @@ const I18N = {
     "review.pending": "Nota final sincera pendiente, sobre 10",
     "review.short": "Pequeña reseña",
     "review.verdict": "Veredicto",
+    "review.playedOn": "Analizado en {platform}",
     "meta.title": "Metacritic ({platform})",
     "meta.critic": "Crítica",
     "meta.users": "Usuarios",
@@ -175,6 +176,7 @@ const I18N = {
     "review.pending": "Honest final score pending, out of 10",
     "review.short": "Short review",
     "review.verdict": "Verdict",
+    "review.playedOn": "Reviewed on {platform}",
     "meta.title": "Metacritic ({platform})",
     "meta.critic": "Critics",
     "meta.users": "Users",
@@ -207,6 +209,7 @@ const GENRES = {
   platform: { es: "Plataformas", en: "Platformer" },
   fps: { es: "FPS", en: "FPS" },
   adventure: { es: "Aventura", en: "Adventure" },
+  action: { es: "Acción", en: "Action" },
   racing: { es: "Carreras", en: "Racing" },
   horror: { es: "Terror", en: "Horror" }
 };
@@ -617,6 +620,9 @@ function openReview(game, opener) {
     el("h2", null, game.title),
     el("p", "review-kicker", `${game.developer} · ${game.year} · ${game.platforms}`)
   );
+  if (game.playedOn) {
+    identity.append(el("p", "review-kicker", t("review.playedOn", { platform: game.playedOn })));
+  }
   if (text.verdict) identity.append(el("p", "review-verdict", text.verdict));
   if (game.image) {
     const cover = document.createElement("img");

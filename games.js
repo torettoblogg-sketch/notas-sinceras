@@ -5,6 +5,7 @@ const GAMES = [
     year: 2020,
     developer: "CD Projekt",
     platforms: "PC, PlayStation, Xbox",
+    playedOn: "PC",
     genres: ["rpg"],
     aka: "night city phantom liberty",
     image: "images/cyberpunk.jpg",
@@ -31,9 +32,9 @@ const GAMES = [
           "Es innovador. Coge varios tipos de juego y los mezcla de manera excelente. Tanto las opciones de rol como las de acción son divertidas, se complementan bien y resultan muy gratificantes.",
           "En cuanto a los gráficos, qué decir. Es un juego excelente, aprovecha todas las tecnologías y, hecho el análisis en 2026, es realmente jugable y disfrutón. A nivel sonoro también es excelente: los sonidos del juego y la banda sonora rayan lo sublime.",
           "Lo mejor es la historia. Engancha y atrapa, y hace que realmente te sientas dentro de ese mundo. Los personajes son la hostia y apetece interactuar con ellos. Las misiones se encadenan, porque quieres ver cómo acaban.",
-          "Lo más flojo es, quizás, el mundo: muy poco vivo en comparación con los de Rockstar. Aun así, da el pego."
-        ],
-        closing: "Juego recomendado para casi cualquier jugador. Si te gustan los RPG de mundo abierto y la acción con peso, Cyberpunk 2077 es de lo mejor que puedes pillar."
+          "Lo más flojo es, quizás, el mundo: muy poco vivo en comparación con los de Rockstar. Aun así, da el pego.",
+          "Juego excelente. Un juego que te va a hacer sudar horas y te va a hacer jugar, jugar y jugar para conocer la historia de todos los personajes. Lo vas a pasar muy bien y vas a disfrutar mucho tanto con los gráficos como con cualquiera de sus apartados."
+        ]
       },
       en: {
         verdict: "One of the best ever made. The world is not very alive, and it still holds up.",
@@ -42,9 +43,9 @@ const GAMES = [
           "It is innovative. It takes several kinds of games and mixes them excellently. The role-playing options and the action options are fun, they complement each other, and they are very rewarding.",
           "As for the graphics, what can I say. It is an excellent game, it uses every technology and, with this review written in 2026, it is genuinely playable and a real pleasure. The sound is excellent too: the game's sounds and the soundtrack border on the sublime.",
           "The best part is the story. It hooks you and pulls you in, and you really feel inside that world. The characters are incredible and you want to interact with them. The missions chain together, because you want to see how they end.",
-          "The weakest part is, perhaps, the world: not very alive compared with Rockstar's. Even so, it holds up."
-        ],
-        closing: "Recommended for almost any player. If you like open-world RPGs and action with weight, Cyberpunk 2077 is among the best you can pick up."
+          "The weakest part is, perhaps, the world: not very alive compared with Rockstar's. Even so, it holds up.",
+          "Excellent game. A game that will make you put in hours and keep you playing and playing to learn the story of every character. You are going to have a great time and enjoy the graphics as much as any of its other sides."
+        ]
       }
     }
   },
@@ -54,6 +55,7 @@ const GAMES = [
     year: 2025,
     developer: "Nintendo",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["platform"],
     aka: "dk bananza",
     image: "images/donkey-kong-bananza.jpg",
@@ -81,9 +83,9 @@ const GAMES = [
           "Sin más: un juego de plataformas sencillo, con unos gráficos que cumplen. Los mundos a veces son demasiado coloridos y parecidos entre sí, pero bueno, simplemente no está mal.",
           "La banda sonora es muy personal. El juego hace mucho para que el sonido y la jugabilidad vayan de la mano, pero resulta un poco peculiar y no convence tanto.",
           "La historia es sencilla. No busquemos aquí un juego que te vaya a presentar un lore exagerado. Simplemente cumple. Eso sí, es simpática y bonita.",
-          "El gameplay es lo mejor del juego. Las dinámicas con las diferentes Bananzas hacen que podamos afrontar las cosas de diferentes maneras y que lleguemos a divertirnos bastante mientras tratamos de cumplir algún objetivo."
-        ],
-        closing: "Juego recomendado si te gustan las plataformas en 3D y aceptas un Donkey Kong distinto. Si buscas el 2D clásico de la saga, es mejor mirar a otros."
+          "El gameplay es lo mejor del juego. Las dinámicas con las diferentes Bananzas hacen que podamos afrontar las cosas de diferentes maneras y que lleguemos a divertirnos bastante mientras tratamos de cumplir algún objetivo.",
+          "Este juego es para los amantes de plataformas, no para todo el mundo. Si te gustan mucho las plataformas 3D, es posible que te guste el juego, especialmente si eres amante de Donkey Kong."
+        ]
       },
       en: {
         verdict: "A good platformer, though a 2D one would have felt more like Donkey Kong.",
@@ -93,9 +95,9 @@ const GAMES = [
           "Nothing more than that: a simple platformer, with graphics that do the job. The worlds are sometimes too colorful and too alike, but well, it simply is not bad.",
           "The soundtrack is very personal. The game does a lot so that the sound and the gameplay go hand in hand, but it feels a bit peculiar and it does not land as well.",
           "The story is simple. Do not look here for a game that is going to present an exaggerated lore. It simply does the job. That said, it is charming and pretty.",
-          "The gameplay is the best part of the game. The mechanics of the different Bananzas let us approach things in different ways, and we can have a pretty good time while trying to complete some objective."
-        ],
-        closing: "Recommended if you like 3D platformers and accept a different kind of Donkey Kong. If you want the classic 2D series, better look elsewhere."
+          "The gameplay is the best part of the game. The mechanics of the different Bananzas let us approach things in different ways, and we can have a pretty good time while trying to complete some objective.",
+          "This game is for platforming fans, not for everyone. If you really like 3D platformers, you might like the game, especially if you are a Donkey Kong fan."
+        ]
       }
     }
   },
@@ -105,6 +107,7 @@ const GAMES = [
     year: 2023,
     developer: "Teyon",
     platforms: "PC, PlayStation 5, Xbox Series X/S",
+    playedOn: "PC",
     genres: ["fps"],
     aka: "robocop rogue city",
     image: "images/robocop-rogue-city.jpg",
@@ -133,9 +136,9 @@ const GAMES = [
           "Gráficamente es muy potente. La presentación del mundo, y también la de los personajes, merecen un notable. Los tiros y las explosiones en pantalla te hacen sentir como en la película. Con los ajustes al máximo, el juego resulta espectacular.",
           "La banda sonora y los doblajes son los de la película. No hay mucho más que decir.",
           "La historia no está mal. Es como un episodio más de la película, aunque no es una historia que vayas a recordar de por vida.",
-          "El gameplay es sencillo. Un juego de tiros bien hecho, pero sin demasiada innovación. Es divertido ser un tanque como RoboCop y, especialmente, reventar a los malos con la pipa."
-        ],
-        closing: "Juego recomendado sobre todo si conoces y te gusta RoboCop. Si el personaje no te dice nada, el homenaje pesa menos y hay shooters más redondos."
+          "El gameplay es sencillo. Un juego de tiros bien hecho, pero sin demasiada innovación. Es divertido ser un tanque como RoboCop y, especialmente, reventar a los malos con la pipa.",
+          "Juego recomendado para los amantes de RoboCop. Si no eres un amante de RoboCop, puede ser que te guste, pero especialmente recomendaremos a los fans del personaje."
+        ]
       },
       en: {
         verdict: "A first-person tribute. If you know the character, it lands on its own.",
@@ -145,9 +148,9 @@ const GAMES = [
           "Graphically it is very strong. The presentation of the world, and of the characters too, deserves a high mark. The gunfire and the explosions on screen make you feel like you are in the movie. At the highest settings, the game looks spectacular.",
           "The soundtrack and the voices are those of the film. There isn't much more to say.",
           "The story is not bad. It is like one more episode of the movie, though it is not a story you will remember for the rest of your life.",
-          "The gameplay is simple. A well-made shooter, but without much innovation. It is fun to be a tank like RoboCop and, especially, to blast the bad guys with his gun."
-        ],
-        closing: "Recommended especially if you know and like RoboCop. If the character means nothing to you, the tribute lands less and there are rounder shooters."
+          "The gameplay is simple. A well-made shooter, but without much innovation. It is fun to be a tank like RoboCop and, especially, to blast the bad guys with his gun.",
+          "Recommended for RoboCop fans. If you are not a RoboCop fan, you might still like it, but we especially recommend it to fans of the character."
+        ]
       }
     }
   },
@@ -157,6 +160,7 @@ const GAMES = [
     year: 2013,
     developer: "Aspyr",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "definitive edition lara croft reboot switch 2 crystal dynamics",
     image: "images/tomb-raider.webp",
@@ -184,8 +188,7 @@ const GAMES = [
           "El apartado sonoro sigue siendo sobresaliente. La banda sonora de Jason Graves acompaña la tensión con percusiones metálicas e instrumentos creados a medida, mientras que los efectos ambientales —el viento, la lluvia, el crujir de la madera o el tensado del arco— meten de lleno en la isla. Además, conserva un doblaje al castellano muy sólido y convincente.",
           "La transformación de una joven arqueóloga inexperta en una superviviente nata sigue enganchando desde el primer naufragio. Aunque algunos personajes secundarios caen en tópicos y el ritmo de la evolución de Lara pasa rápido del miedo a la acción pura, la ambientación oscura y misteriosa de la isla de Yamatai mantiene el interés de principio a fin y no da lugar al aburrimiento. 13 años han pasado sí, pero se disfruta como el primer día sin envidiar a ningún juego de la era actual.",
           "Es el pilar que mejor ha envejecido. El control con el arco, el sigilo, las coberturas dinámicas, la verticalidad con el piolet y la progresión de habilidades resultan ágiles y muy satisfactorios a 60 fotogramas por segundo. Es directo, variado y apenas tiene tiempos muertos. El modo multijugador sigue presente, pero ha sido algo más secundario que otra cosa, aunque un añadido adicional para quien decida probarlo."
-        ],
-        closing: "Juego recomendado para fans de Lara Croft y de la aventura de acción en Switch 2. Tras el parche, es una muy buena forma de jugarlo en híbrido."
+        ]
       },
       en: {
         verdict: "Aspyr's first pass left a lot to be desired, but the TressFX patch and a locked 1080p at 60 fps make this edition a fantastic way to enjoy one of Lara Croft's best adventures on Nintendo Switch 2.",
@@ -197,8 +200,7 @@ const GAMES = [
           "The sound remains outstanding. Jason Graves's score carries the tension with metallic percussion and instruments built for the game, while the environmental effects —wind, rain, wood creaking, or the bow being drawn— put you on the island. It also keeps a very solid, convincing Spanish dub.",
           "The change from an inexperienced young archaeologist into a born survivor still hooks you from the first shipwreck. Some secondary characters fall into cliché, and Lara's shift from fear to pure action comes quickly, but the dark, mysterious setting of Yamatai Island holds the interest from start to finish and never turns dull. Thirteen years have passed, yes, but it plays like the first day, with nothing to envy in the games of the current era.",
           "This is the pillar that has aged best. Bow control, stealth, dynamic cover, verticality with the climbing axe, and the skill progression feel agile and very satisfying at 60 frames per second. It is direct, varied, and almost free of dead time. The multiplayer mode is still there, but it has been more of a side feature than anything else, an extra for anyone who decides to try it."
-        ],
-        closing: "Recommended for Lara Croft and action-adventure fans on Switch 2. After the patch, it is a very good way to play it on hybrid."
+        ]
       }
     }
   },
@@ -208,6 +210,7 @@ const GAMES = [
     year: 2015,
     developer: "Aspyr",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "20 year celebration lara croft siberia switch 2 crystal dynamics blood ties",
     image: "images/rise-of-the-tomb-raider.jpg",
@@ -235,8 +238,7 @@ const GAMES = [
           "El diseño sonoro es impecable. El crujir de la nieve bajo las botas de Lara, el silbido de las ventiscas siberianas y la acústica dentro de las cavernas crean una inmersión total. La banda sonora de Bobby Tahouri acompaña con épica y tensión en los momentos clave, y el doblaje al castellano vuelve a rayar a gran nivel.",
           "La búsqueda de la ciudad perdida de Kitezh y el legado del padre de Lara dan lugar a una trama con más trasfondo mitológico e intriga que la primera entrega. Aunque la organización Trinidad sigue teniendo villanos algo arquetípicos, la relación de Lara con Jonah y los documentos coleccionables enriquecen muchísimo el universo del juego.",
           "Es el gran punto fuerte de esta entrega. La exploración en el Valle Geotérmico y la Instalación Soviética tiene un ritmo adictivo, el combate permite alternar con total fluidez entre el sigilo con arco, la fabricación rápida de flechas especiales o cócteles molotov y los tiroteos directos, y las tumbas opcionales ofrecen los mejores rompecabezas de toda la trilogía. A pesar de ir a 30 fps, el control responde con soltura y precisión."
-        ],
-        closing: "Juego recomendado si te gustó el reboot y quieres más escala y tumbas. Si exiges 60 fps en Switch 2, aquí los 30 estables pueden tirarte atrás."
+        ]
       },
       en: {
         verdict: "It feels like a step up in scale, ambition, and design from the 2013 game, and on Switch 2 it keeps the extra content at a stable 1080p and 30 fps.",
@@ -247,8 +249,7 @@ const GAMES = [
           "The sound design is impeccable. Snow crunching under Lara's boots, the whistle of the Siberian blizzards, and the acoustics inside the caves create total immersion. Bobby Tahouri's score brings epic scale and tension to the key moments, and the Spanish dub is once again at a very high level.",
           "The search for the lost city of Kitezh and the legacy of Lara's father make for a plot with more mythological background and intrigue than the first entry. Trinity still has somewhat archetypal villains, but Lara's relationship with Jonah and the collectible documents enrich the game's world a great deal.",
           "This is the great strength of the entry. Exploration in the Geothermal Valley and the Soviet Installation has an addictive pace, combat lets you move with complete fluidity between bow stealth, quickly crafting special arrows or Molotov cocktails, and direct firefights, and the optional tombs offer the best puzzles in the whole trilogy. Even at 30 fps, the controls respond with ease and precision."
-        ],
-        closing: "Recommended if you liked the reboot and want more scale and tombs. If you demand 60 fps on Switch 2, the stable 30 here may put you off."
+        ]
       }
     }
   },
@@ -258,6 +259,7 @@ const GAMES = [
     year: 2018,
     developer: "Aspyr",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "definitive edition lara croft paititi switch 2 eidos montreal",
     image: "images/shadow-of-the-tomb-raider.png",
@@ -286,8 +288,7 @@ const GAMES = [
           "Probablemente sea el mejor apartado técnico del juego. La banda sonora de Brian D’Oliveira, repleta de instrumentos precolombinos y percusiones orgánicas, encaja como un guante con la atmósfera opresiva de las tumbas. El sonido ambiente de la selva, las tormentas y el eco bajo el agua alcanzan un nivel sobresaliente, acompañado de un gran doblaje al castellano.",
           "El cierre del arco narrativo de Lara muestra su faceta más obsesiva y humana al desatar por error un apocalipsis maya mientras intenta frenar a Trinidad. Aunque el ritmo decae un poco durante las horas en Paititi debido a las misiones secundarias, el tono más oscuro, la relación con Jonah y los momentos de tensión mantienen el interés hasta el final.",
           "Es la entrega más equilibrada y gratificante para los fans clásicos de la saga. Reduce la cantidad de tiroteos frente a Rise para dar todo el protagonismo al plataformeo técnico, los tramos acuáticos claustrofóbicos y las tumbas de desafío, que aquí alcanzan el pico de calidad de toda la trilogía. El sigilo táctico a lo depredador en la jungla funciona de maravilla."
-        ],
-        closing: "Juego recomendado para fans clásicos de Tomb Raider que priorizan exploración y tumbas. Si vienes solo por los tiroteos de Rise, aquí el foco cambia."
+        ]
       },
       en: {
         verdict: "It settles again for 30 fps, with room to improve when docked, but the focus on exploration, the brilliant tomb design, and an absorbing atmosphere make Shadow of the Tomb Raider the most complete close to the trilogy on Nintendo Switch 2.",
@@ -298,8 +299,7 @@ const GAMES = [
           "This is probably the game's best technical side. Brian D'Oliveira's score, full of pre-Columbian instruments and organic percussion, fits the oppressive atmosphere of the tombs perfectly. The ambient sound of the jungle, the storms, and the echo underwater reach an outstanding level, paired with a great Spanish dub.",
           "The close of Lara's narrative arc shows her most obsessive and human side, as she accidentally unleashes a Mayan apocalypse while trying to stop Trinity. The pace dips a little during the hours in Paititi because of the side missions, but the darker tone, the relationship with Jonah, and the moments of tension hold the interest through to the end.",
           "It is the most balanced and rewarding entry for classic fans of the series. It cuts back the amount of gunfights compared with Rise to give the spotlight to technical platforming, claustrophobic underwater stretches, and the challenge tombs, which here reach the quality peak of the whole trilogy. Predator-style tactical stealth in the jungle works wonderfully."
-        ],
-        closing: "Recommended for classic Tomb Raider fans who prioritize exploration and tombs. If you come only for Rise gunfights, the focus shifts here."
+        ]
       }
     }
   },
@@ -309,6 +309,7 @@ const GAMES = [
     year: 2026,
     developer: "Nintendo",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "zelda hyrule remake ocarina switch 2 1998",
     image: "images/ocarina-of-time.jpg",
@@ -337,8 +338,7 @@ const GAMES = [
           "Piel de gallina desde la pantalla de título. Toda la banda sonora de Koji Kondo ha sido reorquestada de forma sinfónica con una sensibilidad extraordinaria, conservando la magia íntima de las melodías de la ocarina y elevando los temas épicos a otro nivel. Además, el nuevo diseño de efectos ambientales y la incorporación de cinemáticas con nuevas líneas de diálogo dobladas al español terminan de redondear un apartado sonoro de ensueño.",
           "El viaje de Link a través de dos épocas sigue siendo el estándar de oro de la narrativa aventurera en los videojuegos. El contraste entre la inocencia de la infancia en el bosque y la desolación de un Hyrule adulto gobernado por Ganondorf sigue golpeando con la misma fuerza, ahora potenciado por expresiones faciales muchísimo más expresivas y nuevos diálogos que enriquecen el trasfondo de personajes tan icónicos como Zelda, Sheik, Saria o Darunia.",
           "Es la perfección hecha videojuego. El diseño de sus templos —con el Templo del Bosque, el del Espíritu o un Templo del Agua mucho más ágil gracias al cambio rápido de botas— sigue siendo una clase magistral de diseño de niveles. Sumar el control de cámara moderno, el salto manual y el apuntado por giroscopio a una base jugable que ya era irrepetible hace que explorar cada secreto y enfrentarse a cada jefe a 60 fotogramas por segundo sea pura gloria."
-        ],
-        closing: "Juego recomendado para cualquier tipo de jugador. Si te gusta la aventura, o simplemente los videojuegos bien hechos, este remake es de esos que hay que jugar."
+        ]
       },
       en: {
         verdict: "There are excellent games, there are great remakes, and then there is this. Nintendo has done what seemed impossible: take the most influential game in history and turn it into a modern, vibrant, technically impeccable experience on Switch 2. A clean 10, without any doubt.",
@@ -349,8 +349,7 @@ const GAMES = [
           "Goosebumps from the title screen. Koji Kondo's entire score has been reorchestrated for a symphony orchestra with extraordinary sensitivity, keeping the intimate magic of the ocarina melodies and lifting the epic themes to another level. The new environmental effects and the cutscenes with new lines of dialogue dubbed into Spanish finish off a dream of a sound mix.",
           "Link's journey across two eras is still the gold standard of adventure storytelling in video games. The contrast between the innocence of childhood in the forest and the desolation of an adult Hyrule ruled by Ganondorf still hits with the same force, now strengthened by far more expressive faces and new dialogue that enriches the background of icons such as Zelda, Sheik, Saria, and Darunia.",
           "It is perfection made into a video game. The design of its temples —the Forest Temple, the Spirit Temple, or a much nimbler Water Temple thanks to the quick boot swap— is still a masterclass in level design. Adding modern camera control, a manual jump, and gyroscope aiming to a playable foundation that was already unrepeatable makes exploring every secret and facing every boss at 60 frames per second pure glory."
-        ],
-        closing: "Recommended for any kind of player. If you like adventure, or simply well-made video games, this remake is one you have to play."
+        ]
       }
     }
   },
@@ -360,6 +359,7 @@ const GAMES = [
     year: 2025,
     developer: "id Software",
     platforms: "PC, PlayStation 5, Xbox Series X/S",
+    playedOn: "PC",
     genres: ["fps"],
     aka: "doom dark ages slayer id software the dark ages",
     image: "images/doom-the-dark-ages.jpg",
@@ -386,9 +386,9 @@ const GAMES = [
           "El motor gráfico de Doom es notable. Se nota el salto gráfico respecto al anterior. Lógicamente hay una disminución del rendimiento, siendo este muy bueno aún. Aparte, tendremos el uso de todas las nuevas tecnologías de Nvidia y AMD. Los gráficos y el diseño artístico en Doom son muy buenos. En este caso, sobre todo en la representación de los escenarios y personajes.",
           "Los sonidos son muy buenos, como en los anteriores, pero la banda sonora ha cambiado a peor. No tiene esos temas reconocibles de la saga.",
           "Curiosamente, la historia es muy buena. Es una historia que da ganas de seguir, y eso que el mismo juego intenta hacer que la historia no tenga demasiada importancia. Pero realmente los momentos tan espectaculares que vas a vivir con el Slayer no los vas a vivir en muchos más juegos.",
-          "¿Qué decir del gameplay? Es lo mejor del juego. Vas a disfrutar mucho con las mecánicas que te ofrece Doom. Tanto el combate mano a mano como con las diferentes armas que te va a ofrecer el Slayer. La sincronía está decidida. Tú y tu mando vais a reventar a todos esos hijos de puta."
-        ],
-        closing: "Juego recomendado si te encantan los FPS y el combate a lo bestia de id Software. Si buscas el Doom de siempre sin el cambio a tanque pesado, este puede no ser el tuyo."
+          "¿Qué decir del gameplay? Es lo mejor del juego. Vas a disfrutar mucho con las mecánicas que te ofrece Doom. Tanto el combate mano a mano como con las diferentes armas que te va a ofrecer el Slayer. La sincronía está decidida. Tú y tu mando vais a reventar a todos esos hijos de puta.",
+          "Doom Dark Ages es un muy buen juego de Doom, que añade mecánicas nuevas y hace muy divertido jugarlo. Recomendado para cualquier jugador que le gusten tanto los primera persona como los juegos clásicos de Doom."
+        ]
       },
       en: {
         verdict: "Welcome, Slayer. Rip and tear, until it is done. The third in the new saga, and with new gameplay ideas. How have the changes sat with this classic-style FPS?",
@@ -397,9 +397,9 @@ const GAMES = [
           "Doom's graphics engine is notable. The graphical leap from the previous one is clear. Logically there is a drop in performance, though it is still very good. Besides, we get all the new Nvidia and AMD technologies. The graphics and the art direction in Doom are very good. In this case, especially in how the settings and the characters are shown.",
           "The sounds are very good, as in the previous games, but the soundtrack has changed for the worse. It does not have those recognizable themes from the series.",
           "Curiously, the story is very good. It is a story you want to keep following, even though the game itself tries to keep the story from mattering too much. But the spectacular moments you are going to live through with the Slayer are not ones you will live through in many other games.",
-          "What is there to say about the gameplay? It is the best part of the game. You are going to enjoy the mechanics Doom offers a great deal. Both the hand-to-hand combat and the different weapons the Slayer is going to give you. The sync is settled. You and your controller are going to blow all those sons of bitches away."
-        ],
-        closing: "Recommended if you love FPS games and brutal id Software combat. If you want classic Doom without the heavy-tank shift, this may not be yours."
+          "What is there to say about the gameplay? It is the best part of the game. You are going to enjoy the mechanics Doom offers a great deal. Both the hand-to-hand combat and the different weapons the Slayer is going to give you. The sync is settled. You and your controller are going to blow all those sons of bitches away.",
+          "Doom Dark Ages is a very good Doom game, which adds new mechanics and makes it a lot of fun to play. Recommended for any player who likes both first-person games and the classic Doom titles."
+        ]
       }
     }
   },
@@ -409,6 +409,7 @@ const GAMES = [
     year: 2019,
     developer: "Capcom",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["horror"],
     aka: "remake deluxe biohazard raccoon city leon claire switch 2 re2",
     image: "images/resident-evil-2.jpg",
@@ -437,8 +438,7 @@ const GAMES = [
           "El diseño de audio sigue siendo una de las mejores herramientas de terror del título. La mezcla binaural, los pasos de Mr. X resonando por los pasillos de la comisaría de Raccoon City, los gruñidos en la oscuridad y el acompañamiento musical tenso mantienen una atmósfera asfixiante tanto con auriculares en portátil como en el equipo del salón.",
           "La pesadilla de Leon S. Kennedy y Claire Redfield en una Raccoon City desbordada por el virus G funciona igual de bien que el primer día. La estrecha comisaría, los personajes secundarios y el cruce de caminos entre ambas campañas sostienen el pulso narrativo con un ritmo agobiante y muy bien medido.",
           "La gestión de munición, hierbas y pólvora, el tenso intercambio entre disparar a las piernas o aturdir y correr, y la presión constante de los enemigos hacen que el bucle jugable siga siendo redondo. Moverse y apuntar cerca de los 60 fps en Switch 2 le sienta de maravilla al control, aunque se agradece calibrar bien el brillo y el espacio de color al principio para que los pasillos oscuros no pierdan contraste."
-        ],
-        closing: "Juego recomendado para fans del survival horror en Switch 2. Si priorizas nitidez en televisor grande por encima de los 60 fps, en Dock se nota el techo técnico."
+        ]
       },
       en: {
         verdict: "Its modest internal resolution and the lack of an alternate graphics mode show on a big screen, but this native Nintendo Switch 2 version of Resident Evil 2 more than delivers: a tense, complete survival horror with fluidity well above the PS4 and Xbox One generation.",
@@ -449,8 +449,7 @@ const GAMES = [
           "The audio design remains one of the title's best tools of terror. The binaural mix, Mr. X's footsteps echoing through the halls of the Raccoon City police station, the growls in the dark, and the tense musical accompaniment keep a suffocating atmosphere both with headphones in handheld and on the living-room setup.",
           "The nightmare of Leon S. Kennedy and Claire Redfield in a Raccoon City overrun by the G-virus works just as well as on day one. The cramped police station, the secondary characters, and the crossing paths of both campaigns keep the narrative pulse with a suffocating, very well measured pace.",
           "Managing ammunition, herbs, and gunpowder, the tense choice between shooting the legs or stunning and running, and the constant pressure of the enemies keep the gameplay loop as solid as ever. Moving and aiming near 60 fps on Switch 2 suits the controls beautifully, though it helps to calibrate brightness and color space at the start so the dark corridors do not lose contrast."
-        ],
-        closing: "Recommended for survival-horror fans on Switch 2. If you prioritize sharpness on a big TV over 60 fps, the technical ceiling shows when docked."
+        ]
       }
     }
   },
@@ -460,6 +459,7 @@ const GAMES = [
     year: 2020,
     developer: "Capcom",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["horror"],
     aka: "remake nemesis jill valentine carlos oliveira biohazard switch 2 re3",
     image: "images/resident-evil-3.jpg",
@@ -488,8 +488,7 @@ const GAMES = [
           "El sonido cumple con nota alta para sostener la tensión de la huida. Las explosiones, los disparos, la respiración agitada de Jill Valentine y los pasos o rugidos de Némesis destacan con claridad, sobre todo jugando con cascos, aunque la banda sonora reimaginada es menos recordada que la de otras entregas de la saga.",
           "La escapada de Jill Valentine y Carlos Oliveira por una Raccoon City en pleno colapso funciona como una montaña rusa directa al grano. Es una campaña intensa y entretenida, pero se siente más corta y recortada en tramos icónicos respecto al Resident Evil 3 original de 1999, dejando menos margen para respirar o explorar con calma.",
           "Aquí es donde mejor brilla su ritmo. La esquiva, la rapidez para alternar armas, los encuentros más ágiles y la sensación de ir siempre a contrarreloj encajan muy bien con la apuesta por los 60 fps en Switch 2. Eso sí, el juego se pasa rápido y, al no incluir el modo asimétrico Resistance, el rejugable depende sobre todo de subir dificultad o desbloquear extras."
-        ],
-        closing: "Juego recomendado si quieres terror con acción directa y partidas ágiles en Switch 2. Si buscas una campaña larga y densa como el original de 1999, aquí se queda corto."
+        ]
       },
       en: {
         verdict: "Its low internal resolution when docked and the short campaign take some weight off it, but this native Nintendo Switch 2 version of Resident Evil 3 offers a fluid, direct, and very enjoyable action-horror experience both handheld and on a television.",
@@ -500,8 +499,7 @@ const GAMES = [
           "The sound earns a high mark for holding the tension of the escape. The explosions, the gunfire, Jill Valentine's labored breathing, and the footsteps or roars of Nemesis stand out clearly, especially with headphones, though the reimagined soundtrack is less memorable than those of other entries in the series.",
           "The escape of Jill Valentine and Carlos Oliveira through a Raccoon City in full collapse works as a roller coaster that gets straight to the point. It is an intense, entertaining campaign, but it feels shorter and trimmed in iconic stretches compared with the original Resident Evil 3 from 1999, leaving less room to breathe or explore at ease.",
           "This is where its pace shines most. The dodge, the speed of swapping weapons, the more agile encounters, and the feeling of always being against the clock fit very well with the bet on 60 fps on Switch 2. That said, the game is over quickly and, without the asymmetrical Resistance mode, replay value depends above all on raising the difficulty or unlocking extras."
-        ],
-        closing: "Recommended if you want horror with direct action and agile runs on Switch 2. If you want a long, dense campaign like the 1999 original, it falls short here."
+        ]
       }
     }
   },
@@ -511,6 +509,7 @@ const GAMES = [
     year: 2023,
     developer: "Capcom",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["horror"],
     aka: "remake leon ashley graham separate ways village switch 2 biohazard re4",
     image: "images/resident-evil-4.jpg",
@@ -537,8 +536,7 @@ const GAMES = [
           "El apartado sonoro es de primer nivel y ayuda muchísimo a meterte en la tensión de la España rural y el castillo. Los gritos de los ganados, el sonido metálico de las paradas con el cuchillo, el zumbido de las plagas o el motor de la motosierra destacan con nitidez, manteniendo un doblaje al castellano muy bien trabajado.",
           "La misión de Leon S. Kennedy para rescatar a Ashley Graham funciona con un ritmo estupendo, equilibrando el misterio de Los Iluminados, la tensión con Luis Serra y las apariciones de Ada Wong. Tiene un tono más sombrío y humano que el original de 2005 sin perder su gancho de película de acción y terror.",
           "Es el gran motivo para seguir dándole vueltas. Alternar entre disparos precisos, patadas, sigilo, paradas con el cuchillo y la gestión del maletín mantiene el pulso alto en todo momento, y la campaña principal junto a Separate Ways ofrecen horas de sobra. Cuando el framerate se mantiene cerca de los 60 fps la respuesta es muy buena, aunque los tirones puntuales en escenas densas restan algo de finura en los momentos más exigentes."
-        ],
-        closing: "Juego recomendado para casi cualquier fan de la acción y del survival horror en Switch 2. Si solo te importa la nitidez máxima en Dock, otras plataformas lo sacan más limpio."
+        ]
       },
       en: {
         verdict: "Its low internal resolution when docked and the occasional frame-rate drops keep it from shining the way it does on other platforms, but the quality of its campaign, its impeccable pace, and addictive combat lift Resident Evil 4 on Nintendo Switch 2 to a deserved 8.5 out of 10.",
@@ -547,8 +545,7 @@ const GAMES = [
           "The sound is first-rate and does a great deal to put you inside the tension of rural Spain and the castle. The cries of the ganados, the metallic sound of the knife parries, the buzz of the plagas, or the chainsaw engine stand out with clarity, and the Spanish dub is very well done.",
           "Leon S. Kennedy's mission to rescue Ashley Graham moves at an excellent pace, balancing the mystery of Los Iluminados, the tension with Luis Serra, and the appearances of Ada Wong. It has a darker, more human tone than the 2005 original without losing its action-horror movie pull.",
           "This is the great reason to keep coming back. Alternating precise shots, kicks, stealth, knife parries, and attache-case management keeps the pulse high the whole way, and the main campaign together with Separate Ways offers hours to spare. When the frame rate stays near 60 fps the response is very good, though the occasional stutters in dense scenes take a little finesse out of the most demanding moments."
-        ],
-        closing: "Recommended for almost any action and survival-horror fan on Switch 2. If you only care about maximum sharpness when docked, other platforms look cleaner."
+        ]
       }
     }
   },
@@ -558,6 +555,7 @@ const GAMES = [
     year: 2026,
     developer: "Capcom",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["horror"],
     aka: "biohazard requiem grace ashcroft leon kennedy switch 2 re9",
     image: "images/resident-evil-requiem.jpg",
@@ -586,8 +584,7 @@ const GAMES = [
           "El apartado sonoro roza la matrícula de honor. El diseño de audio espacial aprovecha cada crujido estructural, el eco en pasillos inundados y los cambios dinámicos de la banda sonora para mantener la tensión al límite sin abusar de sustos fáciles. Tanto con auriculares en modo portátil como en un sistema envolvente en Dock, el trabajo de mezclas y el doblaje al castellano rayan a un nivel altísimo.",
           "La trama conecta con heridas abiertas del pasado de Raccoon City desde una perspectiva más madura e inquietante. El contraste entre la vulnerabilidad inicial de Grace y la veteranía de Leon funciona de maravilla para dosificar el misterio, con un ritmo narrativo que apenas tiene altibajos y sabe cuándo frenar para dejar respirar la investigación.",
           "Es el equilibrio más redondo que ha logrado la saga en los últimos años. Combina la gestión tensa de recursos, puzles con peso real y exploración interconectada con un combate ágil, contundente y lleno de opciones tácticas. Controlarlo a 60 fotogramas por segundo en Switch 2, ya sea en el sofá o fuera de casa, ofrece una respuesta inmediata y tremendamente satisfactoria."
-        ],
-        closing: "Juego recomendado para fans del terror y de Switch 2. Si quieres ver de verdad lo que puede la consola con un Resident Evil ambicioso, este es el que hay que jugar."
+        ]
       },
       en: {
         verdict: "It still keeps small technical compromises of the hybrid format in very busy scenes, but Resident Evil Requiem shows the real potential of Nintendo Switch 2 with a tense, ambitious entry, technically well above the earlier ports of the franchise.",
@@ -598,8 +595,7 @@ const GAMES = [
           "The sound comes close to top marks. The spatial audio design uses every structural creak, the echo in flooded corridors, and the dynamic shifts in the score to keep the tension at the limit without leaning on easy scares. Both with headphones in handheld and on a surround system when docked, the mix and the Spanish dub reach a very high level.",
           "The plot connects with open wounds from Raccoon City's past from a more mature, unsettling perspective. The contrast between Grace's initial vulnerability and Leon's experience works wonderfully to pace the mystery, with a narrative rhythm that barely dips and knows when to slow down so the investigation can breathe.",
           "It is the most complete balance the series has achieved in recent years. It combines tense resource management, puzzles with real weight, and interconnected exploration with agile, forceful combat full of tactical options. Controlling it at 60 frames per second on Switch 2, whether on the sofa or away from home, offers an immediate and tremendously satisfying response."
-        ],
-        closing: "Recommended for horror and Switch 2 fans. If you want to see what the console can really do with an ambitious Resident Evil, this is the one to play."
+        ]
       }
     }
   },
@@ -609,6 +605,7 @@ const GAMES = [
     year: 2026,
     developer: "Bungie",
     platforms: "PC, PlayStation 5, Xbox Series X/S",
+    playedOn: "PC",
     genres: ["fps"],
     aka: "bungie extraction shooter tau ceti runner shell",
     image: "images/marathon.jpg",
@@ -635,7 +632,8 @@ const GAMES = [
           "Aunque los gráficos no son malos, los diseños a veces son un poquito extraños y pueden resultar poco agradables a la vista. Las armas quizás son un poco más bonitas, pero el diseño de los personajes es bastante feo a veces.",
           "El sonido del juego es suficiente, pero la banda sonora quizás es un poquito mejor, por lo cual le subimos un poco la nota en este aspecto. Temas reconocibles, y bastante alternativos.",
           "El juego directamente no tiene historia. Intenta presentar un lore desconocido y que nosotros nos hagamos por entender lo que nos proponen de una manera muy, muy poco conexa. Encontrando fragmentos, buscando cositas, detalles muy poco importantes, que hacen que la historia se pierda totalmente.",
-          "Curiosamente el gameplay es prácticamente excelente, como buen título de Bungie. Aunque todos los otros apartados sean muy mediocres, o incluso malos, el gameplay hay que reconocer que es bueno."
+          "Curiosamente el gameplay es prácticamente excelente, como buen título de Bungie. Aunque todos los otros apartados sean muy mediocres, o incluso malos, el gameplay hay que reconocer que es bueno.",
+          "Juego solo recomendado es para amantes del género y amantes de Bungie, y aun así te va a aburrir."
         ]
       },
       en: {
@@ -645,8 +643,59 @@ const GAMES = [
           "Although the graphics are not bad, the designs are sometimes a bit strange and can be unpleasant to look at. The weapons are perhaps a little nicer, but the character design is quite ugly at times.",
           "The game's sound is enough, but the soundtrack is perhaps a little better, which is why we raise the score a bit on this side. Recognizable themes, and quite alternative.",
           "The game simply has no story. It tries to present an unknown lore and have us work out what they are proposing in a very, very disconnected way. Finding fragments, looking for little things, very unimportant details, which make the story get totally lost.",
-          "Curiously, the gameplay is practically excellent, as with a good Bungie title. Even if every other area is very mediocre, or even bad, you have to admit the gameplay is good."
+          "Curiously, the gameplay is practically excellent, as with a good Bungie title. Even if every other area is very mediocre, or even bad, you have to admit the gameplay is good.",
+          "The game is only recommended for fans of the genre and fans of Bungie, and even then it will bore you."
         ]
+      }
+    }
+  },
+  {
+    id: "stellar-blade",
+    title: "Stellar Blade",
+    year: 2026,
+    developer: "Shift Up",
+    platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
+    genres: ["action"],
+    aka: "complete edition shift up eve naytiba sony hack slash switch 2",
+    image: "images/stellar-blade.jpg",
+    metacritic: {
+      platform: "Nintendo Switch 2",
+      critic: 81,
+      criticCount: 24,
+      user: 8.7,
+      userCount: 129,
+      url: "https://www.metacritic.com/game/stellar-blade-complete-edition/?platform=nintendo-switch-2"
+    },
+    scores: {
+      innovation: 7,
+      graphics: 8,
+      sound: 9,
+      story: 7,
+      gameplay: 9
+    },
+    text: {
+      es: {
+        verdict: "Stellar Blade llega a Nintendo Switch 2 en formato físico completo en cartucho, sin recurrir a una tarjeta llave (Game-Key Card) ni depender de descargas obligatorias para arrancar. El título de Shift Up traslada su acción de ciencia ficción a la consola apostando por la contundencia del combate y la comodidad del formato híbrido, aunque con una propuesta más clásica en su base que en otros apartados.",
+        review: [
+          "Stellar Blade apuesta por un hack-and-slash de acción exigente y ritmo rápido más que por reinventar el género desde cero, apoyándose en la lectura de patrones enemigos, el desvío perfecto (parry), las esquivas precisas y el uso de habilidades Beta y ráfagas para romper defensas. En Nintendo Switch 2, su mayor baza diferencial pasa por aprovechar el formato híbrido y la comodidad de alternar entre juego portátil y sobremesa, aunque su núcleo jugable sigue siendo más clásico y directo que experimental.",
+          "En Nintendo Switch 2, Stellar Blade apunta a 60 FPS combinando DLSS de Nvidia para el escalado de imagen y FSR 3.1 de AMD para la generación/interpolación de fotogramas, con resoluciones de 720p en modo portátil y 1080p reescalados en el dock. Además, el juego permite desactivar la generación de fotogramas (Frame Generation) para fijar la tasa en 30 FPS, una opción útil para reducir artefactos visuales en movimiento rápido a costa de una menor fluidez y pequeños tirones en momentos puntuales. Todo ello sostiene el diseño artístico de personajes, las animaciones y el contraste entre entornos industriales y zonas más abiertas del motor original.",
+          "El apartado sonoro es uno de los pilares más reconocibles del juego: combina una banda sonora electrónica y ambiental muy marcada —con piezas vocales y temas de corte cinemático que acompañan tanto la exploración como los jefes— con efectos de impacto contundentes y retroalimentación clara en golpes, bloqueos y esquivas. Tanto con auriculares en modo portátil como en un equipo de salón en modo televisor, la claridad de las señales auditivas ayuda a leer los tiempos del combate.",
+          "La trama plantea un relato de ciencia ficción postapocalíptica centrado en EVE, una integrante de un escuadrón aéreo enviado a recuperar la Tierra frente a los Naytiba, en una humanidad desplazada a la colonia espacial. Aunque el trasfondo y el misterio sobre el estado del mundo despiertan interés y tienen giros relevantes, el desarrollo narrativo y el peso dramático de los personajes secundarios resultan más irregulares que su jugabilidad, dejando la acción y el mundo por delante del guion.",
+          "Aquí reside el mayor atractivo de Stellar Blade: el combate cuerpo a cuerpo es ágil, preciso y gratificante cuando se dominan los tiempos de bloqueo, esquiva y contraataque, complementado con progresión de habilidades, mejoras de equipo y exploración de áreas conectadas con secretos y misiones secundarias. Su exigencia y respuesta inmediata hacen que el bucle jugable enganche con facilidad, pese a que en ciertos tramos de exploración o plataformas el ritmo sea más pausado que en los enfrentamientos principales."
+        ],
+        closing: "Con su lanzamiento en cartucho completo en Nintendo Switch 2 y un combate tan sólido como adictivo, Stellar Blade brilla por su puesta en escena y banda sonora; las irregularidades narrativas y las concesiones propias de su configuración de rendimiento dejan el conjunto en un notable 8/10."
+      },
+      en: {
+        verdict: "Stellar Blade arrives on Nintendo Switch 2 as a full physical cartridge, with no Game-Key Card and no mandatory downloads to start. Shift Up's science-fiction action moves to the console betting on hard-hitting combat and the comfort of the hybrid format, though with a more classic foundation than in other areas.",
+        review: [
+          "Stellar Blade bets on a demanding, fast-paced action hack-and-slash more than on reinventing the genre from scratch, relying on reading enemy patterns, perfect parries, precise dodges, and Beta skills and bursts to break defenses. On Nintendo Switch 2, its biggest differential is making the most of the hybrid format and the ease of switching between handheld and docked play, though its core remains more classic and direct than experimental.",
+          "On Nintendo Switch 2, Stellar Blade aims for 60 FPS combining Nvidia DLSS for image upscaling and AMD FSR 3.1 for frame generation/interpolation, with 720p handheld and 1080p upscaled when docked. The game also lets you turn off Frame Generation to lock the rate at 30 FPS, useful to reduce visual artifacts in fast motion at the cost of less fluidity and small stutters at times. All of that supports the character art direction, the animations, and the contrast between industrial spaces and more open areas from the original engine.",
+          "Sound is one of the game's most recognizable pillars: it combines a strongly marked electronic and ambient score —with vocal pieces and cinematic themes that carry both exploration and boss fights— with forceful impact effects and clear feedback on hits, blocks, and dodges. Both with headphones handheld and on a living-room setup on a television, the clarity of the audio cues helps you read combat timing.",
+          "The plot sets out a post-apocalyptic science-fiction story centered on EVE, a member of an air squad sent to reclaim Earth from the Naytiba, with humanity displaced to a space colony. Though the background and the mystery of the world's state spark interest and have relevant twists, the narrative development and the dramatic weight of secondary characters are more uneven than the gameplay, leaving the action and the world ahead of the script.",
+          "This is where Stellar Blade's greatest appeal sits: the melee combat is agile, precise, and rewarding when you master the timing of blocks, dodges, and counters, complemented by skill progression, gear upgrades, and exploration of connected areas with secrets and side missions. Its demand and immediate response make the gameplay loop easy to get hooked on, even if in some exploration or platforming stretches the pace is more measured than in the main fights."
+        ],
+        closing: "With its full-cartridge launch on Nintendo Switch 2 and combat as solid as it is addictive, Stellar Blade shines through its staging and soundtrack; the narrative unevenness and the trade-offs of its performance setup leave the whole package at a solid 8/10."
       }
     }
   },
@@ -656,6 +705,7 @@ const GAMES = [
     year: 2025,
     developer: "Nintendo",
     platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
     genres: ["racing"],
     aka: "mk world mario kart switch 2 open world",
     image: "images/mario-kart-world.jpg",
