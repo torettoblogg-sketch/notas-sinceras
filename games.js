@@ -652,20 +652,20 @@ const GAMES = [
   {
     id: "stellar-blade",
     title: "Stellar Blade",
-    year: 2024,
+    year: 2026,
     developer: "Shift Up",
     platforms: "Nintendo Switch 2",
     playedOn: "Nintendo Switch 2",
     genres: ["action"],
-    aka: "shift up eve naytiba sony hack slash switch 2",
+    aka: "complete edition shift up eve naytiba sony hack slash switch 2",
     image: "images/stellar-blade.jpg",
     metacritic: {
-      platform: "PlayStation 5",
+      platform: "Nintendo Switch 2",
       critic: 81,
-      criticCount: 134,
-      user: 9.1,
-      userCount: 8828,
-      url: "https://www.metacritic.com/game/stellar-blade/?platform=playstation-5"
+      criticCount: 24,
+      user: 8.7,
+      userCount: 129,
+      url: "https://www.metacritic.com/game/stellar-blade-complete-edition/?platform=nintendo-switch-2"
     },
     scores: {
       innovation: 7,
