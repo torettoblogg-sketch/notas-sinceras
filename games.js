@@ -599,7 +599,7 @@ const GAMES = [
     scores: {
       innovation: 4,
       graphics: 5,
-      sound: 5
+      sound: 6
     },
     text: {
       es: {
