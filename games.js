@@ -597,7 +597,8 @@ const GAMES = [
       url: "https://www.metacritic.com/game/marathon/?platform=pc"
     },
     scores: {
-      innovation: 4
+      innovation: 4,
+      graphics: 5
     },
     text: {
       es: {
