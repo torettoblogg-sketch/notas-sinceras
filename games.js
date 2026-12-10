@@ -610,7 +610,8 @@ const GAMES = [
           "Es un juego muy poco innovador. Solamente copia las mecánicas de otros extraction shooters y nos da una partida con el toque de juego de Bungie.",
           "Aunque los gráficos no son malos, los diseños a veces son un poquito extraños y pueden resultar poco agradables a la vista. Las armas quizás son un poco más bonitas, pero el diseño de los personajes es bastante feo a veces.",
           "El sonido del juego es suficiente, pero la banda sonora quizás es un poquito mejor, por lo cual le subimos un poco la nota en este aspecto. Temas reconocibles, y bastante alternativos.",
-          "El juego directamente no tiene historia. Intenta presentar un lore desconocido y que nosotros nos hagamos por entender lo que nos proponen de una manera muy, muy poco conexa. Encontrando fragmentos, buscando cositas, detalles muy poco importantes, que hacen que la historia se pierda totalmente."
+          "El juego directamente no tiene historia. Intenta presentar un lore desconocido y que nosotros nos hagamos por entender lo que nos proponen de una manera muy, muy poco conexa. Encontrando fragmentos, buscando cositas, detalles muy poco importantes, que hacen que la historia se pierda totalmente.",
+          "Curiosamente el gameplay es prácticamente excelente, como buen título de Bungie. Aunque todos los otros apartados sean muy mediocres, o incluso malos, el gameplay hay que reconocer que es bueno."
         ]
       },
       en: {
@@ -619,7 +620,8 @@ const GAMES = [
           "It is a very uninnovative game. It only copies the mechanics of other extraction shooters and gives us a match with Bungie's touch.",
           "Although the graphics are not bad, the designs are sometimes a bit strange and can be unpleasant to look at. The weapons are perhaps a little nicer, but the character design is quite ugly at times.",
           "The game's sound is enough, but the soundtrack is perhaps a little better, which is why we raise the score a bit on this side. Recognizable themes, and quite alternative.",
-          "The game simply has no story. It tries to present an unknown lore and have us work out what they are proposing in a very, very disconnected way. Finding fragments, looking for little things, very unimportant details, which make the story get totally lost."
+          "The game simply has no story. It tries to present an unknown lore and have us work out what they are proposing in a very, very disconnected way. Finding fragments, looking for little things, very unimportant details, which make the story get totally lost.",
+          "Curiously, the gameplay is practically excellent, as with a good Bungie title. Even if every other area is very mediocre, or even bad, you have to admit the gameplay is good."
         ]
       }
     }
