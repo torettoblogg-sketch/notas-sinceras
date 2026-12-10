@@ -31,7 +31,8 @@ const GAMES = [
           "Es innovador. Coge varios tipos de juego y los mezcla de manera excelente. Tanto las opciones de rol como las de acción son divertidas, se complementan bien y resultan muy gratificantes.",
           "En cuanto a los gráficos, qué decir. Es un juego excelente, aprovecha todas las tecnologías y, hecho el análisis en 2026, es realmente jugable y disfrutón. A nivel sonoro también es excelente: los sonidos del juego y la banda sonora rayan lo sublime.",
           "Lo mejor es la historia. Engancha y atrapa, y hace que realmente te sientas dentro de ese mundo. Los personajes son la hostia y apetece interactuar con ellos. Las misiones se encadenan, porque quieres ver cómo acaban.",
-          "Lo más flojo es, quizás, el mundo: muy poco vivo en comparación con los de Rockstar. Aun así, da el pego."
+          "Lo más flojo es, quizás, el mundo: muy poco vivo en comparación con los de Rockstar. Aun así, da el pego.",
+          "Juego excelente. Un juego que te va a hacer sudar horas y te va a hacer jugar, jugar y jugar para conocer la historia de todos los personajes. Lo vas a pasar muy bien y vas a disfrutar mucho tanto con los gráficos como con cualquiera de sus apartados."
         ]
       },
       en: {
@@ -41,7 +42,8 @@ const GAMES = [
           "It is innovative. It takes several kinds of games and mixes them excellently. The role-playing options and the action options are fun, they complement each other, and they are very rewarding.",
           "As for the graphics, what can I say. It is an excellent game, it uses every technology and, with this review written in 2026, it is genuinely playable and a real pleasure. The sound is excellent too: the game's sounds and the soundtrack border on the sublime.",
           "The best part is the story. It hooks you and pulls you in, and you really feel inside that world. The characters are incredible and you want to interact with them. The missions chain together, because you want to see how they end.",
-          "The weakest part is, perhaps, the world: not very alive compared with Rockstar's. Even so, it holds up."
+          "The weakest part is, perhaps, the world: not very alive compared with Rockstar's. Even so, it holds up.",
+          "Excellent game. A game that will make you put in hours and keep you playing and playing to learn the story of every character. You are going to have a great time and enjoy the graphics as much as any of its other sides."
         ]
       }
     }
