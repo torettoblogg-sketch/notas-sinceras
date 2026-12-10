@@ -671,12 +671,11 @@ const GAMES = [
       innovation: 7,
       graphics: 7,
       sound: 9,
-      story: 4,
       gameplay: 9
     },
     text: {
       es: {
-        verdict: "El Mario Kart de Switch 2 abre el mapa y sigue siendo caos puro. Nota orientativa: 7,2.",
+        verdict: "El Mario Kart de Switch 2 abre el mapa y sigue siendo caos puro. Nota orientativa: 8.",
         review: [
           "Bienvenidas de nuevo a Mario Kart. Ese es el mejor juego de Mario Kart visto hasta la fecha, ahora lo sabremos. Es el lanzamiento estrella de Nintendo Switch 2 y, en jugabilidad, sigue siendo Mario Kart de libro: derrapes, objetos injustos, persecuciones de último segundo y esa sensación de que cualquiera puede ganar. La conducción se siente más suelta que en 8 Deluxe, con saltos cargados, wall riding y un parkour que encaja muy bien con las rutas entre circuitos. Con 24 corredores la partida es más densa, a veces hasta excesiva, pero el ritmo no se cae.",
           "En cuanto a innovación, un 7. El salto está claro: mundo abierto, circuitos conectados, Knockout Tour y free roam. Eso basta para decir que es el Mario Kart más nuevo de la saga y, a día de hoy, el mejor visto hasta la fecha. No reinventa el género por completo —sigue siendo el mismo caos con un mapa más grande—, y el open world a veces se nota más como escaparate que como idea llevada al límite, pero el empujón es real. En esta ocasión han intentado innovar con diferentes modos de juego, pero no lo han conseguido hacer del todo.",
@@ -684,13 +683,12 @@ const GAMES = [
           "El modo batalla no es el gran titular del marketing, pero está mejor de lo que muchos esperaban. Los mapas aprovechan trozos del mundo abierto y el parkour, y con tantos jugadores el caos escala de verdad. No supera al mejor Battle de la saga en pureza, pero tampoco es el apeadero flojo de otras entregas: aquí hay motivos para volver a él.",
           "El multijugador online es donde el juego se justifica a largo plazo. Partidas grandes, Knockout Tour con eliminación por checkpoints, Grand Prix conectados y la opción de jugar con gente lejos usando GameChat. La red de Nintendo sigue sin ser un milagro, y habrá lag y colas según el día, pero cuando pilla bien es el Mario Kart más social que han montado. En local, hasta cuatro en el mismo aparato siguen siendo el plan perfecto de sofá.",
           "En cuanto a los gráficos, un 7. El apartado gráfico es bastante correcto. Lo único es que los personajes son muy bonitos, los coches son muy bonitos y los escenarios son preciosos.",
-          "En cuanto al sonido, un 9. En cuanto al sonido del juego es muy, muy, es excelente. Con una banda sonora que acompaña perfectamente a todo el juego. Es un homenaje a todos los demás Super Mario Karts y es un homenaje a muchos más juegos de Nintendo.",
-          "En cuanto a la historia, un 4. Pendiente de dictado."
+          "En cuanto al sonido, un 9. En cuanto al sonido del juego es muy, muy, es excelente. Con una banda sonora que acompaña perfectamente a todo el juego. Es un homenaje a todos los demás Super Mario Karts y es un homenaje a muchos más juegos de Nintendo."
         ],
-        closing: "Nota orientativa 7,2 de media (jugabilidad alta, historia baja). Si quieres el Mario Kart de esta generación, con mapa abierto y partidas grandes, es compra clara. Si solo buscabas pistas cerradas al estilo 8 Deluxe, el free roam te puede sobrar, pero el núcleo de carreras sigue siendo excelente."
+        closing: "Nota orientativa 8 de media (solo notas numéricas; sin historia porque el juego no la tiene). Si quieres el Mario Kart de esta generación, con mapa abierto y partidas grandes, es compra clara. Si solo buscabas pistas cerradas al estilo 8 Deluxe, el free roam te puede sobrar, pero el núcleo de carreras sigue siendo excelente."
       },
       en: {
-        verdict: "Switch 2 Mario Kart opens the map and stays pure chaos. Indicative score: 7.2.",
+        verdict: "Switch 2 Mario Kart opens the map and stays pure chaos. Indicative score: 8.",
         review: [
           "Welcome back to Mario Kart. That is the best Mario Kart game seen to date — now we will find out. It is the flagship Nintendo Switch 2 launch title and, in gameplay, it is still Mario Kart by the book: drifts, unfair items, last-second chases, and that feeling that anyone can win. Driving feels looser than in 8 Deluxe, with charged jumps, wall riding, and parkour that fits the routes between courses very well. With 24 racers the match is denser, sometimes even excessive, but the pace does not fall apart.",
           "As for innovation, a 7. The leap is clear: open world, connected courses, Knockout Tour, and free roam. That is enough to call it the newest Mario Kart in the series and, today, the best seen to date. It does not reinvent the genre completely — it is still the same chaos with a bigger map — and the open world sometimes feels more like a showcase than an idea pushed to the limit, but the push is real. This time they tried to innovate with different game modes, but they did not quite manage to pull it off all the way.",
@@ -698,10 +696,9 @@ const GAMES = [
           "Battle mode is not the big marketing headline, but it is better than many expected. The maps use pieces of the open world and the parkour, and with so many players the chaos really scales. It does not beat the best Battle mode in the series for purity, but it is not the weak side mode of other entries either: there are reasons to come back to it.",
           "Online multiplayer is where the game earns its long-term keep. Big lobbies, Knockout Tour with checkpoint eliminations, connected Grand Prix, and the option to play with people far away using GameChat. Nintendo's network is still no miracle, and there will be lag and queues depending on the day, but when it lands clean it is the most social Mario Kart they have built. Locally, up to four on the same system is still the perfect couch plan.",
           "As for the graphics, a 7. The graphics side is pretty solid. The only thing is that the characters are really nice, the cars are really nice, and the stages are gorgeous.",
-          "As for the sound, a 9. As for the game's sound, it is very, very — it is excellent. With a soundtrack that accompanies the whole game perfectly. It is a tribute to all the other Super Mario Karts and a tribute to many more Nintendo games.",
-          "As for the story, a 4. Pending dictation."
+          "As for the sound, a 9. As for the game's sound, it is very, very — it is excellent. With a soundtrack that accompanies the whole game perfectly. It is a tribute to all the other Super Mario Karts and a tribute to many more Nintendo games."
         ],
-        closing: "Indicative score 7.2 on average (high gameplay, low story). If you want this generation's Mario Kart, with an open map and big matches, it is a clear buy. If you only wanted closed tracks in the 8 Deluxe style, free roam may feel like extra, but the racing core is still excellent."
+        closing: "Indicative score 8 on average (numeric scores only; no story because the game does not have one). If you want this generation's Mario Kart, with an open map and big matches, it is a clear buy. If you only wanted closed tracks in the 8 Deluxe style, free roam may feel like extra, but the racing core is still excellent."
       }
     }
   }

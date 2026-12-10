@@ -258,8 +258,8 @@ function hasScore(score) {
 }
 
 function finalScore(game) {
-  const values = PARAMS.map((id) => game.scores?.[id]);
-  if (!values.every(hasScore)) return null;
+  const values = PARAMS.map((id) => game.scores?.[id]).filter(hasScore);
+  if (!values.length) return null;
   return values.reduce((sum, score) => sum + score, 0) / values.length;
 }
 
@@ -590,8 +590,10 @@ function openReview(game, opener) {
   const score = finalScore(game);
   const breakdown = el("ul", "breakdown");
   PARAMS.forEach((id) => {
+    const value = game.scores?.[id];
+    if (!hasScore(value)) return;
     const row = el("li", "breakdown-row");
-    row.append(el("span", null, t(`params.${id}`)), el("span", null, formatScore(game.scores?.[id])));
+    row.append(el("span", null, t(`params.${id}`)), el("span", null, formatScore(value)));
     breakdown.append(row);
   });
 
