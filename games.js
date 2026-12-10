@@ -154,6 +154,12 @@ const GAMES = [
     genres: ["adventure"],
     aka: "definitive edition lara croft reboot switch 2 crystal dynamics",
     image: "images/tomb-raider.webp",
+    metacritic: {
+      platform: "Nintendo Switch 2",
+      critic: 73,
+      criticCount: 16,
+      url: "https://www.metacritic.com/game/tomb-raider-definitive-edition/?platform=nintendo-switch-2"
+    },
     scores: {
       innovation: 7.5,
       graphics: 7.5,
@@ -198,6 +204,12 @@ const GAMES = [
     aka: "20 year celebration lara croft siberia switch 2 crystal dynamics blood ties",
     image: "images/rise-of-the-tomb-raider.jpg",
     coverPosition: "center",
+    metacritic: {
+      platform: "Nintendo Switch 2",
+      critic: 78,
+      criticCount: 15,
+      url: "https://www.metacritic.com/game/rise-of-the-tomb-raider-20-year-celebration/?platform=nintendo-switch-2"
+    },
     scores: {
       innovation: 7.5,
       graphics: 7.5,
@@ -239,6 +251,14 @@ const GAMES = [
     genres: ["adventure"],
     aka: "definitive edition lara croft paititi switch 2 eidos montreal",
     image: "images/shadow-of-the-tomb-raider.png",
+    metacritic: {
+      platform: "Nintendo Switch 2",
+      critic: 76,
+      criticCount: 7,
+      user: 7.7,
+      userCount: 69,
+      url: "https://www.metacritic.com/game/shadow-of-the-tomb-raider-definitive-edition/?platform=nintendo-switch-2"
+    },
     scores: {
       innovation: 8,
       graphics: 8,
@@ -280,6 +300,14 @@ const GAMES = [
     genres: ["adventure"],
     aka: "zelda hyrule remake ocarina switch 2 1998",
     image: "images/ocarina-of-time.jpg",
+    metacritic: {
+      platform: "Nintendo 64",
+      critic: 99,
+      criticCount: 22,
+      user: 8.9,
+      userCount: 27792,
+      url: "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time/?platform=nintendo-64"
+    },
     scores: {
       innovation: 10,
       graphics: 10,
@@ -321,6 +349,14 @@ const GAMES = [
     genres: ["fps"],
     aka: "doom dark ages slayer id software the dark ages",
     image: "images/doom-the-dark-ages.jpg",
+    metacritic: {
+      platform: "PC",
+      critic: 85,
+      criticCount: 68,
+      user: 7.7,
+      userCount: 1168,
+      url: "https://www.metacritic.com/game/doom-the-dark-ages/?platform=pc"
+    },
     scores: {
       innovation: 8,
       graphics: 8,
@@ -360,6 +396,14 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake deluxe biohazard raccoon city leon claire switch 2 re2",
     image: "images/resident-evil-2.jpg",
+    metacritic: {
+      platform: "PlayStation 4",
+      critic: 91,
+      criticCount: 85,
+      user: 8.9,
+      userCount: 9903,
+      url: "https://www.metacritic.com/game/resident-evil-2/?platform=playstation-4"
+    },
     scores: {
       innovation: 7.5,
       graphics: 7.5,
@@ -401,6 +445,14 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake nemesis jill valentine carlos oliveira biohazard switch 2 re3",
     image: "images/resident-evil-3.jpg",
+    metacritic: {
+      platform: "Nintendo Switch 2",
+      critic: 75,
+      criticCount: 13,
+      user: 8.5,
+      userCount: 4,
+      url: "https://www.metacritic.com/game/resident-evil-3/?platform=nintendo-switch-2"
+    },
     scores: {
       innovation: 7.5,
       graphics: 7.5,
@@ -442,6 +494,14 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake leon ashley graham separate ways village switch 2 biohazard re4",
     image: "images/resident-evil-4.jpg",
+    metacritic: {
+      platform: "PlayStation 5",
+      critic: 93,
+      criticCount: 126,
+      user: 9,
+      userCount: 11249,
+      url: "https://www.metacritic.com/game/resident-evil-4/?platform=playstation-5"
+    },
     scores: {
       innovation: 8,
       graphics: 7.5,
@@ -479,6 +539,14 @@ const GAMES = [
     genres: ["horror"],
     aka: "biohazard requiem grace ashcroft leon kennedy switch 2 re9",
     image: "images/resident-evil-requiem.jpg",
+    metacritic: {
+      platform: "Nintendo Switch 2",
+      critic: 90,
+      criticCount: 21,
+      user: 9.3,
+      userCount: 442,
+      url: "https://www.metacritic.com/game/resident-evil-requiem/?platform=nintendo-switch-2"
+    },
     scores: {
       innovation: 9,
       graphics: 9,
