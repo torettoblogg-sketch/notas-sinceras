@@ -684,7 +684,7 @@ const GAMES = [
           "El modo batalla no es el gran titular del marketing, pero está mejor de lo que muchos esperaban. Los mapas aprovechan trozos del mundo abierto y el parkour, y con tantos jugadores el caos escala de verdad. No supera al mejor Battle de la saga en pureza, pero tampoco es el apeadero flojo de otras entregas: aquí hay motivos para volver a él.",
           "El multijugador online es donde el juego se justifica a largo plazo. Partidas grandes, Knockout Tour con eliminación por checkpoints, Grand Prix conectados y la opción de jugar con gente lejos usando GameChat. La red de Nintendo sigue sin ser un milagro, y habrá lag y colas según el día, pero cuando pilla bien es el Mario Kart más social que han montado. En local, hasta cuatro en el mismo aparato siguen siendo el plan perfecto de sofá.",
           "En cuanto a los gráficos, un 7. El apartado gráfico es bastante correcto. Lo único es que los personajes son muy bonitos, los coches son muy bonitos y los escenarios son preciosos.",
-          "En cuanto al sonido, un 9. Pendiente de dictado."
+          "En cuanto al sonido, un 9. En cuanto al sonido del juego es muy, muy, es excelente. Con una banda sonora que acompaña perfectamente a todo el juego. Es un homenaje a todos los demás Super Mario Karts y es un homenaje a muchos más juegos de Nintendo."
         ],
         closing: "Nota orientativa 7 de media (jugabilidad alta, historia casi nula). Si quieres el Mario Kart de esta generación, con mapa abierto y partidas grandes, es compra clara. Si solo buscabas pistas cerradas al estilo 8 Deluxe, el free roam te puede sobrar, pero el núcleo de carreras sigue siendo excelente."
       },
@@ -697,7 +697,7 @@ const GAMES = [
           "Battle mode is not the big marketing headline, but it is better than many expected. The maps use pieces of the open world and the parkour, and with so many players the chaos really scales. It does not beat the best Battle mode in the series for purity, but it is not the weak side mode of other entries either: there are reasons to come back to it.",
           "Online multiplayer is where the game earns its long-term keep. Big lobbies, Knockout Tour with checkpoint eliminations, connected Grand Prix, and the option to play with people far away using GameChat. Nintendo's network is still no miracle, and there will be lag and queues depending on the day, but when it lands clean it is the most social Mario Kart they have built. Locally, up to four on the same system is still the perfect couch plan.",
           "As for the graphics, a 7. The graphics side is pretty solid. The only thing is that the characters are really nice, the cars are really nice, and the stages are gorgeous.",
-          "As for the sound, a 9. Pending dictation."
+          "As for the sound, a 9. As for the game's sound, it is very, very — it is excellent. With a soundtrack that accompanies the whole game perfectly. It is a tribute to all the other Super Mario Karts and a tribute to many more Nintendo games."
         ],
         closing: "Indicative score 7 on average (high gameplay, almost no story). If you want this generation's Mario Kart, with an open map and big matches, it is a clear buy. If you only wanted closed tracks in the 8 Deluxe style, free roam may feel like extra, but the racing core is still excellent."
       }
