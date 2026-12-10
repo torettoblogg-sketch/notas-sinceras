@@ -207,6 +207,7 @@ const GENRES = {
   platform: { es: "Plataformas", en: "Platformer" },
   fps: { es: "FPS", en: "FPS" },
   adventure: { es: "Aventura", en: "Adventure" },
+  racing: { es: "Carreras", en: "Racing" },
   horror: { es: "Terror", en: "Horror" }
 };
 
