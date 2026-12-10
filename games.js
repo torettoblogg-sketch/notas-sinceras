@@ -601,7 +601,7 @@ const GAMES = [
       graphics: 5,
       sound: 6,
       story: 2,
-      gameplay: 7
+      gameplay: 8
     },
     text: {
       es: {
