@@ -210,7 +210,6 @@ const GENRES = {
   fps: { es: "FPS", en: "FPS" },
   adventure: { es: "Aventura", en: "Adventure" },
   action: { es: "Acción", en: "Action" },
-  racing: { es: "Carreras", en: "Racing" },
   horror: { es: "Terror", en: "Horror" }
 };
 
