@@ -602,11 +602,15 @@ const GAMES = [
     text: {
       es: {
         verdict: "Ese Marathon, el juego que nos han vendido tan malo, hoy lo sabremos, con nuestro análisis.",
-        review: []
+        review: [
+          "Es un juego muy poco innovador. Solamente copia las mecánicas de otros extraction shooters y nos da una partida con el toque de juego de Bungie."
+        ]
       },
       en: {
         verdict: "That Marathon, the game they sold us as so bad: today we will find out, with our review.",
-        review: []
+        review: [
+          "It is a very uninnovative game. It only copies the mechanics of other extraction shooters and gives us a match with Bungie's touch."
+        ]
       }
     }
   }
