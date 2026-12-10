@@ -613,7 +613,7 @@ const GAMES = [
           "El juego directamente no tiene historia. Intenta presentar un lore desconocido y que nosotros nos hagamos por entender lo que nos proponen de una manera muy, muy poco conexa. Encontrando fragmentos, buscando cositas, detalles muy poco importantes, que hacen que la historia se pierda totalmente.",
           "Curiosamente el gameplay es prácticamente excelente, como buen título de Bungie. Aunque todos los otros apartados sean muy mediocres, o incluso malos, el gameplay hay que reconocer que es bueno."
         ],
-        closing: "Los fallos pesan más que el buen tacto de Bungie. Marathon se salva por el gameplay, pero el resto es mediocre o malo: se puede disparar un rato, no lo recomendaríamos a ciegas."
+        closing: "Juego no recomendado para cualquier tipo de jugador. Solamente si te encantan los extraction shooters y te encanta Bungie, te recomendamos este juego. Si no, es mejor jugar a otros."
       },
       en: {
         verdict: "That Marathon, the game they sold us as so bad: today we will find out, with our review.",
@@ -624,7 +624,7 @@ const GAMES = [
           "The game simply has no story. It tries to present an unknown lore and have us work out what they are proposing in a very, very disconnected way. Finding fragments, looking for little things, very unimportant details, which make the story get totally lost.",
           "Curiously, the gameplay is practically excellent, as with a good Bungie title. Even if every other area is very mediocre, or even bad, you have to admit the gameplay is good."
         ],
-        closing: "The faults outweigh Bungie's good feel. Marathon is saved by the gameplay, but the rest is mediocre or bad: you can shoot for a while, we would not recommend it blindly."
+        closing: "Not recommended for every kind of player. Only if you love extraction shooters and you love Bungie do we recommend this game. If not, it is better to play others."
       }
     }
   }
