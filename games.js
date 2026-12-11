@@ -754,7 +754,8 @@ const GAMES = [
     scores: {
       innovation: 8,
       graphics: 7.5,
-      sound: 7.5
+      sound: 7.5,
+      story: 7.5
     },
     text: {
       es: {
@@ -763,7 +764,8 @@ const GAMES = [
           "Si te gustan los juegos de tablero, especialmente en realidad virtual, este es tu juego. Demeo es un juego de tablero a la vieja usanza, tipo Dungeons and Dragons. PC y PC VR.",
           "En cuanto a innovación, un 8.",
           "En cuanto a los gráficos, un 7,5.",
-          "En cuanto al sonido, un 7,5."
+          "En cuanto al sonido, un 7,5.",
+          "En cuanto a la historia, un 7,5."
         ]
       },
       en: {
@@ -772,7 +774,8 @@ const GAMES = [
           "If you like board games, especially in virtual reality, this is your game. Demeo is an old-school board game, Dungeons and Dragons style. PC and PC VR.",
           "As for innovation, an 8.",
           "As for the graphics, a 7.5.",
-          "As for the sound, a 7.5."
+          "As for the sound, a 7.5.",
+          "As for the story, a 7.5."
         ]
       }
     }
