@@ -751,18 +751,22 @@ const GAMES = [
       userCount: 12,
       url: "https://www.metacritic.com/game/demeo/?platform=playstation-5"
     },
-    scores: {},
+    scores: {
+      innovation: 8
+    },
     text: {
       es: {
         verdict: "",
         review: [
-          "Si te gustan los juegos de tablero, especialmente en realidad virtual, este es tu juego. Demeo es un juego de tablero a la vieja usanza, tipo Dungeons and Dragons. PC y PC VR."
+          "Si te gustan los juegos de tablero, especialmente en realidad virtual, este es tu juego. Demeo es un juego de tablero a la vieja usanza, tipo Dungeons and Dragons. PC y PC VR.",
+          "En cuanto a innovación, un 8."
         ]
       },
       en: {
         verdict: "",
         review: [
-          "If you like board games, especially in virtual reality, this is your game. Demeo is an old-school board game, Dungeons and Dragons style. PC and PC VR."
+          "If you like board games, especially in virtual reality, this is your game. Demeo is an old-school board game, Dungeons and Dragons style. PC and PC VR.",
+          "As for innovation, an 8."
         ]
       }
     }
