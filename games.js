@@ -743,6 +743,13 @@ const GAMES = [
     genres: ["rpg"],
     aka: "demeo vr tabletop dungeon crawler resolution games",
     image: "images/demeo.jpg",
+    photos: [
+      "images/demeo/01.jpg",
+      "images/demeo/02.jpg",
+      "images/demeo/03.jpg",
+      "images/demeo/04.jpg",
+      "images/demeo/05.jpg"
+    ],
     metacritic: {
       platform: "PlayStation 5",
       critic: 80,
