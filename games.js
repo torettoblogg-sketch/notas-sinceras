@@ -755,7 +755,8 @@ const GAMES = [
       innovation: 8,
       graphics: 7.5,
       sound: 7.5,
-      story: 7.5
+      story: 7.5,
+      gameplay: 8
     },
     text: {
       es: {
@@ -765,7 +766,8 @@ const GAMES = [
           "En cuanto a innovación, un 8.",
           "En cuanto a los gráficos, un 7,5.",
           "En cuanto al sonido, un 7,5.",
-          "En cuanto a la historia, un 7,5."
+          "En cuanto a la historia, un 7,5.",
+          "En cuanto al gameplay, un 8."
         ]
       },
       en: {
@@ -775,7 +777,8 @@ const GAMES = [
           "As for innovation, an 8.",
           "As for the graphics, a 7.5.",
           "As for the sound, a 7.5.",
-          "As for the story, a 7.5."
+          "As for the story, a 7.5.",
+          "As for gameplay, an 8."
         ]
       }
     }
