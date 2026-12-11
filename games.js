@@ -621,7 +621,7 @@ const GAMES = [
       innovation: 4,
       graphics: 5,
       sound: 6,
-      story: 2,
+      story: 1,
       gameplay: 8
     },
     text: {
