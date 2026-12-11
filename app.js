@@ -681,6 +681,7 @@ function openReview(game, opener) {
     closing.append(el("p", "review-verdict", text.closing));
     parts.push(el("h3", "comments-title", t("review.verdict")), closing);
   }
+  if (text.credit) parts.push(el("p", "review-credit", text.credit));
   parts.push(comments);
   reviewCard.append(...parts);
   reviewCard.querySelector("h2").id = "review-title";

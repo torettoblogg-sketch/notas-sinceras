@@ -41,7 +41,8 @@ const GAMES = [
           "Lo mejor es la historia. Engancha y atrapa, y hace que realmente te sientas dentro de ese mundo. Los personajes son la hostia y apetece interactuar con ellos. Las misiones se encadenan, porque quieres ver cómo acaban.",
           "Lo más flojo es, quizás, el mundo: muy poco vivo en comparación con los de Rockstar. Aun así, da el pego.",
           "Juego excelente. Un juego que te va a hacer sudar horas y te va a hacer jugar, jugar y jugar para conocer la historia de todos los personajes. Lo vas a pasar muy bien y vas a disfrutar mucho tanto con los gráficos como con cualquiera de sus apartados."
-        ]
+        ],
+        credit: "imagenes project red"
       },
       en: {
         verdict: "One of the best ever made. The world is not very alive, and it still holds up.",
@@ -52,7 +53,8 @@ const GAMES = [
           "The best part is the story. It hooks you and pulls you in, and you really feel inside that world. The characters are incredible and you want to interact with them. The missions chain together, because you want to see how they end.",
           "The weakest part is, perhaps, the world: not very alive compared with Rockstar's. Even so, it holds up.",
           "Excellent game. A game that will make you put in hours and keep you playing and playing to learn the story of every character. You are going to have a great time and enjoy the graphics as much as any of its other sides."
-        ]
+        ],
+        credit: "imagenes project red"
       }
     }
   },
