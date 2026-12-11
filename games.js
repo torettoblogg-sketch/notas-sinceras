@@ -752,7 +752,9 @@ const GAMES = [
       userCount: 12,
       url: "https://www.metacritic.com/game/demeo/?platform=playstation-5"
     },
-    scores: {},
+    scores: {
+      innovation: 8.5
+    },
     text: {
       es: {
         verdict: "",
