@@ -766,7 +766,8 @@ const GAMES = [
           "La innovación es el apartado más fuerte de este juego. Es un juego... No existen muchos más juegos como este. Si buscas un Dungeons and Dragons que sea divertido, que esté bien hecho, y que tenga las suficientes, eh, funciones como para durarte un buen rato, DeMeo es el juego perfecto.",
           "Los gráficos son notables, Especialmente si juegas en realidad virtual, verás los detalles de las figuras y alucinarás. Eh, están todo muy bien hecho, con unos gráficos muy bonitos y sencillos, pero completos.",
           "El sonido es muy bueno. Las, los efectos de sonido son muy adecuados para el juego que es, De hecho, están bastante bien, pero, em... Sí que es cierto que se echa en menos más melodías. Y se hace un poco repetitiva la melodía principal, aunque es de una buena calidad.",
-          "La historia es minimalista. No es un juego que sea especialmente amplio en su historia, pero lo que está contado está bien contado."
+          "La historia es minimalista. No es un juego que sea especialmente amplio en su historia, pero lo que está contado está bien contado.",
+          "El juego es realmente divertido de jugar."
         ]
       },
       en: {
@@ -776,7 +777,8 @@ const GAMES = [
           "Innovation is the strongest area of this game. It is a game... There are not many more games like this. If you are looking for a Dungeons and Dragons that is fun, that is well made, and that has enough, uh, features to last you a good while, DeMeo is the perfect game.",
           "The graphics are notable, Especially if you play in virtual reality, you will see the details of the figures and be blown away. Uh, everything is very well done, with very pretty and simple graphics, but complete ones.",
           "The sound is very good. The, the sound effects are very suited to the game that it is, In fact, they are pretty good, but, um... It is true that you miss more melodies. And the main melody gets a bit repetitive, although it is of good quality.",
-          "The story is minimalist. It is not a game that is especially broad in its story, but what is told is well told."
+          "The story is minimalist. It is not a game that is especially broad in its story, but what is told is well told.",
+          "The game is really fun to play."
         ]
       }
     }
