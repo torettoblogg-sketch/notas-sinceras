@@ -646,6 +646,7 @@ const GAMES = [
     genres: ["fps"],
     aka: "bungie extraction shooter tau ceti runner shell",
     image: "images/marathon.jpg",
+    trailer: "https://youtu.be/hWwXSb7dlnQ",
     metacritic: {
       platform: "PC",
       critic: 81,
