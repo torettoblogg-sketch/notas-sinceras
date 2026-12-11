@@ -320,6 +320,13 @@ const GAMES = [
     genres: ["adventure"],
     aka: "zelda hyrule remake ocarina switch 2 1998",
     image: "images/ocarina-of-time.jpg",
+    photos: [
+      "images/ocarina-of-time/01.jpg",
+      "images/ocarina-of-time/02.jpg",
+      "images/ocarina-of-time/03.jpg",
+      "images/ocarina-of-time/04.jpg",
+      "images/ocarina-of-time/05.jpg"
+    ],
     metacritic: {
       platform: "Nintendo 64",
       critic: 99,
