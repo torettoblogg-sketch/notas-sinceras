@@ -755,15 +755,11 @@ const GAMES = [
     text: {
       es: {
         verdict: "",
-        review: [
-          "DeMeo es uno de los mejores juegos de realidad virtual que se puede jugar de rol."
-        ]
+        review: []
       },
       en: {
         verdict: "",
-        review: [
-          "DeMeo is one of the best virtual reality role-playing games you can play."
-        ]
+        review: []
       }
     }
   }
