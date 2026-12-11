@@ -753,7 +753,7 @@ const GAMES = [
     },
     scores: {
       innovation: 8.5,
-      graphics: 7.5,
+      graphics: 8,
       sound: 7.5,
       story: 7.5,
       gameplay: 8.5
