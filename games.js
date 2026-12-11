@@ -756,13 +756,13 @@ const GAMES = [
       es: {
         verdict: "",
         review: [
-          "Cuando te preguntan sobre un juego de realidad virtual para recomendar, aparece automáticamente DeMeo. DeMeo es un juego de tablero, de rol. Basado en los antiguos juegos de Dungeons and Dragons. Es especialmente divertido de jugar con tus amigos."
+          "Cuando te preguntan sobre un juego de realidad virtual para recomendar, aparece automáticamente DeMeo. DeMeo es un juego de tablero, de rol. Basado en los antiguos juegos de Dungeons and Dragons. Es especialmente divertido de jugar con tus amigos. Pero también puedes jugarlo con gente aleatoria y te lo pasarás igual de bien. El juego consiste en una mazmorra, vale, ad, proceduralmente creada, la cual tienes que atravesar, utilizando tu personaje y sus habilidades."
         ]
       },
       en: {
         verdict: "",
         review: [
-          "When they ask you about a virtual reality game to recommend, DeMeo comes up automatically. DeMeo is a board game, a role-playing game. Based on the classic Dungeons and Dragons games. It is especially fun to play with your friends."
+          "When they ask you about a virtual reality game to recommend, DeMeo comes up automatically. DeMeo is a board game, a role-playing game. Based on the classic Dungeons and Dragons games. It is especially fun to play with your friends. But you can also play it with random people and you will have just as much fun. The game consists of a dungeon, okay, uh, procedurally created, which you have to get through, using your character and their abilities."
         ]
       }
     }
