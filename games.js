@@ -754,7 +754,8 @@ const GAMES = [
     scores: {
       innovation: 8.5,
       graphics: 7.5,
-      sound: 7.5
+      sound: 7.5,
+      story: 7.5
     },
     text: {
       es: {
