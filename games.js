@@ -755,11 +755,15 @@ const GAMES = [
     text: {
       es: {
         verdict: "",
-        review: []
+        review: [
+          "Si te gustan los juegos de tablero, especialmente en realidad virtual, este es tu juego."
+        ]
       },
       en: {
         verdict: "",
-        review: []
+        review: [
+          "If you like board games, especially in virtual reality, this is your game."
+        ]
       }
     }
   }
