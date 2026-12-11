@@ -663,7 +663,17 @@ function openReview(game, opener) {
   parts.push(breakdown);
   if (text.review.length) {
     const body = el("div", "review-body");
-    text.review.forEach((paragraph) => body.append(el("p", null, paragraph)));
+    const photos = Array.isArray(game.photos) ? game.photos : [];
+    const gaps = text.review.length - 1;
+    text.review.forEach((paragraph, index) => {
+      body.append(el("p", null, paragraph));
+      if (index >= gaps || !photos[index]) return;
+      const photo = document.createElement("img");
+      photo.className = "review-photo";
+      photo.src = photos[index];
+      photo.alt = "";
+      body.append(photo);
+    });
     parts.push(el("h3", "comments-title", t("review.short")), body);
   }
   if (text.closing) {

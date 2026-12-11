@@ -9,6 +9,13 @@ const GAMES = [
     genres: ["rpg"],
     aka: "night city phantom liberty",
     image: "images/cyberpunk.jpg",
+    photos: [
+      "images/cyberpunk/01.png",
+      "images/cyberpunk/02.png",
+      "images/cyberpunk/03.png",
+      "images/cyberpunk/04.png",
+      "images/cyberpunk/05.png"
+    ],
     metacritic: {
       platform: "PC",
       critic: 86,
