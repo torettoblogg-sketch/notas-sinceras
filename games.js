@@ -760,7 +760,7 @@ const GAMES = [
     },
     text: {
       es: {
-        verdict: "",
+        verdict: "Posiblemente uno de los top ten en cuanto a realidad virtual se refiere. Un juego muy divertido, sobre todo si lo vas a jugar en multijugador, y que no va a dejarte indiferente. Vas a querer estar, varias partidas seguidas y no vas a poder parar de jugar.",
         review: [
           "Cuando te preguntan sobre un juego de realidad virtual para recomendar, aparece automáticamente DeMeo. DeMeo es un juego de tablero, de rol. Basado en los antiguos juegos de Dungeons and Dragons. Es especialmente divertido de jugar con tus amigos. Pero también puedes jugarlo con gente aleatoria y te lo pasarás igual de bien. El juego consiste en una mazmorra proceduralmente creada, la cual tienes que atravesar, utilizando tu personaje y sus habilidades.",
           "La innovación es el apartado más fuerte de este juego. Es un juego... No existen muchos más juegos como este. Si buscas un Dungeons and Dragons que sea divertido, que esté bien hecho, y que tenga las suficientes, eh, funciones como para durarte un buen rato, DeMeo es el juego perfecto.",
@@ -771,7 +771,7 @@ const GAMES = [
         ]
       },
       en: {
-        verdict: "",
+        verdict: "Possibly one of the top ten when it comes to virtual reality. A very fun game, especially if you are going to play it in multiplayer, and one that will not leave you indifferent. You are going to want to stay for several sessions in a row and you will not be able to stop playing.",
         review: [
           "When they ask you about a virtual reality game to recommend, DeMeo comes up automatically. DeMeo is a board game, a role-playing game. Based on the classic Dungeons and Dragons games. It is especially fun to play with your friends. But you can also play it with random people and you will have just as much fun. The game consists of a procedurally created dungeon, which you have to get through, using your character and their abilities.",
           "Innovation is the strongest area of this game. It is a game... There are not many more games like this. If you are looking for a Dungeons and Dragons that is fun, that is well made, and that has enough, uh, features to last you a good while, DeMeo is the perfect game.",
