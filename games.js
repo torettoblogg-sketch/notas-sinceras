@@ -733,5 +733,54 @@ const GAMES = [
         closing: "With its full-cartridge launch on Nintendo Switch 2 and combat as solid as it is addictive, Stellar Blade shines through its staging and soundtrack; the narrative unevenness and the trade-offs of its performance setup leave the whole package at a solid 8/10."
       }
     }
+  },
+  {
+    id: "demeo",
+    title: "Demeo",
+    year: 2021,
+    developer: "Resolution Games",
+    platforms: "",
+    genres: ["rpg"],
+    aka: "demeo vr tabletop dungeon crawler resolution games",
+    image: "images/demeo.jpg",
+    metacritic: {
+      platform: "PlayStation 5",
+      critic: 80,
+      criticCount: 14,
+      user: 7.2,
+      userCount: 12,
+      url: "https://www.metacritic.com/game/demeo/?platform=playstation-5"
+    },
+    scores: {
+      innovation: 8.5,
+      graphics: 8,
+      sound: 7.5,
+      story: 7.5,
+      gameplay: 8.5
+    },
+    text: {
+      es: {
+        verdict: "Posiblemente uno de los top ten en cuanto a realidad virtual se refiere. Un juego muy divertido, sobre todo si lo vas a jugar en multijugador, y que no va a dejarte indiferente. Vas a querer estar, varias partidas seguidas y no vas a poder parar de jugar.",
+        review: [
+          "Cuando te preguntan sobre un juego de realidad virtual para recomendar, aparece automáticamente DeMeo. DeMeo es un juego de tablero, de rol. Basado en los antiguos juegos de Dungeons and Dragons. Es especialmente divertido de jugar con tus amigos. Pero también puedes jugarlo con gente aleatoria y te lo pasarás igual de bien. El juego consiste en una mazmorra proceduralmente creada, la cual tienes que atravesar, utilizando tu personaje y sus habilidades.",
+          "La innovación es el apartado más fuerte de este juego. Es un juego... No existen muchos más juegos como este. Si buscas un Dungeons and Dragons que sea divertido, que esté bien hecho, y que tenga las suficientes, eh, funciones como para durarte un buen rato, DeMeo es el juego perfecto.",
+          "Los gráficos son notables, Especialmente si juegas en realidad virtual, verás los detalles de las figuras y alucinarás. Eh, están todo muy bien hecho, con unos gráficos muy bonitos y sencillos, pero completos.",
+          "El sonido es muy bueno. Las, los efectos de sonido son muy adecuados para el juego que es, De hecho, están bastante bien, pero, em... Sí que es cierto que se echa en menos más melodías. Y se hace un poco repetitiva la melodía principal, aunque es de una buena calidad.",
+          "La historia es minimalista. No es un juego que sea especialmente amplio en su historia, pero lo que está contado está bien contado.",
+          "El juego es realmente divertido de jugar. Estaremos pendientes de las tiradas de dados, estaremos pendientes de nuestros movimientos. Tendremos que crear estrategias y tenemos que utilizar nuestro rol para poder salir de la mazmorra vivos."
+        ]
+      },
+      en: {
+        verdict: "Possibly one of the top ten when it comes to virtual reality. A very fun game, especially if you are going to play it in multiplayer, and one that will not leave you indifferent. You are going to want to stay for several sessions in a row and you will not be able to stop playing.",
+        review: [
+          "When they ask you about a virtual reality game to recommend, DeMeo comes up automatically. DeMeo is a board game, a role-playing game. Based on the classic Dungeons and Dragons games. It is especially fun to play with your friends. But you can also play it with random people and you will have just as much fun. The game consists of a procedurally created dungeon, which you have to get through, using your character and their abilities.",
+          "Innovation is the strongest area of this game. It is a game... There are not many more games like this. If you are looking for a Dungeons and Dragons that is fun, that is well made, and that has enough, uh, features to last you a good while, DeMeo is the perfect game.",
+          "The graphics are notable, Especially if you play in virtual reality, you will see the details of the figures and be blown away. Uh, everything is very well done, with very pretty and simple graphics, but complete ones.",
+          "The sound is very good. The, the sound effects are very suited to the game that it is, In fact, they are pretty good, but, um... It is true that you miss more melodies. And the main melody gets a bit repetitive, although it is of good quality.",
+          "The story is minimalist. It is not a game that is especially broad in its story, but what is told is well told.",
+          "The game is really fun to play. We will be watching the dice rolls, we will be watching our moves. We will have to create strategies and we have to use our role to get out of the dungeon alive."
+        ]
+      }
+    }
   }
 ];
