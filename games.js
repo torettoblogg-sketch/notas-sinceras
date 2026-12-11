@@ -755,15 +755,11 @@ const GAMES = [
     text: {
       es: {
         verdict: "",
-        review: [
-          "Cuando recomiendas un juego de PCVR a la gente, uno de los candidatos es DeMeo. Es un juego muy bueno, para jugar con amigos o para jugar con gente random."
-        ]
+        review: []
       },
       en: {
         verdict: "",
-        review: [
-          "When you recommend a PCVR game to people, one of the candidates is DeMeo. It is a very good game, to play with friends or to play with random people."
-        ]
+        review: []
       }
     }
   }
