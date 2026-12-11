@@ -756,13 +756,13 @@ const GAMES = [
       es: {
         verdict: "",
         review: [
-          "Si te gustan los juegos de tablero, especialmente en realidad virtual, este es tu juego."
+          "Si te gustan los juegos de tablero, especialmente en realidad virtual, este es tu juego. Demeo es un juego de tablero a la vieja usanza, tipo Dungeons and Dragons."
         ]
       },
       en: {
         verdict: "",
         review: [
-          "If you like board games, especially in virtual reality, this is your game."
+          "If you like board games, especially in virtual reality, this is your game. Demeo is an old-school board game, Dungeons and Dragons style."
         ]
       }
     }
