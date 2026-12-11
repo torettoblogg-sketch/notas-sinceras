@@ -756,13 +756,13 @@ const GAMES = [
       es: {
         verdict: "",
         review: [
-          "Demeo lleva el juego de mesa de mazmorras a la realidad virtual: te sientas alrededor de la mesa, eliges clase y bajas a explorar con dados, miniaturas y cooperativo. Es una propuesta clara, cercana al espíritu de Dungeons and Dragons, pensada para disfrutar la partida como si estuvieras físicamente frente al tablero."
+          "Demeo es uno de esos juegos que un jugador de realidad virtual recomienda cuando le preguntan por un juego. Es diferente, divertido e innovador."
         ]
       },
       en: {
         verdict: "",
         review: [
-          "Demeo brings dungeon board gaming into virtual reality: you sit around the table, pick a class, and head down to explore with dice, miniatures, and co-op. It is a clear pitch, close to the spirit of Dungeons and Dragons, meant to make the session feel as if you were physically in front of the board."
+          "Demeo is one of those games a virtual reality player recommends when someone asks for a game. It is different, fun, and innovative."
         ]
       }
     }
