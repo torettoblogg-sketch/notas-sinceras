@@ -755,15 +755,11 @@ const GAMES = [
     text: {
       es: {
         verdict: "",
-        review: [
-          "Demeo es un juego de tablero. Se puede jugar en realidad virtual. Es espectacular."
-        ]
+        review: []
       },
       en: {
         verdict: "",
-        review: [
-          "Demeo is a board game. It can be played in virtual reality. It is spectacular."
-        ]
+        review: []
       }
     }
   }
