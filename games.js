@@ -328,6 +328,7 @@ const GAMES = [
       "images/ocarina-of-time/04.jpg",
       "images/ocarina-of-time/05.jpg"
     ],
+    trailer: "https://youtu.be/T4Eh0M-Sh_g",
     metacritic: {
       platform: "Nintendo 64",
       critic: 99,
