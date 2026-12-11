@@ -733,5 +733,38 @@ const GAMES = [
         closing: "With its full-cartridge launch on Nintendo Switch 2 and combat as solid as it is addictive, Stellar Blade shines through its staging and soundtrack; the narrative unevenness and the trade-offs of its performance setup leave the whole package at a solid 8/10."
       }
     }
+  },
+  {
+    id: "demeo",
+    title: "Demeo",
+    year: 2021,
+    developer: "Resolution Games",
+    platforms: "",
+    genres: ["rpg"],
+    aka: "demeo vr tabletop dungeon crawler resolution games",
+    image: "images/demeo.jpg",
+    metacritic: {
+      platform: "PlayStation 5",
+      critic: 80,
+      criticCount: 14,
+      user: 7.2,
+      userCount: 12,
+      url: "https://www.metacritic.com/game/demeo/?platform=playstation-5"
+    },
+    scores: {},
+    text: {
+      es: {
+        verdict: "",
+        review: [
+          "Demeo lleva el juego de mesa de mazmorras a la realidad virtual: te sientas alrededor de la mesa, eliges clase y bajas a explorar con dados, miniaturas y cooperativo. Es una propuesta clara, cercana al espíritu de Dungeons and Dragons, pensada para disfrutar la partida como si estuvieras físicamente frente al tablero."
+        ]
+      },
+      en: {
+        verdict: "",
+        review: [
+          "Demeo brings dungeon board gaming into virtual reality: you sit around the table, pick a class, and head down to explore with dice, miniatures, and co-op. It is a clear pitch, close to the spirit of Dungeons and Dragons, meant to make the session feel as if you were physically in front of the board."
+        ]
+      }
+    }
   }
 ];
