@@ -750,6 +750,7 @@ const GAMES = [
       "images/demeo/04.jpg",
       "images/demeo/05.jpg"
     ],
+    trailer: "https://www.youtube.com/watch?v=TurA7Jt284g",
     metacritic: {
       platform: "PlayStation 5",
       critic: 80,

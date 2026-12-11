@@ -81,6 +81,7 @@ const I18N = {
     "review.score": "Nota final sincera, sobre 10",
     "review.pending": "Nota final sincera pendiente, sobre 10",
     "review.short": "Pequeña reseña",
+    "review.trailer": "Tráiler",
     "review.verdict": "Veredicto",
     "review.playedOn": "Analizado en {platform}",
     "meta.title": "Metacritic ({platform})",
@@ -175,6 +176,7 @@ const I18N = {
     "review.score": "Honest final score, out of 10",
     "review.pending": "Honest final score pending, out of 10",
     "review.short": "Short review",
+    "review.trailer": "Trailer",
     "review.verdict": "Verdict",
     "review.playedOn": "Reviewed on {platform}",
     "meta.title": "Metacritic ({platform})",
@@ -257,6 +259,22 @@ let lastOpener = null;
 
 function hasScore(score) {
   return typeof score === "number" && !Number.isNaN(score);
+}
+
+function youtubeId(value) {
+  if (!value || typeof value !== "string") return "";
+  const trimmed = value.trim();
+  if (/^[\w-]{11}$/.test(trimmed)) return trimmed;
+  try {
+    const url = new URL(trimmed);
+    if (url.hostname.includes("youtu.be")) return url.pathname.replace(/^\//, "").slice(0, 11);
+    const fromQuery = url.searchParams.get("v");
+    if (fromQuery) return fromQuery;
+    const embed = url.pathname.match(/\/(?:embed|shorts)\/([\w-]{11})/);
+    return embed?.[1] || "";
+  } catch {
+    return "";
+  }
 }
 
 function finalScore(game) {
@@ -682,6 +700,19 @@ function openReview(game, opener) {
       body.append(photo);
     });
     parts.push(el("h3", "comments-title", t("review.short")), body);
+  }
+  const trailerId = youtubeId(game.trailer);
+  if (trailerId) {
+    const trailer = el("div", "review-trailer");
+    const frame = document.createElement("iframe");
+    frame.src = `https://www.youtube-nocookie.com/embed/${trailerId}`;
+    frame.title = `${game.title} · ${t("review.trailer")}`;
+    frame.loading = "lazy";
+    frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    trailer.append(frame);
+    parts.push(el("h3", "comments-title", t("review.trailer")), trailer);
   }
   if (text.closing) {
     const closing = el("div", "review-body");
