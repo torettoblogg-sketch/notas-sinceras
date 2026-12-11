@@ -386,6 +386,7 @@ const GAMES = [
       "images/doom-the-dark-ages/04.jpg",
       "images/doom-the-dark-ages/05.jpg"
     ],
+    trailer: "https://youtu.be/s1i3YfGl5ag",
     metacritic: {
       platform: "PC",
       critic: 85,
