@@ -679,6 +679,18 @@ function openReview(game, opener) {
     parts.push(meta);
   }
   parts.push(breakdown);
+  const trailerId = youtubeId(game.trailer);
+  if (trailerId) {
+    const trailer = el("div", "review-trailer");
+    const frame = document.createElement("iframe");
+    frame.src = `https://www.youtube.com/embed/${trailerId}`;
+    frame.title = `${game.title} · ${t("review.trailer")}`;
+    frame.setAttribute("allowfullscreen", "");
+    frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    trailer.append(frame);
+    parts.push(el("h3", "comments-title", t("review.trailer")), trailer);
+  }
   if (text.review.length) {
     const body = el("div", "review-body");
     const photos = Array.isArray(game.photos) ? game.photos : [];
@@ -705,18 +717,6 @@ function openReview(game, opener) {
     const closing = el("div", "review-body");
     closing.append(el("p", "review-verdict", text.closing));
     parts.push(el("h3", "comments-title", t("review.verdict")), closing);
-  }
-  const trailerId = youtubeId(game.trailer);
-  if (trailerId) {
-    const trailer = el("div", "review-trailer");
-    const frame = document.createElement("iframe");
-    frame.src = `https://www.youtube.com/embed/${trailerId}`;
-    frame.title = `${game.title} · ${t("review.trailer")}`;
-    frame.setAttribute("allowfullscreen", "");
-    frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-    frame.referrerPolicy = "strict-origin-when-cross-origin";
-    trailer.append(frame);
-    parts.push(el("h3", "comments-title", t("review.trailer")), trailer);
   }
   parts.push(comments);
   reviewCard.append(...parts);
