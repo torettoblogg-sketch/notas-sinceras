@@ -566,6 +566,13 @@ const GAMES = [
     genres: ["horror"],
     aka: "biohazard requiem grace ashcroft leon kennedy switch 2 re9",
     image: "images/resident-evil-requiem.jpg",
+    photos: [
+      "images/resident-evil-requiem/01.jpg",
+      "images/resident-evil-requiem/02.jpg",
+      "images/resident-evil-requiem/03.jpg",
+      "images/resident-evil-requiem/04.jpg",
+      "images/resident-evil-requiem/05.jpg"
+    ],
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 90,
