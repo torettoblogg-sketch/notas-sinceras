@@ -733,5 +733,38 @@ const GAMES = [
         closing: "With its full-cartridge launch on Nintendo Switch 2 and combat as solid as it is addictive, Stellar Blade shines through its staging and soundtrack; the narrative unevenness and the trade-offs of its performance setup leave the whole package at a solid 8/10."
       }
     }
+  },
+  {
+    id: "demeo",
+    title: "Demeo",
+    year: 2021,
+    developer: "Resolution Games",
+    platforms: "Meta Quest, PC, PlayStation 5",
+    genres: ["rpg"],
+    aka: "demeo vr tabletop dungeon crawler resolution games",
+    image: "images/demeo.jpg",
+    metacritic: {
+      platform: "PlayStation 5",
+      critic: 80,
+      criticCount: 14,
+      user: 7.2,
+      userCount: 12,
+      url: "https://www.metacritic.com/game/demeo/?platform=playstation-5"
+    },
+    scores: {},
+    text: {
+      es: {
+        verdict: "",
+        review: [
+          "Demeo es un juego de tablero. Se puede jugar en realidad virtual. Es espectacular."
+        ]
+      },
+      en: {
+        verdict: "",
+        review: [
+          "Demeo is a board game. It can be played in virtual reality. It is spectacular."
+        ]
+      }
+    }
   }
 ];
