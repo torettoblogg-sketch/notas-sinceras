@@ -596,6 +596,7 @@ const GAMES = [
       "images/resident-evil-requiem/04.jpg",
       "images/resident-evil-requiem/05.jpg"
     ],
+    trailer: "https://youtu.be/H8I39jDlvG4",
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 90,
