@@ -763,7 +763,7 @@ const GAMES = [
         verdict: "",
         review: [
           "Si te gustan los juegos de tablero, especialmente en realidad virtual, este es tu juego. Demeo es un juego de tablero a la vieja usanza, tipo Dungeons and Dragons. PC y PC VR.",
-          "En cuanto a innovación, un 8. Demeo es un juego innovador, no hay ninguno igual en PC. Demeo es un juego de tablero hecho para PC. Es un Dungeons and Dragons.",
+          "En cuanto a innovación, un 8. Demeo es un juego innovador, no hay ninguno igual en PC. Demeo es un juego de tablero hecho para PC. Demeo es un juegazo de tablero a la antigua usanza, tipo Dungeons and Dragons.",
           "En cuanto a los gráficos, un 7,5.",
           "En cuanto al sonido, un 7,5.",
           "En cuanto a la historia, un 7,5.",
@@ -774,7 +774,7 @@ const GAMES = [
         verdict: "",
         review: [
           "If you like board games, especially in virtual reality, this is your game. Demeo is an old-school board game, Dungeons and Dragons style. PC and PC VR.",
-          "As for innovation, an 8. Demeo is an innovative game; there is nothing like it on PC. Demeo is a board game made for PC. It is a Dungeons and Dragons.",
+          "As for innovation, an 8. Demeo is an innovative game; there is nothing like it on PC. Demeo is a board game made for PC. Demeo is a fantastic old-school board game, Dungeons and Dragons style.",
           "As for the graphics, a 7.5.",
           "As for the sound, a 7.5.",
           "As for the story, a 7.5.",
