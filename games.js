@@ -520,6 +520,13 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake leon ashley graham separate ways village switch 2 biohazard re4",
     image: "images/resident-evil-4.jpg",
+    photos: [
+      "images/resident-evil-4/01.jpg",
+      "images/resident-evil-4/02.jpg",
+      "images/resident-evil-4/03.jpg",
+      "images/resident-evil-4/04.jpg",
+      "images/resident-evil-4/05.jpg"
+    ],
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 89,
