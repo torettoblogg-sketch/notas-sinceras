@@ -756,13 +756,13 @@ const GAMES = [
       es: {
         verdict: "",
         review: [
-          "Demeo es uno de esos juegos que un jugador de realidad virtual recomienda cuando le preguntan por un juego. Es diferente, divertido e innovador."
+          "Demeo es uno de esos juegos que un jugador de realidad virtual recomienda cuando le preguntan por un juego. Es diferente, divertido e innovador: un juego de tablero pasado a la realidad virtual —también se puede jugar en 2D, pero brilla especialmente en VR—. Es un Dungeons and Dragons donde se siente toda la nostalgia del mundo, para jugar con amigos o con gente de internet."
         ]
       },
       en: {
         verdict: "",
         review: [
-          "Demeo is one of those games a virtual reality player recommends when someone asks for a game. It is different, fun, and innovative."
+          "Demeo is one of those games a virtual reality player recommends when someone asks for a game. It is different, fun, and innovative: a board game brought into virtual reality —you can also play it in 2D, but it especially shines in VR—. It is a Dungeons and Dragons where you feel all the nostalgia of that world, to play with friends or with people online."
         ]
       }
     }
