@@ -739,8 +739,7 @@ const GAMES = [
     title: "Demeo",
     year: 2021,
     developer: "Resolution Games",
-    platforms: "PC, PCVR",
-    playedOn: "PC, PCVR",
+    platforms: "",
     genres: ["rpg"],
     aka: "demeo vr tabletop dungeon crawler resolution games",
     image: "images/demeo.jpg",
@@ -752,21 +751,15 @@ const GAMES = [
       userCount: 12,
       url: "https://www.metacritic.com/game/demeo/?platform=playstation-5"
     },
-    scores: {
-      innovation: 8.5
-    },
+    scores: {},
     text: {
       es: {
         verdict: "",
-        review: [
-          "Cuando eres jugador de realidad virtual y alguien te pregunta por un juego para que le recomiendes, uno de esos juegos es DeMeo. Porque es un juego diferente, es un juego divertido y es un juego innovador. DeMeo es un juego de tablero, pasado a la realidad virtual. También se puede jugar en 2D, pero especialmente es divertido en realidad virtual. Es un Dungeons and Dragons donde te vas a sentir con toda la nostalgia del mundo, para jugar a este juego con tus amigos o con gente de internet."
-        ]
+        review: []
       },
       en: {
         verdict: "",
-        review: [
-          "When you are a virtual reality player and someone asks you for a game to recommend, one of those games is DeMeo. Because it is a different game, it is a fun game, and it is an innovative game. DeMeo is a board game, brought into virtual reality. You can also play it in 2D, but it is especially fun in virtual reality. It is a Dungeons and Dragons where you are going to feel all the nostalgia in the world, to play this game with your friends or with people online."
-        ]
+        review: []
       }
     }
   }
