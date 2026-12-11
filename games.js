@@ -370,6 +370,13 @@ const GAMES = [
     genres: ["fps"],
     aka: "doom dark ages slayer id software the dark ages",
     image: "images/doom-the-dark-ages.jpg",
+    photos: [
+      "images/doom-the-dark-ages/01.jpg",
+      "images/doom-the-dark-ages/02.jpg",
+      "images/doom-the-dark-ages/03.jpg",
+      "images/doom-the-dark-ages/04.jpg",
+      "images/doom-the-dark-ages/05.jpg"
+    ],
     metacritic: {
       platform: "PC",
       critic: 85,
