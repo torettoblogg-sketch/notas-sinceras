@@ -806,6 +806,13 @@ const GAMES = [
     genres: ["racing"],
     aka: "mario kart",
     image: "images/mario-kart-world.png",
+    photos: [
+      "images/mario-kart-world/01.webp",
+      "images/mario-kart-world/02.webp",
+      "images/mario-kart-world/03.webp",
+      "images/mario-kart-world/04.webp",
+      "images/mario-kart-world/05.webp"
+    ],
     trailer: "https://www.youtube.com/watch?v=mq4uCJDwO9U",
     scores: {
       innovation: 7,
