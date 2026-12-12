@@ -4,10 +4,17 @@ const NEWS = [
   {
     id: "code-veronica-2027",
     date: "2026-12-12",
-    image: "images/code-veronica.jpg",
+    trailer: "https://www.youtube.com/watch?v=R0i683XDWQs",
+    trailerTitle: { es: "Resident Evil Veronica", en: "Resident Evil Veronica" },
     text: {
-      es: { title: "Presentación de Code Verónica para 2027 por parte de Capcom.", body: [] },
-      en: { title: "Presentación de Code Verónica para 2027 por parte de Capcom.", body: [] }
+      es: {
+        title: "Presentación de Code Verónica para 2027 por parte de Capcom.",
+        body: ["Capcom anuncia Code Verónica para 2027 y presenta su tráiler en The Game Awards 2026."]
+      },
+      en: {
+        title: "Presentación de Code Verónica para 2027 por parte de Capcom.",
+        body: ["Capcom anuncia Code Verónica para 2027 y presenta su tráiler en The Game Awards 2026."]
+      }
     }
   },
   {
