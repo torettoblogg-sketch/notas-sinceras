@@ -12,4 +12,13 @@
 // }
 //
 // source es opcional. body es una lista de párrafos, como review en games.js.
-const NEWS = [];
+const NEWS = [
+  {
+    id: "gta-6-goty-2026",
+    date: "2026-12-12",
+    text: {
+      es: { title: "GTA 6 gana el GOTY 2026", body: [] },
+      en: { title: "GTA 6 gana el GOTY 2026", body: [] }
+    }
+  }
+];
