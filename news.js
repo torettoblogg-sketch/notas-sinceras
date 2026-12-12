@@ -2,6 +2,15 @@
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
 const NEWS = [
   {
+    id: "code-veronica-2027",
+    date: "2026-12-12",
+    image: "images/code-veronica.jpg",
+    text: {
+      es: { title: "Presentación de Code Verónica para 2027 por parte de Capcom.", body: [] },
+      en: { title: "Presentación de Code Verónica para 2027 por parte de Capcom.", body: [] }
+    }
+  },
+  {
     id: "gta-6-goty-2026",
     date: "2026-12-12",
     image: "images/gta-6.webp",
