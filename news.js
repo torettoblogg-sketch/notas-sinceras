@@ -45,6 +45,7 @@ const NEWS = [
     id: "prueba-marathon",
     game: "marathon",
     date: "2026-12-11",
+    image: "images/marathon.jpg",
     text: {
       es: { title: "La historia de Marathon queda en 1", body: ["En el análisis de Marathon la historia pasa a 1 y la media queda en 4,8."] },
       en: { title: "Marathon story score is 1", body: ["In the Marathon review the story score is 1 and the average is 4.8."] }
@@ -63,6 +64,7 @@ const NEWS = [
     id: "prueba-stellar-blade",
     game: "stellar-blade",
     date: "2026-12-10",
+    image: "images/stellar-blade.jpg",
     text: {
       es: { title: "Análisis de Stellar Blade", body: ["Stellar Blade tiene análisis en el índice."] },
       en: { title: "Stellar Blade review", body: ["Stellar Blade has a review in the index."] }
@@ -72,6 +74,7 @@ const NEWS = [
     id: "prueba-demeo",
     game: "demeo",
     date: "2026-12-10",
+    image: "images/demeo.jpg",
     text: {
       es: { title: "Análisis de Demeo", body: ["Demeo tiene análisis en el índice."] },
       en: { title: "Demeo review", body: ["Demeo has a review in the index."] }
