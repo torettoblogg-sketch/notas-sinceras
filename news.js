@@ -4,6 +4,7 @@ const NEWS = [
   {
     id: "gta-6-goty-2026",
     date: "2026-12-12",
+    image: "images/gta-6.webp",
     text: {
       es: {
         title: "GTA 6 ha ganado el GOTY 2026.",
