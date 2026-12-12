@@ -5,8 +5,22 @@ const NEWS = [
     id: "gta-6-goty-2026",
     date: "2026-12-12",
     text: {
-      es: { title: "GTA 6 gana el GOTY 2026", body: [] },
-      en: { title: "GTA 6 gana el GOTY 2026", body: [] }
+      es: {
+        title: "GTA 6 ha ganado el GOTY 2026.",
+        body: ["Ha ganado ocho premios de sus nominaciones en los Game Awards de 2026. Ha ganado el GOTY al mejor juego del año, a la mejor dirección, a la mejor narrativa, a la mejor banda sonora, al mejor diseño de sonido, a la mejor interpretación por Manny L. Pérez como Lucía, al mejor juego de acción y aventura, y el premio del público también lo ha ganado. Con todos estos premios, GTA se ha convertido en el juego más ganado en los GOTY en la historia de los Game Awards."]
+      },
+      en: {
+        title: "GTA 6 ha ganado el GOTY 2026.",
+        body: ["Ha ganado ocho premios de sus nominaciones en los Game Awards de 2026. Ha ganado el GOTY al mejor juego del año, a la mejor dirección, a la mejor narrativa, a la mejor banda sonora, al mejor diseño de sonido, a la mejor interpretación por Manny L. Pérez como Lucía, al mejor juego de acción y aventura, y el premio del público también lo ha ganado. Con todos estos premios, GTA se ha convertido en el juego más ganado en los GOTY en la historia de los Game Awards."]
+      }
+    }
+  },
+  {
+    id: "witcher-4-2028",
+    date: "2026-12-12",
+    text: {
+      es: { title: "The Witcher 4 confirma su objetivo de lanzamiento para 2028.", body: [] },
+      en: { title: "The Witcher 4 confirma su objetivo de lanzamiento para 2028.", body: [] }
     }
   },
   {
