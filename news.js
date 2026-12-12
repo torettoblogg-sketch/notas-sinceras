@@ -2,6 +2,23 @@
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
 const NEWS = [
   {
+    id: "path-of-exile-gratuito",
+    date: "2026-12-12",
+    time: "20:39",
+    trailer: "https://www.youtube.com/watch?v=BwYNNQJO-AE",
+    trailerTitle: { es: "Path of Exile 2", en: "Path of Exile 2" },
+    text: {
+      es: {
+        title: "Path of Exile gratuito desde el día 11 de diciembre de 2026.",
+        body: ["Noticia importante para los frikis del Path of Exile. Lo acaban de publicar en el nuevo modelo free to play a partir de ahora, con todas sus campañas y todo su contenido. Gratuito desde el día 11 de diciembre de 2026."]
+      },
+      en: {
+        title: "Path of Exile gratuito desde el día 11 de diciembre de 2026.",
+        body: ["Noticia importante para los frikis del Path of Exile. Lo acaban de publicar en el nuevo modelo free to play a partir de ahora, con todas sus campañas y todo su contenido. Gratuito desde el día 11 de diciembre de 2026."]
+      }
+    }
+  },
+  {
     id: "bioshock-remake-memento-mori",
     date: "2026-12-12",
     time: "20:30",
