@@ -8,6 +8,16 @@ const NEWS = [
     image: "images/mario-kart-world.png",
     trailer: "https://www.youtube.com/watch?v=mq4uCJDwO9U",
     trailerTitle: { es: "Mario Kart World Direct", en: "Mario Kart World Direct" },
+    notes: [
+      {
+        id: "innovation",
+        score: 7,
+        text: {
+          es: "En cuanto a innovación, este juego es un Mario Kart. Es decir, ya sabemos lo que es. Intenta innovar añadiendo caminos y añadiendo un modo como de mundo libre, que no aporta absolutamente nada al juego, la verdad.",
+          en: "As for innovation, this game is a Mario Kart. That is, we already know what it is. It tries to innovate by adding paths and by adding a kind of open-world mode, which adds absolutely nothing to the game, to be honest."
+        }
+      }
+    ],
     text: {
       es: {
         title: "Mario Kart World",

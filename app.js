@@ -594,6 +594,20 @@ function renderNews() {
       paragraphs.forEach((paragraph) => body.append(el("p", null, paragraph)));
       article.append(body);
     }
+    if (Array.isArray(item.notes)) {
+      item.notes.forEach((note) => {
+        if (!hasScore(note.score)) return;
+        const label = note.id ? t(`params.${note.id}`) : "";
+        if (!label) return;
+        const list = el("ul", "breakdown");
+        const row = el("li", "breakdown-row");
+        row.append(el("span", null, label), el("span", null, formatScore(note.score)));
+        list.append(row);
+        article.append(list);
+        const paragraph = note.text?.[lang] || note.text?.es;
+        if (paragraph) article.append(el("p", null, paragraph));
+      });
+    }
     if (item.source?.name) {
       const source = el("p", "news-source", `${t("news.source")}: `);
       const href = httpUrl(item.source.url);
