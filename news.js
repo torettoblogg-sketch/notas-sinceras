@@ -18,7 +18,7 @@ const NEWS = [
   {
     id: "witcher-4-2028",
     date: "2026-12-12",
-    trailer: "https://www.youtube.com/watch?v=9m71sMCwWFU",
+    trailer: "https://www.youtube.com/watch?v=kCn3wJLJR_8",
     trailerTitle: { es: "El mundo al límite", en: "World on the Brink" },
     text: {
       es: {
