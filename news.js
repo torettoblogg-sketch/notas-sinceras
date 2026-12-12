@@ -2,6 +2,22 @@
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
 const NEWS = [
   {
+    id: "mario-kart-world-provisional",
+    date: "2026-12-12",
+    time: "21:11",
+    image: "images/mario-kart-world.png",
+    text: {
+      es: {
+        title: "Mario Kart World.",
+        body: ["Estamos analizando Mario Kart World, sacamos análisis en unos minutos."]
+      },
+      en: {
+        title: "Mario Kart World.",
+        body: ["We are reviewing Mario Kart World, the review is coming out in a few minutes."]
+      }
+    }
+  },
+  {
     id: "mario-kart-world",
     game: "mario-kart-world",
     date: "2026-12-12",
