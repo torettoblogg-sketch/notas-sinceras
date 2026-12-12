@@ -10,11 +10,11 @@ const NEWS = [
     text: {
       es: {
         title: "Presentado el análisis de Mario Kart World.",
-        body: ["El análisis de Mario Kart World ya está en el ranking."]
+        body: ["Ya hemos hecho el análisis del nuevo Mario Kart World.", "El análisis de Mario Kart World ya está en el ranking."]
       },
       en: {
         title: "The Mario Kart World review is published.",
-        body: ["The Mario Kart World review is now in the ranking."]
+        body: ["We have already done the review of the new Mario Kart World.", "The Mario Kart World review is now in the ranking."]
       }
     }
   },
