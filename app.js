@@ -809,9 +809,10 @@ function openReview(game, opener) {
   const breakdown = el("ul", "breakdown");
   PARAMS.forEach((id) => {
     const value = game.scores?.[id];
-    if (!hasScore(value)) return;
+    const unscored = Array.isArray(game.unscored) && game.unscored.includes(id);
+    if (!hasScore(value) && !unscored) return;
     const row = el("li", "breakdown-row");
-    row.append(el("span", null, t(`params.${id}`)), el("span", null, formatScore(value)));
+    row.append(el("span", null, t(`params.${id}`)), el("span", null, hasScore(value) ? formatScore(value) : "—"));
     breakdown.append(row);
   });
 

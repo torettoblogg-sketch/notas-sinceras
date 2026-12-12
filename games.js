@@ -807,18 +807,35 @@ const GAMES = [
     aka: "mario kart",
     image: "images/mario-kart-world.png",
     trailer: "https://www.youtube.com/watch?v=mq4uCJDwO9U",
+    scores: {
+      innovation: 7,
+      graphics: 7.5,
+      sound: 9.5,
+      gameplay: 9
+    },
+    unscored: ["story"],
     text: {
       es: {
         review: [
           "Mario Kart World es una pequeña evolución de la saga, e intenta introducir unos nuevos elementos que tampoco funcionan muy bien, la verdad. Pero no obstante es un Mario Kart. Eso significa lo de siempre, divertido, para jugar con amigos, divertido para jugar tú solo. Un juego divertido, divertido y divertido.",
-          "En cuanto a innovación, este juego es un Mario Kart. Es decir, ya sabemos lo que es. Intenta innovar añadiendo caminos y añadiendo un modo como de mundo libre, que no aporta absolutamente nada al juego, la verdad."
-        ]
+          "En cuanto a innovación, este juego es un Mario Kart. Es decir, ya sabemos lo que es. Intenta innovar añadiendo caminos y añadiendo un modo como de mundo libre, que no aporta absolutamente nada al juego, la verdad. La nota no es muy alta porque los dos apartados en los que intenta innovar precisamente no, en cuanto a juego libre, mundo libre y los caminos así como de rallies entre circuitos, no es que aporten absolutamente nada al juego. No obstante, están sacando nuevos circuitos, y los circuitos que ya hay son muy divertidos y muy innovadores.",
+          "Los gráficos son más que correctos. Lo único problema es que la resolución a la que van es un pelín justa, para mi gusto. Funciona a 2K, y yo estoy acostumbrado a jugar en PC en 4K. Con lo cual se me queda un poquito justo. Pero no, no hay que ser, esto me pasa con todos los juegos de Switch. O sea que es una cosa que casi en todos los análisis de Switch me va a pasar.",
+          "Aparte de todos los sonidos típicos que tenemos en el juego, como lanzar los caparazones, como patinar con un látigo y todo este tipo de sonidos, especialmente esta nota la consigue el juego, dada la música que ha puesto al juego. Es una música excelente, que muestra una gran variedad de composiciones de Nintendo en una muy buena calidad de sonido.",
+          "Este juego no tiene historia y no se le puntúa.",
+          "El gameplay, como siempre, como puedes esperar de un Super Mario Kart. Es un juego que siempre va a ser divertido, siempre va a ser divertido de jugar. Va a ser siempre muy apretado, van a haber competiciones muy ajustadas, y en las que va a pasar un poco de todo. Sabiendo esto y lo bien que funciona el juego, da gusto."
+        ],
+        closing: "Para todos los amantes del género, para todos los amantes de Mario Kart, es un juego que os va a gustar. Las innovaciones que hace que decimos que no funcionan, tampoco lastran al producto. O sea, es una más a más. Con lo cual, todo lo demás sigue siendo muy divertido."
       },
       en: {
         review: [
           "Mario Kart World is a small evolution of the series, and it tries to introduce some new elements that do not work very well, to be honest. But it is still a Mario Kart. That means the usual: fun, for playing with friends, fun to play on your own. A fun game, fun and fun.",
-          "As for innovation, this game is a Mario Kart. That is, we already know what it is. It tries to innovate by adding paths and by adding a kind of open-world mode, which adds absolutely nothing to the game, to be honest."
-        ]
+          "As for innovation, this game is a Mario Kart. That is, we already know what it is. It tries to innovate by adding paths and by adding a kind of open-world mode, which adds absolutely nothing to the game, to be honest. The score is not very high because the two areas in which it tries to innovate precisely do not, as for free play, open world and the paths, like rallies between courses, it is not that they add absolutely nothing to the game. Even so, they are releasing new courses, and the courses already there are very fun and very innovative.",
+          "The graphics are more than decent. The only problem is that the resolution they run at is a little tight, for my taste. It runs at 2K, and I am used to playing on PC in 4K. So it feels a little tight to me. But no, one should not be, this happens to me with every Switch game. So it is something that is going to happen to me in almost every Switch review.",
+          "Apart from all the typical sounds we have in the game, like throwing the shells, like skating with a whip and all this kind of sounds, the game especially earns this score given the music it has put in the game. It is excellent music, which shows a great variety of Nintendo compositions at a very good sound quality.",
+          "This game has no story and it is not scored.",
+          "The gameplay, as always, as you can expect from a Super Mario Kart. It is a game that is always going to be fun, always going to be fun to play. It is always going to be very tight, there are going to be very close competitions, and in which a bit of everything is going to happen. Knowing this and how well the game works, it is a pleasure."
+        ],
+        closing: "For all fans of the genre, for all Mario Kart fans, it is a game you are going to like. The innovations it makes that we say do not work do not weigh the product down either. That is, it is an extra on top. So everything else is still very fun."
       }
     }
   }
