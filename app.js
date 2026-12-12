@@ -557,6 +557,19 @@ function renderNews() {
       heading.textContent = copy.title;
     }
     article.append(heading);
+    const trailerId = youtubeId(item.trailer);
+    if (trailerId) {
+      const trailerTitle = item.trailerTitle?.[lang] || item.trailerTitle?.es || t("review.trailer");
+      const trailer = el("div", "review-trailer");
+      const frame = document.createElement("iframe");
+      frame.src = `https://www.youtube.com/embed/${trailerId}`;
+      frame.title = trailerTitle;
+      frame.setAttribute("allowfullscreen", "");
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      trailer.append(frame);
+      article.append(el("h3", "comments-title", trailerTitle), trailer);
+    }
     const paragraphs = newsParagraphs(copy);
     if (paragraphs.length) {
       const body = el("div", "news-body");

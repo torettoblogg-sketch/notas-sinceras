@@ -18,9 +18,17 @@ const NEWS = [
   {
     id: "witcher-4-2028",
     date: "2026-12-12",
+    trailer: "https://www.youtube.com/watch?v=9m71sMCwWFU",
+    trailerTitle: { es: "El mundo al límite", en: "World on the Brink" },
     text: {
-      es: { title: "The Witcher 4 confirma su objetivo de lanzamiento para 2028.", body: [] },
-      en: { title: "The Witcher 4 confirma su objetivo de lanzamiento para 2028.", body: [] }
+      es: {
+        title: "The Witcher 4 confirma su objetivo de lanzamiento para 2028",
+        body: ["CD Projekt Red protagoniza uno de los grandes anuncios en los Game Awards y presenta este tráiler cinematográfico de The Witcher 4 llamado El mundo al límite."]
+      },
+      en: {
+        title: "The Witcher 4 confirma su objetivo de lanzamiento para 2028",
+        body: ["CD Projekt Red protagoniza uno de los grandes anuncios en los Game Awards y presenta este tráiler cinematográfico de The Witcher 4 llamado El mundo al límite."]
+      }
     }
   },
   {
