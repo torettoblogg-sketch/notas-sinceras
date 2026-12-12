@@ -65,6 +65,7 @@ body {
 .site-nav {
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   gap: 0.35rem 1.25rem;
 }
 
@@ -72,6 +73,10 @@ body {
   color: var(--ink);
   text-decoration: none;
   font-size: 0.98rem;
+}
+
+.site-nav a[href="#noticias"] {
+  font-size: 0.78rem;
 }
 
 .site-nav a:hover { text-decoration: underline; text-underline-offset: 0.22em; }
@@ -372,6 +377,7 @@ h2 {
 
 .news-arrow {
   grid-row: 1;
+  align-self: start;
   border: 1px solid var(--ink);
   background: transparent;
   color: var(--ink);
