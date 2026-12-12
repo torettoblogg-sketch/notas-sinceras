@@ -2,6 +2,20 @@
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
 const NEWS = [
   {
+    id: "bioshock-remake-memento-mori",
+    date: "2026-12-12",
+    text: {
+      es: {
+        title: "BioShock presenta dos nuevos juegos: el remake del original y Memento Mori.",
+        body: ["BioShock anuncia en The Game Awards dos juegos nuevos: primero el remake del original y, a continuación, Memento Mori, después del juego original. Anuncia el regreso de las franquicias más emblemáticas de los videojuegos. Será lanzado en 2028. Se actualiza gratuitamente. The Collection."]
+      },
+      en: {
+        title: "BioShock presenta dos nuevos juegos: el remake del original y Memento Mori.",
+        body: ["BioShock anuncia en The Game Awards dos juegos nuevos: primero el remake del original y, a continuación, Memento Mori, después del juego original. Anuncia el regreso de las franquicias más emblemáticas de los videojuegos. Será lanzado en 2028. Se actualiza gratuitamente. The Collection."]
+      }
+    }
+  },
+  {
     id: "code-veronica-2027",
     date: "2026-12-12",
     trailer: "https://www.youtube.com/watch?v=R0i683XDWQs",
