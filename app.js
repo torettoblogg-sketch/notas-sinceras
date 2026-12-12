@@ -18,6 +18,7 @@ const I18N = {
     contact: "Contacto",
     "nav.label": "Secciones",
     "nav.index": "Índice",
+    "nav.news": "Noticias",
     "nav.scale": "La nota",
     "nav.params": "Parámetros",
     skip: "Saltar al listado",
@@ -30,6 +31,9 @@ const I18N = {
     "average.one": "1 nota, sin redondear hacia arriba",
     "average.many": "{n} notas, sin redondear hacia arriba",
     entries: "Entradas",
+    "news.title": "Noticias",
+    "news.empty": "Todavía no hay noticias.",
+    "news.source": "Fuente",
     search: "Buscar",
     "search.placeholder": "Título o estudio",
     genre: "Género",
@@ -113,6 +117,7 @@ const I18N = {
     contact: "Contact",
     "nav.label": "Sections",
     "nav.index": "Index",
+    "nav.news": "News",
     "nav.scale": "The score",
     "nav.params": "Criteria",
     skip: "Skip to the list",
@@ -125,6 +130,9 @@ const I18N = {
     "average.one": "1 score, not rounded up",
     "average.many": "{n} scores, not rounded up",
     entries: "Entries",
+    "news.title": "News",
+    "news.empty": "No news yet.",
+    "news.source": "Source",
     search: "Search",
     "search.placeholder": "Title or studio",
     genre: "Genre",
@@ -458,6 +466,95 @@ function renderGenres() {
   state.genre = genreEl.value;
 }
 
+function newsCopy(item) {
+  return item.text?.[lang] || item.text?.es || null;
+}
+
+function newsParagraphs(copy) {
+  if (!copy) return [];
+  if (Array.isArray(copy.body)) {
+    return copy.body.filter((paragraph) => typeof paragraph === "string" && paragraph.trim());
+  }
+  if (typeof copy.body === "string" && copy.body.trim()) return [copy.body.trim()];
+  return [];
+}
+
+function newsStamp(value) {
+  return typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : "";
+}
+
+function newsDate(value) {
+  const stamp = newsStamp(value);
+  if (!stamp) return "";
+  const date = new Date(`${stamp}T12:00:00`);
+  if (Number.isNaN(date.getTime())) return "";
+  return date.toLocaleDateString(locale(), { dateStyle: "medium" });
+}
+
+function httpUrl(value) {
+  if (typeof value !== "string") return "";
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : "";
+  } catch {
+    return "";
+  }
+}
+
+function newsEntries() {
+  if (!Array.isArray(NEWS)) return [];
+  return NEWS.filter((item) => newsCopy(item)?.title).sort((a, b) => {
+    return newsStamp(b.date).localeCompare(newsStamp(a.date)) || newsCopy(a).title.localeCompare(newsCopy(b).title, locale());
+  });
+}
+
+function renderNews() {
+  const host = document.querySelector("#noticias-lista");
+  if (!host) return;
+  const items = newsEntries();
+  host.replaceChildren();
+  if (!items.length) {
+    host.append(el("p", "empty", t("news.empty")));
+    return;
+  }
+
+  const list = el("div", "news-list");
+  items.forEach((item) => {
+    const copy = newsCopy(item);
+    const article = el("article", "news-item");
+    const when = newsDate(item.date);
+    if (when) {
+      const time = el("time", "news-date", when);
+      time.dateTime = item.date;
+      article.append(time);
+    }
+    article.append(el("h3", null, copy.title));
+    const paragraphs = newsParagraphs(copy);
+    if (paragraphs.length) {
+      const body = el("div", "news-body");
+      paragraphs.forEach((paragraph) => body.append(el("p", null, paragraph)));
+      article.append(body);
+    }
+    if (item.source?.name) {
+      const source = el("p", "news-source", `${t("news.source")}: `);
+      const href = httpUrl(item.source.url);
+      if (href) {
+        const link = document.createElement("a");
+        link.href = href;
+        link.target = "_blank";
+        link.rel = "noreferrer";
+        link.textContent = item.source.name;
+        source.append(link);
+      } else {
+        source.append(item.source.name);
+      }
+      article.append(source);
+    }
+    list.append(article);
+  });
+  host.append(list);
+}
+
 function renderList() {
   const visible = GAMES.filter(matches).sort(compare);
   countEl.textContent = visible.length === 1 ? t("count.one") : t("count.many", { n: visible.length });
@@ -773,6 +870,7 @@ function applyLanguage() {
   renderSummary();
   renderGenres();
   renderList();
+  renderNews();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
 }
 
