@@ -559,6 +559,13 @@ function renderNews() {
       heading.textContent = copy.title;
     }
     article.append(heading);
+    if (typeof item.image === "string" && item.image.trim()) {
+      const photo = document.createElement("img");
+      photo.className = "news-photo";
+      photo.src = item.image.trim();
+      photo.alt = copy.title;
+      article.append(photo);
+    }
     const trailerId = youtubeId(item.trailer);
     if (trailerId) {
       const trailerTitle = item.trailerTitle?.[lang] || item.trailerTitle?.es || t("review.trailer");

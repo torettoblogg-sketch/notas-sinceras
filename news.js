@@ -35,6 +35,7 @@ const NEWS = [
     id: "prueba-cyberpunk",
     game: "cyberpunk",
     date: "2026-12-12",
+    image: "images/cyberpunk.jpg",
     text: {
       es: { title: "Análisis de Cyberpunk 2077", body: ["El análisis de Cyberpunk 2077 ya está en el índice."] },
       en: { title: "Cyberpunk 2077 review", body: ["The Cyberpunk 2077 review is already in the index."] }
