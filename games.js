@@ -814,6 +814,14 @@ const GAMES = [
       "images/mario-kart-world/05.webp"
     ],
     trailer: "https://www.youtube.com/watch?v=mq4uCJDwO9U",
+    metacritic: {
+      platform: "Nintendo Switch 2",
+      critic: 86,
+      criticCount: 132,
+      user: 7.1,
+      userCount: 4303,
+      url: "https://www.metacritic.com/game/mario-kart-world/"
+    },
     scores: {
       innovation: 7,
       graphics: 7.5,
