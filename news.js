@@ -4,6 +4,8 @@ const NEWS = [
   {
     id: "bioshock-remake-memento-mori",
     date: "2026-12-12",
+    trailer: "https://www.youtube.com/watch?v=MY6Kkd5XR3Q",
+    trailerTitle: { es: "BioShock Memento Mori", en: "BioShock Memento Mori" },
     text: {
       es: {
         title: "BioShock presenta dos nuevos juegos: el remake del original y Memento Mori.",
