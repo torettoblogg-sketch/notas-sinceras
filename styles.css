@@ -350,7 +350,7 @@ h2 {
 
 .browser { padding: 2.4rem 0 2.8rem; }
 
-.news { padding: 0.4rem 0 2.8rem; }
+.news { padding: 0.4rem 0 0.5rem; }
 
 .news-carousel {
   display: grid;
