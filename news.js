@@ -125,16 +125,6 @@ const NEWS = [
     }
   },
   {
-    id: "prueba-fotos-cyberpunk",
-    game: "cyberpunk",
-    date: "2026-12-11",
-    time: "12:00",
-    text: {
-      es: { title: "Fotos en el análisis de Cyberpunk", body: ["El análisis de Cyberpunk 2077 lleva cinco fotos entre los párrafos."] },
-      en: { title: "Photos in the Cyberpunk review", body: ["The Cyberpunk 2077 review has five photos between the paragraphs."] }
-    }
-  },
-  {
     id: "prueba-stellar-blade",
     game: "stellar-blade",
     date: "2026-12-10",
