@@ -545,7 +545,18 @@ function renderNews() {
       time.dateTime = item.date;
       article.append(time);
     }
-    article.append(el("h3", null, copy.title));
+    const heading = document.createElement("h3");
+    const game = typeof GAMES !== "undefined" ? GAMES.find((entry) => entry.id === item.game) : null;
+    if (game) {
+      const link = document.createElement("a");
+      link.className = "news-title-link";
+      link.href = `#${game.id}`;
+      link.textContent = copy.title;
+      heading.append(link);
+    } else {
+      heading.textContent = copy.title;
+    }
+    article.append(heading);
     const paragraphs = newsParagraphs(copy);
     if (paragraphs.length) {
       const body = el("div", "news-body");
@@ -926,5 +937,14 @@ document.querySelectorAll(".lang-button").forEach((button) => {
   });
 });
 
+function openFromHash() {
+  const id = location.hash.replace(/^#/, "");
+  if (!id || typeof GAMES === "undefined") return;
+  const game = GAMES.find((entry) => entry.id === id);
+  if (game) openReview(game);
+}
+
 applyLanguage();
+openFromHash();
+window.addEventListener("hashchange", openFromHash);
 loadReaderReviews();

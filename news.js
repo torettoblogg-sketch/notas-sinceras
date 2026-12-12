@@ -4,6 +4,7 @@
 const NEWS = [
   {
     id: "prueba-cyberpunk",
+    game: "cyberpunk",
     date: "2026-12-12",
     text: {
       es: { title: "Prueba: análisis de Cyberpunk 2077", body: ["Texto de prueba. El análisis de Cyberpunk 2077 ya está en el índice."] },
@@ -12,6 +13,7 @@ const NEWS = [
   },
   {
     id: "prueba-marathon",
+    game: "marathon",
     date: "2026-12-11",
     text: {
       es: { title: "Prueba: la historia de Marathon queda en 1", body: ["Texto de prueba. En el análisis de Marathon la historia pasa a 1 y la media queda en 4,8."] },
@@ -20,6 +22,7 @@ const NEWS = [
   },
   {
     id: "prueba-fotos-cyberpunk",
+    game: "cyberpunk",
     date: "2026-12-11",
     text: {
       es: { title: "Prueba: fotos en el análisis de Cyberpunk", body: ["Texto de prueba. El análisis de Cyberpunk 2077 lleva cinco fotos entre los párrafos."] },
@@ -28,6 +31,7 @@ const NEWS = [
   },
   {
     id: "prueba-stellar-blade",
+    game: "stellar-blade",
     date: "2026-12-10",
     text: {
       es: { title: "Prueba: análisis de Stellar Blade", body: ["Texto de prueba. Stellar Blade tiene análisis en el índice."] },
@@ -36,6 +40,7 @@ const NEWS = [
   },
   {
     id: "prueba-demeo",
+    game: "demeo",
     date: "2026-12-10",
     text: {
       es: { title: "Prueba: análisis de Demeo", body: ["Texto de prueba. Demeo tiene análisis en el índice."] },

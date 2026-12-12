@@ -419,6 +419,13 @@ h2 {
   font-weight: 700;
 }
 
+.news-title-link {
+  color: inherit;
+  font-weight: 650;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.14em;
+}
+
 .news-item h3 {
   margin: 0.4rem 0 0;
   font-family: var(--serif);
