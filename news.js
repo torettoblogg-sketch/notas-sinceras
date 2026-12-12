@@ -1,17 +1,5 @@
 // Cada objeto de este array es una noticia. La página lo pinta sola.
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
-//
-// {
-//   id: "identificador-estable",
-//   date: "AAAA-MM-DD",
-//   source: { name: "Medio", url: "https://…" },
-//   text: {
-//     es: { title: "", body: [""] },
-//     en: { title: "", body: [""] }
-//   }
-// }
-//
-// source es opcional. body es una lista de párrafos, como review en games.js.
 const NEWS = [
   {
     id: "gta-6-goty-2026",
@@ -19,6 +7,51 @@ const NEWS = [
     text: {
       es: { title: "GTA 6 gana el GOTY 2026", body: [] },
       en: { title: "GTA 6 gana el GOTY 2026", body: [] }
+    }
+  },
+  {
+    id: "prueba-cyberpunk",
+    game: "cyberpunk",
+    date: "2026-12-12",
+    text: {
+      es: { title: "Análisis de Cyberpunk 2077", body: ["El análisis de Cyberpunk 2077 ya está en el índice."] },
+      en: { title: "Cyberpunk 2077 review", body: ["The Cyberpunk 2077 review is already in the index."] }
+    }
+  },
+  {
+    id: "prueba-marathon",
+    game: "marathon",
+    date: "2026-12-11",
+    text: {
+      es: { title: "La historia de Marathon queda en 1", body: ["En el análisis de Marathon la historia pasa a 1 y la media queda en 4,8."] },
+      en: { title: "Marathon story score is 1", body: ["In the Marathon review the story score is 1 and the average is 4.8."] }
+    }
+  },
+  {
+    id: "prueba-fotos-cyberpunk",
+    game: "cyberpunk",
+    date: "2026-12-11",
+    text: {
+      es: { title: "Fotos en el análisis de Cyberpunk", body: ["El análisis de Cyberpunk 2077 lleva cinco fotos entre los párrafos."] },
+      en: { title: "Photos in the Cyberpunk review", body: ["The Cyberpunk 2077 review has five photos between the paragraphs."] }
+    }
+  },
+  {
+    id: "prueba-stellar-blade",
+    game: "stellar-blade",
+    date: "2026-12-10",
+    text: {
+      es: { title: "Análisis de Stellar Blade", body: ["Stellar Blade tiene análisis en el índice."] },
+      en: { title: "Stellar Blade review", body: ["Stellar Blade has a review in the index."] }
+    }
+  },
+  {
+    id: "prueba-demeo",
+    game: "demeo",
+    date: "2026-12-10",
+    text: {
+      es: { title: "Análisis de Demeo", body: ["Demeo tiene análisis en el índice."] },
+      en: { title: "Demeo review", body: ["Demeo has a review in the index."] }
     }
   }
 ];
