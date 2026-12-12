@@ -699,6 +699,7 @@ const GAMES = [
     genres: ["action"],
     aka: "complete edition shift up eve naytiba sony hack slash switch 2",
     image: "images/stellar-blade.jpg",
+    trailer: "https://youtu.be/r7FaHEZZaAo",
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 81,
