@@ -910,12 +910,14 @@ function openReview(game, opener) {
       photo.alt = "";
       body.append(photo);
     });
-    parts.push(el("h3", "comments-title", t("review.short")), body);
+    if (game.id === "mario-kart-world") parts.push(body);
+    else parts.push(el("h3", "comments-title", t("review.short")), body);
   }
   if (text.closing) {
     const closing = el("div", "review-body");
     closing.append(el("p", "review-verdict", text.closing));
-    parts.push(el("h3", "comments-title", t("review.verdict")), closing);
+    if (game.id === "mario-kart-world") parts.push(closing);
+    else parts.push(el("h3", "comments-title", t("review.verdict")), closing);
   }
   parts.push(comments);
   reviewCard.append(...parts);
