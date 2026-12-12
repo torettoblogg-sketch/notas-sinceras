@@ -795,5 +795,31 @@ const GAMES = [
         ]
       }
     }
+  },
+  {
+    id: "mario-kart-world",
+    title: "Mario Kart World",
+    year: 2025,
+    developer: "Nintendo",
+    platforms: "Nintendo Switch 2",
+    playedOn: "Nintendo Switch 2",
+    genres: ["racing"],
+    aka: "mario kart",
+    image: "images/mario-kart-world.png",
+    trailer: "https://www.youtube.com/watch?v=mq4uCJDwO9U",
+    text: {
+      es: {
+        review: [
+          "Mario Kart World es una pequeña evolución de la saga, e intenta introducir unos nuevos elementos que tampoco funcionan muy bien, la verdad. Pero no obstante es un Mario Kart. Eso significa lo de siempre, divertido, para jugar con amigos, divertido para jugar tú solo. Un juego divertido, divertido y divertido.",
+          "En cuanto a innovación, este juego es un Mario Kart. Es decir, ya sabemos lo que es. Intenta innovar añadiendo caminos y añadiendo un modo como de mundo libre, que no aporta absolutamente nada al juego, la verdad."
+        ]
+      },
+      en: {
+        review: [
+          "Mario Kart World is a small evolution of the series, and it tries to introduce some new elements that do not work very well, to be honest. But it is still a Mario Kart. That means the usual: fun, for playing with friends, fun to play on your own. A fun game, fun and fun.",
+          "As for innovation, this game is a Mario Kart. That is, we already know what it is. It tries to innovate by adding paths and by adding a kind of open-world mode, which adds absolutely nothing to the game, to be honest."
+        ]
+      }
+    }
   }
 ];

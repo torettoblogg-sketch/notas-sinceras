@@ -3,11 +3,9 @@
 const NEWS = [
   {
     id: "mario-kart-world",
+    game: "mario-kart-world",
     date: "2026-12-12",
     time: "21:02",
-    image: "images/mario-kart-world.png",
-    trailer: "https://www.youtube.com/watch?v=mq4uCJDwO9U",
-    trailerTitle: { es: "Mario Kart World Direct", en: "Mario Kart World Direct" },
     notes: [
       {
         id: "innovation",
