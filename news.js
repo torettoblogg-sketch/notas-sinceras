@@ -1,4 +1,4 @@
-// Cada objeto de este array es una noticia. La página lo pinta sola.
+// Cada objeto de este array es una noticia. noticias.html lo pinta sola.
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
 //
 // {
