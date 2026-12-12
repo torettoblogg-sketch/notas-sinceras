@@ -1,14 +1,13 @@
 // Cada objeto de este array es una noticia. La página lo pinta sola.
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
-// Estas cinco piezas son de prueba. No son noticias reales.
 const NEWS = [
   {
     id: "prueba-cyberpunk",
     game: "cyberpunk",
     date: "2026-12-12",
     text: {
-      es: { title: "Análisis de Cyberpunk 2077", body: ["Texto de prueba. El análisis de Cyberpunk 2077 ya está en el índice."] },
-      en: { title: "Cyberpunk 2077 review", body: ["Placeholder. The Cyberpunk 2077 review is already in the index."] }
+      es: { title: "Análisis de Cyberpunk 2077", body: ["El análisis de Cyberpunk 2077 ya está en el índice."] },
+      en: { title: "Cyberpunk 2077 review", body: ["The Cyberpunk 2077 review is already in the index."] }
     }
   },
   {
@@ -16,8 +15,8 @@ const NEWS = [
     game: "marathon",
     date: "2026-12-11",
     text: {
-      es: { title: "La historia de Marathon queda en 1", body: ["Texto de prueba. En el análisis de Marathon la historia pasa a 1 y la media queda en 4,8."] },
-      en: { title: "Marathon story score is 1", body: ["Placeholder. In the Marathon review the story score is 1 and the average is 4.8."] }
+      es: { title: "La historia de Marathon queda en 1", body: ["En el análisis de Marathon la historia pasa a 1 y la media queda en 4,8."] },
+      en: { title: "Marathon story score is 1", body: ["In the Marathon review the story score is 1 and the average is 4.8."] }
     }
   },
   {
@@ -25,8 +24,8 @@ const NEWS = [
     game: "cyberpunk",
     date: "2026-12-11",
     text: {
-      es: { title: "Fotos en el análisis de Cyberpunk", body: ["Texto de prueba. El análisis de Cyberpunk 2077 lleva cinco fotos entre los párrafos."] },
-      en: { title: "Photos in the Cyberpunk review", body: ["Placeholder. The Cyberpunk 2077 review has five photos between the paragraphs."] }
+      es: { title: "Fotos en el análisis de Cyberpunk", body: ["El análisis de Cyberpunk 2077 lleva cinco fotos entre los párrafos."] },
+      en: { title: "Photos in the Cyberpunk review", body: ["The Cyberpunk 2077 review has five photos between the paragraphs."] }
     }
   },
   {
@@ -34,8 +33,8 @@ const NEWS = [
     game: "stellar-blade",
     date: "2026-12-10",
     text: {
-      es: { title: "Análisis de Stellar Blade", body: ["Texto de prueba. Stellar Blade tiene análisis en el índice."] },
-      en: { title: "Stellar Blade review", body: ["Placeholder. Stellar Blade has a review in the index."] }
+      es: { title: "Análisis de Stellar Blade", body: ["Stellar Blade tiene análisis en el índice."] },
+      en: { title: "Stellar Blade review", body: ["Stellar Blade has a review in the index."] }
     }
   },
   {
@@ -43,8 +42,8 @@ const NEWS = [
     game: "demeo",
     date: "2026-12-10",
     text: {
-      es: { title: "Análisis de Demeo", body: ["Texto de prueba. Demeo tiene análisis en el índice."] },
-      en: { title: "Demeo review", body: ["Placeholder. Demeo has a review in the index."] }
+      es: { title: "Análisis de Demeo", body: ["Demeo tiene análisis en el índice."] },
+      en: { title: "Demeo review", body: ["Demeo has a review in the index."] }
     }
   }
 ];
