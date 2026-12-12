@@ -14,7 +14,8 @@ const GAMES = [
       "images/cyberpunk/02.png",
       "images/cyberpunk/03.png",
       "images/cyberpunk/04.png",
-      "images/cyberpunk/05.png"
+      "images/cyberpunk/05.png",
+      "images/cyberpunk.jpg"
     ],
     trailer: "https://youtu.be/BO8lX3hDU30",
     metacritic: {
