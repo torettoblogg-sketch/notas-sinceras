@@ -351,9 +351,63 @@ h2 {
 
 .news { padding: 0.4rem 0 2.8rem; }
 
+.news-carousel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 0.6rem 0.8rem;
+}
+
+.news-viewport {
+  grid-column: 2;
+  grid-row: 1;
+  overflow: hidden;
+}
+
+.news-track {
+  display: flex;
+  transition: transform 0.35s ease;
+}
+
+.news-arrow {
+  grid-row: 1;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.6rem;
+  cursor: pointer;
+}
+
+.news-prev { grid-column: 1; }
+.news-next { grid-column: 3; }
+
+.news-dots {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.news-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  border: 1px solid var(--ink);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.news-dot.is-active { background: var(--stamp); border-color: var(--stamp); }
+
 .news-item {
-  padding: 1.35rem 0 1.2rem;
+  flex: 0 0 100%;
+  padding: 0.4rem 0.2rem 1rem;
   border-bottom: 1px solid var(--line);
+  box-sizing: border-box;
 }
 
 .news-date {

@@ -34,6 +34,8 @@ const I18N = {
     "news.title": "Noticias",
     "news.empty": "Todavía no hay noticias.",
     "news.source": "Fuente",
+    "news.prev": "Anterior",
+    "news.next": "Siguiente",
     search: "Buscar",
     "search.placeholder": "Título o estudio",
     genre: "Género",
@@ -133,6 +135,8 @@ const I18N = {
     "news.title": "News",
     "news.empty": "No news yet.",
     "news.source": "Source",
+    "news.prev": "Previous",
+    "news.next": "Next",
     search: "Search",
     "search.placeholder": "Title or studio",
     genre: "Genre",
@@ -518,7 +522,20 @@ function renderNews() {
     return;
   }
 
-  const list = el("div", "news-list");
+  const carousel = el("div", "news-carousel");
+  const viewport = el("div", "news-viewport");
+  const track = el("div", "news-track");
+  let index = 0;
+
+  function show(next) {
+    index = (next + items.length) % items.length;
+    track.style.transform = `translateX(${-index * 100}%)`;
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("is-active", i === index);
+      dot.setAttribute("aria-current", i === index ? "true" : "false");
+    });
+  }
+
   items.forEach((item) => {
     const copy = newsCopy(item);
     const article = el("article", "news-item");
@@ -550,9 +567,36 @@ function renderNews() {
       }
       article.append(source);
     }
-    list.append(article);
+    track.append(article);
   });
-  host.append(list);
+
+  const prev = document.createElement("button");
+  prev.type = "button";
+  prev.className = "news-arrow news-prev";
+  prev.textContent = t("news.prev");
+  prev.addEventListener("click", () => show(index - 1));
+
+  const next = document.createElement("button");
+  next.type = "button";
+  next.className = "news-arrow news-next";
+  next.textContent = t("news.next");
+  next.addEventListener("click", () => show(index + 1));
+
+  const dots = items.map((_, i) => {
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.className = "news-dot";
+    dot.setAttribute("aria-label", String(i + 1));
+    dot.addEventListener("click", () => show(i));
+    return dot;
+  });
+  const pager = el("div", "news-dots");
+  dots.forEach((dot) => pager.append(dot));
+
+  viewport.append(track);
+  carousel.append(prev, viewport, next, pager);
+  host.append(carousel);
+  show(0);
 }
 
 function renderList() {
