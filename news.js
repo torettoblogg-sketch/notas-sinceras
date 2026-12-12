@@ -2,6 +2,23 @@
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
 const NEWS = [
   {
+    id: "mario-kart-world-analisis",
+    game: "mario-kart-world",
+    date: "2026-12-12",
+    time: "21:29",
+    image: "images/mario-kart-world.png",
+    text: {
+      es: {
+        title: "Presentado el análisis de Mario Kart World.",
+        body: ["El análisis de Mario Kart World ya está en el ranking."]
+      },
+      en: {
+        title: "The Mario Kart World review is published.",
+        body: ["The Mario Kart World review is now in the ranking."]
+      }
+    }
+  },
+  {
     id: "path-of-exile-gratuito",
     date: "2026-12-12",
     time: "20:39",
