@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,560;0,6..72,650;1,6..72,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=25">
+  <link rel="stylesheet" href="styles.css?v=26">
 </head>
 <body>
   <a class="skip" href="#lista" data-i18n="skip">Saltar al listado</a>
@@ -26,6 +26,7 @@
       <a class="wordmark" href="#inicio"><span class="cap">C</span>ritic<span class="cap">G</span>aming.com</a>
       <nav class="site-nav" data-i18n-aria="nav.label" aria-label="Secciones">
         <a href="#lista" data-i18n="nav.index">Índice</a>
+        <a href="#noticias" data-i18n="nav.news">Noticias</a>
         <a href="#criterio" data-i18n="nav.scale">La nota</a>
         <a href="#parametros" data-i18n="nav.params">Parámetros</a>
       </nav>
@@ -97,6 +98,15 @@
       <div id="lista"></div>
     </section>
 
+    <section class="news" id="noticias" aria-labelledby="noticias-titulo">
+      <div class="browser-head">
+        <h2 id="noticias-titulo" data-i18n="news.title">Noticias</h2>
+      </div>
+      <div id="noticias-lista">
+        <p class="empty" data-i18n="news.empty">Todavía no hay noticias.</p>
+      </div>
+    </section>
+
     <div class="essay">
       <section class="params" id="parametros" aria-labelledby="params-title">
         <h2 id="params-title" data-i18n="params.title">Parámetros de la nota</h2>
@@ -138,6 +148,7 @@
     <p class="noscript">Esta página necesita JavaScript para mostrar el listado.</p>
   </noscript>
   <script src="games.js?v=78"></script>
-  <script src="app.js?v=38"></script>
+  <script src="news.js?v=1"></script>
+  <script src="app.js?v=39"></script>
 </body>
 </html>
