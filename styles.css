@@ -76,6 +76,11 @@ body {
 
 .site-nav a:hover { text-decoration: underline; text-underline-offset: 0.22em; }
 
+.site-nav a[aria-current="page"] {
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 0.12rem;
+}
+
 .site-tools {
   display: flex;
   align-items: center;
@@ -129,6 +134,8 @@ main,
 }
 
 .masthead { padding: 3.2rem 0 2.2rem; }
+
+.masthead.is-plain { border-bottom: 1px solid var(--ink); }
 
 .kicker {
   margin: 0 0 1.65rem;
@@ -205,6 +212,15 @@ h1 {
   padding: 2.6rem 0 1rem;
   border-top: 1px solid var(--line);
 }
+
+.essay-page {
+  border-top: 0;
+  padding-top: 2.2rem;
+  padding-bottom: 2.4rem;
+}
+
+#parametros,
+#criterio { scroll-margin-top: 1.25rem; }
 
 .params,
 .scale { padding: 0; }
@@ -350,6 +366,8 @@ h2 {
 .browser { padding: 2.4rem 0 2.8rem; }
 
 .news { padding: 0.4rem 0 2.8rem; }
+
+.news-page { padding: 1.6rem 0 3rem; }
 
 .news-item {
   padding: 1.35rem 0 1.2rem;

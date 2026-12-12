@@ -14,6 +14,8 @@ const LANG_KEY = "notas-sinceras-lang";
 const I18N = {
   es: {
     title: "Índice · CriticGaming.com",
+    "title.news": "Noticias · CriticGaming.com",
+    "title.score": "La nota · CriticGaming.com",
     "lang.label": "Idioma",
     contact: "Contacto",
     "nav.label": "Secciones",
@@ -22,6 +24,8 @@ const I18N = {
     "nav.scale": "La nota",
     "nav.params": "Parámetros",
     skip: "Saltar al listado",
+    "skip.news": "Saltar a las noticias",
+    "skip.score": "Saltar a la nota",
     kicker: "Proyecto personal · críticas reales",
     heading: "Índice",
     deck: "La nota es la media de cinco parámetros. Si el juego falla, la nota falla con él.",
@@ -32,6 +36,8 @@ const I18N = {
     "average.many": "{n} notas, sin redondear hacia arriba",
     entries: "Entradas",
     "news.title": "Noticias",
+    "news.kicker": "Notas de un jugador",
+    "news.deck": "Piezas sueltas, no una redacción.",
     "news.empty": "Todavía no hay noticias.",
     "news.source": "Fuente",
     search: "Buscar",
@@ -113,6 +119,8 @@ const I18N = {
   },
   en: {
     title: "Index · CriticGaming.com",
+    "title.news": "News · CriticGaming.com",
+    "title.score": "The score · CriticGaming.com",
     "lang.label": "Language",
     contact: "Contact",
     "nav.label": "Sections",
@@ -121,6 +129,8 @@ const I18N = {
     "nav.scale": "The score",
     "nav.params": "Criteria",
     skip: "Skip to the list",
+    "skip.news": "Skip to the news",
+    "skip.score": "Skip to the score",
     kicker: "Personal project · real criticism",
     heading: "Index",
     deck: "The score is the average of five criteria. If the game fails, the score fails with it.",
@@ -131,6 +141,8 @@ const I18N = {
     "average.many": "{n} scores, not rounded up",
     entries: "Entries",
     "news.title": "News",
+    "news.kicker": "Notes from a player",
+    "news.deck": "Loose notes, not a newsroom.",
     "news.empty": "No news yet.",
     "news.source": "Source",
     search: "Search",
@@ -427,17 +439,21 @@ function setCommentCount(gameId) {
 }
 
 function renderSummary() {
+  if (typeof GAMES === "undefined") return;
   const scores = GAMES.map(finalScore).filter(hasScore);
-  if (!scores.length) {
-    averageEl.textContent = "—";
-    averageNoteEl.textContent = GAMES.length ? t("average.missing") : t("average.empty");
-  } else {
-    const average = scores.reduce((sum, score) => sum + score, 0) / scores.length;
-    averageEl.textContent = formatScore(average);
-    averageNoteEl.textContent = scores.length === 1
-      ? t("average.one")
-      : t("average.many", { n: scores.length });
+  if (averageEl && averageNoteEl) {
+    if (!scores.length) {
+      averageEl.textContent = "—";
+      averageNoteEl.textContent = GAMES.length ? t("average.missing") : t("average.empty");
+    } else {
+      const average = scores.reduce((sum, score) => sum + score, 0) / scores.length;
+      averageEl.textContent = formatScore(average);
+      averageNoteEl.textContent = scores.length === 1
+        ? t("average.one")
+        : t("average.many", { n: scores.length });
+    }
   }
+  if (!histEl) return;
 
   const counts = BANDS.map((band) => GAMES.filter((game) => hasScore(finalScore(game)) && band.test(finalScore(game))).length);
   const max = Math.max(...counts, 1);
@@ -453,6 +469,7 @@ function renderSummary() {
 }
 
 function renderGenres() {
+  if (!genreEl || typeof GAMES === "undefined") return;
   const genres = [...new Set(GAMES.flatMap((game) => game.genres))].sort((a, b) => genreName(a).localeCompare(genreName(b), locale()));
   const selected = state.genre;
   genreEl.replaceChildren(el("option", null, t("filter.all")));
@@ -502,7 +519,7 @@ function httpUrl(value) {
 }
 
 function newsEntries() {
-  if (!Array.isArray(NEWS)) return [];
+  if (typeof NEWS === "undefined" || !Array.isArray(NEWS)) return [];
   return NEWS.filter((item) => newsCopy(item)?.title).sort((a, b) => {
     return newsStamp(b.date).localeCompare(newsStamp(a.date)) || newsCopy(a).title.localeCompare(newsCopy(b).title, locale());
   });
@@ -556,6 +573,7 @@ function renderNews() {
 }
 
 function renderList() {
+  if (!listEl || !countEl || typeof GAMES === "undefined") return;
   const visible = GAMES.filter(matches).sort(compare);
   countEl.textContent = visible.length === 1 ? t("count.one") : t("count.many", { n: visible.length });
   listEl.replaceChildren();
@@ -830,29 +848,35 @@ function readControls() {
   renderList();
 }
 
-document.querySelector("#filters").addEventListener("input", readControls);
-document.querySelector("#filters").addEventListener("change", readControls);
-document.querySelector("#reset").addEventListener("click", () => {
-  queryEl.value = "";
-  genreEl.value = "all";
-  bandEl.value = "all";
-  sortEl.value = "score-desc";
-  readControls();
-  queryEl.focus();
-});
+const filters = document.querySelector("#filters");
+if (filters && queryEl && genreEl && bandEl && sortEl) {
+  filters.addEventListener("input", readControls);
+  filters.addEventListener("change", readControls);
+  document.querySelector("#reset")?.addEventListener("click", () => {
+    queryEl.value = "";
+    genreEl.value = "all";
+    bandEl.value = "all";
+    sortEl.value = "score-desc";
+    readControls();
+    queryEl.focus();
+  });
+}
 
-dialog.addEventListener("click", (event) => {
-  if (event.target === dialog) dialog.close();
-});
+if (dialog) {
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
 
-dialog.addEventListener("close", () => {
-  openGame = null;
-  lastOpener?.focus();
-});
+  dialog.addEventListener("close", () => {
+    openGame = null;
+    lastOpener?.focus();
+  });
+}
 
 function applyLanguage() {
   document.documentElement.lang = lang;
-  document.title = t("title");
+  const page = document.documentElement.dataset.page;
+  document.title = t(page === "news" ? "title.news" : page === "score" ? "title.score" : "title");
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     node.textContent = t(node.dataset.i18n);
   });
@@ -871,7 +895,7 @@ function applyLanguage() {
   renderGenres();
   renderList();
   renderNews();
-  if (openGame && dialog.open) openReview(openGame, lastOpener);
+  if (openGame && dialog?.open) openReview(openGame, lastOpener);
 }
 
 document.querySelectorAll(".lang-button").forEach((button) => {
@@ -883,4 +907,4 @@ document.querySelectorAll(".lang-button").forEach((button) => {
 });
 
 applyLanguage();
-loadReaderReviews();
+if (listEl) loadReaderReviews();
