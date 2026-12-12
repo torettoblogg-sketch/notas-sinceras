@@ -4,6 +4,7 @@ const NEWS = [
   {
     id: "bioshock-remake-memento-mori",
     date: "2026-12-12",
+    time: "20:30",
     trailer: "https://www.youtube.com/watch?v=MY6Kkd5XR3Q",
     trailerTitle: { es: "BioShock Memento Mori", en: "BioShock Memento Mori" },
     text: {
@@ -20,6 +21,7 @@ const NEWS = [
   {
     id: "code-veronica-2027",
     date: "2026-12-12",
+    time: "20:25",
     trailer: "https://www.youtube.com/watch?v=R0i683XDWQs",
     trailerTitle: { es: "Resident Evil Veronica", en: "Resident Evil Veronica" },
     text: {
@@ -36,6 +38,7 @@ const NEWS = [
   {
     id: "gta-6-goty-2026",
     date: "2026-12-12",
+    time: "18:57",
     image: "images/gta-6.webp",
     text: {
       es: {
@@ -51,6 +54,7 @@ const NEWS = [
   {
     id: "witcher-4-2028",
     date: "2026-12-12",
+    time: "19:03",
     trailer: "https://www.youtube.com/watch?v=kCn3wJLJR_8",
     trailerTitle: { es: "El mundo al límite", en: "World on the Brink" },
     text: {
@@ -68,6 +72,7 @@ const NEWS = [
     id: "prueba-cyberpunk",
     game: "cyberpunk",
     date: "2026-12-12",
+    time: "12:00",
     image: "images/cyberpunk.jpg",
     text: {
       es: { title: "Análisis de Cyberpunk 2077", body: ["El análisis de Cyberpunk 2077 ya está en el índice."] },
@@ -78,6 +83,7 @@ const NEWS = [
     id: "prueba-marathon",
     game: "marathon",
     date: "2026-12-11",
+    time: "12:00",
     image: "images/marathon.jpg",
     text: {
       es: { title: "La historia de Marathon queda en 1", body: ["En el análisis de Marathon la historia pasa a 1 y la media queda en 4,8."] },
@@ -88,6 +94,7 @@ const NEWS = [
     id: "prueba-fotos-cyberpunk",
     game: "cyberpunk",
     date: "2026-12-11",
+    time: "12:00",
     text: {
       es: { title: "Fotos en el análisis de Cyberpunk", body: ["El análisis de Cyberpunk 2077 lleva cinco fotos entre los párrafos."] },
       en: { title: "Photos in the Cyberpunk review", body: ["The Cyberpunk 2077 review has five photos between the paragraphs."] }
@@ -97,6 +104,7 @@ const NEWS = [
     id: "prueba-stellar-blade",
     game: "stellar-blade",
     date: "2026-12-10",
+    time: "12:00",
     image: "images/stellar-blade.jpg",
     text: {
       es: { title: "Análisis de Stellar Blade", body: ["Stellar Blade tiene análisis en el índice."] },
@@ -107,6 +115,7 @@ const NEWS = [
     id: "prueba-demeo",
     game: "demeo",
     date: "2026-12-10",
+    time: "12:00",
     image: "images/demeo.jpg",
     text: {
       es: { title: "Análisis de Demeo", body: ["Demeo tiene análisis en el índice."] },

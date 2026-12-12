@@ -489,6 +489,10 @@ function newsStamp(value) {
   return typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : "";
 }
 
+function newsHour(value) {
+  return typeof value === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(value) ? value : "";
+}
+
 function newsDate(value) {
   const stamp = newsStamp(value);
   if (!stamp) return "";
@@ -557,6 +561,11 @@ function renderNews() {
       heading.append(link);
     } else {
       heading.textContent = copy.title;
+    }
+    const hour = newsHour(item.time);
+    if (hour) {
+      const stamp = el("span", "news-hour", hour);
+      heading.append(stamp);
     }
     article.append(heading);
     if (typeof item.image === "string" && item.image.trim()) {

@@ -429,6 +429,16 @@ h2 {
   text-underline-offset: 0.14em;
 }
 
+.news-hour {
+  margin-left: 0.65rem;
+  color: var(--stamp);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  vertical-align: middle;
+}
+
 .news-photo {
   display: block;
   width: auto;
