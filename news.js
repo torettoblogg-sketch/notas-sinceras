@@ -13,8 +13,8 @@ const NEWS = [
         body: ["Noticia importante para los frikis del Path of Exile. Lo acaban de publicar en el nuevo modelo free to play a partir de ahora, con todas sus campañas y todo su contenido. Gratuito desde el día 11 de diciembre de 2026."]
       },
       en: {
-        title: "Path of Exile gratuito desde el día 11 de diciembre de 2026.",
-        body: ["Noticia importante para los frikis del Path of Exile. Lo acaban de publicar en el nuevo modelo free to play a partir de ahora, con todas sus campañas y todo su contenido. Gratuito desde el día 11 de diciembre de 2026."]
+        title: "Path of Exile free from December 11, 2026.",
+        body: ["Important news for Path of Exile fans. They have just released it on the new free-to-play model from now on, with all its campaigns and all its content. Free from December 11, 2026."]
       }
     }
   },
@@ -30,8 +30,8 @@ const NEWS = [
         body: ["BioShock anuncia en The Game Awards dos juegos nuevos: primero el remake del original y, a continuación, Memento Mori, después del juego original. Anuncia el regreso de las franquicias más emblemáticas de los videojuegos. Será lanzado en 2028. Se actualiza gratuitamente. The Collection."]
       },
       en: {
-        title: "BioShock presenta dos nuevos juegos: el remake del original y Memento Mori.",
-        body: ["BioShock anuncia en The Game Awards dos juegos nuevos: primero el remake del original y, a continuación, Memento Mori, después del juego original. Anuncia el regreso de las franquicias más emblemáticas de los videojuegos. Será lanzado en 2028. Se actualiza gratuitamente. The Collection."]
+        title: "BioShock presents two new games: the remake of the original and Memento Mori.",
+        body: ["At The Game Awards, BioShock announces two new games: first the remake of the original and then Memento Mori, after the original game. It announces the return of the most emblematic video game franchises. It will be released in 2028. It updates for free. The Collection."]
       }
     }
   },
@@ -47,8 +47,8 @@ const NEWS = [
         body: ["Capcom anuncia Code Verónica para 2027 y presenta su tráiler en The Game Awards 2026."]
       },
       en: {
-        title: "Presentación de Code Verónica para 2027 por parte de Capcom.",
-        body: ["Capcom anuncia Code Verónica para 2027 y presenta su tráiler en The Game Awards 2026."]
+        title: "Capcom presents Code Veronica for 2027.",
+        body: ["Capcom announces Code Veronica for 2027 and presents its trailer at The Game Awards 2026."]
       }
     }
   },
@@ -63,8 +63,8 @@ const NEWS = [
         body: ["Ha ganado ocho premios de sus nominaciones en los Game Awards de 2026. Ha ganado el GOTY al mejor juego del año, a la mejor dirección, a la mejor narrativa, a la mejor banda sonora, al mejor diseño de sonido, a la mejor interpretación por Manny L. Pérez como Lucía, al mejor juego de acción y aventura, y el premio del público también lo ha ganado. Con todos estos premios, GTA se ha convertido en el juego más ganado en los GOTY en la historia de los Game Awards."]
       },
       en: {
-        title: "GTA 6 ha ganado el GOTY 2026.",
-        body: ["Ha ganado ocho premios de sus nominaciones en los Game Awards de 2026. Ha ganado el GOTY al mejor juego del año, a la mejor dirección, a la mejor narrativa, a la mejor banda sonora, al mejor diseño de sonido, a la mejor interpretación por Manny L. Pérez como Lucía, al mejor juego de acción y aventura, y el premio del público también lo ha ganado. Con todos estos premios, GTA se ha convertido en el juego más ganado en los GOTY en la historia de los Game Awards."]
+        title: "GTA 6 has won GOTY 2026.",
+        body: ["It has won eight awards from its nominations at the 2026 Game Awards. It won GOTY for game of the year, best direction, best narrative, best score, best sound design, best performance for Manny L. Pérez as Lucía, best action-adventure game, and the audience award as well. With all these awards, GTA has become the most awarded game in GOTY history at the Game Awards."]
       }
     }
   },
@@ -80,8 +80,8 @@ const NEWS = [
         body: ["CD Projekt Red protagoniza uno de los grandes anuncios en los Game Awards y presenta este tráiler cinematográfico de The Witcher 4 llamado El mundo al límite."]
       },
       en: {
-        title: "The Witcher 4 confirma su objetivo de lanzamiento para 2028",
-        body: ["CD Projekt Red protagoniza uno de los grandes anuncios en los Game Awards y presenta este tráiler cinematográfico de The Witcher 4 llamado El mundo al límite."]
+        title: "The Witcher 4 confirms its release target for 2028",
+        body: ["CD Projekt Red leads one of the big announcements at the Game Awards and presents this cinematic trailer for The Witcher 4 called World on the Brink."]
       }
     }
   },
