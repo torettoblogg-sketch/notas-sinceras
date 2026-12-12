@@ -2,6 +2,18 @@
 // Vacío, la sección dice que todavía no hay. La más reciente sale primero.
 const NEWS = [
   {
+    id: "mario-kart-world",
+    date: "2026-12-12",
+    time: "21:02",
+    image: "images/mario-kart-world.png",
+    trailer: "https://www.youtube.com/watch?v=mq4uCJDwO9U",
+    trailerTitle: { es: "Mario Kart World Direct", en: "Mario Kart World Direct" },
+    text: {
+      es: { title: "Mario Kart World", body: [] },
+      en: { title: "Mario Kart World", body: [] }
+    }
+  },
+  {
     id: "path-of-exile-gratuito",
     date: "2026-12-12",
     time: "20:39",
