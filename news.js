@@ -3,6 +3,7 @@
 const NEWS = [
   {
     "id": "silksong-sea-of-sorrow",
+    "image": "https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/af1cac65-0389-434e-9af2-c643639076c2/banner2.jpg",
     "date": "2026-12-11",
     "source": {
       "name": "Team Cherry",
@@ -25,6 +26,7 @@ const NEWS = [
   },
   {
     "id": "tales-of-the-abyss-reprise",
+    "image": "https://us-east-1-bandai.graphassets.com/AXzioIclSWilEjFtsMJPwz/resize=width:1448/auto_image/cmxh26fiqk7bl07lkd5kq3ijd",
     "date": "2026-12-11",
     "source": {
       "name": "Bandai Namco",
@@ -47,6 +49,7 @@ const NEWS = [
   },
   {
     "id": "back-4-blood-2",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2411680/6ba12a972d1cba6c548321d53b4ca29acec4180b/header.jpg?t=1796962559",
     "date": "2026-12-11",
     "source": {
       "name": "Turtle Rock Studios / Steam",
@@ -69,6 +72,7 @@ const NEWS = [
   },
   {
     "id": "resident-evil-requiem-echoes",
+    "image": "https://i.ytimg.com/vi/uU874rm9jtI/hqdefault.jpg",
     "date": "2026-12-11",
     "trailer": "https://www.youtube.com/watch?v=uU874rm9jtI",
     "trailerTitle": {
@@ -96,6 +100,7 @@ const NEWS = [
   },
   {
     "id": "spyro-a-realm-beyond",
+    "image": "https://blog.activision.com/content/dam/atvi/activision/atvi-touchui/blog/spyro/spyro-a-realm-beyond/SPYRO-LAUNCH-TOUT.jpg",
     "date": "2026-12-10",
     "source": {
       "name": "Activision",
@@ -118,6 +123,7 @@ const NEWS = [
   },
   {
     "id": "god-of-war-laufey",
+    "image": "https://blog.playstation.com/tachyon/2026/12/3fb433676fb034e0d5e36d332d7bfa6a07bc98c4-scaled.jpeg?crop_strategy=smart&resize=1088,612",
     "date": "2026-12-10",
     "trailer": "https://www.youtube.com/watch?v=Rmr4aw8GdNE",
     "trailerTitle": {
@@ -145,6 +151,7 @@ const NEWS = [
   },
   {
     "id": "exodus-demo",
+    "image": "https://assets.exodusgame.com/6477ecb47640f3dd55d8e384225d6e5d91b4760c/d987f13b0fec49aa5f29806a69047005b9dd6486.jpg",
     "date": "2026-12-10",
     "source": {
       "name": "EXODUS",
@@ -167,6 +174,7 @@ const NEWS = [
   },
   {
     "id": "nvidia-reflex-2-the-finals",
+    "image": "https://img.youtube.com/vi_webp/N1Tn9NKzlWU/maxresdefault.webp",
     "date": "2026-12-10",
     "source": {
       "name": "NVIDIA",
@@ -189,6 +197,7 @@ const NEWS = [
   },
   {
     "id": "unreal-engine-59",
+    "image": "https://cms-assets.unrealengine.com/AiKUh5PQCTaOFnmJDZJBfz/resize=width:1920/quality=value:90/auto_image/cmx7o9c6l7c1a06ohhiydzm4s?width=1920",
     "date": "2026-12-10",
     "source": {
       "name": "Epic Games",
@@ -211,6 +220,7 @@ const NEWS = [
   },
   {
     "id": "dawn-of-war-iv-patch-1",
+    "image": "https://www.deepsilver.com/media/yp0ab1oo/steam_header_patch1.png?v=1dd88c4021549a0&width=375",
     "date": "2026-12-10",
     "source": {
       "name": "Deep Silver",
