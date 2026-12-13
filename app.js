@@ -102,7 +102,7 @@ const I18N = {
     comments: "Reseñas de lectores",
     "comments.empty": "Todavía no hay reseñas de lectores.",
     "comments.of": "Reseñas de lectores de {title}",
-    "comments.public": "Al publicar se abre GitHub. La reseña queda pública.",
+    "comments.public": "La reseña queda pública.",
     "comments.github": "Ver en GitHub",
     "comments.load": "No se han podido cargar las reseñas.",
     name: "Nombre",
@@ -204,7 +204,7 @@ const I18N = {
     comments: "Reader reviews",
     "comments.empty": "No reader reviews yet.",
     "comments.of": "Reader reviews of {title}",
-    "comments.public": "Publishing opens GitHub. The review is public.",
+    "comments.public": "The review is public.",
     "comments.github": "View on GitHub",
     "comments.load": "The reviews could not be loaded.",
     name: "Name",
@@ -389,25 +389,35 @@ function parseReviewIssue(issue) {
   };
 }
 
+const cgClient = import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.102.0/+esm")
+  .then(({createClient}) => createClient("https://ubijglfhkekcileqgpcw.supabase.co", "sb_publishable_MwujzScUGGI_C-LskxI_zQ_ie0Blktt"))
+  .catch(() => null);
+const cgText = (es, en) => lang === "en" ? en : es;
+
 async function loadReaderReviews() {
+  const next = {};
+  const add = (review) => {
+    if (!review) return;
+    (next[review.gameId] ||= []).push(review);
+  };
+  let failed = false;
   try {
-    const response = await fetch(`https://api.github.com/repos/${REVIEWS_REPO}/issues?state=open&labels=${encodeURIComponent("reseña")}&per_page=100`, {
-      headers: { Accept: "application/vnd.github+json" }
-    });
-    if (!response.ok) throw new Error("reviews");
-    const issues = await response.json();
-    const next = {};
-    issues.forEach((issue) => {
-      const review = parseReviewIssue(issue);
-      if (!review) return;
-      if (!next[review.gameId]) next[review.gameId] = [];
-      next[review.gameId].push(review);
-    });
-    readerReviews = next;
-    reviewsFailed = false;
-  } catch {
-    reviewsFailed = true;
-  }
+    const client = await cgClient;
+    if (!client) throw Error("connection");
+    const {data, error} = await client.from("cg_reviews")
+      .select("game_id,user_id,score,body,created_at,cg_profiles(alias)")
+      .order("created_at", {ascending:false});
+    if (error) throw error;
+    data.forEach(r => add({id:r.user_id,gameId:r.game_id,score:Number(r.score),
+      name:r.cg_profiles?.alias || "",text:r.body,at:r.created_at}));
+  } catch { failed = true; }
+  // Preserve previously published GitHub reader reviews, read-only.
+  try {
+    const response = await fetch(`https://api.github.com/repos/${REVIEWS_REPO}/issues?state=open&labels=${encodeURIComponent("reseña")}&per_page=100`, {headers:{Accept:"application/vnd.github+json"}});
+    if (response.ok) (await response.json()).forEach(issue => add(parseReviewIssue(issue)));
+  } catch {}
+  readerReviews = next;
+  reviewsFailed = failed;
   reviewsLoaded = true;
   renderList();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
@@ -736,66 +746,138 @@ function mountComments(game, host) {
       host.append(article);
     });
 
-    const form = el("form", "comment-form");
-    const nameLabel = el("label", null, t("name"));
-    const nameInput = document.createElement("input");
-    nameInput.name = "name";
-    nameInput.maxLength = 40;
-    nameInput.autocomplete = "nickname";
-    nameInput.placeholder = t("anonymous");
-    nameLabel.append(nameInput);
-
-    const scoreLabel = el("label", "score-field", t("comment.score"));
-    const scoreInput = document.createElement("input");
-    scoreInput.name = "score";
-    scoreInput.type = "number";
-    scoreInput.required = true;
-    scoreInput.min = "0";
-    scoreInput.max = "10";
-    scoreInput.step = "0.1";
-    scoreInput.inputMode = "decimal";
-    scoreLabel.append(scoreInput);
-
-    const textLabel = el("label", null, t("comment.label"));
-    const textInput = document.createElement("textarea");
-    textInput.name = "text";
-    textInput.required = true;
-    textInput.maxLength = 600;
-    textInput.rows = 3;
-    textLabel.append(textInput);
-
-    const error = el("p", "comment-error", "");
-    error.hidden = true;
-    const submit = el("button", "close-button", t("publish"));
-    submit.type = "submit";
-    const note = el("p", "review-kicker", t("comments.public"));
-    form.append(nameLabel, scoreLabel, textLabel, error, note, submit);
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const text = textInput.value.trim();
-      const name = nameInput.value.trim() || t("anonymous");
-      const score = Number(String(scoreInput.value).trim().replace(",", "."));
-      if (!text) {
-        error.hidden = false;
-        error.textContent = t("comment.required");
-        textInput.focus();
+    const panel = el("div", "comment-form");
+    host.append(panel);
+    const message = (value) => el("p", "review-kicker", value);
+    const btn = (label) => {
+      const node = el("button", "close-button", label);
+      node.type = "button";
+      return node;
+    };
+    const field = (form, label, type, auto, max) => {
+      const wrap = el("label", null, label);
+      const input = document.createElement(type === "textarea" ? "textarea" : "input");
+      if (type !== "textarea") input.type = type;
+      input.required = true;
+      if (auto) input.autocomplete = auto;
+      if (max) input.maxLength = max;
+      wrap.append(input); form.append(wrap); return input;
+    };
+    const show = async () => {
+      const client = await cgClient;
+      if (!panel.isConnected) return;
+      panel.replaceChildren();
+      if (!client) {
+        panel.append(message(cgText("No se pudo conectar. Recarga la página.", "Connection failed. Reload the page.")));
         return;
       }
-      if (!Number.isFinite(score) || score < 0 || score > 10) {
-        error.hidden = false;
-        error.textContent = t("comment.score.required");
-        scoreInput.focus();
+      const {data, error} = await client.auth.getSession();
+      if (!panel.isConnected) return;
+      const user = data?.session?.user;
+      if (error) {
+        panel.append(message(cgText("No se pudo comprobar la sesión. Recarga la página.", "Could not check session. Reload the page.")));
         return;
       }
-      const body = `Juego: ${game.id}\nNota: ${score}\nNombre: ${name}\n\n${text}`;
-      const url = new URL(`https://github.com/${REVIEWS_REPO}/issues/new`);
-      url.searchParams.set("labels", "reseña");
-      url.searchParams.set("title", `Reseña: ${game.title}`);
-      url.searchParams.set("body", body);
-      window.open(url.toString(), "_blank", "noopener");
-      error.hidden = true;
-    });
-    host.append(form);
+      if (!user || !user.email_confirmed_at) {
+        const open = btn(cgText("Escribir una reseña", "Write a review"));
+        panel.append(open);
+        open.addEventListener("click", () => authForm(false));
+        function authForm(register) {
+          panel.replaceChildren(message(cgText("Para publicar una reseña debes iniciar sesión o registrarte.", "Sign in or register to publish a review.")));
+          const form = el("form", "comment-form");
+          const email = field(form, cgText("Correo electrónico", "Email"), "email", "email", 254);
+          const password = field(form, cgText("Contraseña", "Password"), "password", register ? "new-password" : "current-password");
+          if (register) password.minLength = 8;
+          const status = message("");
+          status.setAttribute("role","status");
+          const submit = btn(register ? cgText("Crear cuenta", "Create account") : cgText("Iniciar sesión", "Sign in"));
+          submit.type = "submit";
+          const toggle = btn(register ? cgText("Ya tengo cuenta", "I already have an account") : cgText("Registrarme", "Register"));
+          toggle.addEventListener("click", () => authForm(!register));
+          form.append(status, submit, toggle);
+          panel.append(form);
+          form.addEventListener("submit", async event => {
+            event.preventDefault();
+            submit.disabled = true;
+            status.textContent = "";
+            try {
+              const credentials = {email:email.value.trim(),password:password.value};
+              const result = register
+                ? await client.auth.signUp({...credentials,options:{emailRedirectTo:"https://criticgaming.com"}})
+                : await client.auth.signInWithPassword(credentials);
+              password.value = "";
+              if (result.error) {
+                status.textContent = register
+                  ? cgText("No se pudo crear la cuenta. Comprueba los datos o inténtalo más tarde.", "Could not create account. Check your details or try again later.")
+                  : cgText("No se pudo iniciar sesión. Comprueba tus datos y confirma el correo.", "Sign-in failed. Check your details and confirm your email.");
+              } else if (result.data.session) {
+                await show();
+              } else {
+                status.textContent = cgText("Revisa tu correo y confirma la cuenta. Después vuelve aquí e inicia sesión.", "Check your inbox and confirm your account, then return and sign in.");
+              }
+            } catch {
+              status.textContent = cgText("Error de conexión. Inténtalo de nuevo.", "Connection error. Try again.");
+            } finally { submit.disabled = false; }
+          });
+        }
+        return;
+      }
+      const profile = await client.from("cg_profiles").select("alias").eq("user_id",user.id).maybeSingle();
+      const previous = await client.from("cg_reviews").select("score,body").eq("game_id",game.id).eq("user_id",user.id).maybeSingle();
+      if (!panel.isConnected) return;
+      const logout = btn(cgText("Cerrar sesión", "Sign out"));
+      logout.addEventListener("click", async () => {
+        const result = await client.auth.signOut();
+        if (!result.error) await show();
+        else panel.append(message(cgText("No se pudo cerrar sesión.", "Could not sign out.")));
+      });
+      panel.append(logout);
+      if (profile.error || previous.error) {
+        panel.append(message(cgText("No se pudieron cargar tus datos. Recarga la página.", "Could not load your data. Reload the page.")));
+        return;
+      }
+      const form = el("form", "comment-form");
+      const alias = field(form, cgText("Alias público (no uses tu correo)", "Public nickname (not your email)"), "text", "nickname", 40);
+      alias.minLength = 2;
+      alias.value = profile.data?.alias || "";
+      const score = field(form,t("comment.score"),"number");
+      score.min="0"; score.max="10"; score.step="0.1"; score.inputMode="decimal";
+      const body = field(form,t("comment.label"),"textarea",null,600);
+      body.rows=3;
+      if(previous.data){score.value=previous.data.score;body.value=previous.data.body;}
+      const status = message("");
+      status.setAttribute("role","status");
+      const publish = btn(previous.data ? cgText("Actualizar reseña", "Update review") : t("publish"));
+      publish.type="submit";
+      form.append(message(cgText("Tu alias, nota y reseña serán públicos. Tu correo no se publicará.", "Your nickname, score and review will be public. Your email will not be published.")),status,publish);
+      panel.append(form);
+      form.addEventListener("submit", async event => {
+        event.preventDefault();
+        const nickname = alias.value.trim(), review = body.value.trim(), rating = Number(score.value);
+        if(nickname.length<2 || /[@\x00-\x1f\x7f]/.test(nickname) || !review || score.value==="" || !Number.isFinite(rating) || rating<0 || rating>10){
+          status.textContent=cgText("Revisa el alias, la nota y el texto.", "Check your nickname, score and review.");return;
+        }
+        publish.disabled=true;status.textContent="";
+        try{
+          const account=await client.auth.getUser();
+          if(account.error || account.data.user?.id!==user.id || !account.data.user.email_confirmed_at) throw Error("auth");
+          const p=profile.data
+            ? await client.from("cg_profiles").update({alias:nickname}).eq("user_id",user.id)
+            : await client.from("cg_profiles").insert({user_id:user.id,alias:nickname});
+          if(p.error)throw p.error;
+          const r=previous.data
+            ? await client.from("cg_reviews").update({score:rating,body:review}).eq("game_id",game.id).eq("user_id",user.id).select("game_id").single()
+            : await client.from("cg_reviews").insert({game_id:game.id,user_id:user.id,score:rating,body:review}).select("game_id").single();
+          if(r.error)throw r.error;
+          status.textContent=cgText("Reseña publicada.", "Review published.");
+          await loadReaderReviews();
+        }catch{
+          status.textContent=cgText("No se pudo publicar. Comprueba tu sesión o inténtalo más tarde.", "Could not publish. Check your session or try again later.");
+        }finally{publish.disabled=false;}
+      });
+    };
+    panel.append(message(cgText("Cargando…", "Loading…")));
+    show().catch(() => { if(panel.isConnected) panel.replaceChildren(message(cgText("No se pudo conectar. Recarga la página.", "Connection failed. Reload the page."))); });
   };
 
   draw();
