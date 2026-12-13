@@ -678,7 +678,7 @@ function renderList() {
     const count = commentsFor(game.id).length;
     const comments = el("p", "meta", count ? commentLabel(count) : "");
     comments.dataset.comments = game.id;
-    comments.hidden = count === 0;
+    comments.hidden = !!window.CGCommunity || count === 0;
     const copy = el("span", "copy");
     copy.append(
       el("h3", null, game.title),
@@ -710,6 +710,7 @@ function renderList() {
 }
 
 function mountComments(game, host) {
+  if (window.CGCommunity) { window.CGCommunity.mount(game, host); return; }
   const draw = () => {
     host.replaceChildren(el("h3", "comments-title", t("comments")));
     const items = commentsFor(game.id);
