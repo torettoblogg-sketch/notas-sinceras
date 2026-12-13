@@ -79,6 +79,17 @@
         article.append(header,node("p",r.body,"comment-text")); host.append(article);
       });
       if (Number(summary?.review_count) > 50) host.append(node("p",tr("Mostrando las 50 reseñas más recientes.", "Showing the 50 newest reviews.")));
+      const legacy = typeof commentsFor === "function" ? commentsFor(game.id) : [];
+      if (legacy.length) {
+        host.append(node("h4",tr("Reseñas anteriores (GitHub)","Previous reviews (GitHub)")));
+        host.append(node("p",tr("Estas reseñas históricas no cuentan en la nueva media.","These historical reviews are not included in the new average."),"review-kicker"));
+        for (const r of legacy) {
+          const article = node("article",null,"comment");
+          article.append(node("p",r.name || tr("Anónimo","Anonymous"),"comment-meta"));
+          if (Number.isFinite(r.score) && r.score >= 0 && r.score <= 10) article.append(node("p",r.score+"/10","reader-score"));
+          article.append(node("p",r.text,"comment-text")); host.append(article);
+        }
+      }
       if (!user) { authForm(host,client); return; }
       const form = node("form",null,"comment-form");
       const name = node("input"); name.required = true; name.minLength = 2; name.maxLength = 40; name.autocomplete = "nickname"; name.value = own?.nickname || "";
