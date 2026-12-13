@@ -1,149 +1,234 @@
 // Cada objeto de este array es una noticia. La página lo pinta sola.
-// Vacío, la sección dice que todavía no hay. La más reciente sale primero.
+// Fuentes oficiales; fechas de los anuncios o actualizaciones.
 const NEWS = [
   {
-    id: "mario-kart-world-analisis",
-    game: "mario-kart-world",
-    date: "2026-12-12",
-    time: "21:29",
-    image: "images/mario-kart-world.png",
-    text: {
-      es: {
-        title: "Presentado el análisis de Mario Kart World.",
-        body: ["Ya hemos hecho el análisis del nuevo Mario Kart World.", "El análisis de Mario Kart World ya está en el ranking."]
+    "id": "silksong-sea-of-sorrow",
+    "date": "2026-12-11",
+    "source": {
+      "name": "Team Cherry",
+      "url": "https://www.teamcherry.com.au/blog/sos-release"
+    },
+    "text": {
+      "es": {
+        "title": "Hollow Knight: Silksong recibe gratis Sea of Sorrow",
+        "body": [
+          "Team Cherry ha publicado Sea of Sorrow, la primera gran actualización de contenido de Silksong. Está disponible desde el 11 de diciembre sin coste adicional para los jugadores."
+        ]
       },
-      en: {
-        title: "The Mario Kart World review is published.",
-        body: ["We have already done the review of the new Mario Kart World.", "The Mario Kart World review is now in the ranking."]
+      "en": {
+        "title": "Hollow Knight: Silksong gets free Sea of Sorrow update",
+        "body": [
+          "Team Cherry has released Sea of Sorrow, Silksong's first major content update. It has been available at no additional cost to players since December 11."
+        ]
       }
     }
   },
   {
-    id: "path-of-exile-gratuito",
-    date: "2026-12-12",
-    time: "20:39",
-    trailer: "https://www.youtube.com/watch?v=BwYNNQJO-AE",
-    trailerTitle: { es: "Path of Exile 2", en: "Path of Exile 2" },
-    text: {
-      es: {
-        title: "Path of Exile gratuito desde el día 11 de diciembre de 2026.",
-        body: ["Noticia importante para los frikis del Path of Exile. Lo acaban de publicar en el nuevo modelo free to play a partir de ahora, con todas sus campañas y todo su contenido. Gratuito desde el día 11 de diciembre de 2026."]
+    "id": "tales-of-the-abyss-reprise",
+    "date": "2026-12-11",
+    "source": {
+      "name": "Bandai Namco",
+      "url": "https://www.bandainamcoent.com/games/tales-of-the-abyss-reprise/news"
+    },
+    "text": {
+      "es": {
+        "title": "Tales of the Abyss regresa con Reprise",
+        "body": [
+          "Bandai Namco recupera el clásico JRPG con una reinterpretación que renueva su apartado visual y conserva la apuesta por los combates en tiempo real."
+        ]
       },
-      en: {
-        title: "Path of Exile free from December 11, 2026.",
-        body: ["Important news for Path of Exile fans. They have just released it on the new free-to-play model from now on, with all its campaigns and all its content. Free from December 11, 2026."]
+      "en": {
+        "title": "Tales of the Abyss returns with Reprise",
+        "body": [
+          "Bandai Namco is revisiting the classic JRPG with a reimagining featuring rebuilt visuals and real-time combat."
+        ]
       }
     }
   },
   {
-    id: "bioshock-remake-memento-mori",
-    date: "2026-12-12",
-    time: "20:30",
-    trailer: "https://www.youtube.com/watch?v=MY6Kkd5XR3Q",
-    trailerTitle: { es: "BioShock Memento Mori", en: "BioShock Memento Mori" },
-    text: {
-      es: {
-        title: "BioShock presenta dos nuevos juegos: el remake del original y Memento Mori.",
-        body: ["BioShock anuncia en The Game Awards dos juegos nuevos: primero el remake del original y, a continuación, Memento Mori, después del juego original. Anuncia el regreso de las franquicias más emblemáticas de los videojuegos. Será lanzado en 2028. Se actualiza gratuitamente. The Collection."]
+    "id": "back-4-blood-2",
+    "date": "2026-12-11",
+    "source": {
+      "name": "Turtle Rock Studios / Steam",
+      "url": "https://store.steampowered.com/app/2411680/Back_4_Blood_2/"
+    },
+    "text": {
+      "es": {
+        "title": "Back 4 Blood 2 llegará en mayo de 2027",
+        "body": [
+          "Turtle Rock Studios prepara una nueva entrega de su shooter cooperativo. La fecha de lanzamiento anunciada es el 27 de mayo de 2027 para PC, PS5 y Xbox Series X|S."
+        ]
       },
-      en: {
-        title: "BioShock presents two new games: the remake of the original and Memento Mori.",
-        body: ["At The Game Awards, BioShock announces two new games: first the remake of the original and then Memento Mori, after the original game. It announces the return of the most emblematic video game franchises. It will be released in 2028. It updates for free. The Collection."]
+      "en": {
+        "title": "Back 4 Blood 2 arrives in May 2027",
+        "body": [
+          "Turtle Rock Studios is preparing a new entry in its cooperative shooter series. The announced release date is May 27, 2027, for PC, PS5 and Xbox Series X|S."
+        ]
       }
     }
   },
   {
-    id: "code-veronica-2027",
-    date: "2026-12-12",
-    time: "20:25",
-    trailer: "https://www.youtube.com/watch?v=R0i683XDWQs",
-    trailerTitle: { es: "Resident Evil Veronica", en: "Resident Evil Veronica" },
-    text: {
-      es: {
-        title: "Presentación de Code Verónica para 2027 por parte de Capcom.",
-        body: ["Capcom anuncia Code Verónica para 2027 y presenta su tráiler en The Game Awards 2026."]
+    "id": "resident-evil-requiem-echoes",
+    "date": "2026-12-11",
+    "trailer": "https://www.youtube.com/watch?v=uU874rm9jtI",
+    "trailerTitle": {
+      "es": "Tráiler oficial",
+      "en": "Official trailer"
+    },
+    "source": {
+      "name": "Capcom / Games Press",
+      "url": "https://www.gamespress.com/en-US/Capcom-Delivers-an-Unprecedented-Year-End-Celebration-at-The-Game-Awar"
+    },
+    "text": {
+      "es": {
+        "title": "Resident Evil Requiem ampliará su historia con Echoes of Spencer",
+        "body": [
+          "Capcom ha presentado Echoes of Spencer, una expansión narrativa que llegará el 19 de marzo de 2027 junto a la Anniversary Edition del juego."
+        ]
       },
-      en: {
-        title: "Capcom presents Code Veronica for 2027.",
-        body: ["Capcom announces Code Veronica for 2027 and presents its trailer at The Game Awards 2026."]
+      "en": {
+        "title": "Resident Evil Requiem expands its story with Echoes of Spencer",
+        "body": [
+          "Capcom has revealed Echoes of Spencer, a story expansion launching on March 19, 2027, alongside the game's Anniversary Edition."
+        ]
       }
     }
   },
   {
-    id: "gta-6-goty-2026",
-    date: "2026-12-12",
-    time: "18:57",
-    image: "images/gta-6.webp",
-    text: {
-      es: {
-        title: "GTA 6 ha ganado el GOTY 2026.",
-        body: ["Ha ganado ocho premios de sus nominaciones en los Game Awards de 2026. Ha ganado el GOTY al mejor juego del año, a la mejor dirección, a la mejor narrativa, a la mejor banda sonora, al mejor diseño de sonido, a la mejor interpretación por Manny L. Pérez como Lucía, al mejor juego de acción y aventura, y el premio del público también lo ha ganado. Con todos estos premios, GTA se ha convertido en el juego más ganado en los GOTY en la historia de los Game Awards."]
+    "id": "spyro-a-realm-beyond",
+    "date": "2026-12-10",
+    "source": {
+      "name": "Activision",
+      "url": "https://blog.activision.com/uk/en/spyro/2026/12/spyro-a-realm-beyond-launch-announcement"
+    },
+    "text": {
+      "es": {
+        "title": "Spyro: A Realm Beyond confirma su fecha de lanzamiento",
+        "body": [
+          "El dragón de Activision regresará el 2 de abril de 2027 con una nueva aventura. El lanzamiento está previsto para PC, PS5, Xbox Series X|S y Nintendo Switch 2, además de Game Pass."
+        ]
       },
-      en: {
-        title: "GTA 6 has won GOTY 2026.",
-        body: ["It has won eight awards from its nominations at the 2026 Game Awards. It won GOTY for game of the year, best direction, best narrative, best score, best sound design, best performance for Manny L. Pérez as Lucía, best action-adventure game, and the audience award as well. With all these awards, GTA has become the most awarded game in GOTY history at the Game Awards."]
+      "en": {
+        "title": "Spyro: A Realm Beyond confirms its release date",
+        "body": [
+          "Activision's dragon returns on April 2, 2027, with a new adventure. The game is scheduled for PC, PS5, Xbox Series X|S and Nintendo Switch 2, as well as Game Pass."
+        ]
       }
     }
   },
   {
-    id: "witcher-4-2028",
-    date: "2026-12-12",
-    time: "19:03",
-    trailer: "https://www.youtube.com/watch?v=kCn3wJLJR_8",
-    trailerTitle: { es: "El mundo al límite", en: "World on the Brink" },
-    text: {
-      es: {
-        title: "The Witcher 4 confirma su objetivo de lanzamiento para 2028",
-        body: ["CD Projekt Red protagoniza uno de los grandes anuncios en los Game Awards y presenta este tráiler cinematográfico de The Witcher 4 llamado El mundo al límite."]
+    "id": "god-of-war-laufey",
+    "date": "2026-12-10",
+    "trailer": "https://www.youtube.com/watch?v=Rmr4aw8GdNE",
+    "trailerTitle": {
+      "es": "Tráiler oficial",
+      "en": "Official trailer"
+    },
+    "source": {
+      "name": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/"
+    },
+    "text": {
+      "es": {
+        "title": "God of War Laufey muestra un nuevo tráiler de su historia",
+        "body": [
+          "Santa Monica Studio ha mostrado nuevos detalles de la aventura de Faye y sus poderes mágicos. El juego llegará a PS5 el 20 de mayo de 2027."
+        ]
       },
-      en: {
-        title: "The Witcher 4 confirms its release target for 2028",
-        body: ["CD Projekt Red leads one of the big announcements at the Game Awards and presents this cinematic trailer for The Witcher 4 called World on the Brink."]
+      "en": {
+        "title": "God of War Laufey reveals a new story trailer",
+        "body": [
+          "Santa Monica Studio has shared new details about Faye's adventure and her magical abilities. The game is coming to PS5 on May 20, 2027."
+        ]
       }
     }
   },
   {
-    id: "prueba-cyberpunk",
-    game: "cyberpunk",
-    date: "2026-12-12",
-    time: "12:00",
-    image: "images/cyberpunk.jpg",
-    text: {
-      es: { title: "Análisis de Cyberpunk 2077", body: ["El análisis de Cyberpunk 2077 ya está en el índice."] },
-      en: { title: "Cyberpunk 2077 review", body: ["The Cyberpunk 2077 review is already in the index."] }
+    "id": "exodus-demo",
+    "date": "2026-12-10",
+    "source": {
+      "name": "EXODUS",
+      "url": "https://www.exodusgame.com/es-ES/news/exodus-demo-out-now-new-trailer-and-pre-orders"
+    },
+    "text": {
+      "es": {
+        "title": "EXODUS estrena una demo gratuita",
+        "body": [
+          "El RPG de ciencia ficción ha presentado un nuevo tráiler y una demo que ya se puede jugar. También se han abierto las reservas de cara al lanzamiento del 7 de abril de 2027."
+        ]
+      },
+      "en": {
+        "title": "EXODUS launches a free demo",
+        "body": [
+          "The science-fiction RPG has revealed a new trailer and a playable demo. Pre-orders are also open ahead of its April 7, 2027 release."
+        ]
+      }
     }
   },
   {
-    id: "prueba-marathon",
-    game: "marathon",
-    date: "2026-12-11",
-    time: "12:00",
-    image: "images/marathon.jpg",
-    text: {
-      es: { title: "La historia de Marathon queda en 1", body: ["En el análisis de Marathon la historia pasa a 1 y la media queda en 4,8."] },
-      en: { title: "Marathon story score is 1", body: ["In the Marathon review the story score is 1 and the average is 4.8."] }
+    "id": "nvidia-reflex-2-the-finals",
+    "date": "2026-12-10",
+    "source": {
+      "name": "NVIDIA",
+      "url": "https://www.nvidia.com/en-gb/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/"
+    },
+    "text": {
+      "es": {
+        "title": "NVIDIA Reflex 2 llega a THE FINALS",
+        "body": [
+          "La tecnología Frame Warp de Reflex 2 ya está disponible en THE FINALS. Según NVIDIA, al combinarla con el modo de baja latencia de Reflex se puede reducir la latencia del PC hasta un 74 % en determinadas condiciones. La cifra depende de la configuración y no supone un aumento equivalente de FPS."
+        ]
+      },
+      "en": {
+        "title": "NVIDIA Reflex 2 arrives in THE FINALS",
+        "body": [
+          "Reflex 2 Frame Warp is now available in THE FINALS. NVIDIA says combining it with Reflex Low Latency mode can reduce PC latency by up to 74% in certain conditions. Results depend on the configuration and do not imply an equivalent FPS increase."
+        ]
+      }
     }
   },
   {
-    id: "prueba-stellar-blade",
-    game: "stellar-blade",
-    date: "2026-12-10",
-    time: "12:00",
-    image: "images/stellar-blade.jpg",
-    text: {
-      es: { title: "Análisis de Stellar Blade", body: ["Stellar Blade tiene análisis en el índice."] },
-      en: { title: "Stellar Blade review", body: ["Stellar Blade has a review in the index."] }
+    "id": "unreal-engine-59",
+    "date": "2026-12-10",
+    "source": {
+      "name": "Epic Games",
+      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available?lang=es-ES"
+    },
+    "text": {
+      "es": {
+        "title": "Unreal Engine 5.9 ya está disponible",
+        "body": [
+          "Epic Games ha publicado la versión 5.9 de su motor gráfico, con nuevas herramientas de animación, renderizado y asistencia al desarrollo. La actualización también introduce cambios en su licencia de uso."
+        ]
+      },
+      "en": {
+        "title": "Unreal Engine 5.9 is now available",
+        "body": [
+          "Epic Games has released version 5.9 of its game engine, with new animation, rendering and development assistance tools. The update also introduces changes to its licensing agreement."
+        ]
+      }
     }
   },
   {
-    id: "prueba-demeo",
-    game: "demeo",
-    date: "2026-12-10",
-    time: "12:00",
-    image: "images/demeo.jpg",
-    text: {
-      es: { title: "Análisis de Demeo", body: ["Demeo tiene análisis en el índice."] },
-      en: { title: "Demeo review", body: ["Demeo has a review in the index."] }
+    "id": "dawn-of-war-iv-patch-1",
+    "date": "2026-12-10",
+    "source": {
+      "name": "Deep Silver",
+      "url": "https://www.deepsilver.com/games/dawn-of-war-iv/news"
+    },
+    "text": {
+      "es": {
+        "title": "Dawn of War IV recibe su primer gran parche",
+        "body": [
+          "La primera gran actualización posterior al lanzamiento mejora la respuesta de los controles y la búsqueda de partidas, ajusta el equilibrio del multijugador y de Last Stand e incorpora correcciones de errores."
+        ]
+      },
+      "en": {
+        "title": "Dawn of War IV receives its first major patch",
+        "body": [
+          "The first major post-launch update improves input responsiveness and matchmaking, adjusts multiplayer and Last Stand balance, and includes bug fixes."
+        ]
+      }
     }
   }
 ];
