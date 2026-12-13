@@ -29,6 +29,7 @@
         <a href="#noticias" data-i18n="nav.news">Noticias</a>
         <a href="#entradas" data-i18n="nav.entries">Ranking</a>
         <a href="#criterio" data-i18n="nav.scale">La nota</a>
+        <a href="#comunidad" id="cg-nav">Comunidad / Community</a>
       </nav>
       <div class="site-tools">
         <nav class="lang" data-i18n-aria="lang.label" aria-label="Idioma">
@@ -66,6 +67,11 @@
       <div id="noticias-lista">
         <p class="empty" data-i18n="news.empty">Todavía no hay noticias.</p>
       </div>
+    </section>
+
+    <section class="browser" id="comunidad" aria-labelledby="cg-heading">
+      <div class="browser-head"><h2 id="cg-heading">Comunidad / Community</h2></div>
+      <div id="cg-account"></div>
     </section>
 
     <section class="browser" id="entradas" aria-labelledby="lista-titulo">
@@ -149,6 +155,8 @@
   </noscript>
   <script src="games.js?v=87"></script>
   <script src="news.js?v=37"></script>
-  <script src="app.js?v=52"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0"></script>
+  <script src="community.js?v=1"></script>
+  <script src="app.js?v=53"></script>
 </body>
 </html>
