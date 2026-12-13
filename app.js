@@ -360,59 +360,6 @@ function matches(game) {
   return haystack.includes(normalize(state.q));
 }
 
-const REVIEWS_REPO = "torettoblogg-sketch/notas-sinceras";
-let readerReviews = {};
-let reviewsLoaded = false;
-let reviewsFailed = false;
-
-function commentsFor(gameId) {
-  const items = readerReviews[gameId];
-  return Array.isArray(items) ? items : [];
-}
-
-function parseReviewIssue(issue) {
-  const body = issue.body || "";
-  const game = body.match(/^Juego:\s*(\S+)/m);
-  if (!game || !GAMES.some((item) => item.id === game[1])) return null;
-  const scoreMatch = body.match(/^Nota:\s*([0-9]+(?:[.,][0-9]+)?)/m);
-  const nameMatch = body.match(/^Nombre:\s*(.+)$/m);
-  const text = body.replace(/^Juego:\s*\S+\s*\nNota:\s*.+\s*\nNombre:\s*.+\s*\n+/, "").trim();
-  const score = scoreMatch ? Number(scoreMatch[1].replace(",", ".")) : null;
-  return {
-    id: issue.number,
-    gameId: game[1],
-    score: Number.isFinite(score) ? score : null,
-    name: nameMatch ? nameMatch[1].trim() : "",
-    text,
-    at: issue.created_at,
-    url: issue.html_url
-  };
-}
-
-async function loadReaderReviews() {
-  try {
-    const response = await fetch(`https://api.github.com/repos/${REVIEWS_REPO}/issues?state=open&labels=${encodeURIComponent("reseña")}&per_page=100`, {
-      headers: { Accept: "application/vnd.github+json" }
-    });
-    if (!response.ok) throw new Error("reviews");
-    const issues = await response.json();
-    const next = {};
-    issues.forEach((issue) => {
-      const review = parseReviewIssue(issue);
-      if (!review) return;
-      if (!next[review.gameId]) next[review.gameId] = [];
-      next[review.gameId].push(review);
-    });
-    readerReviews = next;
-    reviewsFailed = false;
-  } catch {
-    reviewsFailed = true;
-  }
-  reviewsLoaded = true;
-  renderList();
-  if (openGame && dialog.open) openReview(openGame, lastOpener);
-}
-
 function commentLabel(count) {
   if (count === 0) return t("comments.none");
   if (count === 1) return t("comments.one");
@@ -425,13 +372,7 @@ function formatWhen(iso) {
   return date.toLocaleString(locale(), { dateStyle: "medium", timeStyle: "short" });
 }
 
-function setCommentCount(gameId) {
-  const node = listEl.querySelector(`[data-comments="${gameId}"]`);
-  if (!node) return;
-  const count = commentsFor(gameId).length;
-  node.hidden = count === 0;
-  node.textContent = commentLabel(count);
-}
+
 
 function renderSummary() {
   const scores = GAMES.map(finalScore).filter(hasScore);
@@ -675,10 +616,7 @@ function renderList() {
     const button = el("button", "game-open");
     button.type = "button";
     button.setAttribute("aria-haspopup", "dialog");
-    const count = commentsFor(game.id).length;
-    const comments = el("p", "meta", count ? commentLabel(count) : "");
-    comments.dataset.comments = game.id;
-    comments.hidden = count === 0;
+    const comments = el("p", "meta", CG.label(game.id));
     const copy = el("span", "copy");
     copy.append(
       el("h3", null, game.title),
@@ -709,97 +647,7 @@ function renderList() {
   listEl.append(wrap);
 }
 
-function mountComments(game, host) {
-  const draw = () => {
-    host.replaceChildren(el("h3", "comments-title", t("comments")));
-    const items = commentsFor(game.id);
-    if (!reviewsLoaded) host.append(el("p", "review-kicker", "…"));
-    else if (reviewsFailed) host.append(el("p", "comment-error", t("comments.load")));
-    else if (!items.length) host.append(el("p", "review-kicker", t("comments.empty")));
-    items.forEach((comment) => {
-      const article = el("article", "comment");
-      const head = el("div", "comment-head");
-      if (hasScore(comment.score)) head.append(el("p", "reader-score", formatScore(comment.score)));
-      const meta = `${comment.name || t("anonymous")} · ${formatWhen(comment.at)}`;
-      head.append(el("p", "comment-meta", meta));
-      article.append(head);
-      if (comment.text) article.append(el("p", "comment-text", comment.text));
-      if (comment.url) {
-        const link = document.createElement("a");
-        link.className = "text-button";
-        link.href = comment.url;
-        link.target = "_blank";
-        link.rel = "noreferrer";
-        link.textContent = t("comments.github");
-        article.append(link);
-      }
-      host.append(article);
-    });
-
-    const form = el("form", "comment-form");
-    const nameLabel = el("label", null, t("name"));
-    const nameInput = document.createElement("input");
-    nameInput.name = "name";
-    nameInput.maxLength = 40;
-    nameInput.autocomplete = "nickname";
-    nameInput.placeholder = t("anonymous");
-    nameLabel.append(nameInput);
-
-    const scoreLabel = el("label", "score-field", t("comment.score"));
-    const scoreInput = document.createElement("input");
-    scoreInput.name = "score";
-    scoreInput.type = "number";
-    scoreInput.required = true;
-    scoreInput.min = "0";
-    scoreInput.max = "10";
-    scoreInput.step = "0.1";
-    scoreInput.inputMode = "decimal";
-    scoreLabel.append(scoreInput);
-
-    const textLabel = el("label", null, t("comment.label"));
-    const textInput = document.createElement("textarea");
-    textInput.name = "text";
-    textInput.required = true;
-    textInput.maxLength = 600;
-    textInput.rows = 3;
-    textLabel.append(textInput);
-
-    const error = el("p", "comment-error", "");
-    error.hidden = true;
-    const submit = el("button", "close-button", t("publish"));
-    submit.type = "submit";
-    const note = el("p", "review-kicker", t("comments.public"));
-    form.append(nameLabel, scoreLabel, textLabel, error, note, submit);
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const text = textInput.value.trim();
-      const name = nameInput.value.trim() || t("anonymous");
-      const score = Number(String(scoreInput.value).trim().replace(",", "."));
-      if (!text) {
-        error.hidden = false;
-        error.textContent = t("comment.required");
-        textInput.focus();
-        return;
-      }
-      if (!Number.isFinite(score) || score < 0 || score > 10) {
-        error.hidden = false;
-        error.textContent = t("comment.score.required");
-        scoreInput.focus();
-        return;
-      }
-      const body = `Juego: ${game.id}\nNota: ${score}\nNombre: ${name}\n\n${text}`;
-      const url = new URL(`https://github.com/${REVIEWS_REPO}/issues/new`);
-      url.searchParams.set("labels", "reseña");
-      url.searchParams.set("title", `Reseña: ${game.title}`);
-      url.searchParams.set("body", body);
-      window.open(url.toString(), "_blank", "noopener");
-      error.hidden = true;
-    });
-    host.append(form);
-  };
-
-  draw();
-}
+function mountComments(game, host) { CG.mount(game, host); }
 
 function openReview(game, opener) {
   lastOpener = opener;
@@ -819,7 +667,7 @@ function openReview(game, opener) {
   const top = el("div", "review-top");
   const scoreBlock = el("div");
   scoreBlock.append(
-    el("p", "review-kicker", hasScore(score) ? t("review.score") : t("review.pending")),
+    el("p", "review-kicker", hasScore(score) ? (lang === "en" ? "CriticGaming score" : "Nota de CriticGaming") : t("review.pending")),
     el("p", "review-score", formatScore(score))
   );
   const close = el("button", "close-button", t("close"));
@@ -975,6 +823,7 @@ function applyLanguage() {
   renderGenres();
   renderList();
   renderNews();
+  CG.drawAccount();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
 }
 
@@ -996,4 +845,4 @@ function openFromHash() {
 applyLanguage();
 openFromHash();
 window.addEventListener("hashchange", openFromHash);
-loadReaderReviews();
+CG.start();
