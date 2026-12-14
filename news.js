@@ -2,6 +2,32 @@
 // Fuentes oficiales; fechas de los anuncios o actualizaciones.
 const NEWS = [
   {
+    "id": "criticgaming-sorteo-eneba-2026",
+    "date": "2026-12-14",
+    "source": {
+      "name": "CriticGaming.com",
+      "url": "https://criticgaming.com/#entradas"
+    },
+    "text": {
+      "es": {
+        "title": "Concurso CriticGaming: ¡gana una tarjeta Eneba de 30 €!",
+        "body": [
+          "Queremos celebrar el lanzamiento de nuestras reseñas de la comunidad con un sorteo de una tarjeta regalo de Eneba de 30 €.",
+          "Participar es gratis: regístrate en CriticGaming.com, elige uno de los videojuegos que ya hemos analizado y publica una reseña original y razonada. Puedes valorar el juego de forma positiva o negativa.",
+          "El ganador se elegirá al azar entre las participaciones válidas el 30 de diciembre de 2026. No es necesario realizar ninguna compra."
+        ]
+      },
+      "en": {
+        "title": "CriticGaming giveaway: win a €30 Eneba gift card!",
+        "body": [
+          "We're celebrating the launch of our community reviews with a €30 Eneba gift card giveaway.",
+          "Entry is free: sign up at CriticGaming.com, choose a game we have already reviewed and publish an original, well-reasoned review. Positive and negative opinions are equally welcome.",
+          "The winner will be randomly selected from valid entries on December 30, 2026. No purchase necessary."
+        ]
+      }
+    }
+  },
+  {
     "id": "silver-palace-launch",
     "image": "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/12/110916-62da5999/KV.jpg?bgcolor=white&format=jpg&mode=max&otf=y&quality=90&sky=42ccda0798ddc78c2b1a4c331bc021188196575aa600e5aee6045455961ee625&w=533",
     "date": "2026-12-14",
