@@ -12,7 +12,35 @@ const reviewCard = document.querySelector("#review-card");
 const LANG_KEY = "notas-sinceras-lang";
 
 // Avances editoriales bilingües; mismo formato de contenido que NEWS, sin notas finales.
-const PREVIEWS = [];
+const PREVIEWS = [
+  {
+    "id": "exodus-who-lives-forever",
+    "date": "2026-12-10",
+    "trailer": "https://www.youtube.com/watch?v=KIju_Wj6PdM",
+    "trailerTitle": {
+      "es": "Tráiler oficial · Who Lives Forever",
+      "en": "Official trailer · Who Lives Forever"
+    },
+    "source": {
+      "name": "Archetype Entertainment",
+      "url": "https://www.exodusgame.com/en-US/news/exodus-demo-out-now-new-trailer-and-pre-orders"
+    },
+    "text": {
+      "es": {
+        "title": "EXODUS — Who Lives Forever",
+        "body": [
+          "Archetype Entertainment presentó este tráiler cinematográfico de su RPG de acción y ciencia ficción en The Game Awards 2026. La demo gratuita ya está disponible para PC, PS5 y Xbox Series X|S. El lanzamiento está previsto para el 7 de abril de 2027."
+        ]
+      },
+      "en": {
+        "title": "EXODUS — Who Lives Forever",
+        "body": [
+          "Archetype Entertainment unveiled this cinematic trailer for its sci-fi action RPG at The Game Awards 2026. A free demo is now available on PC, PS5 and Xbox Series X|S. The game is scheduled to launch on April 7, 2027."
+        ]
+      }
+    }
+  }
+];
 
 const I18N = {
   es: {
