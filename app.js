@@ -15,7 +15,7 @@ const LANG_KEY = "notas-sinceras-lang";
 const PREVIEWS = [
   {
     "id": "exodus-who-lives-forever",
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "trailer": "https://www.youtube.com/watch?v=KIju_Wj6PdM",
     "trailerTitle": {
       "es": "Tráiler oficial · Who Lives Forever",
@@ -27,15 +27,23 @@ const PREVIEWS = [
     },
     "text": {
       "es": {
-        "title": "EXODUS — Who Lives Forever",
+        "title": "EXODUS — ¡Muy prometedor!",
         "body": [
-          "Archetype Entertainment presentó este tráiler cinematográfico de su RPG de acción y ciencia ficción en The Game Awards 2026. La demo gratuita ya está disponible para PC, PS5 y Xbox Series X|S. El lanzamiento está previsto para el 7 de abril de 2027."
+          "Hoy hemos probado la demo de EXODUS. Soy un amante de la trilogía original de Mass Effect y diría que está en mi top 10 de videojuegos de todos los tiempos.",
+          "La verdad es que, cuando he iniciado el juego, no me ha parecido mucho más que una copia cualquiera de la saga de BioWare, con fórmulas bastante repetidas. Pero, conforme avanzaba en la demo, he ido viendo un futuro prometedor.",
+          "La historia parece interesante, el gunplay es bueno y ofrece combinaciones de ataques bastante interesantes. En cuanto al rendimiento, aunque no es perfecto, no está nada mal: con calidad gráfica media y un poquito de DLSS, hemos conseguido jugar a 4K y 60 FPS con nuestro equipo de pruebas (RTX 4080 Super).",
+          "El único detalle que no nos ha gustado es que los enemigos parecen tenerte un odio especial: te atacan sin piedad, olvidándose de tus acompañantes, como si tuvieras todo el aggro tú.",
+          "Dicho esto, esperamos con ganas el lanzamiento del juego completo. Si tiene una buena historia, EXODUS puede ser un gran juego."
         ]
       },
       "en": {
-        "title": "EXODUS — Who Lives Forever",
+        "title": "EXODUS — Very promising!",
         "body": [
-          "Archetype Entertainment unveiled this cinematic trailer for its sci-fi action RPG at The Game Awards 2026. A free demo is now available on PC, PS5 and Xbox Series X|S. The game is scheduled to launch on April 7, 2027."
+          "Today we tried the EXODUS demo. I'm a huge fan of the original Mass Effect trilogy, and I'd say it ranks among my top 10 video games of all time.",
+          "When I first started playing, it honestly didn't seem like much more than another copy of BioWare's series, relying on some familiar formulas. But as I progressed through the demo, I began to see real promise.",
+          "The story seems interesting, the gunplay is good, and there are some interesting attack combinations. Performance isn't perfect, but it's quite decent: with medium graphics settings and a little help from DLSS, we managed to play at 4K and 60 FPS on our test system (RTX 4080 Super).",
+          "The one thing we didn't like is that enemies seem to have a personal grudge against you. They attack relentlessly, ignoring your companions, as if you had all the aggro.",
+          "That said, we're looking forward to the full release. If it delivers a good story, EXODUS could be a great game."
         ]
       }
     }
