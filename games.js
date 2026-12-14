@@ -1,5 +1,56 @@
 const GAMES = [
   {
+    "id": "metroid-prime-4-beyond",
+    "title": "Metroid Prime 4: Beyond",
+    "year": 2025,
+    "developer": "Retro Studios / Nintendo",
+    "platforms": "Nintendo Switch, Nintendo Switch 2",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "adventure",
+      "fps"
+    ],
+    "aka": "samus metroidvania prime 4 beyond",
+    "image": "https://i.ytimg.com/vi/0R_e6GdaOwE/hqdefault.jpg",
+    "coverPosition": "center",
+    "trailer": "https://www.youtube.com/watch?v=0R_e6GdaOwE",
+    "scores": {
+      "innovation": 7,
+      "graphics": 8.5,
+      "sound": 8.5,
+      "story": 6.5,
+      "gameplay": 7
+    },
+    "text": {
+      "es": {
+        "verdict": "Brillante en lo técnico, irregular en su esencia.",
+        "review": [
+          "Aunque en lo técnico es una auténtica maravilla gracias a sus modos a 60 y 120 fps, Metroid Prime 4: Beyond me ha dejado con una sensación agridulce, atrapado entre la esencia clásica que tanto me gusta de la saga y unas decisiones de diseño algo irregulares que le impiden alcanzar el nivel de la trilogía original.",
+          "Metroid Prime 4: Beyond llegó a Nintendo Switch y Nintendo Switch 2 el 4 de diciembre de 2025. La Nintendo Switch 2 Edition incorpora mejoras gráficas, de rendimiento y de control; quienes tengan la versión original pueden adquirir el paquete de mejora por separado. El esperado regreso de Retro Studios me ha llevado junto a Samus Aran al planeta Viewros con una factura audiovisual sobresaliente para el hardware híbrido, aunque dividido entre su alma metroidvania de siempre y una estructura más abierta y guiada que no siempre me ha terminado de convencer.",
+          "Innovación. En mi opinión, Metroid Prime 4: Beyond busca pulir su fórmula clásica en primera persona antes que reinventarla, introduciendo nuevas habilidades psíquicas para manipular mecanismos, abrir rutas y resolver puzles, junto a tramos más abiertos en vehículo por zonas desérticas. En Nintendo Switch 2, lo que más he agradecido como novedad real es el soporte para los controles tipo ratón de los Joy-Con 2, que ofrecen una precisión de apuntado comodísima en formato híbrido, aunque varias de sus apuestas estructurales me han parecido menos inspiradas que el diseño interconectado de entregas pasadas.",
+          "Gráficos. Aquí es donde más he disfrutado del salto de Nintendo Switch 2: el juego se convierte en uno de los mejores escaparates técnicos de la consola con dos perfiles de rendimiento muy sólidos tanto en el dock como en portátil. Por un lado, un modo Calidad a 60 fps (salida de hasta 4K en televisor y 1080p en portátil) y, por otro, un modo Rendimiento a 120 fps prácticamente rocosos (1080p en dock y 720p en portátil). Todo ello luce de maravilla gracias a una iluminación muy cuidada, un gran uso del HDR y texturas muy por encima de la primera Switch, aunque su origen intergeneracional se nota en la geometría y en lo vacíos que se sienten algunos espacios exteriores.",
+          "Sonido. El apartado sonoro sigue manteniendo el nivelazo histórico de la franquicia: mezcla sintetizadores atmosféricos, coros ambientales y efectos metálicos muy nítidos que refuerzan esa sensación de aislamiento al recorrer ruinas alienígenas. Tanto jugando con auriculares en portátil como en el televisor del salón, la mezcla espacial y la claridad de cada pista sonora durante los combates y el escaneo me han parecido una auténtica gozada.",
+          "Historia. La trama arranca tras un choque con Sylux y los Piratas Espaciales que lleva a Samus Aran al misterioso planeta Viewros, donde toca colaborar con miembros de la Federación Galáctica mientras descubrimos el legado de una civilización antigua. Aunque el trasfondo de Sylux y el misterio del planeta me generaron curiosidad al principio, el exceso de diálogos, la presencia constante de compañeros secundarios y un desarrollo más convencional le restan parte de esa soledad y sutileza que tanto valoro en los mejores Metroid.",
+          "Gameplay. Es aquí donde el juego me ha mostrado dos caras muy distintas: cuando se centra en la exploración clásica de templos, el escaneo del entorno, los rompecabezas con habilidades psíquicas y los jefes finales, el control y la respuesta —sobre todo a 120 fps o usando el modo ratón— son una maravilla. Sin embargo, los desplazamientos por zonas abiertas algo vacías, un avance más guiado en varios tramos y ciertos altibajos de ritmo hacen que el bucle metroidvania no enganche con la misma fuerza de principio a fin."
+        ],
+        "closing": "Con un despliegue técnico ejemplar a 60 y 120 fps en Nintendo Switch 2 y un control comodísimo gracias al modo ratón, Metroid Prime 4: Beyond brilla cuando abraza su esencia clásica; sin embargo, sus zonas abiertas poco inspiradas, un diseño algo irregular y unas decisiones narrativas que no me terminan de encajar dejan el conjunto en un notable raspado de 7,5/10."
+      },
+      "en": {
+        "verdict": "Technically brilliant, uneven at its core.",
+        "review": [
+          "Although technically it is a marvel thanks to its 60 and 120 fps modes, Metroid Prime 4: Beyond has left me with mixed feelings, caught between the classic identity I love about the series and uneven design decisions that prevent it from reaching the heights of the original trilogy.",
+          "Metroid Prime 4: Beyond arrived on Nintendo Switch and Nintendo Switch 2 on December 4, 2025. The Nintendo Switch 2 Edition adds visual, performance and control improvements; owners of the original version can purchase the upgrade pack separately. Retro Studios' long-awaited return took me alongside Samus Aran to planet Viewros with outstanding audiovisual presentation for hybrid hardware, yet torn between its familiar metroidvania soul and a more open, guided structure that did not always convince me.",
+          "Innovation. In my opinion, Metroid Prime 4: Beyond aims to refine its classic first-person formula rather than reinvent it, introducing psychic abilities for manipulating mechanisms, opening paths and solving puzzles, along with more open vehicle sections across desert areas. On Nintendo Switch 2, the real addition I appreciated most is Joy-Con 2 mouse controls, which provide wonderfully precise aiming on the hybrid system, although several structural choices feel less inspired than the interconnected design of previous entries.",
+          "Graphics. This is where I enjoyed the Switch 2 upgrade most: the game is one of the console's best technical showcases, with two very solid performance profiles in both docked and handheld play. Quality mode targets 60 fps with output up to 4K on TV and 1080p handheld; Performance mode delivers remarkably stable 120 fps at 1080p docked and 720p handheld. It looks wonderful thanks to carefully crafted lighting, great HDR and textures well above those on the original Switch, although its cross-generation origins are evident in the geometry and the emptiness of some outdoor areas.",
+          "Sound. The audio maintains the franchise's historically excellent standards, blending atmospheric synths, ambient choirs and crisp metallic effects that reinforce the sense of isolation while exploring alien ruins. Whether using headphones in handheld mode or playing on the living-room TV, I thoroughly enjoyed the spatial mix and the clarity of each sound during combat and scanning.",
+          "Story. A clash with Sylux and the Space Pirates takes Samus Aran to the mysterious planet Viewros, where she must cooperate with Galactic Federation members while uncovering the legacy of an ancient civilization. Although Sylux's background and the planet's mystery initially intrigued me, excessive dialogue, the constant presence of supporting characters and a more conventional narrative undermine the solitude and subtlety I value in the best Metroid games.",
+          "Gameplay. The game showed me two very different sides: when it focuses on classic temple exploration, scanning, psychic puzzles and boss fights, controls and responsiveness are wonderful, particularly at 120 fps or with mouse controls. However, travelling through rather empty open areas, more guided progression in several sections and uneven pacing keep the metroidvania loop from being equally engaging throughout."
+        ],
+        "closing": "With exemplary 60 and 120 fps performance on Nintendo Switch 2 and wonderfully comfortable mouse controls, Metroid Prime 4: Beyond shines when embracing its classic identity. However, uninspired open areas, uneven design and narrative decisions that do not quite work for me leave it at a modestly good 7.5/10."
+      }
+    }
+  },
+  {
     id: "cyberpunk",
     title: "Cyberpunk 2077",
     year: 2020,
