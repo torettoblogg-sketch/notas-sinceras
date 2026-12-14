@@ -390,9 +390,122 @@ function parseReviewIssue(issue) {
 }
 
 const cgClient = import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.102.0/+esm")
-  .then(({createClient}) => createClient("https://ubijglfhkekcileqgpcw.supabase.co", "sb_publishable_MwujzScUGGI_C-LskxI_zQ_ie0Blktt"))
+  .then(({createClient}) => {
+    const client = createClient("https://ubijglfhkekcileqgpcw.supabase.co", "sb_publishable_MwujzScUGGI_C-LskxI_zQ_ie0Blktt");
+    client.auth.onAuthStateChange((event, session) => {
+      if (event === "PASSWORD_RECOVERY" && session?.user?.id) {
+        setTimeout(() => showPasswordRecovery(client, session.user.id), 0);
+      }
+    });
+    return client;
+  })
   .catch(() => null);
 const cgText = (es, en) => lang === "en" ? en : es;
+
+function showPasswordRecovery(client, userId) {
+  if (document.getElementById("cg-password-recovery")) return;
+  const modal = document.createElement("dialog");
+  modal.id = "cg-password-recovery";
+  modal.setAttribute("aria-labelledby", "cg-recovery-title");
+  const content = el("div", "comment-form");
+  content.style.padding = "1.5rem";
+  const heading = el("h2", null, cgText("Restablecer contraseña", "Reset password"));
+  heading.id = "cg-recovery-title";
+  const form = el("form", "comment-form");
+  const field = (labelText) => {
+    const label = el("label", null, labelText);
+    const input = document.createElement("input");
+    input.type = "password";
+    input.autocomplete = "new-password";
+    input.minLength = 8;
+    input.required = true;
+    label.append(input);
+    form.append(label);
+    return input;
+  };
+  const password = field(cgText("Nueva contraseña (mínimo 8 caracteres)", "New password (at least 8 characters)"));
+  const confirm = field(cgText("Repite la contraseña", "Confirm password"));
+  const status = el("p", "review-kicker", "");
+  status.setAttribute("role", "status");
+  const save = el("button", "close-button", cgText("Guardar nueva contraseña", "Save new password"));
+  save.type = "submit";
+  const cancel = el("button", "close-button", cgText("Cancelar", "Cancel"));
+  cancel.type = "button";
+  let busy = false;
+  let completed = false;
+  const leave = async () => {
+    if (busy) return;
+    if (!completed) {
+      busy = true;
+      save.disabled = true;
+      cancel.disabled = true;
+      try {
+        const {error} = await client.auth.signOut({scope:"local"});
+        if (error) throw error;
+      } catch {
+        status.textContent = cgText("No se pudo cerrar la sesión. Inténtalo de nuevo.", "Could not sign out. Try again.");
+        busy = false;
+        save.disabled = false;
+        cancel.disabled = false;
+        return;
+      }
+    }
+    modal.close();
+    modal.remove();
+    location.reload();
+  };
+  cancel.addEventListener("click", leave);
+  modal.addEventListener("cancel", event => { event.preventDefault(); void leave(); });
+  form.append(status, save, cancel);
+  content.append(heading, form);
+  modal.append(content);
+  document.body.append(modal);
+  modal.showModal();
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (busy || completed) return;
+    if (password.value !== confirm.value) {
+      status.textContent = cgText("Las contraseñas no coinciden.", "Passwords do not match.");
+      return;
+    }
+    busy = true;
+    save.disabled = true;
+    cancel.disabled = true;
+    status.textContent = "";
+    try {
+      const current = await client.auth.getUser();
+      if (current.error || current.data?.user?.id !== userId) {
+        status.textContent = cgText("El enlace ya no es válido. Solicita otro.", "This link is no longer valid. Request a new one.");
+        return;
+      }
+      const result = await client.auth.updateUser({password:password.value});
+      if (result.error) {
+        status.textContent = cgText("No se pudo cambiar la contraseña. Comprueba los requisitos o solicita otro enlace.", "Could not change your password. Check the requirements or request a new link.");
+        return;
+      }
+      password.value = "";
+      confirm.value = "";
+      password.disabled = true;
+      confirm.disabled = true;
+      save.hidden = true;
+      completed = true;
+      cancel.textContent = cgText("Continuar", "Continue");
+      const signedOut = await client.auth.signOut();
+      if (signedOut.error) {
+        completed = false;
+        status.textContent = cgText("Contraseña cambiada. Pulsa Continuar para cerrar sesión.", "Password changed. Select Continue to sign out.");
+      } else {
+        status.textContent = cgText("Contraseña cambiada. Ya puedes iniciar sesión con la nueva contraseña.", "Password changed. You can now sign in with your new password.");
+      }
+    } catch {
+      status.textContent = cgText("No se pudo completar la operación. Inténtalo de nuevo.", "Could not complete the operation. Try again.");
+    } finally {
+      busy = false;
+      save.disabled = false;
+      cancel.disabled = false;
+    }
+  });
+}
 
 async function loadReaderReviews() {
   const next = {};
@@ -795,6 +908,41 @@ function mountComments(game, host) {
           const toggle = btn(register ? cgText("Ya tengo cuenta", "I already have an account") : cgText("Registrarme", "Register"));
           toggle.addEventListener("click", () => authForm(!register));
           form.append(status, submit, toggle);
+          if (!register) {
+            const forgot = btn(cgText("¿Has olvidado tu contraseña?", "Forgot your password?"));
+            forgot.addEventListener("click", () => {
+              const previousEmail = email.value.trim();
+              panel.replaceChildren(message(cgText("Introduce tu correo para recuperar la contraseña.", "Enter your email to reset your password.")));
+              const recoveryForm = el("form", "comment-form");
+              const recoveryEmail = field(recoveryForm, cgText("Correo electrónico", "Email"), "email", "email", 254);
+              recoveryEmail.value = previousEmail;
+              const recoveryStatus = message("");
+              recoveryStatus.setAttribute("role", "status");
+              const send = btn(cgText("Enviar enlace de recuperación", "Send recovery link"));
+              send.type = "submit";
+              const back = btn(cgText("Volver al inicio de sesión", "Back to sign in"));
+              back.addEventListener("click", () => authForm(false));
+              recoveryForm.append(recoveryStatus, send, back);
+              panel.append(recoveryForm);
+              recoveryEmail.focus();
+              recoveryForm.addEventListener("submit", async event => {
+                event.preventDefault();
+                send.disabled = true;
+                recoveryStatus.textContent = "";
+                try {
+                  const result = await client.auth.resetPasswordForEmail(recoveryEmail.value.trim(), {redirectTo:"https://criticgaming.com"});
+                  if (result.error && (result.error.status === 429 || result.error.status >= 500)) {
+                    recoveryStatus.textContent = cgText("No se pudo enviar la solicitud ahora. Inténtalo más tarde.", "Could not send the request now. Try again later.");
+                  } else {
+                    recoveryStatus.textContent = cgText("Si existe una cuenta con ese correo, recibirás un enlace. Revisa también el correo no deseado.", "If an account exists for that email, you will receive a link. Check your spam folder too.");
+                  }
+                } catch {
+                  recoveryStatus.textContent = cgText("Error de conexión. Inténtalo de nuevo.", "Connection error. Try again.");
+                } finally { send.disabled = false; }
+              });
+            });
+            form.append(forgot);
+          }
           panel.append(form);
           form.addEventListener("submit", async event => {
             event.preventDefault();
