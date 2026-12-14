@@ -15,6 +15,7 @@ const LANG_KEY = "notas-sinceras-lang";
 const PREVIEWS = [
   {
     "id": "exodus-who-lives-forever",
+    "image": "https://assets.exodusgame.com/4c6432d7e814cad44f20b36671579e74d1762ac0/dd8f38967b3601e1811786d7e55b4d6bdf2f92f8.jpg",
     "date": "2026-12-14",
     "trailer": "https://www.youtube.com/watch?v=KIju_Wj6PdM",
     "trailerTitle": {
@@ -740,7 +741,7 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
     }
     article.append(heading);
     const trailerId = youtubeId(item.trailer);
-    if (!trailerId && typeof item.image === "string" && item.image.trim()) {
+    if ((!trailerId || selector === "#previews-lista") && typeof item.image === "string" && item.image.trim()) {
       const photo = document.createElement("img");
       photo.className = "news-photo";
       photo.src = item.image.trim();
