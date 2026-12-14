@@ -1,5 +1,56 @@
 const GAMES = [
   {
+    "id": "hogwarts-legacy",
+    "title": "Hogwarts Legacy",
+    "year": 2025,
+    "developer": "Avalanche Software / WB Games",
+    "platforms": "Nintendo Switch 2",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "rpg",
+      "adventure"
+    ],
+    "aka": "harry potter wizarding world hogwarts",
+    "image": "https://i.ytimg.com/vi/kE8eSMi2gWg/hqdefault.jpg",
+    "coverPosition": "center",
+    "trailer": "https://www.youtube.com/watch?v=kE8eSMi2gWg",
+    "scores": {
+      "innovation": 7.5,
+      "graphics": 8,
+      "sound": 8.5,
+      "story": 7.5,
+      "gameplay": 8.5
+    },
+    "text": {
+      "es": {
+        "verdict": "La magia de Hogwarts, por fin en una versión híbrida a la altura.",
+        "review": [
+          "Aunque todavía mantiene un techo de 30 fps y pequeños compromisos técnicos propios de un mundo abierto ambicioso en formato híbrido, Hogwarts Legacy en Nintendo Switch 2 corrige casi todo lo que lastraba la versión de la primera Switch y ofrece la forma más sólida y fluida de jugar la aventura en movilidad.",
+          "Hogwarts Legacy llegó a Nintendo Switch 2 el 5 de junio de 2025, corrigiendo gran parte de las carencias que arrastraba en la consola original, aunque con el matiz de su edición física en formato Game-Key Card y la ausencia de contenido narrativo inédito respecto a otras plataformas. A cambio, el título de Avalanche Software y WB Games traslada un mundo abierto enorme y detallado a una experiencia híbrida mucho más estable, ágil en tiempos de carga y cómoda de alternar entre el modo portátil y el televisor.",
+          "Innovación. Hogwarts Legacy apuesta por un RPG de acción en mundo abierto pulido y accesible más que por reinventar el género desde cero, apoyándose en el encadenamiento de hechizos, la ruptura de escudos por color de magia, la gestión de la Sala de los Menesteres y el vuelo en escoba o montura. En Nintendo Switch 2, su mayor baza diferencial pasa por la comodidad del formato híbrido, la transferencia de partida desde la primera Switch y el soporte para controles tipo ratón en los Joy-Con 2, aunque su base jugable sigue siendo clásica y continuista.",
+          "Gráficos. En Nintendo Switch 2, Hogwarts Legacy mejora de forma clara la iluminación, las texturas, la geometría, el posprocesado y la distancia de dibujado frente a la versión de la primera Switch, con un objetivo de 30 fps tanto en modo portátil como en el dock. Nintendo anuncia resoluciones de salida de hasta 1440p en modo televisor y 1080p en portátil, con HDR; los análisis técnicos describen el uso de DLSS y resoluciones internas inferiores, cercanas a 720p en dock y 540p en portátil. Todo ello sostiene el diseño del castillo y las Tierras Altas con mucha mayor nitidez y fluidez de transiciones, pese a algún artefacto puntual del reescalado y a quedarse en 30 fotogramas por segundo.",
+          "Sonido. El apartado sonoro es uno de los puntos más sólidos de la ambientación: combina una partitura orquestal evocadora con efectos de hechizos muy definidos, voces y el murmullo ambiental de los pasillos de Hogwarts y Hogsmeade. Tanto con auriculares en modo portátil como en un equipo de salón en modo televisor, la mezcla y las mejoras de audio de esta versión acompañan con naturalidad la exploración y los combates.",
+          "Historia. La trama plantea un relato ambientado en el siglo XIX en el que encarnas a un estudiante de quinto año con una conexión especial con la magia antigua, en medio de revueltas de duendes y amenazas ligadas a un poder olvidado. Aunque el misterio central y algunos momentos de los personajes secundarios despiertan interés, el desarrollo del arco principal resulta algo previsible e irregular en su tramo final, dejando la exploración del mundo y las misiones secundarias más cuidadas por delante del guion.",
+          "Gameplay. Aquí reside buena parte del atractivo sostenido del juego: el combate mágico es ágil, vistoso y gratificante cuando se combinan hechizos de control, daño y ruptura de defensas, complementado con el vuelo, la exploración del castillo y las Tierras Altas y la personalización de la Sala de los Menesteres. Su ritmo variado y las cargas mucho más rápidas en Switch 2 hacen que el bucle jugable enganche con facilidad, pese a que ciertas actividades secundarias resulten repetitivas a largo plazo."
+        ],
+        "closing": "Con un salto visual y de fluidez notable frente a la primera Switch y una experiencia híbrida muy cómoda, Hogwarts Legacy convence por su ambientación sonora y su jugabilidad mágica; el techo de 30 fps, los pequeños artefactos del reescalado y las irregularidades de su historia dejan el conjunto en un notable 8/10."
+      },
+      "en": {
+        "verdict": "The magic of Hogwarts, finally in a hybrid version that does it justice.",
+        "review": [
+          "Although it still has a 30 fps cap and minor technical compromises typical of an ambitious open world on hybrid hardware, Hogwarts Legacy on Nintendo Switch 2 fixes almost everything that held back the original Switch version and offers the most solid and fluid way to experience the adventure on the go.",
+          "Hogwarts Legacy arrived on Nintendo Switch 2 on June 5, 2025, addressing many of the shortcomings of the original console version, although the physical edition comes on a Game-Key Card and there is no new story content compared with other platforms. In return, Avalanche Software and WB Games bring a huge, detailed open world to a much more stable hybrid experience, with faster loading and convenient switching between handheld and TV play.",
+          "Innovation. Hogwarts Legacy aims for a polished, accessible open-world action RPG rather than reinventing the genre, relying on spell combinations, breaking shields with matching spell colours, managing the Room of Requirement and flying on brooms or mounts. On Switch 2, the biggest differentiators are hybrid convenience, save transfers from the original Switch and Joy-Con 2 mouse controls, although the core gameplay remains traditional.",
+          "Graphics. On Nintendo Switch 2, Hogwarts Legacy noticeably improves lighting, textures, geometry, post-processing and draw distance compared with the original Switch, targeting 30 fps in both handheld and docked modes. Nintendo advertises output resolutions of up to 1440p on TV and 1080p handheld, with HDR; technical analyses describe DLSS upscaling from lower internal resolutions, around 720p docked and 540p handheld. The castle and Highlands benefit from greater clarity and smoother transitions, despite occasional upscaling artefacts and the 30 fps cap.",
+          "Sound. Audio is one of the strongest aspects of the atmosphere, combining an evocative orchestral score with crisp spell effects, voices and ambient sounds throughout Hogwarts and Hogsmeade. Whether using headphones in handheld mode or a living-room sound system, the mix and audio improvements complement exploration and combat naturally.",
+          "Story. Set in the nineteenth century, the story casts you as a fifth-year student with a special connection to ancient magic, amid goblin rebellions and threats tied to a forgotten power. Although the central mystery and some supporting characters inspire curiosity, the main story becomes somewhat predictable and uneven towards its conclusion, leaving world exploration and the more carefully crafted side quests as the stronger elements.",
+          "Gameplay. Much of the game's lasting appeal lies here: magical combat is agile, spectacular and rewarding when combining crowd-control, damage and defence-breaking spells, complemented by flight, exploration of the castle and Highlands, and customisation of the Room of Requirement. The varied pace and considerably faster loading on Switch 2 make the gameplay loop engaging, despite some side activities becoming repetitive over time."
+        ],
+        "closing": "With a notable leap in visuals and fluidity over the original Switch and a convenient hybrid experience, Hogwarts Legacy impresses with its soundscape and magical gameplay. The 30 fps cap, occasional upscaling artefacts and uneven storytelling leave it with a very good 8/10."
+      }
+    }
+  },
+  {
     "id": "metroid-prime-4-beyond",
     "title": "Metroid Prime 4: Beyond",
     "year": 2025,
