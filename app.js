@@ -11,6 +11,9 @@ const dialog = document.querySelector("#review");
 const reviewCard = document.querySelector("#review-card");
 const LANG_KEY = "notas-sinceras-lang";
 
+// Avances editoriales bilingües; mismo formato de contenido que NEWS, sin notas finales.
+const PREVIEWS = [];
+
 const I18N = {
   es: {
     title: "Índice · CriticGaming.com",
@@ -19,6 +22,10 @@ const I18N = {
     "nav.label": "Secciones",
     "nav.index": "Índice",
     "nav.news": "Noticias",
+    "nav.previews": "Previews",
+    "previews.title": "Previews",
+    "previews.intro": "Primeras impresiones de demos, betas y versiones anticipadas. Sin nota definitiva.",
+    "previews.empty": "Próximamente publicaremos nuestros primeros avances.",
     "nav.entries": "Ranking",
     "nav.scale": "La nota",
     "nav.params": "Parámetros",
@@ -121,6 +128,10 @@ const I18N = {
     "nav.label": "Sections",
     "nav.index": "Index",
     "nav.news": "News",
+    "nav.previews": "Previews",
+    "previews.title": "Previews",
+    "previews.intro": "First impressions of demos, betas and early builds. No final score.",
+    "previews.empty": "Our first previews are coming soon.",
     "nav.entries": "Ranking",
     "nav.scale": "The score",
     "nav.params": "Criteria",
@@ -635,20 +646,20 @@ function httpUrl(value) {
   }
 }
 
-function newsEntries() {
-  if (!Array.isArray(NEWS)) return [];
-  return NEWS.filter((item) => newsCopy(item)?.title).sort((a, b) => {
+function newsEntries(source = NEWS) {
+  if (!Array.isArray(source)) return [];
+  return source.filter((item) => newsCopy(item)?.title).sort((a, b) => {
     return newsStamp(b.date).localeCompare(newsStamp(a.date)) || newsCopy(a).title.localeCompare(newsCopy(b).title, locale());
   });
 }
 
-function renderNews() {
-  const host = document.querySelector("#noticias-lista");
+function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "news.empty") {
+  const host = document.querySelector(selector);
   if (!host) return;
-  const items = newsEntries();
+  const items = newsEntries(source);
   host.replaceChildren();
   if (!items.length) {
-    host.append(el("p", "empty", t("news.empty")));
+    host.append(el("p", "empty", t(emptyKey)));
     return;
   }
 
@@ -1205,6 +1216,7 @@ function applyLanguage() {
   renderGenres();
   renderList();
   renderNews();
+  renderNews("#previews-lista", PREVIEWS, "previews.empty");
   if (openGame && dialog.open) openReview(openGame, lastOpener);
 }
 
