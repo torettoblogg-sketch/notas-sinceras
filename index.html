@@ -17,6 +17,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,560;0,6..72,650;1,6..72,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=40">
+  <style>
+    #cg-community{margin:0 0 2rem;padding:clamp(1rem,3vw,1.8rem);border:1px solid var(--line);border-top:4px solid #9c2b1a;background:var(--paper-deep);}
+    #cg-community h2{margin:0 0 .45rem;font-size:clamp(1.65rem,4vw,2.4rem);line-height:1.12;}
+    #cg-community p{margin:.5rem 0;}
+    .cg-community-actions{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin:1rem 0 .5rem;}
+    .cg-join-button,.comment-form .cg-join-button{display:inline-block;background:#9c2b1a;color:#fff;border:1px solid #9c2b1a;border-radius:4px;font:inherit;font-weight:700;line-height:1.3;padding:.7rem 1rem;cursor:pointer;text-decoration:none;min-height:44px;}
+    .cg-join-button:hover{background:#762014;color:#fff;}
+    .cg-join-button:disabled{opacity:.6;cursor:wait;}
+    .cg-join-button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
+    .cg-contest{border-top:1px solid var(--line);margin-top:1rem;padding-top:1rem;}
+    .cg-contest strong{color:#9c2b1a;}
+    .cg-community-reviews{border-top:1px solid var(--line);margin-top:1rem;padding-top:.8rem;}
+    .cg-community-reviews h3{margin:0 0 .4rem;font-size:1.2rem;}
+    .cg-community-review{padding:.75rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;}
+    #cg-account{width:min(30rem,calc(100% - 2rem));max-height:calc(100% - 2rem);padding:0;overflow:auto;}
+    .cg-account-content{padding:clamp(1rem,4vw,1.6rem);}
+    .cg-account-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;}
+    .cg-account-head h2{margin:0;line-height:1.15;}
+    @media(max-width:480px){.cg-community-actions .cg-join-button{width:100%;}.cg-account-head{gap:.5rem;}}
+  </style>
 </head>
 <body>
   <a class="skip" href="#lista" data-i18n="skip">Saltar al listado</a>
@@ -62,6 +82,11 @@
         </aside>
       </div>
     </header>
+
+    <section id="cg-community" aria-labelledby="cg-community-title">
+      <h2 id="cg-community-title">Tu opinión también cuenta</h2>
+      <p>Puntúa videojuegos y publica tus propios análisis.</p>
+    </section>
 
     <section class="news" id="noticias" aria-labelledby="noticias-titulo">
       <div class="browser-head">
@@ -163,6 +188,6 @@
   </noscript>
   <script src="games.js?v=90"></script>
   <script src="news.js?v=40"></script>
-  <script src="app.js?v=58"></script>
+  <script src="app.js?v=59"></script>
 </body>
 </html>
