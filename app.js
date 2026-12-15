@@ -581,6 +581,7 @@ async function loadReaderReviews() {
   reviewsFailed = failed;
   reviewsLoaded = true;
   renderList();
+  renderCommunity();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
 }
 
@@ -880,6 +881,145 @@ function renderList() {
   listEl.append(wrap);
 }
 
+// Community registration uses the same Supabase account as reader reviews.
+function communityButton(label, action, primary = false) {
+  const button = el("button", primary ? "cg-join-button" : "close-button", label);
+  button.type = "button";
+  button.addEventListener("click", action);
+  return button;
+}
+function openCommunityAccount(opener, register = true) {
+  const previous = document.getElementById("cg-account");
+  if (previous) { previous.focus(); return; }
+  const modal = document.createElement("dialog");
+  modal.id = "cg-account";
+  modal.setAttribute("aria-labelledby", "cg-account-title");
+  const content = el("div", "cg-account-content");
+  modal.append(content);
+  document.body.append(modal);
+  modal.addEventListener("close", () => { modal.remove(); opener?.focus(); });
+  modal.addEventListener("click", event => { if (event.target === modal) modal.close(); });
+  const goToReviews = () => {
+    modal.close();
+    document.getElementById("entradas").scrollIntoView({block:"start"});
+  };
+  async function draw(create) {
+    content.replaceChildren();
+    const header = el("div", "cg-account-head");
+    const title = el("h2", null, create ? cgText("Crea tu cuenta gratis", "Create your free account") : cgText("Iniciar sesión", "Sign in"));
+    title.id = "cg-account-title";
+    header.append(title, communityButton(cgText("Cerrar", "Close"), () => modal.close()));
+    content.append(header);
+    const status = el("p", "review-kicker", cgText("Cargando…", "Loading…"));
+    status.setAttribute("role", "status");
+    content.append(status);
+    try {
+      const client = await cgClient;
+      if (!modal.isConnected) return;
+      if (!client) throw Error("connection");
+      const {data, error} = await client.auth.getSession();
+      if (!modal.isConnected) return;
+      if (error) throw error;
+      if (data?.session?.user?.email_confirmed_at) {
+        status.textContent = cgText("Ya tienes una cuenta activa. Elige un juego y publica tu reseña.", "Your account is active. Choose a game and publish your review.");
+        content.append(communityButton(cgText("Elegir un juego", "Choose a game"), goToReviews, true));
+        return;
+      }
+      status.textContent = "";
+      const form = el("form", "comment-form");
+      const field = (label, type, autocomplete) => {
+        const wrap = el("label", null, label);
+        const input = document.createElement("input");
+        input.type = type; input.autocomplete = autocomplete; input.required = true;
+        wrap.append(input); form.append(wrap); return input;
+      };
+      const email = field(cgText("Correo electrónico", "Email"), "email", "email");
+      email.maxLength = 254;
+      const password = field(cgText("Contraseña", "Password"), "password", create ? "new-password" : "current-password");
+      if (create) password.minLength = 8;
+      const submit = el("button", "cg-join-button", create ? cgText("Crear cuenta gratis", "Create free account") : cgText("Iniciar sesión", "Sign in"));
+      submit.type = "submit";
+      const toggle = communityButton(create ? cgText("Ya tengo cuenta", "I already have an account") : cgText("Registrarme", "Register"), () => draw(!create));
+      const feedback = el("p", "review-kicker", "");
+      feedback.setAttribute("role", "status");
+      form.append(el("p", "review-kicker", cgText("Tu correo no se publicará. Confírmalo para poder reseñar juegos.", "Your email will not be public. Confirm it to publish reviews.")), submit, toggle, feedback);
+      if (!create) {
+        const recover = communityButton(cgText("Recuperar contraseña", "Reset password"), async () => {
+          if (!email.reportValidity()) return;
+          recover.disabled = true;
+          try {
+            const result = await client.auth.resetPasswordForEmail(email.value.trim(), {redirectTo:"https://criticgaming.com"});
+            feedback.textContent = result.error && (result.error.status === 429 || result.error.status >= 500)
+              ? cgText("Inténtalo más tarde.", "Try again later.")
+              : cgText("Si existe esa cuenta, recibirás un enlace. Revisa también spam.", "If that account exists, you will receive a link. Check spam too.");
+          } catch { feedback.textContent = cgText("Error de conexión.", "Connection error."); }
+          finally { recover.disabled = false; }
+        });
+        form.append(recover);
+      }
+      form.addEventListener("submit", async event => {
+        event.preventDefault();
+        submit.disabled = true; toggle.disabled = true; feedback.textContent = "";
+        try {
+          const credentials = {email:email.value.trim(), password:password.value};
+          const result = create ? await client.auth.signUp({...credentials,options:{emailRedirectTo:"https://criticgaming.com"}}) : await client.auth.signInWithPassword(credentials);
+          password.value = "";
+          if (result.error) {
+            feedback.textContent = create ? cgText("No se pudo crear la cuenta. Comprueba los datos o inténtalo más tarde.", "Could not create your account. Check your details or try again later.") : cgText("Comprueba tus datos y confirma tu correo.", "Check your details and confirm your email.");
+          } else if (result.data.session?.user?.email_confirmed_at) {
+            await draw(false);
+          } else {
+            feedback.textContent = cgText("Revisa tu correo, también la carpeta de spam, y confirma tu cuenta. Después inicia sesión.", "Check your inbox and spam folder and confirm your account. Then sign in.");
+          }
+        } catch { feedback.textContent = cgText("Error de conexión. Inténtalo de nuevo.", "Connection error. Try again."); }
+        finally { submit.disabled = false; toggle.disabled = false; }
+      });
+      content.append(form);
+      email.focus();
+    } catch { status.textContent = cgText("No se pudo conectar. Inténtalo de nuevo.", "Connection failed. Try again."); }
+  }
+  modal.showModal();
+  draw(register);
+}
+function renderCommunity() {
+  const host = document.getElementById("cg-community");
+  if (!host) return;
+  host.replaceChildren();
+  const heading = el("h2", null, cgText("Tu opinión también cuenta", "Your opinion matters too"));
+  heading.id = "cg-community-title";
+  const actions = el("div", "cg-community-actions");
+  const join = communityButton(cgText("Crear cuenta gratis", "Create free account"), () => openCommunityAccount(join), true);
+  const login = communityButton(cgText("Ya tengo cuenta", "I already have an account"), () => openCommunityAccount(login, false));
+  actions.append(join, login);
+  host.append(heading, el("p", null, cgText("Puntúa videojuegos, publica tus propios análisis y forma parte de la comunidad de CriticGaming.", "Rate games, publish your own reviews and join the CriticGaming community.")), actions,
+    el("p", "review-kicker", cgText("Sin suscripciones ni costes.", "No subscriptions or fees.")));
+  const contest = (typeof NEWS !== "undefined" ? NEWS : []).find(item => item.id === "criticgaming-sorteo-eneba-2026");
+  if (contest && Date.now() < Date.parse("2026-12-30T23:00:00+01:00")) {
+    const promo = el("div", "cg-contest");
+    const rules = document.createElement("a");
+    rules.href = "#noticias"; rules.textContent = cgText("Ver las bases del concurso", "See giveaway details");
+    promo.append(el("strong", null, cgText("Concurso: tarjeta Eneba de 30 €", "Giveaway: €30 Eneba gift card")),
+      el("p", null, cgText("Regístrate y publica una reseña original de un juego ya analizado. Sorteo el 30 de diciembre.", "Register and publish an original review of a game we have reviewed. Draw on December 30.")), rules);
+    host.append(promo);
+  }
+  const section = el("div", "cg-community-reviews");
+  section.append(el("h3", null, cgText("Reseñas recientes de la comunidad", "Recent community reviews")));
+  const recent = Object.values(readerReviews).flat().filter(r => GAMES.some(g => g.id === r.gameId) && r.text).sort((a,b) => String(b.at).localeCompare(String(a.at))).slice(0,3);
+  if (!reviewsLoaded) section.append(el("p", "review-kicker", cgText("Cargando reseñas…", "Loading reviews…")));
+  else if (!recent.length) section.append(el("p", null, reviewsFailed ? cgText("No se pudieron cargar las reseñas.", "Could not load reviews.") : cgText("Sé de los primeros en compartir tu opinión.", "Be one of the first to share your opinion.")));
+  else recent.forEach(r => {
+    const game = GAMES.find(g => g.id === r.gameId);
+    const item = el("article", "cg-community-review");
+    const label = game.title + (hasScore(r.score) ? " · " + formatScore(r.score) : "");
+    const link = communityButton(label, () => openReview(game, link));
+    item.append(link, el("p", "review-kicker", r.name || t("anonymous")), el("p", null, r.text.length > 180 ? r.text.slice(0,180) + "…" : r.text));
+    section.append(item);
+  });
+  const browse = document.createElement("a");
+  browse.href = "#entradas"; browse.textContent = cgText("Elige un juego para reseñar", "Choose a game to review");
+  section.append(browse); host.append(section);
+}
+
 function mountComments(game, host) {
   const draw = () => {
     host.replaceChildren(el("h3", "comments-title", t("comments")));
@@ -940,9 +1080,13 @@ function mountComments(game, host) {
         return;
       }
       if (!user || !user.email_confirmed_at) {
-        const open = btn(cgText("Escribir una reseña", "Write a review"));
-        panel.append(open);
-        open.addEventListener("click", () => authForm(false));
+        const open = btn(cgText("Pon tu nota y escribe una reseña", "Rate and review this game"));
+        open.classList.add("cg-join-button");
+        panel.append(message(cgText("¿No estás de acuerdo con nuestra nota? Pon la tuya.", "Disagree with our score? Give it your own.")), open);
+        open.addEventListener("click", () => authForm(true));
+        const login = btn(cgText("Ya tengo cuenta", "I already have an account"));
+        login.addEventListener("click", () => authForm(false));
+        panel.append(login);
         function authForm(register) {
           panel.replaceChildren(message(cgText("Para publicar una reseña debes iniciar sesión o registrarte.", "Sign in or register to publish a review.")));
           const form = el("form", "comment-form");
@@ -1254,6 +1398,7 @@ function applyLanguage() {
   renderList();
   renderNews();
   renderNews("#previews-lista", PREVIEWS, "previews.empty");
+  renderCommunity();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
 }
 
