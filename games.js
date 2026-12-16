@@ -23,7 +23,7 @@ const GAMES = [
     "trailer": "https://www.youtube.com/watch?v=SXvQ1nK4oxk",
     "scores": {
       "innovation": 9,
-      "graphics": 9,
+      "graphics": 9.5,
       "sound": 9,
       "story": 8.5,
       "gameplay": 9
@@ -39,7 +39,7 @@ const GAMES = [
           "Historia. La historia destaca por su madurez. Controlamos a Arthur Morgan, un personaje lleno de matices, un antihéroe que realizará acciones con las que estaremos de acuerdo y otras que nos harán cuestionar su comportamiento. El único defecto que podemos achacarle es que, en determinados momentos, resulta demasiado lenta y el juego pierde algo de ritmo. Aunque esto dependerá de los gustos de cada jugador, ya que ese ritmo pausado también puede formar parte de su atractivo.",
           "Gameplay. La jugabilidad sigue la fórmula clásica de Rockstar. No es la mejor del mundo de los videojuegos, pero cumple perfectamente y el personaje se maneja bien. Los tiroteos, la exploración y las actividades secundarias consiguen transmitir esa constante sensación de estar dentro de un mundo vivo."
         ],
-        "closing": "Red Dead Redemption 2 es un imprescindible. Una obra maestra que, pese a sus pequeños defectos, destaca por su personalidad, su ambientación y su extraordinaria atención al detalle. Sin duda, merece formar parte de nuestro top 10 de los mejores videojuegos de PC de todos los tiempos. Nota final: 8,9/10."
+        "closing": "Red Dead Redemption 2 es un imprescindible. Una obra maestra que, pese a sus pequeños defectos, destaca por su personalidad, su ambientación y su extraordinaria atención al detalle. Sin duda, merece formar parte de nuestro top 10 de los mejores videojuegos de PC de todos los tiempos. Nota final: 9/10."
       },
       "en": {
         "verdict": "A truly living open world and a Western to remember.",
@@ -51,7 +51,7 @@ const GAMES = [
           "Story. The story stands out for its maturity. We play as Arthur Morgan, a nuanced antihero whose actions we will sometimes agree with and sometimes question. Its only real drawback is that it can be very slow at times, causing the game to lose some momentum. This depends on personal taste, however, as the deliberately measured pace can also be part of its appeal.",
           "Gameplay. The gameplay follows Rockstar's classic formula. It is not the best in video games, but it works well and the character handles comfortably. Shootouts, exploration and side activities all contribute to the feeling of inhabiting a living world."
         ],
-        "closing": "Red Dead Redemption 2 is essential. A masterpiece that, despite its minor flaws, stands out for its personality, atmosphere and extraordinary attention to detail. It undoubtedly deserves a place in our top 10 PC games of all time. Final score: 8.9/10."
+        "closing": "Red Dead Redemption 2 is essential. A masterpiece that, despite its minor flaws, stands out for its personality, atmosphere and extraordinary attention to detail. It undoubtedly deserves a place in our top 10 PC games of all time. Final score: 9/10."
       }
     }
   },
