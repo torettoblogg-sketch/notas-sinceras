@@ -11,7 +11,7 @@ const GAMES = [
       "adventure"
     ],
     "aka": "rdr2 red dead western arthur morgan",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+    "image": "https://owp.klarna.com/product/640x640/1911909895/Red-Dead-Redemption-II-%28PC%29.jpg?ph=true",
     "coverPosition": "center",
     "photos": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
@@ -75,7 +75,7 @@ const GAMES = [
       "adventure"
     ],
     "aka": "harry potter wizarding world hogwarts",
-    "image": "https://i.ytimg.com/vi/kE8eSMi2gWg/hqdefault.jpg",
+    "image": "https://myshopville.com/cdn/shop/files/hogwarts-legacy-nintendo-switch-2-box-cover_7.jpg",
     "coverPosition": "center",
     "trailer": "https://www.youtube.com/watch?v=kE8eSMi2gWg",
     "scores": {
@@ -126,7 +126,7 @@ const GAMES = [
       "fps"
     ],
     "aka": "samus metroidvania prime 4 beyond",
-    "image": "https://i.ytimg.com/vi/0R_e6GdaOwE/hqdefault.jpg",
+    "image": "https://www.bigw.com.au/medias/sys_master/images/images/h6a/h74/102961617895454.jpg",
     "coverPosition": "center",
     "trailer": "https://www.youtube.com/watch?v=0R_e6GdaOwE",
     "scores": {
@@ -284,7 +284,7 @@ const GAMES = [
     playedOn: "PC",
     genres: ["fps"],
     aka: "robocop rogue city",
-    image: "images/robocop-rogue-city.jpg",
+    image: "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/6UAdMRqRpbS6J6f6VIBI2kMD.jpg",
     coverPosition: "center",
     metacritic: {
       platform: "PC",
@@ -486,7 +486,7 @@ const GAMES = [
     playedOn: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "zelda hyrule remake ocarina switch 2 1998",
-    image: "images/ocarina-of-time.jpg",
+    image: "https://images.nintendolife.com/a0578912d2c1e/eu.900x.jpg",
     photos: [
       "images/ocarina-of-time/01.jpg",
       "images/ocarina-of-time/02.jpg",
@@ -813,7 +813,7 @@ const GAMES = [
     playedOn: "PC",
     genres: ["fps"],
     aka: "bungie extraction shooter tau ceti runner shell",
-    image: "images/marathon.jpg",
+    image: "https://image.api.playstation.com/vulcan/ap/rnd/202512/1601/f7208f81e14bf03f53488f31d0a9bbe1c12ddc1256beb78b.jpg",
     trailer: "https://youtu.be/hWwXSb7dlnQ",
     metacritic: {
       platform: "PC",
@@ -972,7 +972,7 @@ const GAMES = [
     playedOn: "Nintendo Switch 2",
     genres: ["racing"],
     aka: "mario kart",
-    image: "images/mario-kart-world.png",
+    image: "https://bfasset.costco-static.com/U447IH35/as/kwpks9wnwfr4jfg5nk8bf7hf/2424153-894__1?auto=webp&canvas=1024%2C1024&fit=bounds&format=jpg&height=1024&width=1024",
     photos: [
       "images/mario-kart-world/01.webp",
       "images/mario-kart-world/02.webp",
