@@ -13,7 +13,7 @@ python3 -m http.server 8080
 
 Abre [http://localhost:8080](http://localhost:8080).
 
-- **Lucha 2D**: [http://localhost:8080/lucha.html](http://localhost:8080/lucha.html)
+- **Torneo del Cielo (lucha 2D)**: [http://localhost:8080/lucha.html](http://localhost:8080/lucha.html)
 - **RPG por turnos** (Final Fantasy × Castlevania): [http://localhost:8080/turnos.html](http://localhost:8080/turnos.html)
 - Acción lateral: [http://localhost:8080/](http://localhost:8080/)
 - Muestra visual: [http://localhost:8080/showcase.html](http://localhost:8080/showcase.html)

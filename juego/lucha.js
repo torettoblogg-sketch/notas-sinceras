@@ -131,126 +131,190 @@
       if (!c || !this.unlocked) return;
       this.musicStarted = true;
       const t0 = c.currentTime;
-      const d = c.createOscillator();
-      const d2 = c.createOscillator();
-      const dg = c.createGain();
-      d.type = "sawtooth";
-      d2.type = "triangle";
-      d.frequency.value = 82.41;
-      d2.frequency.value = 123.47;
-      d.connect(dg);
-      d2.connect(dg);
-      dg.gain.value = 0.28;
-      const lf = c.createBiquadFilter();
-      lf.type = "lowpass";
-      lf.frequency.value = 380;
-      dg.connect(lf);
-      lf.connect(this.musicGain);
-      d.start(t0);
-      d2.start(t0);
-      this._osc.push(d, d2);
-      const notes = [164.81, 196, 246.94, 196];
+
+      // Energetic tournament bass pulse
+      const bass = c.createOscillator();
+      const bassG = c.createGain();
+      bass.type = "square";
+      bass.frequency.value = 55;
+      bass.connect(bassG);
+      bassG.gain.value = 0.12;
+      const bassF = c.createBiquadFilter();
+      bassF.type = "lowpass";
+      bassF.frequency.value = 180;
+      bassG.connect(bassF);
+      bassF.connect(this.musicGain);
+      bass.start(t0);
+      this._osc.push(bass);
+
+      // Driving lead riff (major / heroic)
+      const riff = [220, 277.18, 329.63, 392, 329.63, 277.18, 246.94, 220];
+      const harmony = [164.81, 196, 246.94, 293.66, 246.94, 196, 185, 164.81];
       let step = 0;
       const tick = () => {
         if (!this.musicStarted || this.muted) return;
         const ctx = this.ensure();
         if (!ctx) return;
         const t = ctx.currentTime;
+        const fighting = state.mode === "fight";
+        const seq = fighting ? riff : harmony;
         const o = ctx.createOscillator();
+        const o2 = ctx.createOscillator();
         const g = ctx.createGain();
         o.type = "square";
-        o.frequency.value = notes[step % notes.length];
+        o2.type = "triangle";
+        o.frequency.value = seq[step % seq.length];
+        o2.frequency.value = seq[step % seq.length] * 1.5;
         o.connect(g);
+        o2.connect(g);
         g.connect(this.musicGain);
+        const peak = fighting ? 0.1 : 0.06;
         g.gain.setValueAtTime(0.0001, t);
-        g.gain.exponentialRampToValueAtTime(0.07, t + 0.02);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.28);
+        g.gain.exponentialRampToValueAtTime(peak, t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + (fighting ? 0.22 : 0.32));
         o.start(t);
-        o.stop(t + 0.3);
+        o2.start(t);
+        o.stop(t + 0.35);
+        o2.stop(t + 0.35);
+        // snare-ish click
+        if (fighting && step % 2 === 0) this.noise(0.04, 0.06, 1800);
         step++;
-        this._timers.push(setTimeout(tick, state.mode === "fight" ? 280 : 400));
+        this._timers.push(setTimeout(tick, fighting ? 180 : 320));
       };
-      this._timers.push(setTimeout(tick, 300));
+      this._timers.push(setTimeout(tick, 200));
     },
   };
 
   const assets = {
+    arena: new Image(),
     hall: new Image(),
-    player: new Image(),
-    ally: new Image(),
-    skel: new Image(),
-    boss: new Image(),
     floor: new Image(),
   };
+  assets.arena.src = "assets/fighters/arena.jpg";
   assets.hall.src = "assets/pixel/hall-md.png";
-  assets.player.src = "assets/pack/rpg2/player/sheet.png";
-  assets.ally.src = "assets/pack/rpg2/ally/sheet.png";
-  assets.skel.src = "assets/pack/rpg2/skel/sheet.png";
-  assets.boss.src = "assets/pack/rpg2/boss/sheet.png";
   assets.floor.src = "assets/pixel/tiles/floor_a.png";
 
-  const SHEETS = {
-    player: { fw: 249, fh: 100, cols: 6, rows: 7, scale: 1.15, facesLeft: true },
-    ally: { fw: 182, fh: 123, cols: 6, rows: 5, scale: 0.85, facesLeft: false },
-    skel: { fw: 192, fh: 153, cols: 5, rows: 7, scale: 0.72, facesLeft: true },
-    boss: { fw: 385, fh: 318, cols: 8, rows: 4, scale: 0.52, facesLeft: true },
-  };
-
-  function shouldFlip(meta, facing) {
-    // facing: 1 right, -1 left
-    return meta.facesLeft ? facing > 0 : facing < 0;
+  // Standalone fighter portraits/sprites (original anime-style)
+  const FIGHTER_IMGS = {};
+  function loadFighterImg(id) {
+    if (FIGHTER_IMGS[id]) return FIGHTER_IMGS[id];
+    const img = new Image();
+    img.src = `assets/fighters/${id}.png`;
+    FIGHTER_IMGS[id] = img;
+    return img;
   }
 
   const ROSTER = {
-    cazador: {
-      id: "cazador",
-      name: "Cazador",
-      sheet: "player",
+    akira: {
+      id: "akira",
+      name: "Akira",
       maxHp: 100,
-      speed: 230,
-      jump: -520,
-      punch: 8,
+      speed: 240,
+      jump: -540,
+      punch: 9,
+      kick: 13,
+      special: 24,
+      color: "#f08030",
+      facesRight: true,
+      scale: 0.95,
+    },
+    verde: {
+      id: "verde",
+      name: "Verde",
+      maxHp: 110,
+      speed: 200,
+      jump: -500,
+      punch: 10,
       kick: 12,
       special: 22,
-      color: "#c9a227",
+      color: "#683890",
+      facesRight: true,
+      scale: 1.05,
     },
-    elias: {
-      id: "elias",
-      name: "Elias",
-      sheet: "ally",
+    regio: {
+      id: "regio",
+      name: "Regio",
+      maxHp: 95,
+      speed: 250,
+      jump: -530,
+      punch: 10,
+      kick: 14,
+      special: 23,
+      color: "#1050b8",
+      facesRight: true,
+      scale: 0.92,
+    },
+    corto: {
+      id: "corto",
+      name: "Corto",
+      maxHp: 90,
+      speed: 260,
+      jump: -560,
+      punch: 8,
+      kick: 15,
+      special: 20,
+      color: "#f08030",
+      facesRight: true,
+      scale: 0.82,
+    },
+    neko: {
+      id: "neko",
+      name: "Neko",
+      maxHp: 105,
+      speed: 255,
+      jump: -550,
+      punch: 11,
+      kick: 13,
+      special: 26,
+      color: "#9050c0",
+      facesRight: true,
+      scale: 0.9,
+    },
+    rosa: {
+      id: "rosa",
+      name: "Rosa",
+      maxHp: 130,
+      speed: 170,
+      jump: -480,
+      punch: 12,
+      kick: 15,
+      special: 28,
+      color: "#f090b0",
+      facesRight: true,
+      scale: 1.1,
+    },
+    emper: {
+      id: "emper",
+      name: "Emper",
       maxHp: 100,
-      speed: 210,
-      jump: -500,
+      speed: 245,
+      jump: -520,
       punch: 9,
       kick: 11,
-      special: 20,
-      color: "#7ec8c0",
+      special: 22,
+      color: "#e8e0f0",
+      facesRight: true,
+      scale: 0.88,
     },
-    esqueleto: {
-      id: "esqueleto",
-      name: "Esqueleto",
-      sheet: "skel",
-      maxHp: 95,
-      speed: 190,
-      jump: -480,
-      punch: 10,
-      kick: 13,
-      special: 18,
-      color: "#c05060",
-    },
-    capataz: {
-      id: "capataz",
-      name: "Capataz",
-      sheet: "boss",
-      maxHp: 120,
-      speed: 160,
-      jump: -460,
-      punch: 11,
-      kick: 14,
-      special: 26,
-      color: "#c9a227",
+    capullo: {
+      id: "capullo",
+      name: "Capullo",
+      maxHp: 115,
+      speed: 220,
+      jump: -510,
+      punch: 9,
+      kick: 12,
+      special: 21,
+      color: "#408030",
+      facesRight: true,
+      scale: 1.0,
     },
   };
+
+  const HEROES = ["akira", "verde", "regio", "corto"];
+  const RIVALS = ["neko", "rosa", "emper", "capullo", "verde", "regio"];
+
+  Object.keys(ROSTER).forEach(loadFighterImg);
 
   const keys = new Set();
   const state = {
@@ -259,8 +323,8 @@
     roundTime: 99,
     round: 1,
     wins: { p1: 0, p2: 0 },
-    p1Id: "cazador",
-    p2Id: "capataz",
+    p1Id: "akira",
+    p2Id: "emper",
     fighters: [],
     freeze: 0,
     bannerT: 0,
@@ -302,9 +366,9 @@
 
   function makeFighter(rosterId, x, facing, isPlayer) {
     const r = ROSTER[rosterId];
-    const meta = SHEETS[r.sheet];
-    const h = meta.fh * meta.scale * 0.55;
-    const w = 36;
+    loadFighterImg(r.id);
+    const h = 160 * (r.scale || 1);
+    const w = 56;
     return {
       ...r,
       x,
@@ -337,19 +401,20 @@
     fightHud.hidden = true;
     bannerEl.hidden = true;
     showOverlay(
-      "Duelo de Valdrak",
-      "Lucha 2D con los personajes del castillo.\n\nElige rival y pelea al mejor de 3.\nA/D mover · W saltar · S bloquear\nJ puño · K patada · L especial",
+      "Torneo del Cielo",
+      "Lucha 2D · personajes originales estilo anime.\n\nElige tu luchador y un rival. Mejor de 3.\nA/D mover · W saltar · S bloquear\nJ puño · K patada · L especial",
       [
-        { label: "vs Capataz", primary: true, onClick: () => startMatch("cazador", "capataz") },
-        { label: "vs Elias", onClick: () => startMatch("cazador", "elias") },
-        { label: "vs Esqueleto", onClick: () => startMatch("cazador", "esqueleto") },
+        { label: "Akira vs Emper", primary: true, onClick: () => startMatch("akira", "emper") },
+        { label: "Regio vs Neko", onClick: () => startMatch("regio", "neko") },
+        { label: "Verde vs Rosa", onClick: () => startMatch("verde", "rosa") },
+        { label: "Corto vs Capullo", onClick: () => startMatch("corto", "capullo") },
         {
           label: "Controles",
           ghost: true,
           onClick: () =>
             showOverlay(
               "Controles",
-              "A/D — mover\nW — saltar\nS — agachar / bloquear\nJ — puño\nK — patada\nL — especial (llena la barra pegando)\nM — sonido",
+              "A/D — mover\nW — saltar\nS — agachar / bloquear\nJ — puño\nK — patada\nL — especial (barra al pegar)\nM — sonido",
               [{ label: "Volver", primary: true, onClick: showTitle }]
             ),
         },
@@ -422,10 +487,10 @@
     const total = f.attackKind === "punch" ? 0.28 : f.attackKind === "kick" ? 0.36 : 0.48;
     const progress = 1 - f.attackT / total;
     if (progress < 0.25 || progress > 0.72) return null;
-    const reach = f.attackKind === "punch" ? 42 : f.attackKind === "kick" ? 58 : 78;
-    const h = f.attackKind === "special" ? f.h * 0.7 : f.crouch ? f.h * 0.45 : f.h * 0.55;
-    const y = f.crouch ? f.y + f.h * 0.4 : f.y + f.h * 0.2;
-    const x = f.facing > 0 ? f.x + f.w : f.x - reach;
+    const reach = f.attackKind === "punch" ? 58 : f.attackKind === "kick" ? 78 : 100;
+    const h = f.attackKind === "special" ? f.h * 0.75 : f.crouch ? f.h * 0.5 : f.h * 0.6;
+    const y = f.crouch ? f.y + f.h * 0.35 : f.y + f.h * 0.15;
+    const x = f.facing > 0 ? f.x + f.w * 0.55 : f.x + f.w * 0.45 - reach;
     return { x, y, w: reach, h };
   }
 
@@ -434,9 +499,9 @@
   }
 
   function bodyBox(f) {
-    const h = f.crouch ? f.h * 0.65 : f.h;
-    const y = f.crouch ? f.y + f.h - h : f.y;
-    return { x: f.x + 6, y, w: f.w - 12, h };
+    const h = f.crouch ? f.h * 0.7 : f.h * 0.92;
+    const y = f.crouch ? f.y + f.h - h : f.y + f.h * 0.08;
+    return { x: f.x + 4, y, w: f.w - 8, h };
   }
 
   function tryAttack(f, kind) {
@@ -529,12 +594,14 @@
 
     if (f.aiTimer <= 0) {
       f.aiTimer = 0.25 + Math.random() * 0.45;
-      if (foe.attackT > 0 && dist < 90) f.aiAction = "block";
-      else if (dist > 160) f.aiAction = "approach";
-      else if (dist < 55) f.aiAction = Math.random() < 0.35 ? "block" : "attack";
-      else f.aiAction = Math.random() < 0.5 ? "attack" : "approach";
-      if (f.meter >= 40 && dist < 100 && Math.random() < 0.35) f.aiAction = "special";
-      if (Math.random() < 0.12) f.aiAction = "jump";
+      if (foe.attackT > 0 && dist < 100) f.aiAction = Math.random() < 0.7 ? "block" : "approach";
+      else if (dist > 180) f.aiAction = "approach";
+      else if (dist < 70) f.aiAction = Math.random() < 0.4 ? "block" : "attack";
+      else f.aiAction = Math.random() < 0.4 ? "attack" : "approach";
+      if (f.meter >= 40 && dist < 110 && Math.random() < 0.25) f.aiAction = "special";
+      if (Math.random() < 0.08) f.aiAction = "jump";
+      // brief idle so player can punish
+      if (Math.random() < 0.15) f.aiAction = "idle";
     }
 
     f.crouch = false;
@@ -742,108 +809,98 @@
 
   // ——— Draw ———
   function drawBg() {
-    ctx.imageSmoothingEnabled = false;
-    ctx.fillStyle = "#0b1020";
+    ctx.imageSmoothingEnabled = true;
+    ctx.fillStyle = "#87ceeb";
     ctx.fillRect(0, 0, W, H);
-    if (assets.hall.width) {
-      ctx.globalAlpha = 0.92;
-      ctx.drawImage(assets.hall, -30, -20, W * 1.08, H * 0.95);
-      ctx.globalAlpha = 1;
-      ctx.fillStyle = "rgba(5,8,18,0.25)";
-      ctx.fillRect(0, 0, W, H);
+    if (assets.arena.width) {
+      // Cover stage; keep platform near GROUND
+      const img = assets.arena;
+      const scale = Math.max(W / img.width, H / img.height) * 1.02;
+      const dw = img.width * scale;
+      const dh = img.height * scale;
+      ctx.drawImage(img, (W - dw) / 2, H - dh + 8, dw, dh);
+    } else if (assets.hall.width) {
+      ctx.drawImage(assets.hall, 0, 0, W, H);
     }
-    // floor
-    ctx.fillStyle = "#0a0e16";
-    ctx.fillRect(0, GROUND - 4, W, H - GROUND + 4);
-    if (assets.floor.width) {
-      for (let x = 0; x < W; x += 64) {
-        ctx.drawImage(assets.floor, x, GROUND - 12, 64, 48);
-        ctx.drawImage(assets.floor, x, GROUND + 28, 64, 48);
-      }
-    }
-    // arena edges
-    ctx.fillStyle = "rgba(201,162,39,0.25)";
-    ctx.fillRect(30, GROUND - 6, W - 60, 3);
+    // soft platform lip for gameplay readability
+    ctx.fillStyle = "rgba(255,255,255,0.15)";
+    ctx.fillRect(40, GROUND - 2, W - 80, 4);
+    ctx.fillStyle = "rgba(0,0,0,0.2)";
+    ctx.fillRect(0, GROUND + 2, W, H - GROUND);
   }
 
   function drawFighter(f) {
-    const meta = SHEETS[f.sheet];
-    const img = assets[f.sheet === "player" ? "player" : f.sheet];
+    const img = FIGHTER_IMGS[f.id] || loadFighterImg(f.id);
     if (!img.width) return;
-    const flip = shouldFlip(meta, f.facing);
-    let row = 0;
-    let col = Math.floor(state.time * 6) % meta.cols;
-    if (f.attackT > 0) {
-      row = Math.min(meta.rows - 1, 1);
-      col = Math.min(meta.cols - 1, Math.floor((1 - f.attackT) * meta.cols));
-    } else if (!f.onGround) {
-      row = Math.min(meta.rows - 1, 2);
-      col = 0;
-    } else if (Math.abs(f.vx) > 30) {
-      row = Math.min(meta.rows - 1, 3);
-      col = Math.floor(state.time * 10) % meta.cols;
-    } else if (f.crouch) {
-      row = 0;
-      col = 0;
-    }
 
-    const dw = meta.fw * meta.scale;
-    const dh = meta.fh * meta.scale;
-    const dx = f.x + f.w / 2 - dw / 2;
-    const dy = f.y + f.h - dh + 6;
+    // Sprites face roughly toward camera/right — flip when facing left
+    const flip = f.facing < 0;
+    const bob = f.onGround && Math.abs(f.vx) > 40 ? Math.sin(state.time * 14) * 2 : 0;
+    const crouchSquash = f.crouch ? 0.85 : 1;
+    const attackLean = f.attackT > 0 ? f.facing * 6 : 0;
+
+    const dh = f.h * crouchSquash;
+    const dw = (img.width / img.height) * dh;
+    const dx = f.x + f.w / 2 - dw / 2 + attackLean;
+    const dy = f.y + f.h - dh + bob;
 
     // shadow
-    ctx.fillStyle = "rgba(0,0,0,0.4)";
+    ctx.fillStyle = "rgba(0,0,0,0.35)";
     ctx.beginPath();
-    ctx.ellipse(f.x + f.w / 2, GROUND + 2, dw * 0.22, 8, 0, 0, Math.PI * 2);
+    ctx.ellipse(f.x + f.w / 2, GROUND + 2, dw * 0.28, 9, 0, 0, Math.PI * 2);
     ctx.fill();
 
-    if (f.flash > 0 && Math.floor(state.time * 30) % 2 === 0) {
-      // skip draw flicker when hurt
-    } else {
+    if (!(f.flash > 0 && Math.floor(state.time * 28) % 2 === 0)) {
       ctx.save();
-      ctx.imageSmoothingEnabled = false;
-      const sx = col * meta.fw;
-      const sy = row * meta.fh;
+      ctx.imageSmoothingEnabled = true;
       if (flip) {
         ctx.translate(dx + dw / 2, 0);
         ctx.scale(-1, 1);
-        ctx.drawImage(img, sx, sy, meta.fw, meta.fh, -dw / 2, dy, dw, dh);
+        ctx.drawImage(img, -dw / 2, dy, dw, dh);
         if (f.flash > 0) {
           ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = 0.35;
-          ctx.drawImage(img, sx, sy, meta.fw, meta.fh, -dw / 2, dy, dw, dh);
+          ctx.globalAlpha = 0.4;
+          ctx.drawImage(img, -dw / 2, dy, dw, dh);
         }
       } else {
-        ctx.drawImage(img, sx, sy, meta.fw, meta.fh, dx, dy, dw, dh);
+        ctx.drawImage(img, dx, dy, dw, dh);
         if (f.flash > 0) {
           ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = 0.35;
-          ctx.drawImage(img, sx, sy, meta.fw, meta.fh, dx, dy, dw, dh);
+          ctx.globalAlpha = 0.4;
+          ctx.drawImage(img, dx, dy, dw, dh);
         }
       }
       ctx.restore();
     }
 
-    // attack fx
+    // attack aura
     const box = attackBox(f);
     if (box) {
+      const col =
+        f.attackKind === "special"
+          ? "rgba(255,220,80,0.55)"
+          : f.attackKind === "kick"
+            ? "rgba(80,180,255,0.45)"
+            : "rgba(255,120,80,0.45)";
+      softOrb(box.x + box.w / 2, box.y + box.h / 2, f.attackKind === "special" ? 36 : 22, col, 0.65);
       ctx.save();
-      ctx.globalAlpha = 0.35;
-      ctx.fillStyle = f.attackKind === "special" ? "#c9a227" : "#c05060";
+      ctx.globalAlpha = 0.22;
+      ctx.fillStyle = col;
       ctx.fillRect(box.x, box.y, box.w, box.h);
       ctx.restore();
-      if (f.attackKind === "special") {
-        softOrb(box.x + box.w / 2, box.y + box.h / 2, 28, "rgba(201,162,39,0.8)", 0.5);
-      }
     }
 
-    // meter pip
+    // special meter (player)
     if (f.isPlayer) {
       ctx.fillStyle = "rgba(0,0,0,0.5)";
-      ctx.fillRect(f.x - 4, f.y - 14, f.w + 8, 5);
-      ctx.fillStyle = "#7ec8c0";
-      ctx.fillRect(f.x - 4, f.y - 14, (f.w + 8) * (f.meter / 100), 5);
+      ctx.fillRect(f.x - 6, f.y - 16, f.w + 12, 6);
+      ctx.fillStyle = "#4fc3f7";
+      ctx.fillRect(f.x - 6, f.y - 16, (f.w + 12) * (f.meter / 100), 6);
+      if (f.meter >= 40) {
+        ctx.fillStyle = "#ffe082";
+        ctx.font = "600 10px Cinzel, serif";
+        ctx.fillText("¡ESPECIAL!", f.x - 4, f.y - 20);
+      }
     }
   }
 
@@ -867,21 +924,27 @@
     }
     drawBg();
     if (state.mode === "title") {
-      // showcase both characters
-      if (assets.player.width) {
-        const m = SHEETS.player;
-        ctx.imageSmoothingEnabled = false;
-        ctx.drawImage(assets.player, 0, 0, m.fw, m.fh, 120, 200, m.fw * 1.4, m.fh * 1.4);
+      const left = FIGHTER_IMGS.akira;
+      const right = FIGHTER_IMGS.emper;
+      ctx.imageSmoothingEnabled = true;
+      if (left && left.width) {
+        const h = 280;
+        const w = (left.width / left.height) * h;
+        ctx.drawImage(left, 80, GROUND - h, w, h);
       }
-      if (assets.boss.width) {
-        const m = SHEETS.boss;
-        ctx.imageSmoothingEnabled = false;
-        ctx.drawImage(assets.boss, 0, 0, m.fw, m.fh, 520, 140, m.fw * 0.7, m.fh * 0.7);
+      if (right && right.width) {
+        const h = 280;
+        const w = (right.width / right.height) * h;
+        ctx.save();
+        ctx.translate(W - 80 - w / 2, 0);
+        ctx.scale(-1, 1);
+        ctx.drawImage(right, -w / 2, GROUND - h, w, h);
+        ctx.restore();
       }
-      ctx.fillStyle = "rgba(201,162,39,0.9)";
-      ctx.font = "600 13px Cinzel, serif";
+      ctx.fillStyle = "rgba(255, 200, 60, 0.95)";
+      ctx.font = "600 14px Cinzel, serif";
       ctx.textAlign = "center";
-      ctx.fillText("LUCHA 2D · PERSONAJES DE VALDRAK", W / 2, 48);
+      ctx.fillText("TORNEO DEL CIELO · LUCHA 2D", W / 2, 48);
       ctx.textAlign = "left";
     } else {
       for (const f of state.fighters) drawFighter(f);
