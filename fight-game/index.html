@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Tenkaichi Duel — Vegeta</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1620'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' fill='%23f0c14b'%3EV%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="top-bar">
+      <h1>Tenkaichi Duel</h1>
+      <p class="tagline">Final Flash Arena</p>
+    </header>
+
+    <div id="stage-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Fighting game stage"></canvas>
+
+      <div id="hud" class="hud">
+        <div class="fighter-hud player-hud">
+          <div class="name">VEGETA</div>
+          <div class="bar-track"><div id="p1-hp" class="bar-fill hp"></div></div>
+          <div class="bar-track thin"><div id="p1-ki" class="bar-fill ki"></div></div>
+        </div>
+        <div class="round-meta">
+          <div id="timer">99</div>
+          <div id="banner" class="banner hidden"></div>
+        </div>
+        <div class="fighter-hud enemy-hud">
+          <div class="name">SHADOW VEGETA</div>
+          <div class="bar-track"><div id="p2-hp" class="bar-fill hp"></div></div>
+          <div class="bar-track thin"><div id="p2-ki" class="bar-fill ki"></div></div>
+        </div>
+      </div>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <p class="eyebrow">World Martial Arts Tournament</p>
+          <h2>Tenkaichi Duel</h2>
+          <p class="blurb">Defeat Shadow Vegeta. Build ki, then unleash Final Flash.</p>
+          <button id="start-btn" type="button">Fight</button>
+          <ul class="controls-hint">
+            <li><kbd>←</kbd><kbd>→</kbd> Move</li>
+            <li><kbd>↑</kbd> Jump · <kbd>↓</kbd> Duck</li>
+            <li><kbd>Z</kbd> Punch · <kbd>X</kbd> Kick</li>
+            <li><kbd>C</kbd> / <kbd>Space</kbd> Final Flash</li>
+            <li><kbd>Enter</kbd> Restart after KO</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="ko-overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h2 id="ko-title">K.O.</h2>
+          <p id="ko-sub"></p>
+          <button id="restart-btn" type="button">Rematch</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="touch" class="touch" aria-hidden="true">
+      <div class="touch-cluster left">
+        <button type="button" data-key="ArrowLeft">◀</button>
+        <div class="touch-col">
+          <button type="button" data-key="ArrowUp">▲</button>
+          <button type="button" data-key="ArrowDown">▼</button>
+        </div>
+        <button type="button" data-key="ArrowRight">▶</button>
+      </div>
+      <div class="touch-cluster right">
+        <button type="button" data-key="KeyZ" class="atk">Z</button>
+        <button type="button" data-key="KeyX" class="atk">X</button>
+        <button type="button" data-key="KeyC" class="special">FF</button>
+      </div>
+    </div>
+
+    <footer class="footer-hint">
+      Keyboard: Arrows · Z punch · X kick · C / Space Final Flash · Enter rematch
+    </footer>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

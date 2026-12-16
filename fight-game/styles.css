@@ -1,0 +1,353 @@
+:root {
+  --ink: #0e1620;
+  --sand: #f2e8d5;
+  --gold: #f0c14b;
+  --crimson: #e23b2e;
+  --azure: #2f6fff;
+  --panel: rgba(8, 12, 20, 0.72);
+  --line: rgba(242, 232, 213, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(ellipse at 50% 0%, #1a2a44 0%, transparent 55%),
+    linear-gradient(180deg, #0a1018 0%, #152033 45%, #0a1018 100%);
+  color: var(--sand);
+  font-family: "Rajdhani", sans-serif;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+#app {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 1rem 1rem 1.5rem;
+}
+
+.top-bar {
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(2.2rem, 6vw, 3.4rem);
+  letter-spacing: 0.08em;
+  line-height: 0.95;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.45);
+}
+
+.tagline {
+  margin: 0.15rem 0 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+#stage-wrap {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+  box-shadow:
+    0 0 0 1px rgba(240, 193, 75, 0.12),
+    0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  vertical-align: top;
+  background: #111;
+}
+
+.hud {
+  position: absolute;
+  inset: 0 0 auto 0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.75rem;
+  padding: 0.7rem 0.85rem 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.fighter-hud .name {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.2rem;
+  text-shadow: 0 1px 2px #000;
+}
+
+.enemy-hud {
+  text-align: right;
+}
+
+.bar-track {
+  height: 14px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.bar-track.thin {
+  height: 7px;
+  margin-top: 4px;
+  border-radius: 2px;
+}
+
+.bar-fill {
+  height: 100%;
+  width: 100%;
+  transform-origin: left center;
+  transition: width 120ms linear;
+}
+
+.enemy-hud .bar-fill {
+  margin-left: auto;
+  transform-origin: right center;
+}
+
+.bar-fill.hp {
+  background: linear-gradient(90deg, #8b1a14, var(--crimson) 40%, #ff7a4d);
+}
+
+.enemy-hud .bar-fill.hp {
+  background: linear-gradient(270deg, #4a148c, #9c27ff 40%, #d7a0ff);
+}
+
+.bar-fill.ki {
+  background: linear-gradient(90deg, #0d47a1, var(--azure), #7ec8ff);
+}
+
+.enemy-hud .bar-fill.ki {
+  background: linear-gradient(270deg, #4a148c, #ce93d8);
+}
+
+.round-meta {
+  min-width: 72px;
+  text-align: center;
+  position: relative;
+}
+
+#timer {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  line-height: 1;
+  text-shadow: 0 2px 0 #000;
+}
+
+.banner {
+  position: absolute;
+  left: 50%;
+  top: 2.4rem;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(1.6rem, 5vw, 2.6rem);
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  text-shadow:
+    0 0 18px rgba(240, 193, 75, 0.55),
+    0 3px 0 #000;
+  animation: banner-pop 0.45s ease-out;
+}
+
+.banner.hidden {
+  display: none;
+}
+
+@keyframes banner-pop {
+  from { transform: translateX(-50%) scale(0.7); opacity: 0; }
+  to { transform: translateX(-50%) scale(1); opacity: 1; }
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(180deg, rgba(6, 10, 18, 0.55), rgba(6, 10, 18, 0.78));
+  z-index: 5;
+  backdrop-filter: blur(2px);
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-card {
+  width: min(420px, 92%);
+  padding: 1.4rem 1.5rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  text-align: center;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+
+.overlay-card h2 {
+  margin: 0.25rem 0 0.5rem;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(2.2rem, 8vw, 3.2rem);
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+
+.blurb {
+  margin: 0 0 1rem;
+  opacity: 0.85;
+  line-height: 1.35;
+}
+
+#start-btn,
+#restart-btn {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.45rem;
+  letter-spacing: 0.14em;
+  padding: 0.55rem 1.6rem 0.4rem;
+  border-radius: 6px;
+  color: #1a1208;
+  background: linear-gradient(180deg, #ffe28a, var(--gold) 55%, #c99220);
+  box-shadow: 0 4px 0 #7a5a12;
+}
+
+#start-btn:active,
+#restart-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #7a5a12;
+}
+
+.controls-hint {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+  text-align: left;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.controls-hint kbd {
+  display: inline-block;
+  min-width: 1.4rem;
+  padding: 0.05rem 0.35rem;
+  margin-right: 0.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.touch {
+  display: none;
+  margin-top: 0.75rem;
+  gap: 0.75rem;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.touch-cluster {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.touch-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.touch button {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(18, 26, 40, 0.9);
+  color: var(--sand);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.35rem;
+  touch-action: none;
+}
+
+.touch button.atk {
+  background: rgba(226, 59, 46, 0.28);
+}
+
+.touch button.special {
+  width: 72px;
+  background: linear-gradient(180deg, rgba(240, 193, 75, 0.35), rgba(240, 193, 75, 0.18));
+  color: var(--gold);
+}
+
+.footer-hint {
+  margin: 0.85rem 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.65;
+}
+
+@media (max-width: 820px), (pointer: coarse) {
+  .touch {
+    display: flex;
+  }
+
+  .footer-hint {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  #app {
+    padding: 0.6rem 0.55rem 1rem;
+  }
+
+  .hud {
+    gap: 0.4rem;
+    padding: 0.5rem 0.5rem 0;
+  }
+
+  .fighter-hud .name {
+    font-size: 0.85rem;
+  }
+
+  .touch button {
+    width: 48px;
+    height: 48px;
+  }
+
+  .touch button.special {
+    width: 60px;
+  }
+}
