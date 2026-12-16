@@ -21,6 +21,14 @@ const GAMES = [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg?t=1759502961"
     ],
     "trailer": "https://www.youtube.com/watch?v=SXvQ1nK4oxk",
+    "metacritic": {
+      "platform": "PC",
+      "critic": 93,
+      "criticCount": 49,
+      "user": 7.4,
+      "userCount": "≈7100",
+      "url": "https://www.metacritic.com/game/red-dead-redemption-2/critic-reviews/?platform=pc"
+    },
     "scores": {
       "innovation": 9,
       "graphics": 9.5,
