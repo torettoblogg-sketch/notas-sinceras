@@ -972,7 +972,7 @@ const GAMES = [
     playedOn: "Nintendo Switch 2",
     genres: ["racing"],
     aka: "mario kart",
-    image: "https://bfasset.costco-static.com/U447IH35/as/kwpks9wnwfr4jfg5nk8bf7hf/2424153-894__1?auto=webp&canvas=1024%2C1024&fit=bounds&format=jpg&height=1024&width=1024",
+    image: "images/mario-kart-world.png",
     photos: [
       "images/mario-kart-world/01.webp",
       "images/mario-kart-world/02.webp",
