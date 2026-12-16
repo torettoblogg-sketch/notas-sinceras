@@ -91,7 +91,7 @@ const PREVIEWS = [
 
 const I18N = {
   es: {
-    title: "Índice · CriticGaming.com",
+    title: "CriticGaming | Análisis y noticias de videojuegos",
     "lang.label": "Idioma",
     contact: "Contacto",
     "nav.label": "Secciones",
@@ -200,7 +200,7 @@ const I18N = {
     remove: "Borrar"
   },
   en: {
-    title: "Index · CriticGaming.com",
+    title: "CriticGaming | Video game reviews and news",
     "lang.label": "Language",
     contact: "Contact",
     "nav.label": "Sections",

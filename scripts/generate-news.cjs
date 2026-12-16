@@ -14,7 +14,7 @@ function generate(data) {
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} · CriticGaming</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${origin+canonical}"><link rel="alternate" hreflang="${lang}" href="${origin+canonical}"><link rel="alternate" hreflang="${lang==="es"?"en":"es"}" href="${origin+alternate}">
-<link rel="stylesheet" href="/styles.css?v=40"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${origin+canonical}">${extra}
+<link rel="icon" type="image/webp" sizes="180x180" href="/favicon.webp"><meta property="og:site_name" content="CriticGaming"><link rel="stylesheet" href="/styles.css?v=40"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${origin+canonical}">${extra}
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TD2VD8X6"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
 </head><body><header class="site-header"><div class="site-bar"><a class="wordmark" href="/">CriticGaming.com</a><nav class="site-nav"><a href="${listing(lang)}">${lang==="es"?"Todas las noticias":"All news"}</a><a href="/#previews">Previews</a><a href="/#entradas">Ranking</a><a href="${alternate}" hreflang="${lang==="es"?"en":"es"}">${lang==="es"?"English":"Español"}</a></nav></div></header>
 <main><section class="news" style="max-width:850px;margin:2rem auto"><p><a href="${listing(lang)}">${lang==="es"?"Todas las noticias":"All news"}</a></p>${body}</section></main>
