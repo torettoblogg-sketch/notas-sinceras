@@ -1,5 +1,61 @@
 const GAMES = [
   {
+    "id": "red-dead-redemption-2",
+    "title": "Red Dead Redemption 2",
+    "year": 2019,
+    "developer": "Rockstar Games",
+    "platforms": "PC, PlayStation, Xbox",
+    "playedOn": "PC",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "rdr2 red dead western arthur morgan",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+    "coverPosition": "center",
+    "photos": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg?t=1759502961"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=SXvQ1nK4oxk",
+    "scores": {
+      "innovation": 9,
+      "graphics": 9,
+      "sound": 9,
+      "story": 8.5,
+      "gameplay": 9
+    },
+    "text": {
+      "es": {
+        "verdict": "Un mundo abierto verdaderamente vivo y un western para recordar.",
+        "review": [
+          "Red Dead Redemption 2 es uno de los mejores videojuegos de la historia. Rockstar consigue crear un mundo abierto completamente vivo y una experiencia western para recordar.",
+          "Innovación. Estamos ante un título altamente innovador. En nuestra opinión, no existe otro mundo abierto con semejante nivel de realismo y atención al detalle. Su ambientación en el oeste americano también supone un atractivo adicional, ya que no abundan los videojuegos que exploran esta época histórica.",
+          "Gráficos. La calidad gráfica es excelente. Como otros juegos de Rockstar, su versión para PC dispone de una gran variedad de opciones gráficas que permiten adaptar el juego a nuestro equipo. Visualmente se ve realmente bien, pero su dirección artística merece una mención especial: el diseño de los personajes y la ambientación de todo el conjunto son espectaculares.",
+          "Sonido. La banda sonora también es excelente, con temas que recuerdan al cine de Quentin Tarantino y que nos hacen sentir dentro de una auténtica película de vaqueros. Los efectos sonoros rayan al mismo nivel.",
+          "Historia. La historia destaca por su madurez. Controlamos a Arthur Morgan, un personaje lleno de matices, un antihéroe que realizará acciones con las que estaremos de acuerdo y otras que nos harán cuestionar su comportamiento. El único defecto que podemos achacarle es que, en determinados momentos, resulta demasiado lenta y el juego pierde algo de ritmo. Aunque esto dependerá de los gustos de cada jugador, ya que ese ritmo pausado también puede formar parte de su atractivo.",
+          "Gameplay. La jugabilidad sigue la fórmula clásica de Rockstar. No es la mejor del mundo de los videojuegos, pero cumple perfectamente y el personaje se maneja bien. Los tiroteos, la exploración y las actividades secundarias consiguen transmitir esa constante sensación de estar dentro de un mundo vivo."
+        ],
+        "closing": "Red Dead Redemption 2 es un imprescindible. Una obra maestra que, pese a sus pequeños defectos, destaca por su personalidad, su ambientación y su extraordinaria atención al detalle. Sin duda, merece formar parte de nuestro top 10 de los mejores videojuegos de PC de todos los tiempos. Nota final: 8,9/10."
+      },
+      "en": {
+        "verdict": "A truly living open world and a Western to remember.",
+        "review": [
+          "Red Dead Redemption 2 is one of the greatest video games of all time. Rockstar creates a truly living open world and a Western experience to remember.",
+          "Innovation. This is a highly innovative title. In our opinion, no other open world matches its level of realism and attention to detail. Its American West setting is another attraction, as relatively few video games explore this historical period.",
+          "Graphics. The visual quality is excellent. Like other Rockstar games, the PC version offers a wide variety of graphics settings to suit different hardware. It looks genuinely impressive, but its art direction deserves special mention: the character designs and the overall atmosphere are spectacular.",
+          "Sound. The soundtrack is equally excellent, with tracks reminiscent of Quentin Tarantino's films that make us feel as though we are inside a real Western. The sound effects reach the same high standard.",
+          "Story. The story stands out for its maturity. We play as Arthur Morgan, a nuanced antihero whose actions we will sometimes agree with and sometimes question. Its only real drawback is that it can be very slow at times, causing the game to lose some momentum. This depends on personal taste, however, as the deliberately measured pace can also be part of its appeal.",
+          "Gameplay. The gameplay follows Rockstar's classic formula. It is not the best in video games, but it works well and the character handles comfortably. Shootouts, exploration and side activities all contribute to the feeling of inhabiting a living world."
+        ],
+        "closing": "Red Dead Redemption 2 is essential. A masterpiece that, despite its minor flaws, stands out for its personality, atmosphere and extraordinary attention to detail. It undoubtedly deserves a place in our top 10 PC games of all time. Final score: 8.9/10."
+      }
+    }
+  },
+  {
     "id": "hogwarts-legacy",
     "title": "Hogwarts Legacy",
     "year": 2025,
