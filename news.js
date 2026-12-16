@@ -1,5 +1,5 @@
 // Mantener todas las noticias publicadas; app.js separa las diez más recientes del archivo.
-// Fuentes oficiales; fechas de los anuncios o actualizaciones.
+// Fechas de publicación en CriticGaming; fuentes de los anuncios enlazadas.
 const NEWS = [
   {
     "id": "criticgaming-sorteo-eneba-2026",
@@ -28,8 +28,100 @@ const NEWS = [
     }
   },
   {
+    "id": "squadron-42-release-date-2027",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/D2PJzlonUYw/hqdefault.jpg",
+    "source": {
+      "name": "Cloud Imperium Games / comunicado oficial",
+      "url": "https://www.gamespress.com/PREPARE-FOR-LAUNCH-SQUADRON-42-SETS-COURSE-FOR-JUNE-30-2027-RELEASE"
+    },
+    "text": {
+      "es": {
+        "title": "Squadron 42 confirma su fecha de lanzamiento",
+        "body": [
+          "Cloud Imperium Games anunció el 16 de diciembre que la campaña individual ambientada en el universo de Star Citizen llegará a PC el 30 de junio de 2027, a través de Steam y RSI. El anuncio viene acompañado de un nuevo tráiler."
+        ]
+      },
+      "en": {
+        "title": "Squadron 42 confirms its release date",
+        "body": [
+          "On December 16, Cloud Imperium Games announced that the single-player campaign set in the Star Citizen universe will launch on PC on June 30, 2027, via Steam and RSI, alongside a new trailer."
+        ]
+      }
+    }
+  },
+  {
+    "id": "marathon-free-starter-edition",
+    "date": "2026-12-17",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3065800/header.jpg",
+    "source": {
+      "name": "Bungie",
+      "url": "https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement"
+    },
+    "text": {
+      "es": {
+        "title": "Marathon tendrá una edición gratuita",
+        "body": [
+          "Bungie prepara una edición de acceso gratuito para marzo de 2027, coincidiendo con la actualización Evolved. Permitirá probar parte del juego con amigos y pasar a la versión completa posteriormente. El estudio todavía no ha detallado todas sus limitaciones."
+        ]
+      },
+      "en": {
+        "title": "Marathon is getting a free Starter Edition",
+        "body": [
+          "Bungie plans to launch a free entry-level edition in March 2027 alongside the Evolved update. Players can try part of the game with friends and upgrade to the full experience later. Full limitations have yet to be detailed."
+        ]
+      }
+    }
+  },
+  {
+    "id": "exodus-million-wishlists",
+    "date": "2026-12-17",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3230960/header.jpg",
+    "source": {
+      "name": "Archetype Entertainment / EXODUS",
+      "url": "https://www.exodusgame.com/es-ES/news/celebrating-over-1-million-plus-wishlists-and-650k-demo-downloads"
+    },
+    "text": {
+      "es": {
+        "title": "EXODUS supera el millón de listas de deseos",
+        "body": [
+          "El estudio comunicó el 15 de diciembre que su RPG de ciencia ficción supera el millón de listas de deseos y las 650.000 descargas de la demo. Su lanzamiento está previsto para el 7 de abril de 2027."
+        ]
+      },
+      "en": {
+        "title": "EXODUS surpasses one million wishlists",
+        "body": [
+          "On December 15, the studio announced that its sci-fi RPG has exceeded one million wishlists and 650,000 demo downloads. The game is scheduled to launch on April 7, 2027."
+        ]
+      }
+    }
+  },
+  {
+    "id": "dokev-gameplay-december-2026",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/hqdefault.jpg",
+    "source": {
+      "name": "Pearl Abyss",
+      "url": "https://www.youtube.com/watch?v=wFZ0w9mhCec"
+    },
+    "text": {
+      "es": {
+        "title": "DokeV reaparece con nuevo gameplay y apunta a 2028",
+        "body": [
+          "Pearl Abyss mostró el 16 de diciembre nuevos fragmentos de su aventura de mundo abierto centrada en la captura de criaturas. El estudio apunta a 2028 para su llegada a PC, PS5 y Xbox Series."
+        ]
+      },
+      "en": {
+        "title": "DokeV returns with new gameplay and targets 2028",
+        "body": [
+          "On December 16, Pearl Abyss showcased new footage of its open-world creature-collecting adventure. The studio is targeting a 2028 release on PC, PS5 and Xbox Series."
+        ]
+      }
+    }
+  },
+  {
     "id": "metroid-ravenous-direct-2027",
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "image": "https://i.ytimg.com/vi/2fezEO5knDg/hqdefault.jpg",
     "source": {
       "name": "Nintendo",
@@ -39,13 +131,126 @@ const NEWS = [
       "es": {
         "title": "Metroid Ravenous tendrá su propio Nintendo Direct",
         "body": [
-          "Nintendo ha anunciado una presentación de unos 15 minutos para el 7 de enero de 2027 a las 15:00 (hora peninsular española). La nueva aventura de Samus llegará a Nintendo Switch 2 el 28 de enero."
+          "Nintendo ofrecerá una presentación de unos 15 minutos el 7 de enero de 2027 a las 15:00 en España peninsular. El nuevo Metroid 2D llegará a Switch 2 el 28 de enero."
         ]
       },
       "en": {
         "title": "Metroid Ravenous gets its own Nintendo Direct",
         "body": [
-          "Nintendo has announced a roughly 15-minute presentation for January 7, 2027, at 6 a.m. Pacific. Samus's new adventure launches on Nintendo Switch 2 on January 28."
+          "Nintendo will broadcast a roughly 15-minute presentation on January 7, 2027, at 6 a.m. Pacific. The new 2D Metroid game launches on Switch 2 on January 28."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ubisoft-roger-collum-creative-house-4",
+    "date": "2026-12-17",
+    "source": {
+      "name": "Ubisoft",
+      "url": "https://news.ubisoft.com/en-gb/article/pjp4lMB6KURRZrKYpGpBc/ubisoft-appoints-roger-collum-as-general-manager-for-creative-house-4"
+    },
+    "text": {
+      "es": {
+        "title": "Ubisoft reorganiza la división responsable de Rayman",
+        "body": [
+          "Roger Collum asumirá la dirección de Creative House 4 el 11 de enero de 2027. La división reúne equipos de Mainz, Milán y Montpellier y gestiona franquicias como Rayman, Prince of Persia y Beyond Good & Evil. No se ha anunciado un nuevo Rayman en este comunicado."
+        ]
+      },
+      "en": {
+        "title": "Ubisoft appoints new leadership for its Rayman division",
+        "body": [
+          "Roger Collum will take charge of Creative House 4 on January 11, 2027. The division brings together teams in Mainz, Milan and Montpellier and oversees franchises including Rayman, Prince of Persia and Beyond Good & Evil. The announcement does not reveal a new Rayman game."
+        ]
+      }
+    }
+  },
+  {
+    "id": "steam-replay-2026",
+    "date": "2026-12-17",
+    "source": {
+      "name": "Valve / Steam",
+      "url": "https://store.steampowered.com/news/app/593110/view/685272339021037992"
+    },
+    "text": {
+      "es": {
+        "title": "Steam publica su resumen anual de 2026",
+        "body": [
+          "Valve ha habilitado Steam Replay 2026, que permite consultar estadísticas personales, juegos más utilizados y hábitos de juego durante el año. Se puede acceder desde la página de Steam Replay."
+        ]
+      },
+      "en": {
+        "title": "Steam releases its 2026 Replay",
+        "body": [
+          "Valve has launched Steam Replay 2026, allowing players to revisit their personal statistics, most-played games and gaming habits throughout the year. It is available on the Steam Replay page."
+        ]
+      }
+    }
+  },
+  {
+    "id": "total-war-40k-orks-aeldari-gameplay",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/f8hKqgspRCY/hqdefault.jpg",
+    "source": {
+      "name": "Creative Assembly",
+      "url": "https://www.youtube.com/watch?v=f8hKqgspRCY"
+    },
+    "text": {
+      "es": {
+        "title": "Total War: Warhammer 40.000 muestra su multijugador",
+        "body": [
+          "Creative Assembly ha mostrado una batalla entre los Orkos y los Aeldari disputada por dos miembros de su equipo. Las imágenes corresponden a una versión en desarrollo y permiten conocer mejor sus combates tácticos."
+        ]
+      },
+      "en": {
+        "title": "Total War: Warhammer 40,000 showcases multiplayer",
+        "body": [
+          "Creative Assembly has showcased a battle between the Orks and Aeldari played by two team members. The footage is from a work-in-progress build and offers a closer look at its tactical combat."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ratchet-clank-classic-ps4-ps5",
+    "date": "2026-12-17",
+    "image": "https://blog.es.playstation.com/tachyon/sites/14/2026/12/b45295658657dd7c050732fb81a17e9b4e08bec9.jpeg?fit=1024,1024",
+    "source": {
+      "name": "PlayStation Store",
+      "url": "https://store.playstation.com/es-es/product/UP9000-PPSA31556_00-SCUS971990000000"
+    },
+    "text": {
+      "es": {
+        "title": "Ratchet & Clank original llega a PS5 y PS4",
+        "body": [
+          "El clásico de PS2 está disponible desde el 15 de diciembre en PS4 y PS5, con renderizado mejorado, rebobinado, guardado rápido y filtros visuales. También forma parte del catálogo de PlayStation Plus Premium."
+        ]
+      },
+      "en": {
+        "title": "The original Ratchet & Clank arrives on PS5 and PS4",
+        "body": [
+          "The PS2 classic has been available on PS4 and PS5 since December 15, with enhanced rendering, rewind, quick saves and visual filters. It is also included in the PlayStation Plus Premium catalog."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pragmata-three-million-sales",
+    "date": "2026-12-17",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3357650/header.jpg",
+    "source": {
+      "name": "Capcom / comunicado recogido por Gematsu",
+      "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million"
+    },
+    "text": {
+      "es": {
+        "title": "Pragmata supera los tres millones de copias",
+        "body": [
+          "Capcom ha comunicado que su nueva propiedad intelectual de ciencia ficción ha superado los tres millones de unidades vendidas en todo el mundo. El juego se estrenó en abril de 2026 y combina acción con puzles durante el combate."
+        ]
+      },
+      "en": {
+        "title": "Pragmata surpasses three million copies sold",
+        "body": [
+          "Capcom has announced that its new sci-fi IP has surpassed three million units sold worldwide. The game launched in April 2026 and combines action with puzzles during combat."
         ]
       }
     }
@@ -137,29 +342,6 @@ const NEWS = [
         "title": "The Invincible arrives on Nintendo Switch",
         "body": [
           "The narrative sci-fi adventure set on Regis III is now available on Nintendo Switch. Its creators announced a 30% launch discount on the eShop."
-        ]
-      }
-    }
-  },
-  {
-    "id": "dokev-gameplay-december-2026",
-    "date": "2026-12-16",
-    "image": "https://i.ytimg.com/vi/v3n_U61i72c/hqdefault.jpg",
-    "source": {
-      "name": "Pearl Abyss",
-      "url": "https://www.pearlabyss.com/ko-KR/Board/Detail?_boardNo=15383"
-    },
-    "text": {
-      "es": {
-        "title": "DokeV mostrará nuevo gameplay el 16 de diciembre",
-        "body": [
-          "Pearl Abyss ha programado una presentación de su aventura de mundo abierto a las 15:00 en España peninsular. El estudio ha adelantado la cita mediante un breve vídeo en su canal oficial."
-        ]
-      },
-      "en": {
-        "title": "DokeV gameplay reveal set for December 16",
-        "body": [
-          "Pearl Abyss has scheduled a new look at its open-world adventure for 6 a.m. Pacific. The studio announced the event with a short teaser on its official channel."
         ]
       }
     }
