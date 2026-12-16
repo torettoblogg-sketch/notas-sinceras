@@ -27,8 +27,8 @@
   const JUMP_V = -520;
   const WHIP_COOLDOWN = 0.32;
   const WHIP_ACTIVE = 0.18;
-  const WHIP_RANGE = 58;
-  const INVULN = 0.7;
+  const WHIP_RANGE = 78;
+  const INVULN = 1.05;
 
   const keys = new Set();
   let mouseDown = false;
@@ -361,6 +361,7 @@
     whipT: 0,
     whipCd: 0,
     invuln: 0,
+    spawnGrace: 0,
     flash: 0,
     level: 1,
     xp: 0,
@@ -451,15 +452,15 @@
         type, x, y, w: 20, h: 16,
         hp: 10, maxHp: 10, xp: 12,
         baseY: y, t: Math.random() * 10,
-        vx: -40 - Math.random() * 30,
-        damage: 8, dead: false, hurt: 0,
+        vx: -32 - Math.random() * 22,
+        damage: 5, dead: false, hurt: 0,
       };
     }
     if (type === "skel") {
       return {
         type, x, y, w: 22, h: 36,
         hp: 22, maxHp: 22, xp: 20,
-        vx: -55, facing: -1, damage: 12,
+        vx: -40, facing: -1, damage: 7,
         dead: false, hurt: 0, attackCd: 0,
       };
     }
@@ -469,7 +470,7 @@
       hp: state.path === "ambition" ? 160 : 110,
       maxHp: state.path === "ambition" ? 160 : 110,
       xp: 80, vx: 0, facing: -1,
-      damage: state.path === "ambition" ? 22 : 16,
+      damage: state.path === "ambition" ? 16 : 12,
       dead: false, hurt: 0, phaseCd: 0, phaseT: 0, pace: 0,
       enraged: state.path === "ambition",
     };
@@ -501,14 +502,14 @@
     state.solids.push(makeSolid(3180, 0, 40, H));
 
     // Soft intro: bats first; skeletons farther so the atrio is readable
-    state.entities.push(makeEnemy("bat", 360, 250));
-    state.entities.push(makeEnemy("bat", 520, 220));
-    state.entities.push(makeEnemy("skel", 820, groundY - 36));
-    state.entities.push(makeEnemy("bat", 980, 240));
-    state.entities.push(makeEnemy("skel", 1220, groundY - 36));
-    state.entities.push(makeEnemy("bat", 1500, 230));
-    state.entities.push(makeEnemy("skel", 1850, groundY - 36));
-    state.entities.push(makeEnemy("bat", 2050, 260));
+    state.entities.push(makeEnemy("bat", 420, 250));
+    state.entities.push(makeEnemy("bat", 620, 220));
+    state.entities.push(makeEnemy("skel", 980, groundY - 36));
+    state.entities.push(makeEnemy("bat", 1100, 240));
+    state.entities.push(makeEnemy("skel", 1480, groundY - 36));
+    state.entities.push(makeEnemy("bat", 1680, 230));
+    state.entities.push(makeEnemy("skel", 1980, groundY - 36));
+    state.entities.push(makeEnemy("bat", 2200, 260));
 
     // Decision trigger near chapel
     state.triggers.push({
@@ -550,6 +551,7 @@
     player.whipT = 0;
     player.whipCd = 0;
     player.invuln = 0;
+    player.spawnGrace = 0;
     player.flash = 0;
     player.level = 1;
     player.xp = 0;
@@ -574,7 +576,8 @@
     buildLevel();
     state.mode = "play";
     state.time = 0;
-    player.invuln = 1.4; // brief grace so the atrio is readable
+    player.spawnGrace = 1.6; // readable atrio — no flicker
+    player.invuln = 0;
     hideOverlay();
     hud.hidden = false;
     updateHud();
@@ -689,13 +692,13 @@
   }
 
   function damagePlayer(amount, fromX) {
-    if (player.invuln > 0 || state.mode !== "play") return;
+    if (player.invuln > 0 || player.spawnGrace > 0 || state.mode !== "play") return;
     const reduced = Math.max(1, amount - player.def * 2);
     player.hp -= reduced;
     player.invuln = INVULN;
-    player.flash = 0.2;
-    player.vx = fromX < player.x ? 180 : -180;
-    player.vy = -220;
+    player.flash = 0.35;
+    player.vx = fromX < player.x ? 200 : -200;
+    player.vy = -260;
     state.shake = 0.25;
     AudioFX.hurt();
     floatText(player.x + 11, player.y, `-${reduced}`, "#c43c3c");
@@ -820,6 +823,7 @@
     if (player.whipT > 0) player.whipT -= dt;
     if (player.whipCd > 0) player.whipCd -= dt;
     if (player.invuln > 0) player.invuln -= dt;
+    if (player.spawnGrace > 0) player.spawnGrace -= dt;
     if (player.flash > 0) player.flash -= dt;
 
     // Whip hits
@@ -831,7 +835,8 @@
           const dmg = attackDamage();
           e.hp -= dmg;
           e.hurt = 0.2;
-          e.vx = player.facing * 120;
+          e.vx = player.facing * 160;
+          if (e.type === "skel") e.x += player.facing * 8;
           AudioFX.hit();
           floatText(e.x + e.w / 2, e.y, `-${dmg}`, "#e8dcc8");
           burst(e.x + e.w / 2, e.y + e.h / 2, "#e8dcc8", 6);
@@ -898,11 +903,11 @@
         if (e.x < state.cameraX - 40) e.x = state.cameraX + W + 40;
       } else if (e.type === "skel") {
         const dx = player.x - e.x;
-        const aggro = Math.abs(dx) < 160;
+        const aggro = Math.abs(dx) < 140;
         if (aggro) e.facing = dx >= 0 ? 1 : -1;
         else if (!e.patrolDir) e.patrolDir = e.facing || -1;
         const dir = aggro ? e.facing : e.patrolDir;
-        const speed = aggro ? 50 : 28;
+        const speed = aggro ? 38 : 22;
         const nextX = e.x + dir * speed * dt;
         // Stay near spawn leash so atrio stays safe
         const home = e.homeX ?? (e.homeX = e.x);
@@ -949,8 +954,13 @@
         }
       }
 
-      // Contact damage
-      if (!e.dead && rectsOverlap(player, e) && player.invuln <= 0) {
+      // Contact damage (spawn grace + i-frames)
+      if (
+        !e.dead &&
+        rectsOverlap(player, e) &&
+        player.invuln <= 0 &&
+        player.spawnGrace <= 0
+      ) {
         damagePlayer(e.damage, e.x);
       }
     }
@@ -1257,18 +1267,32 @@
         }
         softOrb(x + s.w / 2, s.y, 24, "rgba(126,200,192,0.28)", 0.22);
       } else if (s.y >= 400) {
-        pxFill(x, s.y + 16, s.w, H - s.y, "#0a0e16");
+        // Fill the void under the walk line with stacked floor tiles
+        pxFill(x, s.y - 4, s.w, H - s.y + 8, "#0a0e16");
         if (assets.floor.width) {
           const tw = 64;
-          for (let tx = 0; tx < s.w; tx += tw) {
-            const sx = x + tx;
-            if (sx > W + 40 || sx + tw < -40) continue;
-            ctx.drawImage(assets.floor, sx, s.y - 8, tw, 48);
+          const th = 48;
+          for (let row = 0; row < 4; row++) {
+            for (let tx = 0; tx < s.w; tx += tw) {
+              const sx = x + tx;
+              const sy = s.y - 10 + row * (th - 10);
+              if (sx > W + 40 || sx + tw < -40 || sy > H) continue;
+              ctx.globalAlpha = row === 0 ? 1 : 0.85;
+              ctx.drawImage(assets.floor, sx, sy, tw, th);
+            }
           }
+          ctx.globalAlpha = 1;
         } else {
           for (let tx = 0; tx < s.w; tx += 32) {
-            pxFill(x + tx, s.y, 30, 18, "#2a3344");
+            pxFill(x + tx, s.y, 30, H - s.y, "#1a2230");
+            pxFill(x + tx, s.y, 30, 4, "#3a6a58");
           }
+        }
+        // moss lip
+        for (let tx = 0; tx < s.w; tx += 40) {
+          const sx = x + tx;
+          if (sx > W || sx < -40) continue;
+          pxFill(sx + 6, s.y - 5, 16, 4, "#3a6a58");
         }
       }
     }
@@ -1316,8 +1340,8 @@
   }
 
   function drawPlayer(cam) {
-    // Only flicker when actually hurt, not during start grace
-    if (player.invuln > 0 && player.invuln < INVULN && Math.floor(state.time * 20) % 2 === 0) return;
+    // Flicker only after real hits (never during spawn grace)
+    if (player.invuln > 0 && player.flash > 0 && Math.floor(state.time * 18) % 2 === 0) return;
     const x = player.x - cam;
     const y = player.y;
     const meta = SHEETS.player;
@@ -1329,15 +1353,12 @@
     ctx.fill();
     softOrb(x + player.w / 2, y + 10, 50, "rgba(201,162,39,0.3)", 0.35);
 
-    // row 0 idle, row 1-2 attack-ish, row 3-4 walk — cycle by state
+    // Keep facing consistent: walk/idle rows only (attack rows look mirrored)
     let row = 0;
     let col = Math.floor(state.time * 8) % meta.cols;
-    if (player.whipT > 0) {
-      row = 1;
-      col = Math.min(meta.cols - 1, Math.floor((1 - player.whipT / WHIP_ACTIVE) * meta.cols));
-    } else if (Math.abs(player.vx) > 20) {
+    if (Math.abs(player.vx) > 20 || player.whipT > 0) {
       row = 3;
-      col = Math.floor(state.time * 10) % meta.cols;
+      col = Math.floor(state.time * (player.whipT > 0 ? 14 : 10)) % meta.cols;
     }
 
     const dw = meta.fw * meta.scale;
@@ -1348,23 +1369,32 @@
       drawSheetFrame(assets.player, meta, col, row, dx, dy, flip, player.flash > 0);
     }
 
-    // soul whip arc overlay
+    // soul whip — thick, readable arc in facing direction
     if (player.whipT > 0) {
       const hit = whipHitbox();
       if (hit) {
         const hx = hit.x - cam;
+        const startX = player.facing > 0 ? x + player.w : x;
+        const endX = player.facing > 0 ? hx + hit.w : hx;
+        const midY = y + 4;
         ctx.save();
-        ctx.strokeStyle = "rgba(200,80,120,0.95)";
-        ctx.lineWidth = 2.5;
-        ctx.shadowColor = "#c05078";
-        ctx.shadowBlur = 12;
+        ctx.strokeStyle = "rgba(255, 120, 160, 0.35)";
+        ctx.lineWidth = 10;
+        ctx.lineCap = "round";
         ctx.beginPath();
-        const startX = flip ? x : x + player.w;
-        const endX = flip ? hx : hx + hit.w;
-        ctx.moveTo(startX, y + 16);
-        ctx.quadraticCurveTo((startX + endX) / 2, y - 10, endX, y + 18);
+        ctx.moveTo(startX, y + 18);
+        ctx.quadraticCurveTo((startX + endX) / 2, midY - 28, endX, y + 20);
         ctx.stroke();
-        softOrb(endX, y + 18, 12, "rgba(220,100,140,0.9)", 0.55);
+        ctx.strokeStyle = "rgba(220, 80, 120, 0.95)";
+        ctx.lineWidth = 3.5;
+        ctx.shadowColor = "#ff6a9a";
+        ctx.shadowBlur = 16;
+        ctx.beginPath();
+        ctx.moveTo(startX, y + 18);
+        ctx.quadraticCurveTo((startX + endX) / 2, midY - 28, endX, y + 20);
+        ctx.stroke();
+        softOrb(endX, y + 20, 16, "rgba(255,120,160,0.95)", 0.7);
+        softOrb((startX + endX) / 2, midY - 18, 10, "rgba(200,80,120,0.7)", 0.45);
         ctx.restore();
       }
     }
@@ -1470,19 +1500,35 @@
     const t = state.triggers.find((tr) => tr.id === "decision");
     if (!t) return;
     const x = t.x - cam;
-    softOrb(x + 40, 380, 50, "rgba(126,200,192,0.25)", 0.4);
-    ctx.fillStyle = "#1a222a";
-    ctx.fillRect(x + 20, 400, 34, 14);
-    ctx.fillStyle = "#e8f0f2";
-    ctx.beginPath();
-    ctx.arc(x + 48, 402, 6, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = "#c05060";
-    ctx.fillRect(x + 30, 404, 10, 3);
-    if (Math.abs(player.x - t.x) < 140) {
-      ctx.fillStyle = "#7ec8c0";
+    // Capilla marker — stained glow + wounded Elias (ally sprite)
+    softOrb(x + 50, 300, 70, "rgba(126,200,192,0.3)", 0.45);
+    softOrb(x + 50, 250, 40, "rgba(201,162,39,0.2)", 0.35);
+    if (assets.window.width) {
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(assets.window, x + 10, 220, 72, 72);
+    }
+    // broken chapel sill
+    pxFill(x + 8, 400, 90, 12, "#1a222c");
+    pxFill(x + 12, 396, 80, 4, "#2a3840");
+    const meta = SHEETS.ally;
+    const dw = meta.fw * meta.scale * 0.9;
+    const dh = meta.fh * meta.scale * 0.9;
+    const ex = x + 20;
+    const ey = 420 - dh + 2;
+    if (assets.ally.width) {
+      // reclined / idle frame
+      drawSheetFrame(assets.ally, { ...meta, scale: meta.scale * 0.9 }, 0, 0, ex, ey, false, false);
+    }
+    ctx.fillStyle = "#7ec8c0";
+    ctx.font = "600 13px Cinzel, serif";
+    ctx.fillText("Elias — herido", ex + 4, ey - 8);
+    ctx.fillStyle = "rgba(192,80,96,0.9)";
+    ctx.font = "12px IBM Plex Sans, sans-serif";
+    ctx.fillText("Capilla Rota", x + 18, 210);
+    if (Math.abs(player.x - t.x) < 160) {
+      ctx.fillStyle = "#c9a227";
       ctx.font = "600 14px Cinzel, serif";
-      ctx.fillText("Acércate — decisión", x - 10, 360 + Math.sin(state.time * 3) * 3);
+      ctx.fillText("Acércate — decisión", x - 4, 190 + Math.sin(state.time * 3) * 3);
     }
   }
 
