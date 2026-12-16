@@ -325,7 +325,7 @@
     hud.hidden = true;
     showOverlay(
       "Juramento Nocturno",
-      "Vertical slice Castlevania con rol.\n\nExplora el corredor del Castillo de Valdrak, gana experiencia y decide el destino del caballero Elias. Tu juramento cambia el duelo final.",
+      "Vertical slice con atmósfera tipo Hollow Knight (arte propio, no assets oficiales).\n\nExplora Valdrak, gana experiencia y decide el destino de Elias. Tu juramento cambia el duelo final.",
       [
         { label: "Entrar al castillo", primary: true, onClick: startRun },
         {
@@ -729,35 +729,38 @@
   const g = low.getContext("2d");
   g.imageSmoothingEnabled = false;
 
+  // Hollow Knight–inspired palette (original art, not Team Cherry assets)
   const PAL = {
-    void: "#0c0810",
-    sky0: "#1c1028",
-    sky1: "#2a1438",
-    sky2: "#3c1848",
-    brick: "#4a2838",
-    brickDk: "#301820",
-    brickLt: "#6a4050",
-    mortar: "#201018",
-    stone: "#5a4858",
-    stoneLt: "#7a6878",
-    gold: "#e8c040",
-    goldDk: "#a07820",
-    blood: "#c03038",
-    bloodDk: "#701828",
-    bone: "#e0d0b0",
-    boneDk: "#a09070",
-    cape: "#a01828",
-    armor: "#283848",
-    skin: "#e0b090",
-    hair: "#181018",
-    bat: "#685088",
-    batDk: "#402860",
-    boss: "#382838",
-    bossRage: "#681828",
-    moss: "#582030",
-    candle: "#f0c050",
-    white: "#f8f0e0",
+    void: "#05060a",
+    sky0: "#0a0e14",
+    sky1: "#101820",
+    sky2: "#162028",
+    brick: "#1e2830",
+    brickDk: "#12181e",
+    brickLt: "#2e3a44",
+    mortar: "#0c1014",
+    stone: "#2a343c",
+    stoneLt: "#3e4c56",
+    gold: "#7ec8c0", // soul teal
+    goldDk: "#3a7a74",
+    blood: "#c05060",
+    bloodDk: "#602030",
+    bone: "#d8e0e4",
+    boneDk: "#8a989e",
+    cape: "#141820",
+    armor: "#1a222a",
+    skin: "#c8d0d4",
+    hair: "#0a0c10",
+    bat: "#4a6070",
+    batDk: "#2a3844",
+    boss: "#243038",
+    bossRage: "#503040",
+    moss: "#2a4840",
+    candle: "#a8e8e0",
+    white: "#eef4f6",
     black: "#000000",
+    glow: "#9ef0e8",
+    fog: "#1a2830",
   };
 
   function camX() {
@@ -791,57 +794,60 @@
     }
   }
 
+  // Small horned knight + cloak (original silhouette, HK mood)
   const SPR_HUNTER = [
-    "..hhhhhh..",
-    ".hhsssshh.",
-    ".hsoossoh.",
-    "..ssssss..",
-    ".cccccccc.",
-    "cc.aaaa.cc",
-    "c..aaaa..c",
-    "...aaaa...",
-    "...a..a...",
-    "...b..b...",
-    "...b..b...",
-    "..bb..bb..",
+    "...h..h...",
+    "...hhhh...",
+    "..hooooh..",
+    "..h.ww.h..",
+    "...hhhh...",
+    "..cccccc..",
+    ".cc.aa.cc.",
+    "cc..aa..cc",
+    "c...aa...c",
+    "....aa....",
+    "....a.a...",
+    "....b.b...",
+    "...bb.bb..",
   ];
   const MAP_HUNTER = {
-    h: PAL.hair, s: PAL.skin, o: PAL.black, c: PAL.cape, a: PAL.armor, b: PAL.brickDk,
+    h: PAL.hair, o: PAL.black, w: PAL.white, c: PAL.cape, a: PAL.armor, b: PAL.brickDk,
   };
 
   const SPR_BAT_A = [
     "bb...bb",
-    ".bbBbb.",
-    "..bBb..",
-    "...r...",
+    ".bbGbb.",
+    "..bGb..",
+    "...w...",
   ];
   const SPR_BAT_B = [
     ".b...b.",
-    "bb.B.bb",
-    ".bbBbb.",
-    "...r...",
+    "bb.G.bb",
+    ".bbGbb.",
+    "...w...",
   ];
-  const MAP_BAT = { b: PAL.batDk, B: PAL.bat, r: PAL.blood };
+  const MAP_BAT = { b: PAL.batDk, G: PAL.bat, w: PAL.glow };
 
+  // Crawling husk / bug warrior
   const SPR_SKEL = [
-    "..www...",
-    ".w.w.w..",
-    "..www...",
-    "...w....",
-    ".wwwww..",
-    "w..w..w.",
-    "...w....",
-    "...w....",
-    "..w.w...",
-    "..w.w...",
+    "..gggg..",
+    ".g.ww.g.",
+    "..gggg..",
+    "...aa...",
+    ".aaaaaa.",
+    "a..aa..a",
+    "...aa...",
+    "..a..a..",
+    "..a..a..",
+    ".aa..aa.",
   ];
-  const MAP_SKEL = { w: PAL.bone, ".": null };
+  const MAP_SKEL = { g: PAL.boneDk, w: PAL.glow, a: PAL.stone };
 
   const SPR_BOSS = [
     ".g....g.",
-    ".gg..gg.",
+    ".ggwwgg.",
     "..bbbb..",
-    ".brrrrb.",
+    ".b.ww.b.",
     ".bbbbbb.",
     "..b..b..",
     ".BBBBBB.",
@@ -852,98 +858,105 @@
     ".BB..BB.",
   ];
   const MAP_BOSS = {
-    g: PAL.gold, b: PAL.boss, B: PAL.brick, r: PAL.blood,
+    g: PAL.goldDk, b: PAL.boss, B: PAL.brickLt, w: PAL.glow,
   };
   const MAP_BOSS_RAGE = {
-    g: PAL.gold, b: PAL.bossRage, B: PAL.bloodDk, r: PAL.white,
+    g: PAL.blood, b: PAL.bossRage, B: PAL.bloodDk, w: PAL.white,
   };
 
   const SPR_ELIAS = [
-    "..hhhh..",
-    ".hssssh.",
-    "..s..s..",
-    ".aaaaaa.",
-    "..a..a..",
-    "..b..b..",
+    "...hh...",
+    "..hooh..",
+    "..hweh..",
+    "...hh...",
+    "..aaaa..",
+    "...a.a..",
+    "...b.b..",
   ];
-  const MAP_ELIAS = { h: PAL.hair, s: PAL.skin, a: PAL.stone, b: PAL.brickDk };
+  const MAP_ELIAS = { h: PAL.hair, o: PAL.black, w: PAL.white, e: PAL.glow, a: PAL.stone, b: PAL.brickDk };
 
   function drawBackground() {
-    // banded SNES-style sky (no gradients)
-    px(0, 0, VW, 36, PAL.sky0);
-    px(0, 36, VW, 28, PAL.sky1);
-    px(0, 64, VW, 40, PAL.sky2);
-    px(0, 104, VW, VH - 104, PAL.void);
+    // Deep cavern bands
+    px(0, 0, VW, 40, PAL.sky0);
+    px(0, 40, VW, 36, PAL.sky1);
+    px(0, 76, VW, 40, PAL.sky2);
+    px(0, 116, VW, VH - 116, PAL.void);
 
-    // stars
-    for (let i = 0; i < 28; i++) {
-      const x = (i * 37 + Math.floor(camX() * 0.02)) % VW;
-      const y = 4 + (i * 13) % 50;
-      if ((i + Math.floor(state.time * 2)) % 7 !== 0) px(x, y, 1, 1, PAL.bone);
+    // floating soul motes
+    for (let i = 0; i < 22; i++) {
+      const x = (i * 41 + Math.floor(state.time * 8 + camX() * 0.01)) % VW;
+      const y = 8 + (i * 17) % 90;
+      if ((i + Math.floor(state.time * 3)) % 5 !== 0) px(x, y, 1, 1, i % 3 ? PAL.goldDk : PAL.glow);
     }
 
-    // blocky full moon + shadow bite
-    const mx = Math.floor(240 - (camX() * 0.02) / SCALE);
-    px(mx + 2, 12, 8, 2, PAL.bone);
-    px(mx, 14, 12, 8, PAL.bone);
-    px(mx + 2, 22, 8, 2, PAL.bone);
-    px(mx + 5, 13, 7, 8, PAL.sky0);
-    px(mx + 6, 14, 5, 6, PAL.sky1);
-
-    // far towers parallax
-    const scroll = Math.floor((camX() * 0.2) / SCALE);
-    for (let i = -1; i < 8; i++) {
-      const x = i * 48 - (scroll % 48);
-      px(x + 8, 48, 18, 92, PAL.brickDk);
-      px(x + 12, 36, 10, 14, PAL.brickDk);
-      px(x + 14, 56, 3, 5, PAL.bloodDk);
-      px(x + 14, 70, 3, 5, PAL.bloodDk);
-      px(x + 6, 48, 2, 92, PAL.mortar);
+    // distant cavern pillars
+    const scroll = Math.floor((camX() * 0.18) / SCALE);
+    for (let i = -1; i < 9; i++) {
+      const x = i * 44 - (scroll % 44);
+      px(x + 10, 30, 14, 110, PAL.brickDk);
+      px(x + 12, 22, 10, 10, PAL.brick);
+      // teal vein
+      px(x + 15, 50, 2, 18, PAL.goldDk);
+      px(x + 15, 80, 2, 12, PAL.moss);
     }
 
-    // mid wall strip
-    px(0, 100, VW, 20, PAL.brickDk);
-    for (let x = 0; x < VW; x += 8) {
-      px(x, 100, 7, 9, PAL.brick);
-      px(x + 1, 102, 2, 2, PAL.brickLt);
-      px(x, 109, 7, 9, PAL.brick);
+    // soft fog band
+    for (let x = 0; x < VW; x += 4) {
+      if ((x / 4 + Math.floor(state.time)) % 3 !== 0) px(x, 108, 3, 6, PAL.fog);
     }
 
-    // chapel
+    // mid stone wall
+    px(0, 100, VW, 22, PAL.brickDk);
+    for (let x = 0; x < VW; x += 10) {
+      px(x, 100, 9, 10, PAL.brick);
+      px(x + 2, 103, 2, 2, PAL.brickLt);
+      px(x, 110, 9, 10, PAL.stone);
+      if ((x / 10) % 4 === 0) px(x + 3, 106, 2, 8, PAL.goldDk);
+    }
+
+    // chapel → ruined shrine with soul glow
     const chapel = sx(1260);
     if (chapel > -60 && chapel < VW + 10) {
       px(chapel, 78, 52, 62, PAL.brickDk);
-      // roof triangle (steps)
       for (let i = 0; i < 14; i++) {
         px(chapel + 26 - i * 2, 64 + i, 4 + i * 4, 1, PAL.brick);
       }
       px(chapel + 22, 95, 10, 45, PAL.mortar);
-      px(chapel + 8, 86, 6, 12, PAL.blood);
+      px(chapel + 8, 86, 6, 12, PAL.goldDk);
       px(chapel + 38, 86, 6, 12, PAL.goldDk);
-      px(chapel + 9, 88, 4, 4, PAL.gold);
-      px(chapel + 39, 88, 4, 4, PAL.blood);
+      px(chapel + 9, 88, 4, 4, PAL.glow);
+      px(chapel + 39, 88, 4, 4, PAL.glow);
+      // floating mote above shrine
+      px(chapel + 25, 72 + (Math.sin(state.time * 2) > 0 ? 0 : 1), 2, 2, PAL.glow);
     }
 
-    // boss gate
+    // boss gate — black gates with soul lanterns
     const gate = sx(2480);
     if (gate > -80 && gate < VW) {
       px(gate, 70, 12, 70, PAL.brickDk);
       px(gate + 66, 70, 12, 70, PAL.brickDk);
       px(gate + 2, 82, 8, 14, PAL.goldDk);
       px(gate + 68, 82, 8, 14, PAL.goldDk);
+      px(gate + 4, 86, 4, 4, PAL.glow);
+      px(gate + 70, 86, 4, 4, PAL.glow);
       px(gate + 14, 100, 50, 4, PAL.moss);
     }
+
+    // vignette sides
+    px(0, 0, 6, VH, PAL.black);
+    px(VW - 6, 0, 6, VH, PAL.black);
   }
 
   function drawGroundTile(x, y) {
-    px(x, y, 8, 3, PAL.stone);
-    px(x, y + 3, 8, 5, PAL.brick);
+    px(x, y, 8, 3, PAL.stoneLt);
+    px(x, y + 3, 8, 5, PAL.stone);
     px(x, y + 1, 8, 1, PAL.mortar);
     px(x + 1, y + 4, 2, 2, PAL.brickLt);
     px(x, y + 8, 8, 8, PAL.brickDk);
     px(x + 2, y + 10, 3, 2, PAL.mortar);
     px(x, y + 16, 8, VH - (y + 16), PAL.void);
     if (((x / 8) | 0) % 3 === 0) px(x + 2, y - 1, 3, 1, PAL.moss);
+    if (((x / 8) | 0) % 5 === 0) px(x + 3, y + 2, 1, 3, PAL.goldDk);
   }
 
   function drawSolids() {
@@ -968,8 +981,8 @@
       px(cx, 128, 1, 10, PAL.brickDk);
       const on = Math.sin(state.time * 10 + i) > -0.2;
       if (on) {
-        px(cx - 1, 126, 3, 3, PAL.candle);
-        px(cx, 125, 1, 1, PAL.white);
+        px(cx - 1, 126, 3, 3, PAL.goldDk);
+        px(cx, 125, 1, 1, PAL.glow);
       }
     }
   }
@@ -995,9 +1008,9 @@
         const startX = flip ? x + 1 : x + 9;
         for (let i = 0; i < len; i++) {
           const yy = hy + ((i % 3) === 1 ? -1 : 0);
-          px(flip ? startX - i : startX + i, yy, 1, 1, i % 2 ? PAL.gold : PAL.goldDk);
+          px(flip ? startX - i : startX + i, yy, 1, 1, i % 2 ? PAL.glow : PAL.gold);
         }
-        px(flip ? hx : hx + len - 1, hy - 1, 2, 3, PAL.bone);
+        px(flip ? hx : hx + len - 1, hy - 1, 2, 3, PAL.white);
       }
     } else {
       px(flip ? x : x + 9, y + 7, 2, 2, PAL.goldDk);
@@ -1109,12 +1122,12 @@
     // hunter pose
     blitSprite(VW / 2 - 5, 110, SPR_HUNTER, MAP_HUNTER, false);
     for (let i = 0; i < 16; i++) {
-      px(VW / 2 + 5 + i, 116 + (i % 3 === 0 ? -1 : 0), 1, 1, i % 2 ? PAL.gold : PAL.goldDk);
+      px(VW / 2 + 5 + i, 116 + (i % 3 === 0 ? -1 : 0), 1, 1, i % 2 ? PAL.glow : PAL.gold);
     }
-    g.fillStyle = PAL.gold;
+    g.fillStyle = PAL.glow;
     g.font = "8px monospace";
     g.textAlign = "center";
-    g.fillText("16-BIT VALDRAK", VW / 2, 28);
+    g.fillText("SOUL OF VALDRAK", VW / 2, 28);
     g.textAlign = "left";
   }
 

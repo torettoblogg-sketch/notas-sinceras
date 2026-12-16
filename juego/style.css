@@ -1,13 +1,13 @@
 :root {
-  --bg-deep: #0b0709;
-  --bg-mid: #1a0f14;
+  --bg-deep: #05060a;
+  --bg-mid: #0e141a;
   --blood: #8b1e2d;
-  --blood-bright: #c43c3c;
-  --gold: #c9a227;
-  --bone: #e8dcc8;
-  --mist: #6b5a62;
-  --panel: rgba(12, 7, 10, 0.92);
-  --line: rgba(201, 162, 39, 0.35);
+  --blood-bright: #c05060;
+  --gold: #7ec8c0;
+  --bone: #d8e0e4;
+  --mist: #5a6a72;
+  --panel: rgba(6, 10, 14, 0.92);
+  --line: rgba(126, 200, 192, 0.35);
 }
 
 * { box-sizing: border-box; }
@@ -16,8 +16,8 @@ html, body {
   margin: 0;
   min-height: 100%;
   background:
-    radial-gradient(1200px 600px at 50% -10%, #3a1520 0%, transparent 55%),
-    linear-gradient(180deg, #140a0e 0%, var(--bg-deep) 45%, #050305 100%);
+    radial-gradient(1000px 520px at 50% -8%, #1a3030 0%, transparent 55%),
+    linear-gradient(180deg, #0a1016 0%, var(--bg-deep) 50%, #020406 100%);
   color: var(--bone);
   font-family: "IBM Plex Sans", system-ui, sans-serif;
 }
@@ -64,12 +64,12 @@ h1 {
 
 #stage-wrap {
   position: relative;
-  border: 3px solid #3a2a18;
+  border: 2px solid #1e3030;
   outline: 1px solid var(--gold);
   box-shadow:
     0 0 0 1px rgba(0, 0, 0, 0.5),
-    0 18px 50px rgba(0, 0, 0, 0.55),
-    inset 0 0 40px rgba(80, 20, 30, 0.25);
+    0 18px 50px rgba(0, 0, 0, 0.65),
+    inset 0 0 50px rgba(40, 80, 80, 0.2);
   background: #000;
   overflow: hidden;
   image-rendering: pixelated;
@@ -91,16 +91,9 @@ h1 {
   position: absolute;
   inset: 0;
   background:
-    repeating-linear-gradient(
-      to bottom,
-      rgba(0, 0, 0, 0.12) 0,
-      rgba(0, 0, 0, 0.12) 1px,
-      transparent 1px,
-      transparent 3px
-    ),
-    radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.35) 100%);
-  mix-blend-mode: multiply;
-  opacity: 0.85;
+    radial-gradient(ellipse at center, transparent 50%, rgba(0, 0, 0, 0.45) 100%),
+    radial-gradient(ellipse at 50% 30%, rgba(100, 200, 190, 0.06), transparent 55%);
+  opacity: 0.9;
 }
 
 #hud {
@@ -160,14 +153,14 @@ h1 {
   display: block;
   height: 100%;
   width: 100%;
-  background: linear-gradient(90deg, #5a1018, var(--blood-bright));
+  background: linear-gradient(90deg, #3a1820, var(--blood-bright));
   transform-origin: left center;
   transform: scaleX(1);
 }
 
 .bar.xp { width: 5.5rem; }
 .bar.xp i {
-  background: linear-gradient(90deg, #4a3a12, var(--gold));
+  background: linear-gradient(90deg, #1a4040, var(--gold));
 }
 
 .panel {
@@ -229,8 +222,8 @@ button.choice:focus-visible {
 }
 
 button.choice.primary {
-  background: linear-gradient(180deg, #6b1a24, #3a0c12);
-  border-color: rgba(196, 60, 60, 0.55);
+  background: linear-gradient(180deg, #1a4040, #0c2020);
+  border-color: rgba(126, 200, 192, 0.55);
 }
 
 button.choice.ghost {

@@ -1,6 +1,6 @@
 # Juramento Nocturno — prototipo
 
-Vertical slice de acción lateral estilo Castlevania **16-bit** (buffer 320×180 + upscale nearest-neighbor) con rol ligero y una decisión que cambia el final de la run.
+Vertical slice de acción lateral estilo Castlevania con **atmósfera inspirada en Hollow Knight** (paleta soul/teal, cavernas, silueta de caballero — arte propio, sin assets oficiales de Team Cherry). Buffer 320×180 + upscale. Rol ligero y una decisión que cambia el final de la run.
 
 ## Cómo jugar
 
