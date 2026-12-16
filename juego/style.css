@@ -72,15 +72,12 @@ h1 {
     inset 0 0 50px rgba(40, 80, 80, 0.2);
   background: #000;
   overflow: hidden;
-  image-rendering: pixelated;
 }
 
 #game {
   display: block;
   width: 100%;
   height: auto;
-  image-rendering: pixelated;
-  image-rendering: crisp-edges;
   background: #000;
   cursor: crosshair;
   touch-action: none;

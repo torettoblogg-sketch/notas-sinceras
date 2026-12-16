@@ -719,461 +719,455 @@
     state.cameraX = Math.max(0, Math.min(state.cameraX, 3200 - W));
   }
 
-  // ——— 16-bit look: low-res buffer (320×180) → nearest-neighbor upscale ———
-  const SCALE = 3;
-  const VW = W / SCALE;
-  const VH = H / SCALE;
-  const low = document.createElement("canvas");
-  low.width = VW;
-  low.height = VH;
-  const g = low.getContext("2d");
-  g.imageSmoothingEnabled = false;
 
-  // Hollow Knight–inspired palette (original art, not Team Cherry assets)
-  const PAL = {
-    void: "#05060a",
-    sky0: "#0a0e14",
-    sky1: "#101820",
-    sky2: "#162028",
-    brick: "#1e2830",
-    brickDk: "#12181e",
-    brickLt: "#2e3a44",
-    mortar: "#0c1014",
-    stone: "#2a343c",
-    stoneLt: "#3e4c56",
-    gold: "#7ec8c0", // soul teal
-    goldDk: "#3a7a74",
-    blood: "#c05060",
-    bloodDk: "#602030",
-    bone: "#d8e0e4",
-    boneDk: "#8a989e",
-    cape: "#141820",
-    armor: "#1a222a",
-    skin: "#c8d0d4",
-    hair: "#0a0c10",
-    bat: "#4a6070",
-    batDk: "#2a3844",
-    boss: "#243038",
-    bossRage: "#503040",
-    moss: "#2a4840",
-    candle: "#a8e8e0",
-    white: "#eef4f6",
-    black: "#000000",
-    glow: "#9ef0e8",
-    fog: "#1a2830",
+  // ——— Modern indie look (full-res, soft lighting, asset backgrounds) ———
+  const assets = {
+    bg: new Image(),
+    knight: new Image(),
+    boss: new Image(),
   };
+  assets.bg.src = "assets/valdrak_cavern_bg.jpg";
+  assets.knight.src = "assets/valdrak_knight.jpg";
+  assets.boss.src = "assets/valdrak_boss.jpg";
+  const keyedCache = new WeakMap();
 
-  function camX() {
-    return Math.floor(state.cameraX / SCALE) * SCALE;
+  function keyedSprite(img, threshold = 30) {
+    if (!img || !img.width) return null;
+    if (keyedCache.has(img)) return keyedCache.get(img);
+    const c = document.createElement("canvas");
+    c.width = img.width;
+    c.height = img.height;
+    const cctx = c.getContext("2d");
+    cctx.drawImage(img, 0, 0);
+    const data = cctx.getImageData(0, 0, c.width, c.height);
+    const px = data.data;
+    for (let i = 0; i < px.length; i += 4) {
+      const lum = (px[i] + px[i + 1] + px[i + 2]) / 3;
+      if (lum < threshold) px[i + 3] = 0;
+      else if (lum < threshold + 20) px[i + 3] = Math.floor(((lum - threshold) / 20) * 255);
+    }
+    cctx.putImageData(data, 0, 0);
+    keyedCache.set(img, c);
+    return c;
   }
 
-  function sx(worldX) {
-    return Math.floor((worldX - camX()) / SCALE);
+  function softOrb(x, y, r, rgba, a = 1) {
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, rgba);
+    g.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.save();
+    ctx.globalAlpha = a;
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
   }
 
-  function sy(worldY) {
-    return Math.floor(worldY / SCALE);
-  }
-
-  function px(x, y, w, h, color) {
-    g.fillStyle = color;
-    g.fillRect(x | 0, y | 0, Math.max(1, w | 0), Math.max(1, h | 0));
-  }
-
-  /** rows of chars → pixels. . transparent, letters map to palette keys via map */
-  function blitSprite(ox, oy, rows, map, flip) {
-    const h = rows.length;
-    const w = rows[0].length;
-    for (let y = 0; y < h; y++) {
-      for (let x = 0; x < w; x++) {
-        const ch = rows[y][flip ? w - 1 - x : x];
-        if (ch === "." || ch === " ") continue;
-        const c = map[ch];
-        if (c) px(ox + x, oy + y, 1, 1, c);
+  function drawParallaxBg(cam) {
+    ctx.fillStyle = "#05060a";
+    ctx.fillRect(0, 0, W, H);
+    if (assets.bg.width) {
+      const layers = [
+        { z: 0.12, a: 0.45, s: 1.08, y: -30 },
+        { z: 0.35, a: 0.7, s: 1.14, y: -10 },
+        { z: 0.7, a: 1, s: 1.2, y: 0 },
+      ];
+      for (const L of layers) {
+        const dw = W * L.s;
+        const dh = H * L.s;
+        const ox = -cam * L.z;
+        ctx.save();
+        ctx.globalAlpha = L.a;
+        // tile-ish cover
+        const img = assets.bg;
+        const ir = img.width / img.height;
+        const tr = dw / dh;
+        let sw = img.width, sh = img.height, sx = 0, sy = 0;
+        if (ir > tr) { sw = img.height * tr; sx = (img.width - sw) / 2; }
+        else { sh = img.width / tr; sy = (img.height - sh) / 2; }
+        ctx.drawImage(img, sx, sy, sw, sh, ox - (dw - W) * 0.3, L.y - (dh - H) / 2, dw, dh);
+        ctx.restore();
       }
+    } else {
+      const g = ctx.createLinearGradient(0, 0, 0, H);
+      g.addColorStop(0, "#0a1218");
+      g.addColorStop(1, "#05060a");
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, W, H);
+    }
+
+    // ambient soul shafts
+    ctx.save();
+    ctx.globalCompositeOperation = "lighter";
+    const shaftX = 520 + Math.sin(state.time * 0.35) * 60 - cam * 0.05;
+    const shaft = ctx.createLinearGradient(shaftX, 0, shaftX - 100, H);
+    shaft.addColorStop(0, "rgba(126,200,192,0.10)");
+    shaft.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = shaft;
+    ctx.beginPath();
+    ctx.moveTo(shaftX - 40, 0);
+    ctx.lineTo(shaftX + 100, 0);
+    ctx.lineTo(shaftX + 20, H);
+    ctx.lineTo(shaftX - 160, H);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+
+    // floating motes
+    for (let i = 0; i < 24; i++) {
+      const x = ((i * 97 + state.time * 12 - cam * 0.2) % (W + 40)) - 20;
+      const y = 40 + (i * 37) % 280;
+      softOrb(x, y, 3 + (i % 3), "rgba(158,240,232,0.9)", 0.25 + (i % 4) * 0.08);
     }
   }
 
-  // Small horned knight + cloak (original silhouette, HK mood)
-  const SPR_HUNTER = [
-    "...h..h...",
-    "...hhhh...",
-    "..hooooh..",
-    "..h.ww.h..",
-    "...hhhh...",
-    "..cccccc..",
-    ".cc.aa.cc.",
-    "cc..aa..cc",
-    "c...aa...c",
-    "....aa....",
-    "....a.a...",
-    "....b.b...",
-    "...bb.bb..",
-  ];
-  const MAP_HUNTER = {
-    h: PAL.hair, o: PAL.black, w: PAL.white, c: PAL.cape, a: PAL.armor, b: PAL.brickDk,
-  };
-
-  const SPR_BAT_A = [
-    "bb...bb",
-    ".bbGbb.",
-    "..bGb..",
-    "...w...",
-  ];
-  const SPR_BAT_B = [
-    ".b...b.",
-    "bb.G.bb",
-    ".bbGbb.",
-    "...w...",
-  ];
-  const MAP_BAT = { b: PAL.batDk, G: PAL.bat, w: PAL.glow };
-
-  // Crawling husk / bug warrior
-  const SPR_SKEL = [
-    "..gggg..",
-    ".g.ww.g.",
-    "..gggg..",
-    "...aa...",
-    ".aaaaaa.",
-    "a..aa..a",
-    "...aa...",
-    "..a..a..",
-    "..a..a..",
-    ".aa..aa.",
-  ];
-  const MAP_SKEL = { g: PAL.boneDk, w: PAL.glow, a: PAL.stone };
-
-  const SPR_BOSS = [
-    ".g....g.",
-    ".ggwwgg.",
-    "..bbbb..",
-    ".b.ww.b.",
-    ".bbbbbb.",
-    "..b..b..",
-    ".BBBBBB.",
-    ".B.BB.B.",
-    ".B.BB.B.",
-    "..B..B..",
-    "..B..B..",
-    ".BB..BB.",
-  ];
-  const MAP_BOSS = {
-    g: PAL.goldDk, b: PAL.boss, B: PAL.brickLt, w: PAL.glow,
-  };
-  const MAP_BOSS_RAGE = {
-    g: PAL.blood, b: PAL.bossRage, B: PAL.bloodDk, w: PAL.white,
-  };
-
-  const SPR_ELIAS = [
-    "...hh...",
-    "..hooh..",
-    "..hweh..",
-    "...hh...",
-    "..aaaa..",
-    "...a.a..",
-    "...b.b..",
-  ];
-  const MAP_ELIAS = { h: PAL.hair, o: PAL.black, w: PAL.white, e: PAL.glow, a: PAL.stone, b: PAL.brickDk };
-
-  function drawBackground() {
-    // Deep cavern bands
-    px(0, 0, VW, 40, PAL.sky0);
-    px(0, 40, VW, 36, PAL.sky1);
-    px(0, 76, VW, 40, PAL.sky2);
-    px(0, 116, VW, VH - 116, PAL.void);
-
-    // floating soul motes
-    for (let i = 0; i < 22; i++) {
-      const x = (i * 41 + Math.floor(state.time * 8 + camX() * 0.01)) % VW;
-      const y = 8 + (i * 17) % 90;
-      if ((i + Math.floor(state.time * 3)) % 5 !== 0) px(x, y, 1, 1, i % 3 ? PAL.goldDk : PAL.glow);
-    }
-
-    // distant cavern pillars
-    const scroll = Math.floor((camX() * 0.18) / SCALE);
-    for (let i = -1; i < 9; i++) {
-      const x = i * 44 - (scroll % 44);
-      px(x + 10, 30, 14, 110, PAL.brickDk);
-      px(x + 12, 22, 10, 10, PAL.brick);
-      // teal vein
-      px(x + 15, 50, 2, 18, PAL.goldDk);
-      px(x + 15, 80, 2, 12, PAL.moss);
-    }
-
-    // soft fog band
-    for (let x = 0; x < VW; x += 4) {
-      if ((x / 4 + Math.floor(state.time)) % 3 !== 0) px(x, 108, 3, 6, PAL.fog);
-    }
-
-    // mid stone wall
-    px(0, 100, VW, 22, PAL.brickDk);
-    for (let x = 0; x < VW; x += 10) {
-      px(x, 100, 9, 10, PAL.brick);
-      px(x + 2, 103, 2, 2, PAL.brickLt);
-      px(x, 110, 9, 10, PAL.stone);
-      if ((x / 10) % 4 === 0) px(x + 3, 106, 2, 8, PAL.goldDk);
-    }
-
-    // chapel → ruined shrine with soul glow
-    const chapel = sx(1260);
-    if (chapel > -60 && chapel < VW + 10) {
-      px(chapel, 78, 52, 62, PAL.brickDk);
-      for (let i = 0; i < 14; i++) {
-        px(chapel + 26 - i * 2, 64 + i, 4 + i * 4, 1, PAL.brick);
-      }
-      px(chapel + 22, 95, 10, 45, PAL.mortar);
-      px(chapel + 8, 86, 6, 12, PAL.goldDk);
-      px(chapel + 38, 86, 6, 12, PAL.goldDk);
-      px(chapel + 9, 88, 4, 4, PAL.glow);
-      px(chapel + 39, 88, 4, 4, PAL.glow);
-      // floating mote above shrine
-      px(chapel + 25, 72 + (Math.sin(state.time * 2) > 0 ? 0 : 1), 2, 2, PAL.glow);
-    }
-
-    // boss gate — black gates with soul lanterns
-    const gate = sx(2480);
-    if (gate > -80 && gate < VW) {
-      px(gate, 70, 12, 70, PAL.brickDk);
-      px(gate + 66, 70, 12, 70, PAL.brickDk);
-      px(gate + 2, 82, 8, 14, PAL.goldDk);
-      px(gate + 68, 82, 8, 14, PAL.goldDk);
-      px(gate + 4, 86, 4, 4, PAL.glow);
-      px(gate + 70, 86, 4, 4, PAL.glow);
-      px(gate + 14, 100, 50, 4, PAL.moss);
-    }
-
-    // vignette sides
-    px(0, 0, 6, VH, PAL.black);
-    px(VW - 6, 0, 6, VH, PAL.black);
-  }
-
-  function drawGroundTile(x, y) {
-    px(x, y, 8, 3, PAL.stoneLt);
-    px(x, y + 3, 8, 5, PAL.stone);
-    px(x, y + 1, 8, 1, PAL.mortar);
-    px(x + 1, y + 4, 2, 2, PAL.brickLt);
-    px(x, y + 8, 8, 8, PAL.brickDk);
-    px(x + 2, y + 10, 3, 2, PAL.mortar);
-    px(x, y + 16, 8, VH - (y + 16), PAL.void);
-    if (((x / 8) | 0) % 3 === 0) px(x + 2, y - 1, 3, 1, PAL.moss);
-    if (((x / 8) | 0) % 5 === 0) px(x + 3, y + 2, 1, 3, PAL.goldDk);
-  }
-
-  function drawSolids() {
+  function drawSolids(cam) {
     for (const s of state.solids) {
-      const x = sx(s.x);
-      const y = sy(s.y);
-      const w = Math.ceil(s.w / SCALE);
-      if (x + w < 0 || x > VW) continue;
+      const x = s.x - cam;
+      if (x + s.w < -40 || x > W + 40) continue;
       if (s.kind === "plat") {
-        px(x, y, w, 2, PAL.stoneLt);
-        px(x, y + 2, w, 3, PAL.brick);
-        px(x, y + 1, w, 1, PAL.mortar);
+        ctx.fillStyle = "rgba(40,55,65,0.92)";
+        roundRect(x, s.y, s.w, s.h, 4);
+        ctx.fill();
+        ctx.fillStyle = "rgba(126,200,192,0.35)";
+        ctx.fillRect(x + 4, s.y + 2, s.w - 8, 2);
+        softOrb(x + s.w / 2, s.y, 30, "rgba(126,200,192,0.25)", 0.2);
       } else if (s.y >= 400) {
-        for (let tx = -8; tx < w + 8; tx += 8) drawGroundTile(x + tx, y);
+        // soft ground band
+        const g = ctx.createLinearGradient(0, s.y - 8, 0, H);
+        g.addColorStop(0, "rgba(30,42,50,0)");
+        g.addColorStop(0.08, "rgba(28,40,48,0.95)");
+        g.addColorStop(0.25, "#121820");
+        g.addColorStop(1, "#05060a");
+        ctx.fillStyle = g;
+        ctx.fillRect(x, s.y - 8, s.w, H - s.y + 8);
+        // moss/teal edge
+        ctx.fillStyle = "rgba(90,140,130,0.35)";
+        for (let tx = 0; tx < s.w; tx += 48) {
+          ctx.fillRect(x + tx + 8, s.y - 3, 18, 3);
+        }
       }
     }
 
-    // pixel candles
-    for (let i = 0; i < 20; i++) {
-      const cx = sx(160 + i * 150);
-      if (cx < -4 || cx > VW) continue;
-      px(cx, 128, 1, 10, PAL.brickDk);
-      const on = Math.sin(state.time * 10 + i) > -0.2;
-      if (on) {
-        px(cx - 1, 126, 3, 3, PAL.goldDk);
-        px(cx, 125, 1, 1, PAL.glow);
-      }
+    // lanterns
+    for (let i = 0; i < 18; i++) {
+      const lx = 180 + i * 160 - cam;
+      if (lx < -20 || lx > W + 20) continue;
+      ctx.fillStyle = "#1a2228";
+      ctx.fillRect(lx, 390, 3, 28);
+      const pulse = 0.55 + Math.sin(state.time * 3 + i) * 0.25;
+      softOrb(lx + 1.5, 386, 16, "rgba(158,240,232,0.85)", pulse * 0.55);
+      ctx.fillStyle = `rgba(200,255,245,${0.7 * pulse})`;
+      ctx.beginPath();
+      ctx.arc(lx + 1.5, 388, 2.5, 0, Math.PI * 2);
+      ctx.fill();
     }
   }
 
-  function drawPlayer() {
-    if (player.invuln > 0 && Math.floor(state.time * 18) % 2 === 0) return;
-    const x = sx(player.x) - 1;
-    const y = sy(player.y) - 2;
-    const flip = player.facing < 0;
-    const map = player.flash > 0
-      ? { h: PAL.white, s: PAL.white, o: PAL.black, c: PAL.white, a: PAL.white, b: PAL.white }
-      : MAP_HUNTER;
-    // shadow
-    px(x + 2, y + 12, 6, 1, PAL.black);
-    blitSprite(x, y, SPR_HUNTER, map, flip);
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
 
+  function drawPlayer(cam) {
+    if (player.invuln > 0 && Math.floor(state.time * 20) % 2 === 0) return;
+    const x = player.x - cam;
+    const y = player.y;
+    const flip = player.facing < 0;
+    const spr = keyedSprite(assets.knight);
+
+    // soft shadow
+    ctx.fillStyle = "rgba(0,0,0,0.4)";
+    ctx.beginPath();
+    ctx.ellipse(x + player.w / 2, y + player.h + 2, 16, 5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    softOrb(x + player.w / 2, y + 12, 40, "rgba(126,200,192,0.35)", 0.25);
+
+    if (spr) {
+      const h = 78;
+      const w = h * (spr.width / spr.height);
+      ctx.save();
+      if (flip) {
+        ctx.translate(x + player.w / 2, 0);
+        ctx.scale(-1, 1);
+        ctx.drawImage(spr, -w / 2, y - 28, w, h);
+      } else {
+        ctx.drawImage(spr, x + player.w / 2 - w / 2, y - 28, w, h);
+      }
+      if (player.flash > 0) {
+        ctx.globalCompositeOperation = "lighter";
+        ctx.globalAlpha = 0.4;
+        if (flip) ctx.drawImage(spr, -w / 2, y - 28, w, h);
+        else ctx.drawImage(spr, x + player.w / 2 - w / 2, y - 28, w, h);
+      }
+      ctx.restore();
+    } else {
+      // fallback soft knight
+      ctx.fillStyle = player.flash > 0 ? "#fff" : "#141820";
+      ctx.beginPath();
+      ctx.ellipse(x + 11, y + 22, 10, 16, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#e8f0f2";
+      ctx.beginPath();
+      ctx.arc(x + 11, y + 8, 7, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#0a0c10";
+      ctx.fillRect(x + 8, y + 6, 2, 3);
+      ctx.fillRect(x + 13, y + 6, 2, 3);
+    }
+
+    // soul whip
     if (player.whipT > 0) {
       const hit = whipHitbox();
       if (hit) {
-        const hx = sx(hit.x);
-        const hy = sy(hit.y) + 2;
-        const len = Math.max(2, Math.floor(hit.w / SCALE));
-        const startX = flip ? x + 1 : x + 9;
-        for (let i = 0; i < len; i++) {
-          const yy = hy + ((i % 3) === 1 ? -1 : 0);
-          px(flip ? startX - i : startX + i, yy, 1, 1, i % 2 ? PAL.glow : PAL.gold);
-        }
-        px(flip ? hx : hx + len - 1, hy - 1, 2, 3, PAL.white);
+        const hx = hit.x - cam;
+        ctx.save();
+        ctx.strokeStyle = "rgba(158,240,232,0.95)";
+        ctx.lineWidth = 2.5;
+        ctx.shadowColor = "#7ec8c0";
+        ctx.shadowBlur = 14;
+        ctx.beginPath();
+        const startX = flip ? x : x + player.w;
+        const endX = flip ? hx : hx + hit.w;
+        ctx.moveTo(startX, y + 16);
+        ctx.quadraticCurveTo((startX + endX) / 2, y - 10, endX, y + 18);
+        ctx.stroke();
+        softOrb(endX, y + 18, 14, "rgba(158,240,232,0.9)", 0.6);
+        ctx.restore();
       }
-    } else {
-      px(flip ? x : x + 9, y + 7, 2, 2, PAL.goldDk);
     }
   }
 
-  function drawEnemy(e) {
-    const x = sx(e.x);
-    const y = sy(e.y);
-    if (x < -20 || x > VW + 10) return;
+  function drawEnemy(e, cam) {
+    const x = e.x - cam;
+    if (x < -80 || x > W + 80) return;
     const flash = e.hurt > 0;
 
     if (e.type === "bat") {
-      const flap = Math.sin(state.time * 14 + e.t) > 0;
-      const map = flash ? { b: PAL.white, B: PAL.white, r: PAL.blood } : MAP_BAT;
-      blitSprite(x, y, flap ? SPR_BAT_A : SPR_BAT_B, map, false);
+      const wing = Math.sin(state.time * 14 + e.t) * 10;
+      softOrb(x + 10, e.y + 8, 18, "rgba(100,140,160,0.35)", 0.35);
+      ctx.fillStyle = flash ? "#fff" : "#4a6070";
+      ctx.beginPath();
+      ctx.ellipse(x + 10, e.y + 8, 9, 6, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.moveTo(x + 2, e.y + 8);
+      ctx.quadraticCurveTo(x - 12, e.y + 8 - wing, x + 2, e.y + 14);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.moveTo(x + 18, e.y + 8);
+      ctx.quadraticCurveTo(x + 32, e.y + 8 - wing, x + 18, e.y + 14);
+      ctx.fill();
+      ctx.fillStyle = "#9ef0e8";
+      ctx.fillRect(x + 7, e.y + 6, 2, 2);
+      ctx.fillRect(x + 12, e.y + 6, 2, 2);
     } else if (e.type === "skel") {
-      const map = flash ? { w: PAL.white } : MAP_SKEL;
-      blitSprite(x, y - 1, SPR_SKEL, map, e.facing < 0);
-      // bone sword
-      px(e.facing > 0 ? x + 7 : x - 2, y + 4, 4, 1, flash ? PAL.white : PAL.boneDk);
+      softOrb(x + 11, e.y + 16, 24, "rgba(126,200,192,0.2)", 0.25);
+      ctx.fillStyle = flash ? "#fff" : "#8a989e";
+      roundRect(x + 4, e.y + 10, 14, 22, 4);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(x + 11, e.y + 8, 7, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#0a0c10";
+      ctx.fillRect(x + 8, e.y + 6, 2, 3);
+      ctx.fillRect(x + 13, e.y + 6, 2, 3);
+      ctx.fillStyle = flash ? "#fff" : "#7ec8c0";
+      ctx.fillRect(x + (e.facing > 0 ? 16 : -6), e.y + 16, 12, 2);
     } else if (e.type === "boss") {
-      const map = flash
-        ? { g: PAL.white, b: PAL.white, B: PAL.white, r: PAL.blood }
-        : e.enraged
-          ? MAP_BOSS_RAGE
-          : MAP_BOSS;
-      blitSprite(x - 1, y - 4, SPR_BOSS, map, e.facing < 0);
+      const spr = keyedSprite(assets.boss);
+      softOrb(x + 18, e.y + 20, 70, e.enraged ? "rgba(200,80,90,0.35)" : "rgba(126,200,192,0.3)", 0.4);
+      if (spr) {
+        const h = 140;
+        const w = h * (spr.width / spr.height);
+        ctx.save();
+        if (e.facing < 0) {
+          ctx.translate(x + e.w / 2, 0);
+          ctx.scale(-1, 1);
+          ctx.drawImage(spr, -w / 2, e.y - 50, w, h);
+        } else {
+          ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 50, w, h);
+        }
+        if (flash) {
+          ctx.globalCompositeOperation = "lighter";
+          ctx.globalAlpha = 0.35;
+          if (e.facing < 0) ctx.drawImage(spr, -w / 2, e.y - 50, w, h);
+          else ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 50, w, h);
+        }
+        ctx.restore();
+      } else {
+        ctx.fillStyle = flash ? "#fff" : e.enraged ? "#503040" : "#243038";
+        roundRect(x, e.y, e.w, e.h, 6);
+        ctx.fill();
+      }
       // HP bar
-      const bw = 18;
-      px(x - 2, y - 8, bw, 2, PAL.black);
-      px(x - 2, y - 8, Math.max(1, Math.floor(bw * (e.hp / e.maxHp))), 2, PAL.blood);
-      px(x - 2, y - 9, bw, 1, PAL.goldDk);
-      g.fillStyle = PAL.gold;
-      g.font = "5px monospace";
-      g.fillText(e.enraged ? "CAPATAZ!!" : "CAPATAZ", x - 2, y - 10);
+      const bw = 64;
+      ctx.fillStyle = "rgba(0,0,0,0.55)";
+      roundRect(x - 10, e.y - 28, bw, 8, 3);
+      ctx.fill();
+      ctx.fillStyle = e.enraged ? "#c05060" : "#7ec8c0";
+      roundRect(x - 10, e.y - 28, bw * (e.hp / e.maxHp), 8, 3);
+      ctx.fill();
+      ctx.fillStyle = "#7ec8c0";
+      ctx.font = "600 11px Cinzel, serif";
+      ctx.fillText(e.enraged ? "Capataz enfurecido" : "Capataz de Valdrak", x - 10, e.y - 34);
     }
 
     if (e.type !== "boss" && e.hp < e.maxHp) {
-      const bw = 8;
-      px(x, y - 3, bw, 1, PAL.black);
-      px(x, y - 3, Math.max(1, Math.floor(bw * (e.hp / e.maxHp))), 1, PAL.blood);
+      ctx.fillStyle = "rgba(0,0,0,0.45)";
+      ctx.fillRect(x, e.y - 10, e.w, 4);
+      ctx.fillStyle = "#c05060";
+      ctx.fillRect(x, e.y - 10, e.w * (e.hp / e.maxHp), 4);
     }
   }
 
-  function drawEliasHint() {
+  function drawEliasHint(cam) {
     if (!state.decisionDone || state.path !== "mercy" || !state.bossSpawned) return;
     const boss = state.entities.find((e) => e.type === "boss" && !e.dead);
     if (!boss) return;
-    const x = sx(boss.x - 70);
-    const y = sy(420 - 36);
-    blitSprite(x, y, SPR_ELIAS, MAP_ELIAS, false);
-    g.fillStyle = PAL.gold;
-    g.font = "5px monospace";
-    g.fillText("ELIAS", x, y - 2);
+    const x = boss.x - 80 - cam;
+    const y = 420 - 40;
+    softOrb(x + 12, y + 10, 28, "rgba(126,200,192,0.3)", 0.35);
+    ctx.fillStyle = "#1a222a";
+    roundRect(x + 4, y + 10, 16, 24, 4);
+    ctx.fill();
+    ctx.fillStyle = "#e8f0f2";
+    ctx.beginPath();
+    ctx.arc(x + 12, y + 8, 6, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "#7ec8c0";
+    ctx.font = "600 11px IBM Plex Sans, sans-serif";
+    ctx.fillText("Elias", x, y - 6);
   }
 
-  function drawDecisionNpc() {
+  function drawDecisionNpc(cam) {
     if (state.decisionDone) return;
     const t = state.triggers.find((tr) => tr.id === "decision");
     if (!t) return;
-    const x = sx(t.x);
-    // wounded Elias on floor
-    px(x + 6, 136, 10, 3, PAL.armor);
-    px(x + 14, 134, 4, 3, PAL.skin);
-    px(x + 8, 137, 3, 1, PAL.blood);
+    const x = t.x - cam;
+    softOrb(x + 40, 380, 50, "rgba(126,200,192,0.25)", 0.4);
+    ctx.fillStyle = "#1a222a";
+    ctx.fillRect(x + 20, 400, 34, 14);
+    ctx.fillStyle = "#e8f0f2";
+    ctx.beginPath();
+    ctx.arc(x + 48, 402, 6, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "#c05060";
+    ctx.fillRect(x + 30, 404, 10, 3);
     if (Math.abs(player.x - t.x) < 140) {
-      g.fillStyle = PAL.gold;
-      g.font = "6px monospace";
-      const bob = Math.floor(Math.sin(state.time * 4) * 1);
-      g.fillText("! DECISION", x - 4, 118 + bob);
+      ctx.fillStyle = "#7ec8c0";
+      ctx.font = "600 14px Cinzel, serif";
+      ctx.fillText("Acércate — decisión", x - 10, 360 + Math.sin(state.time * 3) * 3);
     }
   }
 
-  function drawFx() {
+  function drawFx(cam) {
     for (const p of state.particles) {
-      const x = sx(p.x);
-      const y = sy(p.y);
-      px(x, y, 1, 1, p.color === "#c9a227" ? PAL.gold : p.color === "#c43c3c" ? PAL.blood : PAL.bone);
+      softOrb(p.x - cam, p.y, Math.max(2, p.size * 2), p.color === "#c9a227" || p.color.includes("c9") ? "rgba(126,200,192,0.9)" : p.color === "#c43c3c" ? "rgba(192,80,96,0.9)" : "rgba(220,230,235,0.9)", Math.max(0, p.life * 1.5));
     }
-    g.textAlign = "center";
-    g.font = "6px monospace";
     for (const f of state.floats) {
-      g.globalAlpha = Math.max(0, Math.min(1, f.t));
-      g.fillStyle = f.color.includes("7ec8") ? "#60c090" : f.color.includes("c9a") ? PAL.gold : PAL.bone;
-      g.fillText(f.text, sx(f.x), sy(f.y));
-      g.globalAlpha = 1;
+      ctx.globalAlpha = Math.max(0, f.t);
+      ctx.fillStyle = f.color.includes("7ec8") ? "#7ec8a3" : f.color.includes("c9a") || f.color.includes("c9") ? "#7ec8c0" : "#e8f0f2";
+      ctx.font = "600 13px IBM Plex Sans, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(f.text, f.x - cam, f.y);
+      ctx.textAlign = "left";
+      ctx.globalAlpha = 1;
     }
-    g.textAlign = "left";
-
     if (state.messageT > 0 && state.message) {
-      px(20, VH - 18, VW - 40, 12, PAL.black);
-      px(20, VH - 18, VW - 40, 1, PAL.goldDk);
-      g.fillStyle = PAL.bone;
-      g.font = "6px monospace";
-      g.textAlign = "center";
-      g.fillText(state.message.slice(0, 52), VW / 2, VH - 9);
-      g.textAlign = "left";
+      ctx.fillStyle = "rgba(5,8,12,0.72)";
+      roundRect(W / 2 - 240, H - 64, 480, 42, 8);
+      ctx.fill();
+      ctx.strokeStyle = "rgba(126,200,192,0.35)";
+      ctx.stroke();
+      ctx.fillStyle = "#d8e0e4";
+      ctx.font = "13px IBM Plex Sans, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(state.message, W / 2, H - 38);
+      ctx.textAlign = "left";
     }
+  }
+
+  function drawVignette() {
+    const vig = ctx.createRadialGradient(W / 2, H * 0.45, H * 0.15, W / 2, H * 0.5, H * 0.78);
+    vig.addColorStop(0, "rgba(0,0,0,0)");
+    vig.addColorStop(1, "rgba(0,0,0,0.55)");
+    ctx.fillStyle = vig;
+    ctx.fillRect(0, 0, W, H);
+    // floor fog
+    const fog = ctx.createLinearGradient(0, H * 0.65, 0, H);
+    fog.addColorStop(0, "rgba(10,20,24,0)");
+    fog.addColorStop(1, "rgba(5,8,10,0.55)");
+    ctx.fillStyle = fog;
+    ctx.fillRect(0, 0, W, H);
   }
 
   function drawTitleBackdrop() {
-    // freeze cam for title art
     const saved = state.cameraX;
-    state.cameraX = 400;
-    drawBackground();
-    drawSolids();
+    state.cameraX = 420;
+    drawParallaxBg(state.cameraX);
+    drawSolids(state.cameraX);
     state.cameraX = saved;
-    // hunter pose
-    blitSprite(VW / 2 - 5, 110, SPR_HUNTER, MAP_HUNTER, false);
-    for (let i = 0; i < 16; i++) {
-      px(VW / 2 + 5 + i, 116 + (i % 3 === 0 ? -1 : 0), 1, 1, i % 2 ? PAL.glow : PAL.gold);
+    // knight center
+    const spr = keyedSprite(assets.knight);
+    if (spr) {
+      const h = 220;
+      const w = h * (spr.width / spr.height);
+      softOrb(W / 2, H * 0.55, 120, "rgba(126,200,192,0.35)", 0.45);
+      ctx.drawImage(spr, W / 2 - w / 2, H * 0.38, w, h);
     }
-    g.fillStyle = PAL.glow;
-    g.font = "8px monospace";
-    g.textAlign = "center";
-    g.fillText("SOUL OF VALDRAK", VW / 2, 28);
-    g.textAlign = "left";
-  }
-
-  function present() {
-    ctx.imageSmoothingEnabled = false;
-    if (state.shake > 0) {
-      const ox = ((Math.random() * 2) | 0) - 0;
-      const oy = ((Math.random() * 2) | 0) - 0;
-      ctx.drawImage(low, ox * SCALE, oy * SCALE, W, H);
-    } else {
-      ctx.drawImage(low, 0, 0, W, H);
-    }
+    drawVignette();
+    ctx.fillStyle = "rgba(126,200,192,0.85)";
+    ctx.font = "600 13px Cinzel, serif";
+    ctx.textAlign = "center";
+    ctx.fillText("INDIE · ATMÓSFERA CONTEMPORÁNEA", W / 2, 48);
+    ctx.textAlign = "left";
   }
 
   function renderScene(fullPlay) {
-    g.imageSmoothingEnabled = false;
-    drawBackground();
-    drawSolids();
-    if (fullPlay) drawDecisionNpc();
-    for (const e of state.entities) if (!e.dead) drawEnemy(e);
-    drawEliasHint();
-    if (state.mode !== "title") drawPlayer();
-    drawFx();
+    const cam = state.cameraX;
+    drawParallaxBg(cam);
+    drawSolids(cam);
+    if (fullPlay) drawDecisionNpc(cam);
+    for (const e of state.entities) if (!e.dead) drawEnemy(e, cam);
+    drawEliasHint(cam);
+    if (state.mode !== "title") drawPlayer(cam);
+    drawFx(cam);
+    drawVignette();
     if (fullPlay) {
-      g.fillStyle = PAL.goldDk;
-      g.font = "5px monospace";
+      ctx.fillStyle = "rgba(126,200,192,0.55)";
+      ctx.font = "600 12px Cinzel, serif";
       const labels = [
-        { x: 100, t: "ATRIO" },
-        { x: 1280, t: "CAPILLA" },
-        { x: 2550, t: "PATIO" },
+        { x: 100, t: "Atrio" },
+        { x: 1280, t: "Capilla Rota" },
+        { x: 2550, t: "Patio del Capataz" },
       ];
       for (const l of labels) {
-        const x = sx(l.x);
-        if (x > 0 && x < VW - 20) g.fillText(l.t, x, 22);
+        const x = l.x - cam;
+        if (x > 0 && x < W - 40) ctx.fillText(l.t, x, 78);
       }
     }
   }
 
   function render() {
+    ctx.save();
+    if (state.shake > 0) {
+      ctx.translate((Math.random() - 0.5) * 6, (Math.random() - 0.5) * 6);
+    }
+    ctx.imageSmoothingEnabled = true;
     if (state.mode === "title") {
       drawTitleBackdrop();
-      present();
+      ctx.restore();
       return;
     }
     renderScene(state.mode === "play");
-    present();
+    ctx.restore();
   }
 
   // Loop
