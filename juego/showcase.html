@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juramento Nocturno — muestra visual</title>
+  <meta name="description" content="Muestra del potencial visual: atmósfera tipo Hollow Knight con arte propio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="showcase.css">
+</head>
+<body>
+  <div id="wrap">
+    <header>
+      <div>
+        <p class="eyebrow">Muestra visual · potencial gráfico</p>
+        <h1>Almas de Valdrak</h1>
+      </div>
+      <p class="note">Inspirado en la atmósfera de Hollow Knight — arte propio, sin assets oficiales. No es el prototipo jugable; es una demo de presentación.</p>
+    </header>
+
+    <div id="stage">
+      <canvas id="fx" width="1280" height="720" aria-label="Muestra visual"></canvas>
+      <div id="caption">
+        <strong id="cap-title">Cargando…</strong>
+        <span id="cap-sub"></span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="index.html">← Volver al prototipo jugable</a>
+      <button type="button" class="btn primary" id="replay">Repetir escena</button>
+    </div>
+  </div>
+  <script src="showcase.js"></script>
+</body>
+</html>

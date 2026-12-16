@@ -13,7 +13,9 @@ python3 -m http.server 8080
 
 Abre [http://localhost:8080](http://localhost:8080).
 
-En GitHub Pages / CriticGaming: `/juego/`.
+**Muestra visual** (atmósfera Hollow Knight, arte propio): [http://localhost:8080/showcase.html](http://localhost:8080/showcase.html)
+
+En GitHub Pages / CriticGaming: `/juego/` y `/juego/showcase.html`.
 
 ### Controles
 
