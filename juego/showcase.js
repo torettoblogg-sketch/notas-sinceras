@@ -18,6 +18,32 @@
   imgs.knight.src = "assets/valdrak_knight.jpg";
   imgs.boss.src = "assets/valdrak_boss.jpg";
 
+  const keyed = new WeakMap();
+
+  /** Make near-black JPG backgrounds transparent so sprites composite cleanly. */
+  function keyedSprite(img, threshold = 28) {
+    if (!img.width) return null;
+    if (keyed.has(img)) return keyed.get(img);
+    const c = document.createElement("canvas");
+    c.width = img.width;
+    c.height = img.height;
+    const cctx = c.getContext("2d");
+    cctx.drawImage(img, 0, 0);
+    const data = cctx.getImageData(0, 0, c.width, c.height);
+    const px = data.data;
+    for (let i = 0; i < px.length; i += 4) {
+      const lum = (px[i] + px[i + 1] + px[i + 2]) / 3;
+      if (lum < threshold) {
+        px[i + 3] = 0;
+      } else if (lum < threshold + 18) {
+        px[i + 3] = Math.floor(((lum - threshold) / 18) * 255);
+      }
+    }
+    cctx.putImageData(data, 0, 0);
+    keyed.set(img, c);
+    return c;
+  }
+
   let ready = 0;
   const need = 3;
   function onReady() {
@@ -171,21 +197,20 @@
 
   function drawSprite(img, nx, ny, scale, bobT) {
     if (!img.width) return;
+    const src = keyedSprite(img) || img;
     const bob = Math.sin(bobT * 2.2) * 6;
     const h = H * scale;
     const w = h * (img.width / img.height);
     const x = W * nx - w / 2;
     const y = H * ny - h / 2 + bob;
-    // soft ground shadow
     ctx.save();
     ctx.fillStyle = "rgba(0,0,0,0.45)";
     ctx.beginPath();
     ctx.ellipse(x + w / 2, y + h * 0.92, w * 0.28, 10, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
-    // slight teal rim light behind
     drawSoftOrb(x + w * 0.5, y + h * 0.4, w * 0.55, "rgba(126,200,192,0.35)", 0.35);
-    ctx.drawImage(img, x, y, w, h);
+    ctx.drawImage(src, x, y, w, h);
     return { x: x + w * 0.72, y: y + h * 0.48, w, h, left: x, top: y };
   }
 
@@ -225,14 +250,16 @@
       drawSoftOrb(d.x, d.y + Math.sin(state.time + d.x) * 8, d.r, "rgba(80,120,130,0.5)", d.a * scene.mist);
     }
 
-    // Boss then knight (depth)
-    if (scene.boss) {
+    const ended = state.time >= total - 0.05;
+
+    // Boss then knight — hide on end card to avoid text overlap
+    if (scene.boss && !ended) {
       drawSprite(imgs.boss, scene.boss.x, scene.boss.y, scene.boss.scale, state.time * 0.7);
       drawSoftOrb(W * scene.boss.x, H * (scene.boss.y - 0.05), 160, "rgba(126,200,192,0.5)", 0.2);
     }
 
     let knightBox = null;
-    if (scene.knight) {
+    if (scene.knight && !ended) {
       knightBox = drawSprite(
         imgs.knight,
         scene.knight.x,
@@ -311,14 +338,14 @@
     ctx.shadowBlur = 0;
 
     if (state.time >= total) {
-      ctx.fillStyle = "rgba(0,0,0,0.35)";
+      ctx.fillStyle = "rgba(0,0,0,0.72)";
       ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = "#7ec8c0";
-      ctx.font = "600 22px Cinzel, serif";
+      ctx.font = "600 28px Cinzel, serif";
       ctx.textAlign = "center";
-      ctx.fillText("Fin de la muestra", W / 2, H / 2);
+      ctx.fillText("Fin de la muestra", W / 2, H / 2 - 8);
       ctx.fillStyle = "#a8b4b8";
-      ctx.font = "14px IBM Plex Sans, sans-serif";
+      ctx.font = "15px IBM Plex Sans, sans-serif";
       ctx.fillText("Pulsa «Repetir escena» o vuelve al prototipo jugable", W / 2, H / 2 + 28);
       ctx.textAlign = "left";
     }
