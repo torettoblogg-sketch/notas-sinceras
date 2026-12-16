@@ -20,8 +20,8 @@
 
   const keyed = new WeakMap();
 
-  /** Make near-black JPG backgrounds transparent so sprites composite cleanly. */
-  function keyedSprite(img, threshold = 28) {
+  /** Punch only edge-connected void; keep dark armor/cape. */
+  function keyedSprite(img, threshold = 18) {
     if (!img.width) return null;
     if (keyed.has(img)) return keyed.get(img);
     const c = document.createElement("canvas");
@@ -31,13 +31,44 @@
     cctx.drawImage(img, 0, 0);
     const data = cctx.getImageData(0, 0, c.width, c.height);
     const px = data.data;
-    for (let i = 0; i < px.length; i += 4) {
-      const lum = (px[i] + px[i + 1] + px[i + 2]) / 3;
-      if (lum < threshold) {
-        px[i + 3] = 0;
-      } else if (lum < threshold + 18) {
-        px[i + 3] = Math.floor(((lum - threshold) / 18) * 255);
-      }
+    const w = c.width;
+    const h = c.height;
+    const n = w * h;
+    const bg = new Uint8Array(n);
+    const isVoid = (i) => {
+      const o = i * 4;
+      return (px[o] + px[o + 1] + px[o + 2]) / 3 < threshold;
+    };
+    const stack = [];
+    const push = (x, y) => {
+      if (x < 0 || y < 0 || x >= w || y >= h) return;
+      const i = y * w + x;
+      if (bg[i] || !isVoid(i)) return;
+      bg[i] = 1;
+      stack.push(i);
+    };
+    for (let x = 0; x < w; x++) {
+      push(x, 0);
+      push(x, h - 1);
+    }
+    for (let y = 0; y < h; y++) {
+      push(0, y);
+      push(w - 1, y);
+    }
+    while (stack.length) {
+      const i = stack.pop();
+      const x = i % w;
+      const y = (i / w) | 0;
+      push(x + 1, y);
+      push(x - 1, y);
+      push(x, y + 1);
+      push(x, y - 1);
+    }
+    for (let i = 0; i < n; i++) {
+      if (!bg[i]) continue;
+      const o = i * 4;
+      const lum = (px[o] + px[o + 1] + px[o + 2]) / 3;
+      px[o + 3] = lum < threshold * 0.55 ? 0 : Math.floor((lum / threshold) * 180);
     }
     cctx.putImageData(data, 0, 0);
     keyed.set(img, c);

@@ -735,7 +735,8 @@
   assets.skel.src = "assets/valdrak_skel.jpg";
   const keyedCache = new WeakMap();
 
-  function keyedSprite(img, threshold = 30) {
+  /** Remove only the void background (edge-connected dark pixels), keep dark armor. */
+  function keyedSprite(img, threshold = 18) {
     if (!img || !img.width) return null;
     if (keyedCache.has(img)) return keyedCache.get(img);
     const c = document.createElement("canvas");
@@ -745,10 +746,46 @@
     cctx.drawImage(img, 0, 0);
     const data = cctx.getImageData(0, 0, c.width, c.height);
     const px = data.data;
-    for (let i = 0; i < px.length; i += 4) {
-      const lum = (px[i] + px[i + 1] + px[i + 2]) / 3;
-      if (lum < threshold) px[i + 3] = 0;
-      else if (lum < threshold + 20) px[i + 3] = Math.floor(((lum - threshold) / 20) * 255);
+    const w = c.width;
+    const h = c.height;
+    const n = w * h;
+    const bg = new Uint8Array(n); // 1 = background to punch
+    const isVoid = (i) => {
+      const o = i * 4;
+      return (px[o] + px[o + 1] + px[o + 2]) / 3 < threshold;
+    };
+    const stack = [];
+    const push = (x, y) => {
+      if (x < 0 || y < 0 || x >= w || y >= h) return;
+      const i = y * w + x;
+      if (bg[i] || !isVoid(i)) return;
+      bg[i] = 1;
+      stack.push(i);
+    };
+    // Seed from image border only
+    for (let x = 0; x < w; x++) {
+      push(x, 0);
+      push(x, h - 1);
+    }
+    for (let y = 0; y < h; y++) {
+      push(0, y);
+      push(w - 1, y);
+    }
+    while (stack.length) {
+      const i = stack.pop();
+      const x = i % w;
+      const y = (i / w) | 0;
+      push(x + 1, y);
+      push(x - 1, y);
+      push(x, y + 1);
+      push(x, y - 1);
+    }
+    for (let i = 0; i < n; i++) {
+      if (!bg[i]) continue;
+      const o = i * 4;
+      const lum = (px[o] + px[o + 1] + px[o + 2]) / 3;
+      if (lum < threshold * 0.55) px[o + 3] = 0;
+      else px[o + 3] = Math.floor((lum / threshold) * 180);
     }
     cctx.putImageData(data, 0, 0);
     keyedCache.set(img, c);
@@ -880,35 +917,37 @@
   }
 
   function drawPlayer(cam) {
-    if (player.invuln > 0 && Math.floor(state.time * 20) % 2 === 0) return;
+    // Only flicker when actually hurt, not during start grace
+    if (player.invuln > 0 && player.invuln < INVULN && Math.floor(state.time * 20) % 2 === 0) return;
     const x = player.x - cam;
     const y = player.y;
     const flip = player.facing < 0;
     const spr = keyedSprite(assets.knight);
 
-    // soft shadow
-    ctx.fillStyle = "rgba(0,0,0,0.4)";
+    // soft shadow + warm rim so dark armor reads on dark halls
+    ctx.fillStyle = "rgba(0,0,0,0.45)";
     ctx.beginPath();
-    ctx.ellipse(x + player.w / 2, y + player.h + 2, 16, 5, 0, 0, Math.PI * 2);
+    ctx.ellipse(x + player.w / 2, y + player.h + 2, 22, 6, 0, 0, Math.PI * 2);
     ctx.fill();
-    softOrb(x + player.w / 2, y + 12, 40, "rgba(126,200,192,0.35)", 0.25);
+    softOrb(x + player.w / 2, y + 8, 70, "rgba(180,60,80,0.45)", 0.45);
+    softOrb(x + player.w / 2, y + 16, 40, "rgba(201,162,39,0.35)", 0.35);
 
     if (spr) {
-      const h = 78;
+      const h = 110;
       const w = h * (spr.width / spr.height);
       ctx.save();
       if (flip) {
         ctx.translate(x + player.w / 2, 0);
         ctx.scale(-1, 1);
-        ctx.drawImage(spr, -w / 2, y - 28, w, h);
+        ctx.drawImage(spr, -w / 2, y - 58, w, h);
       } else {
-        ctx.drawImage(spr, x + player.w / 2 - w / 2, y - 28, w, h);
+        ctx.drawImage(spr, x + player.w / 2 - w / 2, y - 58, w, h);
       }
       if (player.flash > 0) {
         ctx.globalCompositeOperation = "lighter";
         ctx.globalAlpha = 0.4;
-        if (flip) ctx.drawImage(spr, -w / 2, y - 28, w, h);
-        else ctx.drawImage(spr, x + player.w / 2 - w / 2, y - 28, w, h);
+        if (flip) ctx.drawImage(spr, -w / 2, y - 58, w, h);
+        else ctx.drawImage(spr, x + player.w / 2 - w / 2, y - 58, w, h);
       }
       ctx.restore();
     } else {
