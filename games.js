@@ -1,5 +1,74 @@
 const GAMES = [
   {
+    "id": "rayman-legends-retold",
+    "title": "Rayman Legends Retold",
+    "year": 2026,
+    "developer": "Ubisoft Montpellier / Ubisoft Milan",
+    "platforms": "Nintendo Switch 2, PC, PlayStation 5, Xbox Series X|S",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "rayman legends retold origins plataformas platformer",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/442a7a88ce56547b328c32a66b24f511f166f01e/library_capsule.jpg",
+    "coverPosition": "center",
+    "photos": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/extras/bf295e1a400793bf4a3122ffc3abf2ff.avif?t=1796401127",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/extras/2641c34edd7ee1ecd4bdb74587b2b717.avif?t=1796401127",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/extras/2003836b799c294341fc39f25214dd9c.avif?t=1796401127",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/extras/e051d191b5c17e33581685abdd284153.avif?t=1796401127"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=BMMjk0lLbKs",
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": 85,
+      "url": "https://www.metacritic.com/game/rayman-legends-retold/critic-reviews/?platform=nintendo-switch-2"
+    },
+    "scores": {
+      "innovation": 8,
+      "graphics": 8,
+      "sound": 9,
+      "story": 7,
+      "gameplay": 10
+    },
+    "editorialScore": 9,
+    "text": {
+      "es": {
+        "verdict": "Mucho más que un lavado de cara: uno de los mejores diseños de niveles de un plataformas 2D, reconstruido con una presentación tridimensional preciosa.",
+        "review": [
+          "A diferencia de otros lanzamientos que sí apuestan por el cartucho completo, Rayman Legends Retold llega a Nintendo Switch 2 en formato físico mediante una tarjeta llave de juego (Game-Key Card), por lo que necesitamos descargar el contenido para poder jugar.",
+          "La edición estándar cuesta 39,99 € e incluye Rayman Legends Retold y Rayman Origins: Enhanced Edition. La edición Deluxe digital sube a 49,99 € y añade el pack Retro, con cuatro atuendos, y una galería de arte. También existe una edición física de lanzamiento para tiendas, con mapa impreso del Claro de los Sueños, tres litografías y estuche, aunque en Switch 2 sigue utilizando una tarjeta llave.",
+          "Innovación. No considero que Rayman Legends Retold reinvente el plataformas 2D, porque su base sigue siendo la del clásico de 2013, pero tampoco me parece una simple remasterización. Ubisoft ha reconstruido los escenarios en 3D con el motor Snowdrop, ha añadido un nuevo reino, cuatro niveles musicales, cuatro fases de vuelo sobre dragones, una historia ampliada con cinemáticas dobladas y un mundo central mucho más elaborado. Es una reinterpretación ambiciosa, aunque reconozco que parte de su atractivo procede de un diseño que ya era extraordinario. Por eso valoro más el esfuerzo de ampliación que una innovación puramente jugable.",
+          "Gráficos. El cambio visual me ha convencido mucho más de lo que esperaba. Los escenarios tienen profundidad, una iluminación más rica y multitud de detalles, pero Rayman, Globox, Bárbara y el Gran Mínimo conservan su expresividad y ese humor visual tan característico. En algunos momentos parece que estoy jugando dentro de una película de animación.",
+          "En Nintendo Switch 2, el objetivo anunciado es de 1080p y 60 FPS en modo portátil y salida 4K con DLSS y 60 FPS en modo televisor. Sin embargo, no quiero venderlo como un 4K nativo: el análisis técnico de Digital Foundry describe una imagen final más cercana a 1080p que a 4K, concesiones gráficas y tiempos de carga de unos nueve segundos. En la práctica, noto la imagen algo suave o ligeramente borrosa en ambos modos, especialmente si la comparo con Rayman Origins: Enhanced Edition, incluido en el paquete y mucho más nítido. A cambio, los 60 FPS se mantienen sólidos durante casi toda la aventura, algo que para mí es más importante en un plataformas de precisión.",
+          "Sonido. El apartado sonoro me parece uno de los grandes triunfos de esta edición. Christophe Héral recupera los temas más reconocibles y la banda sonora se amplía con nuevas composiciones, entre ellas aportaciones de Grant Kirkhope. Los niveles musicales siguen siendo mis favoritos: saltar, golpear y esquivar al ritmo de la música produce una satisfacción que muy pocos plataformas consiguen. También agradezco el doblaje completo al castellano. No convierte la aventura en una película, pero da más personalidad a los protagonistas y hace que las nuevas cinemáticas se integren mejor en el conjunto.",
+          "Historia. La trama gira alrededor de la corrupción que amenaza el Claro de los Sueños. Rayman y sus compañeros deben recorrer los distintos reinos, rescatar a los diminutos y enfrentarse a una amenaza oculta en la Tierra de los No-tan-muertos. Me gusta que ahora exista un villano con mayor presencia, un final ampliado y más contexto para cada mundo, pero sigo pensando que la historia es el apartado menos sobresaliente. Cumple su función, aporta humor y continuidad, aunque nunca alcanza el nivel de brillantez del diseño de niveles. Algunas cinemáticas, además, pueden cortar ligeramente el ritmo cuando lo que realmente quiero es seguir saltando.",
+          "Gameplay. Aquí es donde Rayman Legends Retold me gana por completo. Correr, saltar, planear, trepar, balancearme y encadenar ataques sigue siendo una delicia. El control responde con precisión y cada nivel introduce una idea nueva antes de que la anterior pueda cansarme. Hay fases tradicionales, puzles ambientales, contrarrelojes, niveles musicales, desafíos de habilidad y secciones sobre dragones que casi parecen un juego de disparos sobre raíles.",
+          "La campaña principal tiene una duración de unas diez horas, pero completar todo lo que ofrece eleva fácilmente esa cifra al doble: niveles invadidos, versiones de 8 bits de las fases musicales, desafíos diarios, semanales y mensuales en la Cueva de las Pruebas, más de setenta atuendos y el regreso de Kung Fútbol Evo. También podéis jugar en cooperativo local con hasta tres personas más, una opción que encaja perfectamente con el caos y el humor de Rayman.",
+          "No todo es perfecto. La nueva profundidad visual hace que, en algunos saltos, calcular las distancias resulte menos intuitivo que en el original. Echo en falta los atuendos de Mario y Luigi de anteriores versiones de Nintendo y los controles táctiles de Murphy de Wii U. Además, los antiguos niveles de regreso a Origins han desaparecido, aunque la inclusión de Rayman Origins: Enhanced Edition como juego completo compensa con creces esa ausencia."
+        ],
+        "closing": "Para mí, Rayman Legends Retold es mucho más que un lavado de cara. Conserva uno de los mejores diseños de niveles que he jugado en un plataformas 2D, lo reconstruye con una presentación tridimensional preciosa, añade contenido de calidad e incluye otro juego completo por 39,99 €. La tarjeta llave, la imagen algo borrosa en Switch 2 y una historia que sigue siendo sencilla le impiden alcanzar la perfección, pero el conjunto me parece sobresaliente: un 9/10. Nota final editorial: 9/10 (media de los cinco apartados: 8,4/10)."
+      },
+      "en": {
+        "verdict": "Much more than a facelift: some of the finest 2D platforming level design, rebuilt with beautiful three-dimensional visuals.",
+        "review": [
+          "Unlike releases that include the entire game on the cartridge, Rayman Legends Retold comes to Nintendo Switch 2 physically on a Game-Key Card, so the content must be downloaded before playing.",
+          "The Standard Edition costs €39.99 and includes Rayman Legends Retold and Rayman Origins: Enhanced Edition. The digital Deluxe Edition costs €49.99 and adds the Retro Pack with four costumes and an art gallery. A physical launch edition is also available at retailers, with a printed map of the Glade of Dreams, three lithographs and a case, although the Switch 2 version still uses a Game-Key Card.",
+          "Innovation. I do not think Rayman Legends Retold reinvents the 2D platformer, because its foundation remains the 2013 classic, but it is not merely a remaster either. Ubisoft has rebuilt the environments in 3D using Snowdrop, added a new realm, four musical levels, four dragon-riding stages, an expanded story with voiced cutscenes and a much more elaborate central hub. It is an ambitious reinterpretation, although part of its appeal comes from already outstanding design. I therefore value the expansion more than purely gameplay innovation.",
+          "Graphics. The visual overhaul has won me over more than I expected. Environments have depth, richer lighting and numerous details, while Rayman, Globox, Barbara and Grand Minimus retain their expressiveness and distinctive visual humour. At times it feels as though I am playing inside an animated film.",
+          "On Nintendo Switch 2, the advertised targets are 1080p at 60 FPS in handheld mode and 4K output with DLSS at 60 FPS in TV mode. However, I would not call it native 4K: Digital Foundry's technical analysis describes an image closer to 1080p than 4K, visual compromises and loading times of around nine seconds. In practice, the image looks slightly soft or blurry in both modes, especially compared with the much sharper included Rayman Origins: Enhanced Edition. In return, 60 FPS remains solid throughout most of the adventure, which matters more to me in a precision platformer.",
+          "Sound. The audio is one of the great triumphs of this edition. Christophe Héral brings back familiar themes and the soundtrack is expanded with new compositions, including contributions from Grant Kirkhope. Musical levels remain my favourites: jumping, hitting and dodging to the rhythm produces a sense of satisfaction that very few platformers achieve. I also appreciate the full Castilian Spanish voice acting. It does not turn the adventure into a film, but gives the characters more personality and helps the new cutscenes fit into the experience.",
+          "Story. Corruption threatens the Glade of Dreams. Rayman and his companions must travel across the realms, rescue the Teensies and confront a hidden threat in the Land of the Livid Dead. I like the more prominent villain, expanded ending and additional context for each world, but the story is still the least outstanding element. It does its job, adds humour and continuity, yet never matches the brilliance of the level design. Some cutscenes also slightly interrupt the pace when all I want is to keep jumping.",
+          "Gameplay. This is where Rayman Legends Retold completely wins me over. Running, jumping, gliding, climbing, swinging and chaining attacks remain a joy. Controls are precise, and each level introduces a fresh idea before the previous one can become tiresome. There are traditional stages, environmental puzzles, time trials, musical levels, skill challenges and dragon sections that almost feel like on-rails shooters.",
+          "The main campaign takes around ten hours, but completing everything can easily double that figure: invaded levels, 8-bit versions of musical stages, daily, weekly and monthly challenges in the Cave of Trials, more than seventy costumes and the return of Kung Foot Evo. You can also play local co-op with up to three friends, which fits Rayman's chaos and humour perfectly.",
+          "Not everything is perfect. The new visual depth makes judging distances on some jumps less intuitive than in the original. I miss the Mario and Luigi costumes from earlier Nintendo releases and the Wii U touch controls for Murphy. The old Back to Origins levels have also disappeared, although including Rayman Origins: Enhanced Edition as a complete game more than makes up for their absence."
+        ],
+        "closing": "For me, Rayman Legends Retold is far more than a facelift. It preserves some of the best level design I have experienced in a 2D platformer, rebuilds it with beautiful three-dimensional visuals, adds worthwhile content and includes another full game for €39.99. The Game-Key Card, slightly blurry Switch 2 image and still-simple story keep it from perfection, but the overall experience is outstanding: 9/10. Final editorial rating: 9/10 (average of the five criteria: 8.4/10)."
+      }
+    }
+  },
+  {
     "id": "red-dead-redemption-2",
     "title": "Red Dead Redemption 2",
     "year": 2019,
