@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Juramento Nocturno — prototipo</title>
+  <meta name="description" content="Vertical slice Castlevania + rol: combate lateral, XP y una decisión que cambia el final de la noche.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="shell">
+    <header class="top">
+      <div>
+        <p class="eyebrow">Prototipo · CriticGaming Lab</p>
+        <h1>Juramento Nocturno</h1>
+      </div>
+      <p class="tagline">Castillo de Valdrak · acción lateral con rol y juramentos</p>
+    </header>
+
+    <div id="stage-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Área de juego"></canvas>
+
+      <div id="hud" hidden>
+        <div class="hud-row">
+          <div class="stat">
+            <span class="label">Vida</span>
+            <div class="bar"><i id="hp-fill"></i></div>
+            <span id="hp-text">0/0</span>
+          </div>
+          <div class="stat compact">
+            <span class="label">Nv</span>
+            <strong id="lvl-text">1</strong>
+          </div>
+          <div class="stat">
+            <span class="label">XP</span>
+            <div class="bar xp"><i id="xp-fill"></i></div>
+            <span id="xp-text">0/40</span>
+          </div>
+        </div>
+        <div class="hud-row secondary">
+          <span>ATQ <strong id="atk-text">0</strong></span>
+          <span>DEF <strong id="def-text">0</strong></span>
+          <span id="path-text">Juramento: —</span>
+          <span id="relic-text"></span>
+        </div>
+      </div>
+
+      <div id="overlay" class="panel">
+        <div id="panel-title" class="panel-title">Juramento Nocturno</div>
+        <div id="panel-body" class="panel-body"></div>
+        <div id="panel-actions" class="panel-actions"></div>
+      </div>
+    </div>
+
+    <section class="help">
+      <h2>Controles</h2>
+      <ul>
+        <li><kbd>A</kbd>/<kbd>D</kbd> o flechas — mover</li>
+        <li><kbd>W</kbd> / <kbd>Espacio</kbd> / ↑ — saltar</li>
+        <li><kbd>J</kbd> / <kbd>K</kbd> / clic — látigo</li>
+        <li><kbd>Enter</kbd> — confirmar en menús</li>
+      </ul>
+      <p>Sirve esta carpeta con cualquier servidor estático. Ejemplo: <code>python3 -m http.server 8080</code> y abre <code>/juego/</code>.</p>
+    </section>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
