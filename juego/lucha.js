@@ -317,6 +317,7 @@
   Object.keys(ROSTER).forEach(loadFighterImg);
 
   const keys = new Set();
+  const attackQueue = [];
   const state = {
     mode: "title", // title | fight | roundend | matchend
     time: 0,
@@ -618,9 +619,15 @@
       f.vx *= 0.85;
     }
 
-    if (keys.has("j") || keys.has("J")) tryAttack(f, "punch");
-    if (keys.has("k") || keys.has("K")) tryAttack(f, "kick");
-    if (keys.has("l") || keys.has("L")) tryAttack(f, "special");
+    // consume queued taps first (keydown can finish before the next frame)
+    if (attackQueue.length) {
+      const kind = attackQueue.shift();
+      tryAttack(f, kind);
+    } else {
+      if (keys.has("j") || keys.has("J")) tryAttack(f, "punch");
+      if (keys.has("k") || keys.has("K")) tryAttack(f, "kick");
+      if (keys.has("l") || keys.has("L")) tryAttack(f, "special");
+    }
   }
 
   function controlAI(f, foe, dt) {
@@ -1182,7 +1189,11 @@
 
   window.addEventListener("keydown", (e) => {
     AudioFX.unlock();
+    if (e.repeat) return;
     keys.add(e.key);
+    if (e.key === "j" || e.key === "J") attackQueue.push("punch");
+    if (e.key === "k" || e.key === "K") attackQueue.push("kick");
+    if (e.key === "l" || e.key === "L") attackQueue.push("special");
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].includes(e.key)) e.preventDefault();
     if (e.key === "m" || e.key === "M") AudioFX.toggleMute();
     if (e.key === "Enter" && !overlay.hidden) {
