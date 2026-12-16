@@ -196,7 +196,7 @@
   assets.hall.src = "assets/pixel/hall-md.png";
   assets.floor.src = "assets/pixel/tiles/floor_a.png";
 
-  // Standalone fighter portraits/sprites (original anime-style) + attack poses
+  // Standalone fighter portraits/sprites + attack pose sequences (idle → mid → strike)
   const FIGHTER_IMGS = {};
   const ATTACK_POSES = ["punch", "kick", "special"];
   function fighterImgKey(id, pose) {
@@ -210,15 +210,66 @@
     FIGHTER_IMGS[key] = img;
     return img;
   }
+  function poseImg(id, pose) {
+    const img = loadFighterImg(id, pose);
+    if (img.width) return img;
+    if (pose.endsWith("_mid")) {
+      const strike = loadFighterImg(id, pose.replace("_mid", ""));
+      if (strike.width) return strike;
+    }
+    return loadFighterImg(id, "idle");
+  }
+  /** Attack progress → two frames + blend for fluid inbetweens */
+  function attackAnimBlend(f) {
+    const idle = poseImg(f.id, "idle");
+    if (f.attackT <= 0 || !ATTACK_POSES.includes(f.attackKind)) {
+      return { a: idle, b: idle, t: 0, bodyPose: "idle", hasAttackArt: false };
+    }
+    const mid = poseImg(f.id, `${f.attackKind}_mid`);
+    const strike = poseImg(f.id, f.attackKind);
+    const p = attackProgress(f);
+    // idle → mid → strike (hold) → mid → idle
+    let a = idle;
+    let b = mid;
+    let t = 0;
+    let bodyPose = `${f.attackKind}_mid`;
+    if (p < 0.2) {
+      a = idle;
+      b = mid;
+      t = p / 0.2;
+      bodyPose = t < 0.5 ? "idle" : `${f.attackKind}_mid`;
+    } else if (p < 0.4) {
+      a = mid;
+      b = strike;
+      t = (p - 0.2) / 0.2;
+      bodyPose = t < 0.5 ? `${f.attackKind}_mid` : f.attackKind;
+    } else if (p < 0.62) {
+      a = strike;
+      b = strike;
+      t = 0;
+      bodyPose = f.attackKind;
+    } else if (p < 0.82) {
+      a = strike;
+      b = mid;
+      t = (p - 0.62) / 0.2;
+      bodyPose = t < 0.5 ? f.attackKind : `${f.attackKind}_mid`;
+    } else {
+      a = mid;
+      b = idle;
+      t = (p - 0.82) / 0.18;
+      bodyPose = t < 0.5 ? `${f.attackKind}_mid` : "idle";
+    }
+    t = Math.max(0, Math.min(1, t));
+    // smoothstep for less snappy blends
+    t = t * t * (3 - 2 * t);
+    return { a, b, t, bodyPose, hasAttackArt: true };
+  }
   function resolveBodyPose(f) {
-    if (f.attackT > 0 && ATTACK_POSES.includes(f.attackKind)) return f.attackKind;
-    return "idle";
+    return attackAnimBlend(f).bodyPose;
   }
   function fighterSprite(f) {
-    const pose = resolveBodyPose(f);
-    const posed = loadFighterImg(f.id, pose);
-    if (posed.width) return posed;
-    return loadFighterImg(f.id, "idle");
+    const { a, b, t } = attackAnimBlend(f);
+    return t < 0.5 ? a : b;
   }
 
   const ROSTER = {
@@ -333,7 +384,10 @@
 
   Object.keys(ROSTER).forEach((id) => {
     loadFighterImg(id, "idle");
-    for (const pose of ATTACK_POSES) loadFighterImg(id, pose);
+    for (const pose of ATTACK_POSES) {
+      loadFighterImg(id, pose);
+      loadFighterImg(id, `${pose}_mid`);
+    }
   });
 
   const keys = new Set();
@@ -899,13 +953,14 @@
   }
 
   function fighterDrawPose(f) {
-    const bodyPose = resolveBodyPose(f);
-    const img = fighterSprite(f);
+    const blend = attackAnimBlend(f);
+    const bodyPose = blend.bodyPose;
+    const img = blend.t < 0.5 ? blend.a : blend.b;
     if (!img.width) return null;
     const progress = f.attackT > 0 ? attackProgress(f) : 0;
     const walking = f.onGround && Math.abs(f.vx) > 40 && f.attackT <= 0;
     const bob = walking ? Math.sin(state.time * 14) * 3 : f.attackT > 0 ? 0 : Math.sin(state.time * 3) * 1.2;
-    const hasAttackArt = bodyPose !== "idle";
+    const hasAttackArt = blend.hasAttackArt;
 
     // Real pose PNGs carry the body language — keep motion accents mild so art isn't warped
     let squashX = 1;
@@ -952,8 +1007,11 @@
     const dw = (img.width / img.height) * f.h * crouchSquash * squashX;
     const cx = f.x + f.w / 2 + lunge;
     const footY = f.y + f.h + bob + lift;
+    const dwA = (blend.a.width / blend.a.height) * f.h * crouchSquash * squashX;
+    const dwB = (blend.b.width / blend.b.height) * f.h * crouchSquash * squashX;
     return {
       img,
+      blend,
       progress,
       bodyPose,
       hasAttackArt,
@@ -964,11 +1022,33 @@
       lift,
       dw,
       dh,
+      dwA,
+      dwB,
       cx,
       footY,
       dx: cx - dw / 2,
       dy: footY - dh,
     };
+  }
+
+  function drawSpriteFacing(img, flip, cx, footY, dw, dh, rot, alpha = 1) {
+    if (!img || !img.width || alpha <= 0.01) return;
+    const dx = cx - dw / 2;
+    const dy = footY - dh;
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.imageSmoothingEnabled = true;
+    ctx.translate(cx, footY);
+    ctx.rotate(rot);
+    ctx.translate(-cx, -footY);
+    if (flip) {
+      ctx.translate(dx + dw / 2, 0);
+      ctx.scale(-1, 1);
+      ctx.drawImage(img, -dw / 2, dy, dw, dh);
+    } else {
+      ctx.drawImage(img, dx, dy, dw, dh);
+    }
+    ctx.restore();
   }
 
   function drawAttackLimb(f, pose) {
@@ -1034,62 +1114,39 @@
   function drawFighter(f) {
     const pose = fighterDrawPose(f);
     if (!pose) return;
-    const { img, progress, rot, lunge, dw, dh, cx, footY, dx, dy } = pose;
+    const { img, blend, progress, rot, lunge, dw, dh, dwA, dwB, cx, footY } = pose;
     const flip = f.facing < 0;
+    const shadowW = Math.max(dw, dwA || dw, dwB || dw);
 
     // shadow
     ctx.fillStyle = "rgba(0,0,0,0.35)";
     ctx.beginPath();
-    ctx.ellipse(f.x + f.w / 2 + lunge * 0.35, GROUND + 2, dw * 0.3, 9, 0, 0, Math.PI * 2);
+    ctx.ellipse(f.x + f.w / 2 + lunge * 0.35, GROUND + 2, shadowW * 0.3, 9, 0, 0, Math.PI * 2);
     ctx.fill();
 
-    // afterimages during strike / special
+    // afterimages during strike / special (use dominant frame)
     if (f.attackT > 0 && progress > 0.18 && progress < 0.75) {
       const ghosts = f.attackKind === "special" ? 4 : 3;
       for (let g = ghosts; g >= 1; g--) {
         const ox = -f.facing * g * 22;
-        ctx.save();
-        ctx.globalAlpha = 0.28 / g;
-        ctx.imageSmoothingEnabled = true;
-        const gdx = dx + ox;
-        ctx.translate(cx + ox, footY);
-        ctx.rotate(rot * 0.7);
-        ctx.translate(-(cx + ox), -footY);
-        if (flip) {
-          ctx.translate(gdx + dw / 2, 0);
-          ctx.scale(-1, 1);
-          ctx.drawImage(img, -dw / 2, dy, dw, dh);
-        } else {
-          ctx.drawImage(img, gdx, dy, dw, dh);
-        }
-        ctx.restore();
+        drawSpriteFacing(img, flip, cx + ox, footY, dw, dh, rot * 0.7, 0.22 / g);
       }
     }
 
     if (!(f.flash > 0 && Math.floor(state.time * 28) % 2 === 0)) {
-      ctx.save();
-      ctx.imageSmoothingEnabled = true;
-      ctx.translate(cx, footY);
-      ctx.rotate(rot);
-      ctx.translate(-cx, -footY);
-      if (flip) {
-        ctx.translate(dx + dw / 2, 0);
-        ctx.scale(-1, 1);
-        ctx.drawImage(img, -dw / 2, dy, dw, dh);
-        if (f.flash > 0) {
-          ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = 0.4;
-          ctx.drawImage(img, -dw / 2, dy, dw, dh);
-        }
+      // Crossfade inbetween frames for fluid attack motion
+      if (blend && blend.hasAttackArt && blend.a !== blend.b && blend.t > 0.02 && blend.t < 0.98) {
+        drawSpriteFacing(blend.a, flip, cx, footY, dwA, dh, rot, 1 - blend.t);
+        drawSpriteFacing(blend.b, flip, cx, footY, dwB, dh, rot, blend.t);
       } else {
-        ctx.drawImage(img, dx, dy, dw, dh);
-        if (f.flash > 0) {
-          ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = 0.4;
-          ctx.drawImage(img, dx, dy, dw, dh);
-        }
+        drawSpriteFacing(img, flip, cx, footY, dw, dh, rot, 1);
       }
-      ctx.restore();
+      if (f.flash > 0) {
+        ctx.save();
+        ctx.globalCompositeOperation = "lighter";
+        drawSpriteFacing(img, flip, cx, footY, dw, dh, rot, 0.4);
+        ctx.restore();
+      }
     }
 
     // special meter (player)

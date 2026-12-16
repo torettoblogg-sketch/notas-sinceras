@@ -1,4 +1,4 @@
 Original anime-style fighter sprites and tournament arena generated for a private/fun prototype.
-Attack pose variants (*_punch / *_kick / *_special) generated to animate body motion in lucha.
+Attack pose variants (*_punch / *_kick / *_special) and inbetweens (*_mid) for fluid attack animation in lucha.
 Inspired by classic martial-arts anime aesthetics; not affiliated with Dragon Ball, Toei, or Shueisha.
 Do not redistribute as official franchise assets.
