@@ -9,7 +9,7 @@ function generateEditorial(games,previews,sitemap) {
  const prefix=(lang,kind)=>`/${lang==="en"?"en/":""}${kind}/`, route=(lang,kind,id)=>prefix(lang,kind)+(id?id+"/":"");
  const num=(v,l)=>v.toLocaleString(l==="es"?"es-ES":"en-US",{minimumFractionDigits:1,maximumFractionDigits:2});
  const rInvalid=entity=>entity.reviewRating&&(!Number.isFinite(entity.reviewRating.ratingValue)||entity.reviewRating.ratingValue<0||entity.reviewRating.ratingValue>10);
- const rating=g=>{const values=params.map(k=>g.scores?.[k]).filter(Number.isFinite);return values.length?values.reduce((a,b)=>a+b,0)/values.length:null};
+ const rating=g=>{if(Number.isFinite(g.editorialScore)&&g.editorialScore>=0&&g.editorialScore<=10)return g.editorialScore;const values=params.map(k=>g.scores?.[k]).filter(Number.isFinite);return values.length?values.reduce((a,b)=>a+b,0)/values.length:null};
  const photo=(v,alt,cl="review-photo")=>safe(v)?`<img class="${cl}" src="${esc(safe(v))}" alt="${esc(alt)}" loading="lazy" style="max-width:100%;height:auto">`:"";
  const trailer=(v,title)=>{if(!safe(v))return "";try{let u=new URL(v),id=u.hostname==="youtu.be"?u.pathname.slice(1):u.searchParams.get("v")||u.pathname.match(/^\/embed\/([^/]+)/)?.[1];if(!/^[\w-]{11}$/.test(id||""))return `<p><a href="${esc(safe(v))}">${esc(title)}</a></p>`;return `<h2 class="comments-title">${esc(title)}</h2><div class="review-trailer"><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}" title="${esc(title)}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`}catch{return ""}};
  function shell(lang,title,desc,p,alt,body,ld,img){let en=lang==="en";return `<!doctype html>
