@@ -619,15 +619,17 @@
       f.vx *= 0.85;
     }
 
-    // consume queued taps first (keydown can finish before the next frame)
-    if (attackQueue.length) {
+    // consume queued taps (keydown can finish before the next frame reads keys)
+    while (attackQueue.length) {
+      if (f.attackT > 0 || f.hitstun > 0 || f.blockstun > 0 || state.locked) break;
       const kind = attackQueue.shift();
+      const before = f.attackT;
       tryAttack(f, kind);
-    } else {
-      if (keys.has("j") || keys.has("J")) tryAttack(f, "punch");
-      if (keys.has("k") || keys.has("K")) tryAttack(f, "kick");
-      if (keys.has("l") || keys.has("L")) tryAttack(f, "special");
+      if (f.attackT === before) break; // failed (e.g. low meter) — drop further spam
     }
+    if (keys.has("j") || keys.has("J")) tryAttack(f, "punch");
+    if (keys.has("k") || keys.has("K")) tryAttack(f, "kick");
+    if (keys.has("l") || keys.has("L")) tryAttack(f, "special");
   }
 
   function controlAI(f, foe, dt) {
