@@ -44,6 +44,25 @@
     .cg-account-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;}
     .cg-account-head h2{margin:0;line-height:1.15;}
     @media(max-width:480px){.cg-community-actions .cg-join-button{width:100%;}.cg-account-head{gap:.5rem;}}
+
+    /* Featured review — editorial front page */
+    #cg-featured[hidden]{display:none}
+    #cg-featured{margin:0 0 1.6rem;border-radius:12px;overflow:hidden;background:#111722;color:#fff;box-shadow:0 5px 20px #11172220}
+    .cg-feature-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:stretch}
+    .cg-feature-visual{display:block;position:relative;min-width:0;background:#222d3a;min-height:17rem;overflow:hidden}
+    .cg-feature-visual img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}
+    .cg-feature-copy{padding:clamp(1.3rem,3vw,2.4rem);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.7rem;min-width:0}
+    .cg-feature-label{display:inline-block;margin:0;color:#ff9da5;font-size:.78rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    .cg-feature-copy h2{color:#fff;font-size:clamp(1.9rem,3.8vw,3.3rem);line-height:1.04;margin:0;overflow-wrap:anywhere}
+    .cg-feature-meta{margin:0;color:#c5cfdb;font-size:.94rem}
+    .cg-feature-verdict{margin:0;color:#f2f4f7;font-size:1.08rem;line-height:1.5;overflow-wrap:anywhere}
+    .cg-feature-actions{display:flex;flex-wrap:wrap;gap:.65rem 1rem;align-items:center;margin-top:.4rem}
+    .cg-feature-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#a62632;color:#fff;border:1px solid #d45d67;border-radius:7px;padding:.65rem 1.15rem;cursor:pointer;font:inherit;font-weight:700;line-height:1.2}
+    .cg-feature-button:hover{background:#bd3340}
+    .cg-feature-score{color:#fff;font-size:1.45rem;font-weight:700;line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
+    #cg-featured :focus-visible{outline:2px solid #fff;outline-offset:3px}
+    .cg-feature-grid.no-image{grid-template-columns:1fr}
+    @media(max-width:640px){.cg-feature-grid{grid-template-columns:1fr}.cg-feature-visual{min-height:0;aspect-ratio:16/9}.cg-feature-copy{padding:1.15rem;gap:.5rem}.cg-feature-copy h2{font-size:2rem}.cg-feature-verdict{font-size:1rem}}
   </style>
 </head>
 <body>
@@ -90,6 +109,8 @@
         </aside>
       </div>
     </header>
+
+    <section id="cg-featured" aria-labelledby="cg-featured-title" hidden></section>
 
     <section id="cg-community" aria-labelledby="cg-community-title">
       <h2 id="cg-community-title">Tu opinión también cuenta</h2>
@@ -210,5 +231,61 @@
   <script src="games.js?v=100"></script>
   <script src="news.js?v=45"></script>
   <script src="app.js?v=66"></script>
+  <script>
+    (() => {
+      const host = document.getElementById("cg-featured");
+      if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
+      function renderFeatured() {
+        const game = GAMES.find(entry => entry && entry.id && entry.title && entry.text);
+        if (!game) { host.hidden = true; return; }
+        const english = document.documentElement.lang === "en";
+        const copy = copyOf(game);
+        const grid = el("div", "cg-feature-grid");
+        const images = [...(Array.isArray(game.photos) ? game.photos : []), game.image]
+          .filter(src => typeof src === "string" && src.trim()).filter((src, i, all) => all.indexOf(src) === i);
+        if (images.length) {
+          const visual = el("div", "cg-feature-visual");
+          const photo = el("img");
+          photo.alt = "";
+          photo.decoding = "async";
+          photo.setAttribute("fetchpriority", "high");
+          let imageIndex = 0;
+          photo.addEventListener("error", () => {
+            imageIndex += 1;
+            if (imageIndex < images.length) photo.src = images[imageIndex];
+            else { visual.remove(); grid.classList.add("no-image"); }
+          });
+          visual.append(photo);
+          grid.append(visual);
+          photo.src = images[0];
+        } else grid.classList.add("no-image");
+        const content = el("div", "cg-feature-copy");
+        const heading = el("h2", null, game.title);
+        heading.id = "cg-featured-title";
+        content.append(el("p", "cg-feature-label", english ? "Featured review" : "Análisis destacado"), heading);
+        const meta = [game.developer, game.playedOn || game.platforms].filter(Boolean).join(" · ");
+        if (meta) content.append(el("p", "cg-feature-meta", meta));
+        if (copy.verdict) content.append(el("p", "cg-feature-verdict", copy.verdict));
+        const actions = el("div", "cg-feature-actions");
+        const button = el("button", "cg-feature-button", english ? "Read full review" : "Leer análisis completo");
+        button.type = "button";
+        button.setAttribute("aria-haspopup", "dialog");
+        button.addEventListener("click", () => openReview(game, button));
+        actions.append(button);
+        const score = finalScore(game);
+        if (hasScore(score)) {
+          const scoreNode = el("span", "cg-feature-score", formatScore(score) + "/10");
+          scoreNode.setAttribute("aria-label", (english ? "Review score: " : "Nota del análisis: ") + formatScore(score) + "/10");
+          actions.append(scoreNode);
+        }
+        content.append(actions);
+        grid.append(content);
+        host.replaceChildren(grid);
+        host.hidden = false;
+      }
+      renderFeatured();
+      document.querySelectorAll(".lang-button").forEach(button => button.addEventListener("click", renderFeatured));
+    })();
+  </script>
 </body>
 </html>
