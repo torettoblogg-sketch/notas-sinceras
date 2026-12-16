@@ -196,14 +196,29 @@
   assets.hall.src = "assets/pixel/hall-md.png";
   assets.floor.src = "assets/pixel/tiles/floor_a.png";
 
-  // Standalone fighter portraits/sprites (original anime-style)
+  // Standalone fighter portraits/sprites (original anime-style) + attack poses
   const FIGHTER_IMGS = {};
-  function loadFighterImg(id) {
-    if (FIGHTER_IMGS[id]) return FIGHTER_IMGS[id];
+  const ATTACK_POSES = ["punch", "kick", "special"];
+  function fighterImgKey(id, pose) {
+    return pose && pose !== "idle" ? `${id}_${pose}` : id;
+  }
+  function loadFighterImg(id, pose = "idle") {
+    const key = fighterImgKey(id, pose);
+    if (FIGHTER_IMGS[key]) return FIGHTER_IMGS[key];
     const img = new Image();
-    img.src = `assets/fighters/${id}.png`;
-    FIGHTER_IMGS[id] = img;
+    img.src = pose && pose !== "idle" ? `assets/fighters/${id}_${pose}.png` : `assets/fighters/${id}.png`;
+    FIGHTER_IMGS[key] = img;
     return img;
+  }
+  function resolveBodyPose(f) {
+    if (f.attackT > 0 && ATTACK_POSES.includes(f.attackKind)) return f.attackKind;
+    return "idle";
+  }
+  function fighterSprite(f) {
+    const pose = resolveBodyPose(f);
+    const posed = loadFighterImg(f.id, pose);
+    if (posed.width) return posed;
+    return loadFighterImg(f.id, "idle");
   }
 
   const ROSTER = {
@@ -316,7 +331,10 @@
   const HEROES = ["akira", "verde", "regio", "corto"];
   const RIVALS = ["neko", "rosa", "emper", "capullo", "verde", "regio"];
 
-  Object.keys(ROSTER).forEach(loadFighterImg);
+  Object.keys(ROSTER).forEach((id) => {
+    loadFighterImg(id, "idle");
+    for (const pose of ATTACK_POSES) loadFighterImg(id, pose);
+  });
 
   const keys = new Set();
   const attackQueue = [];
@@ -881,51 +899,52 @@
   }
 
   function fighterDrawPose(f) {
-    const img = FIGHTER_IMGS[f.id] || loadFighterImg(f.id);
+    const bodyPose = resolveBodyPose(f);
+    const img = fighterSprite(f);
     if (!img.width) return null;
     const progress = f.attackT > 0 ? attackProgress(f) : 0;
     const walking = f.onGround && Math.abs(f.vx) > 40 && f.attackT <= 0;
     const bob = walking ? Math.sin(state.time * 14) * 3 : f.attackT > 0 ? 0 : Math.sin(state.time * 3) * 1.2;
+    const hasAttackArt = bodyPose !== "idle";
 
+    // Real pose PNGs carry the body language — keep motion accents mild so art isn't warped
     let squashX = 1;
     let squashY = 1;
     let rot = 0;
     let lunge = 0;
     let lift = 0;
     if (f.attackT > 0 && f.attackKind) {
-      if (progress < 0.22) {
-        const w = progress / 0.22;
-        squashX = 1.18;
-        squashY = 0.82;
-        lunge = -f.facing * 28 * w;
-        rot = -f.facing * 0.18 * w;
-      } else if (progress < 0.65) {
-        const s = (progress - 0.22) / 0.43;
+      if (progress < 0.2) {
+        const w = progress / 0.2;
+        squashX = hasAttackArt ? 1.04 : 1.18;
+        squashY = hasAttackArt ? 0.96 : 0.82;
+        lunge = -f.facing * (hasAttackArt ? 10 : 28) * w;
+        rot = -f.facing * (hasAttackArt ? 0.04 : 0.18) * w;
+      } else if (progress < 0.7) {
+        const s = (progress - 0.2) / 0.5;
         const punch = Math.sin(s * Math.PI);
-        squashX = f.attackKind === "special" ? 1.38 : f.attackKind === "kick" ? 1.28 : 1.32;
-        squashY = f.attackKind === "kick" ? 0.78 : 0.82;
-        lunge = f.facing * (f.attackKind === "special" ? 58 : f.attackKind === "kick" ? 44 : 38) * punch;
-        rot = f.facing * (f.attackKind === "kick" ? 0.55 : f.attackKind === "special" ? 0.22 : 0.2) * punch;
-        lift =
-          f.attackKind === "kick" ? -22 * punch : f.attackKind === "special" ? -16 * punch : -4 * punch;
+        squashX = hasAttackArt ? 1.06 : f.attackKind === "special" ? 1.38 : 1.28;
+        squashY = hasAttackArt ? 0.96 : 0.8;
+        lunge = f.facing * (hasAttackArt ? 18 : f.attackKind === "special" ? 58 : 40) * punch;
+        rot = f.facing * (hasAttackArt ? 0.06 : f.attackKind === "kick" ? 0.55 : 0.2) * punch;
+        lift = hasAttackArt ? -4 * punch : f.attackKind === "kick" ? -22 * punch : -8 * punch;
       } else {
-        const r = (progress - 0.65) / 0.35;
-        squashX = 1 + 0.12 * (1 - r);
-        squashY = 1 - 0.08 * (1 - r);
-        lunge = f.facing * 14 * (1 - r);
-        rot = f.facing * 0.1 * (1 - r);
+        const r = (progress - 0.7) / 0.3;
+        squashX = 1 + 0.04 * (1 - r);
+        squashY = 1 - 0.03 * (1 - r);
+        lunge = f.facing * 8 * (1 - r);
       }
     } else if (f.hitstun > 0) {
-      squashX = 0.88;
-      squashY = 1.14;
-      rot = -f.facing * 0.22;
-      lunge = -f.facing * 12;
+      squashX = 0.9;
+      squashY = 1.1;
+      rot = -f.facing * 0.18;
+      lunge = -f.facing * 10;
     } else if (f.crouch) {
-      squashX = 1.16;
-      squashY = 0.74;
+      squashX = 1.12;
+      squashY = 0.78;
     } else if (walking) {
-      squashX = 1 + Math.sin(state.time * 14) * 0.05;
-      squashY = 1 - Math.sin(state.time * 14) * 0.05;
+      squashX = 1 + Math.sin(state.time * 14) * 0.04;
+      squashY = 1 - Math.sin(state.time * 14) * 0.04;
     }
 
     const crouchSquash = f.crouch && f.attackT <= 0 ? 0.85 : 1;
@@ -933,109 +952,80 @@
     const dw = (img.width / img.height) * f.h * crouchSquash * squashX;
     const cx = f.x + f.w / 2 + lunge;
     const footY = f.y + f.h + bob + lift;
-    return { img, progress, squashX, squashY, rot, lunge, lift, dw, dh, cx, footY, dx: cx - dw / 2, dy: footY - dh };
+    return {
+      img,
+      progress,
+      bodyPose,
+      hasAttackArt,
+      squashX,
+      squashY,
+      rot,
+      lunge,
+      lift,
+      dw,
+      dh,
+      cx,
+      footY,
+      dx: cx - dw / 2,
+      dy: footY - dh,
+    };
   }
 
   function drawAttackLimb(f, pose) {
-    const { progress, dw, dh, cx, footY } = pose;
+    const { progress, dw, dh, cx, footY, hasAttackArt } = pose;
     const kind = f.attackKind;
     const dir = f.facing;
-    const wind = Math.min(1, progress / 0.25);
-    const strike = progress < 0.22 ? 0 : progress > 0.7 ? Math.max(0, 1 - (progress - 0.7) / 0.3) : 1;
-    const ease = Math.sin(Math.min(1, Math.max(0, (progress - 0.18) / 0.48)) * Math.PI);
-    if (strike <= 0.05 && wind < 0.4) return;
+    const strike = progress < 0.2 ? 0 : progress > 0.75 ? Math.max(0, 1 - (progress - 0.75) / 0.25) : 1;
+    const ease = Math.sin(Math.min(1, Math.max(0, (progress - 0.15) / 0.5)) * Math.PI);
+    if (strike <= 0.05) return;
 
+    // Body pose PNGs carry the limbs — only add speed lines / energy, not fake arms/legs
     if (kind === "punch") {
-      const armY = footY - dh * 0.58;
-      const startX = cx - dir * dw * 0.08;
-      const endX = cx + dir * (dw * 0.22 + 78 * ease);
+      const tipX = cx + dir * (dw * 0.42);
+      const tipY = footY - dh * 0.55;
+      softOrb(tipX, tipY, 18 + 10 * ease, "rgba(255,120,50,0.9)", 0.45 * strike);
       ctx.save();
-      ctx.lineCap = "round";
-      ctx.strokeStyle = `rgba(40,20,10,${0.35 * strike})`;
-      ctx.lineWidth = 18;
-      ctx.beginPath();
-      ctx.moveTo(startX, armY);
-      ctx.quadraticCurveTo((startX + endX) / 2, armY - 28 * wind, endX, armY + 2);
-      ctx.stroke();
-      ctx.strokeStyle = `rgba(255,150,70,${0.55 + 0.4 * strike})`;
-      ctx.lineWidth = 14;
-      ctx.beginPath();
-      ctx.moveTo(startX, armY);
-      ctx.quadraticCurveTo((startX + endX) / 2, armY - 28 * wind, endX, armY + 2);
-      ctx.stroke();
-      ctx.fillStyle = `rgba(255,230,190,${0.85})`;
-      ctx.beginPath();
-      ctx.arc(endX, armY + 2, 12 + 6 * ease, 0, Math.PI * 2);
-      ctx.fill();
-      softOrb(endX, armY + 2, 28 + 16 * ease, "rgba(255,100,40,0.95)", 0.75 * Math.max(strike, wind * 0.5));
-      for (let i = 0; i < 5; i++) {
-        ctx.strokeStyle = `rgba(255,210,140,${0.45 * strike})`;
-        ctx.lineWidth = 3;
+      for (let i = 0; i < 4; i++) {
+        ctx.strokeStyle = `rgba(255,200,140,${0.35 * strike})`;
+        ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.moveTo(endX - dir * (28 + i * 12) * ease, armY - 10 + i * 5);
-        ctx.lineTo(endX - dir * (6 + i * 3), armY + i * 2);
+        ctx.moveTo(tipX - dir * (18 + i * 10) * ease, tipY - 8 + i * 4);
+        ctx.lineTo(tipX - dir * (4 + i * 2), tipY + i);
         ctx.stroke();
       }
       ctx.restore();
     } else if (kind === "kick") {
-      const hipY = footY - dh * 0.4;
-      const tipX = cx + dir * (dw * 0.12 + 92 * ease);
-      const tipY = hipY - 18 + 36 * (1 - ease);
+      const tipX = cx + dir * (dw * 0.45);
+      const tipY = footY - dh * 0.42;
+      softOrb(tipX, tipY, 20, "rgba(80,180,255,0.85)", 0.4 * strike);
       ctx.save();
-      ctx.lineCap = "round";
-      ctx.strokeStyle = `rgba(20,40,60,${0.4 * strike})`;
-      ctx.lineWidth = 20;
+      ctx.strokeStyle = `rgba(140,210,255,${0.4 * strike})`;
+      ctx.lineWidth = 3;
       ctx.beginPath();
-      ctx.moveTo(cx - dir * 6, hipY);
-      ctx.quadraticCurveTo(cx + dir * 42 * ease, hipY - 55 * ease, tipX, tipY);
-      ctx.stroke();
-      ctx.strokeStyle = `rgba(90,200,255,${0.55 + 0.4 * strike})`;
-      ctx.lineWidth = 15;
-      ctx.beginPath();
-      ctx.moveTo(cx - dir * 6, hipY);
-      ctx.quadraticCurveTo(cx + dir * 42 * ease, hipY - 55 * ease, tipX, tipY);
-      ctx.stroke();
-      ctx.fillStyle = `rgba(240,248,255,${0.9})`;
-      ctx.beginPath();
-      ctx.ellipse(tipX, tipY, 18, 10, dir > 0 ? -0.5 : 0.5, 0, Math.PI * 2);
-      ctx.fill();
-      softOrb(tipX, tipY, 32, "rgba(60,170,255,0.9)", 0.7 * strike);
-      ctx.strokeStyle = `rgba(140,220,255,${0.55 * strike})`;
-      ctx.lineWidth = 4;
-      ctx.beginPath();
-      ctx.arc(cx + dir * 8, hipY, 48 + 28 * ease, dir > 0 ? -1.4 : Math.PI - 0.3, dir > 0 ? 0.4 : Math.PI + 1.4);
+      ctx.arc(cx, footY - dh * 0.38, 36 + 16 * ease, dir > 0 ? -1.2 : Math.PI - 0.2, dir > 0 ? 0.35 : Math.PI + 1.2);
       ctx.stroke();
       ctx.restore();
     } else if (kind === "special") {
-      const coreX = cx + dir * (28 + 95 * ease);
-      const coreY = footY - dh * 0.52;
-      softOrb(cx, coreY, 42 + 24 * ease, "rgba(255,230,80,0.85)", 0.7);
-      softOrb(coreX, coreY, 55 + 30 * ease, "rgba(255,160,30,0.95)", 0.85 * Math.max(strike, 0.3));
+      const coreX = cx + dir * (dw * 0.35 + 40 * ease);
+      const coreY = footY - dh * 0.5;
+      softOrb(coreX, coreY, 40 + 20 * ease, "rgba(255,180,40,0.9)", 0.65 * Math.max(strike, 0.35));
       ctx.save();
-      const tip = coreX + dir * 70 * ease;
-      const grad = ctx.createLinearGradient(cx, coreY, tip, coreY);
-      grad.addColorStop(0, "rgba(255,255,220,0.15)");
-      grad.addColorStop(0.45, `rgba(255,210,60,${0.75 * Math.max(strike, 0.35)})`);
-      grad.addColorStop(1, "rgba(255,80,20,0.1)");
+      const tip = coreX + dir * 55 * ease;
+      const grad = ctx.createLinearGradient(cx + dir * dw * 0.15, coreY, tip, coreY);
+      grad.addColorStop(0, "rgba(255,255,220,0.05)");
+      grad.addColorStop(0.5, `rgba(255,210,60,${0.55 * Math.max(strike, 0.3)})`);
+      grad.addColorStop(1, "rgba(255,80,20,0.08)");
       ctx.fillStyle = grad;
       ctx.beginPath();
-      ctx.moveTo(cx - dir * 8, coreY - 22);
-      ctx.lineTo(tip, coreY - 36 * ease);
-      ctx.lineTo(tip, coreY + 36 * ease);
-      ctx.lineTo(cx - dir * 8, coreY + 22);
+      ctx.moveTo(cx + dir * dw * 0.1, coreY - 18);
+      ctx.lineTo(tip, coreY - 28 * ease);
+      ctx.lineTo(tip, coreY + 28 * ease);
+      ctx.lineTo(cx + dir * dw * 0.1, coreY + 18);
       ctx.closePath();
       ctx.fill();
-      // outstretched arm silhouette into the blast
-      ctx.strokeStyle = `rgba(255,200,90,${0.7})`;
-      ctx.lineWidth = 12;
-      ctx.lineCap = "round";
-      ctx.beginPath();
-      ctx.moveTo(cx, coreY + 4);
-      ctx.lineTo(cx + dir * (40 + 50 * ease), coreY);
-      ctx.stroke();
-      for (let i = 0; i < 8; i++) {
-        const a = state.time * 12 + i * 0.9;
-        softOrb(coreX + Math.cos(a) * 28, coreY + Math.sin(a * 1.4) * 20, 8, "rgba(255,255,200,0.95)", 0.65 * strike);
+      for (let i = 0; i < 6; i++) {
+        const a = state.time * 12 + i;
+        softOrb(coreX + Math.cos(a) * 22, coreY + Math.sin(a * 1.3) * 16, 7, "rgba(255,255,200,0.9)", 0.5 * strike);
       }
       ctx.restore();
     }
