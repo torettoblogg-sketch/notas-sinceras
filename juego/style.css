@@ -64,12 +64,15 @@ h1 {
 
 #stage-wrap {
   position: relative;
-  border: 1px solid var(--line);
+  border: 3px solid #3a2a18;
+  outline: 1px solid var(--gold);
   box-shadow:
     0 0 0 1px rgba(0, 0, 0, 0.5),
-    0 18px 50px rgba(0, 0, 0, 0.55);
+    0 18px 50px rgba(0, 0, 0, 0.55),
+    inset 0 0 40px rgba(80, 20, 30, 0.25);
   background: #000;
   overflow: hidden;
+  image-rendering: pixelated;
 }
 
 #game {
@@ -77,9 +80,27 @@ h1 {
   width: 100%;
   height: auto;
   image-rendering: pixelated;
+  image-rendering: crisp-edges;
   background: #000;
   cursor: crosshair;
   touch-action: none;
+}
+
+.crt {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.12) 0,
+      rgba(0, 0, 0, 0.12) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.35) 100%);
+  mix-blend-mode: multiply;
+  opacity: 0.85;
 }
 
 #hud {

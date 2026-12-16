@@ -719,388 +719,448 @@
     state.cameraX = Math.max(0, Math.min(state.cameraX, 3200 - W));
   }
 
-  // ——— Drawing ———
-  function drawBackground() {
-    const cam = state.cameraX;
-    // sky
-    const g = ctx.createLinearGradient(0, 0, 0, H);
-    g.addColorStop(0, "#1a0c14");
-    g.addColorStop(0.55, "#2a121c");
-    g.addColorStop(1, "#0c0709");
-    ctx.fillStyle = g;
-    ctx.fillRect(0, 0, W, H);
+  // ——— 16-bit look: low-res buffer (320×180) → nearest-neighbor upscale ———
+  const SCALE = 3;
+  const VW = W / SCALE;
+  const VH = H / SCALE;
+  const low = document.createElement("canvas");
+  low.width = VW;
+  low.height = VH;
+  const g = low.getContext("2d");
+  g.imageSmoothingEnabled = false;
 
-    // moon
-    ctx.fillStyle = "#e8dcc8";
-    ctx.beginPath();
-    ctx.arc(720 - cam * 0.05, 90, 34, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = "#2a121c";
-    ctx.beginPath();
-    ctx.arc(732 - cam * 0.05, 82, 28, 0, Math.PI * 2);
-    ctx.fill();
+  const PAL = {
+    void: "#0c0810",
+    sky0: "#1c1028",
+    sky1: "#2a1438",
+    sky2: "#3c1848",
+    brick: "#4a2838",
+    brickDk: "#301820",
+    brickLt: "#6a4050",
+    mortar: "#201018",
+    stone: "#5a4858",
+    stoneLt: "#7a6878",
+    gold: "#e8c040",
+    goldDk: "#a07820",
+    blood: "#c03038",
+    bloodDk: "#701828",
+    bone: "#e0d0b0",
+    boneDk: "#a09070",
+    cape: "#a01828",
+    armor: "#283848",
+    skin: "#e0b090",
+    hair: "#181018",
+    bat: "#685088",
+    batDk: "#402860",
+    boss: "#382838",
+    bossRage: "#681828",
+    moss: "#582030",
+    candle: "#f0c050",
+    white: "#f8f0e0",
+    black: "#000000",
+  };
 
-    // distant towers (parallax)
-    for (let i = 0; i < 8; i++) {
-      const x = i * 420 - (cam * 0.25) % 420;
-      ctx.fillStyle = "#12080d";
-      ctx.fillRect(x, 140, 70, 300);
-      ctx.fillRect(x + 18, 100, 34, 50);
-      ctx.fillStyle = "#3a1520";
-      ctx.fillRect(x + 28, 160, 12, 22);
-      ctx.fillRect(x + 28, 210, 12, 22);
-    }
+  function camX() {
+    return Math.floor(state.cameraX / SCALE) * SCALE;
+  }
 
-    // mid fog
-    ctx.fillStyle = "rgba(80,40,50,0.15)";
-    ctx.fillRect(0, 300, W, 80);
+  function sx(worldX) {
+    return Math.floor((worldX - camX()) / SCALE);
+  }
 
-    // chapel silhouette near decision
-    const chapelX = 1260 - cam;
-    if (chapelX > -200 && chapelX < W + 50) {
-      ctx.fillStyle = "#1c0e14";
-      ctx.fillRect(chapelX, 250, 160, 170);
-      ctx.beginPath();
-      ctx.moveTo(chapelX - 10, 250);
-      ctx.lineTo(chapelX + 80, 180);
-      ctx.lineTo(chapelX + 170, 250);
-      ctx.closePath();
-      ctx.fill();
-      ctx.fillStyle = "#5a2030";
-      ctx.fillRect(chapelX + 60, 300, 40, 120);
-      // stained glass
-      ctx.fillStyle = "rgba(120,40,80,0.55)";
-      ctx.fillRect(chapelX + 30, 270, 22, 40);
-      ctx.fillRect(chapelX + 108, 270, 22, 40);
-    }
+  function sy(worldY) {
+    return Math.floor(worldY / SCALE);
+  }
 
-    // boss gate
-    const gateX = 2480 - cam;
-    if (gateX > -100 && gateX < W) {
-      ctx.fillStyle = "#140a10";
-      ctx.fillRect(gateX, 200, 40, 220);
-      ctx.fillRect(gateX + 200, 200, 40, 220);
-      ctx.fillStyle = "#3a1520";
-      ctx.fillRect(gateX + 10, 240, 20, 40);
-      ctx.fillRect(gateX + 210, 240, 20, 40);
+  function px(x, y, w, h, color) {
+    g.fillStyle = color;
+    g.fillRect(x | 0, y | 0, Math.max(1, w | 0), Math.max(1, h | 0));
+  }
+
+  /** rows of chars → pixels. . transparent, letters map to palette keys via map */
+  function blitSprite(ox, oy, rows, map, flip) {
+    const h = rows.length;
+    const w = rows[0].length;
+    for (let y = 0; y < h; y++) {
+      for (let x = 0; x < w; x++) {
+        const ch = rows[y][flip ? w - 1 - x : x];
+        if (ch === "." || ch === " ") continue;
+        const c = map[ch];
+        if (c) px(ox + x, oy + y, 1, 1, c);
+      }
     }
   }
 
+  const SPR_HUNTER = [
+    "..hhhhhh..",
+    ".hhsssshh.",
+    ".hsoossoh.",
+    "..ssssss..",
+    ".cccccccc.",
+    "cc.aaaa.cc",
+    "c..aaaa..c",
+    "...aaaa...",
+    "...a..a...",
+    "...b..b...",
+    "...b..b...",
+    "..bb..bb..",
+  ];
+  const MAP_HUNTER = {
+    h: PAL.hair, s: PAL.skin, o: PAL.black, c: PAL.cape, a: PAL.armor, b: PAL.brickDk,
+  };
+
+  const SPR_BAT_A = [
+    "bb...bb",
+    ".bbBbb.",
+    "..bBb..",
+    "...r...",
+  ];
+  const SPR_BAT_B = [
+    ".b...b.",
+    "bb.B.bb",
+    ".bbBbb.",
+    "...r...",
+  ];
+  const MAP_BAT = { b: PAL.batDk, B: PAL.bat, r: PAL.blood };
+
+  const SPR_SKEL = [
+    "..www...",
+    ".w.w.w..",
+    "..www...",
+    "...w....",
+    ".wwwww..",
+    "w..w..w.",
+    "...w....",
+    "...w....",
+    "..w.w...",
+    "..w.w...",
+  ];
+  const MAP_SKEL = { w: PAL.bone, ".": null };
+
+  const SPR_BOSS = [
+    ".g....g.",
+    ".gg..gg.",
+    "..bbbb..",
+    ".brrrrb.",
+    ".bbbbbb.",
+    "..b..b..",
+    ".BBBBBB.",
+    ".B.BB.B.",
+    ".B.BB.B.",
+    "..B..B..",
+    "..B..B..",
+    ".BB..BB.",
+  ];
+  const MAP_BOSS = {
+    g: PAL.gold, b: PAL.boss, B: PAL.brick, r: PAL.blood,
+  };
+  const MAP_BOSS_RAGE = {
+    g: PAL.gold, b: PAL.bossRage, B: PAL.bloodDk, r: PAL.white,
+  };
+
+  const SPR_ELIAS = [
+    "..hhhh..",
+    ".hssssh.",
+    "..s..s..",
+    ".aaaaaa.",
+    "..a..a..",
+    "..b..b..",
+  ];
+  const MAP_ELIAS = { h: PAL.hair, s: PAL.skin, a: PAL.stone, b: PAL.brickDk };
+
+  function drawBackground() {
+    // banded SNES-style sky (no gradients)
+    px(0, 0, VW, 36, PAL.sky0);
+    px(0, 36, VW, 28, PAL.sky1);
+    px(0, 64, VW, 40, PAL.sky2);
+    px(0, 104, VW, VH - 104, PAL.void);
+
+    // stars
+    for (let i = 0; i < 28; i++) {
+      const x = (i * 37 + Math.floor(camX() * 0.02)) % VW;
+      const y = 4 + (i * 13) % 50;
+      if ((i + Math.floor(state.time * 2)) % 7 !== 0) px(x, y, 1, 1, PAL.bone);
+    }
+
+    // blocky full moon + shadow bite
+    const mx = Math.floor(240 - (camX() * 0.02) / SCALE);
+    px(mx + 2, 12, 8, 2, PAL.bone);
+    px(mx, 14, 12, 8, PAL.bone);
+    px(mx + 2, 22, 8, 2, PAL.bone);
+    px(mx + 5, 13, 7, 8, PAL.sky0);
+    px(mx + 6, 14, 5, 6, PAL.sky1);
+
+    // far towers parallax
+    const scroll = Math.floor((camX() * 0.2) / SCALE);
+    for (let i = -1; i < 8; i++) {
+      const x = i * 48 - (scroll % 48);
+      px(x + 8, 48, 18, 92, PAL.brickDk);
+      px(x + 12, 36, 10, 14, PAL.brickDk);
+      px(x + 14, 56, 3, 5, PAL.bloodDk);
+      px(x + 14, 70, 3, 5, PAL.bloodDk);
+      px(x + 6, 48, 2, 92, PAL.mortar);
+    }
+
+    // mid wall strip
+    px(0, 100, VW, 20, PAL.brickDk);
+    for (let x = 0; x < VW; x += 8) {
+      px(x, 100, 7, 9, PAL.brick);
+      px(x + 1, 102, 2, 2, PAL.brickLt);
+      px(x, 109, 7, 9, PAL.brick);
+    }
+
+    // chapel
+    const chapel = sx(1260);
+    if (chapel > -60 && chapel < VW + 10) {
+      px(chapel, 78, 52, 62, PAL.brickDk);
+      // roof triangle (steps)
+      for (let i = 0; i < 14; i++) {
+        px(chapel + 26 - i * 2, 64 + i, 4 + i * 4, 1, PAL.brick);
+      }
+      px(chapel + 22, 95, 10, 45, PAL.mortar);
+      px(chapel + 8, 86, 6, 12, PAL.blood);
+      px(chapel + 38, 86, 6, 12, PAL.goldDk);
+      px(chapel + 9, 88, 4, 4, PAL.gold);
+      px(chapel + 39, 88, 4, 4, PAL.blood);
+    }
+
+    // boss gate
+    const gate = sx(2480);
+    if (gate > -80 && gate < VW) {
+      px(gate, 70, 12, 70, PAL.brickDk);
+      px(gate + 66, 70, 12, 70, PAL.brickDk);
+      px(gate + 2, 82, 8, 14, PAL.goldDk);
+      px(gate + 68, 82, 8, 14, PAL.goldDk);
+      px(gate + 14, 100, 50, 4, PAL.moss);
+    }
+  }
+
+  function drawGroundTile(x, y) {
+    px(x, y, 8, 3, PAL.stone);
+    px(x, y + 3, 8, 5, PAL.brick);
+    px(x, y + 1, 8, 1, PAL.mortar);
+    px(x + 1, y + 4, 2, 2, PAL.brickLt);
+    px(x, y + 8, 8, 8, PAL.brickDk);
+    px(x + 2, y + 10, 3, 2, PAL.mortar);
+    px(x, y + 16, 8, VH - (y + 16), PAL.void);
+    if (((x / 8) | 0) % 3 === 0) px(x + 2, y - 1, 3, 1, PAL.moss);
+  }
+
   function drawSolids() {
-    const cam = state.cameraX;
     for (const s of state.solids) {
-      const x = s.x - cam;
-      if (x + s.w < 0 || x > W) continue;
+      const x = sx(s.x);
+      const y = sy(s.y);
+      const w = Math.ceil(s.w / SCALE);
+      if (x + w < 0 || x > VW) continue;
       if (s.kind === "plat") {
-        ctx.fillStyle = "#3a2a28";
-        ctx.fillRect(x, s.y, s.w, s.h);
-        ctx.fillStyle = "#6a4a3a";
-        ctx.fillRect(x, s.y, s.w, 4);
+        px(x, y, w, 2, PAL.stoneLt);
+        px(x, y + 2, w, 3, PAL.brick);
+        px(x, y + 1, w, 1, PAL.mortar);
       } else if (s.y >= 400) {
-        // ground strip
-        ctx.fillStyle = "#1a1014";
-        ctx.fillRect(x, s.y, s.w, s.h);
-        ctx.fillStyle = "#2e1c22";
-        ctx.fillRect(x, s.y, s.w, 12);
-        // tiles
-        ctx.strokeStyle = "rgba(0,0,0,0.35)";
-        for (let tx = 0; tx < s.w; tx += 32) {
-          ctx.strokeRect(x + tx, s.y, 32, 12);
-        }
-        // blood moss
-        ctx.fillStyle = "#4a1520";
-        for (let tx = 0; tx < s.w; tx += 64) {
-          ctx.fillRect(x + tx + 8, s.y - 4, 18, 4);
-        }
+        for (let tx = -8; tx < w + 8; tx += 8) drawGroundTile(x + tx, y);
       }
     }
 
-    // candles every so often
+    // pixel candles
     for (let i = 0; i < 20; i++) {
-      const cx = 160 + i * 150 - cam;
-      if (cx < -20 || cx > W) continue;
-      ctx.fillStyle = "#2a1a18";
-      ctx.fillRect(cx, 390, 4, 30);
-      const flicker = 0.7 + Math.sin(state.time * 8 + i) * 0.3;
-      ctx.fillStyle = `rgba(255,180,80,${0.35 * flicker})`;
-      ctx.beginPath();
-      ctx.arc(cx + 2, 386, 10 * flicker, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.fillStyle = "#ffcc66";
-      ctx.beginPath();
-      ctx.arc(cx + 2, 388, 3, 0, Math.PI * 2);
-      ctx.fill();
+      const cx = sx(160 + i * 150);
+      if (cx < -4 || cx > VW) continue;
+      px(cx, 128, 1, 10, PAL.brickDk);
+      const on = Math.sin(state.time * 10 + i) > -0.2;
+      if (on) {
+        px(cx - 1, 126, 3, 3, PAL.candle);
+        px(cx, 125, 1, 1, PAL.white);
+      }
     }
   }
 
   function drawPlayer() {
-    const cam = state.cameraX;
-    const x = player.x - cam;
-    const y = player.y;
-    if (player.invuln > 0 && Math.floor(state.time * 20) % 2 === 0) return;
-
+    if (player.invuln > 0 && Math.floor(state.time * 18) % 2 === 0) return;
+    const x = sx(player.x) - 1;
+    const y = sy(player.y) - 2;
+    const flip = player.facing < 0;
+    const map = player.flash > 0
+      ? { h: PAL.white, s: PAL.white, o: PAL.black, c: PAL.white, a: PAL.white, b: PAL.white }
+      : MAP_HUNTER;
     // shadow
-    ctx.fillStyle = "rgba(0,0,0,0.35)";
-    ctx.beginPath();
-    ctx.ellipse(x + player.w / 2, y + player.h + 2, 12, 4, 0, 0, Math.PI * 2);
-    ctx.fill();
+    px(x + 2, y + 12, 6, 1, PAL.black);
+    blitSprite(x, y, SPR_HUNTER, map, flip);
 
-    // body
-    ctx.fillStyle = player.flash > 0 ? "#fff" : "#2a3040";
-    ctx.fillRect(x + 4, y + 10, 14, 20);
-    // cape
-    ctx.fillStyle = "#6b1a24";
-    ctx.beginPath();
-    ctx.moveTo(x + 6, y + 12);
-    ctx.lineTo(x + (player.facing > 0 ? -4 : 26), y + 34);
-    ctx.lineTo(x + 16, y + 30);
-    ctx.closePath();
-    ctx.fill();
-    // head
-    ctx.fillStyle = "#e0c8a8";
-    ctx.fillRect(x + 6, y + 2, 10, 10);
-    // hair
-    ctx.fillStyle = "#1a1014";
-    ctx.fillRect(x + 5, y, 12, 4);
-
-    // whip
     if (player.whipT > 0) {
       const hit = whipHitbox();
       if (hit) {
-        const hx = hit.x - cam;
-        ctx.strokeStyle = "#c9a227";
-        ctx.lineWidth = 3;
-        ctx.beginPath();
-        ctx.moveTo(x + (player.facing > 0 ? player.w : 0), y + 16);
-        ctx.quadraticCurveTo(
-          hx + hit.w * 0.5,
-          y + 4,
-          player.facing > 0 ? hx + hit.w : hx,
-          y + 18
-        );
-        ctx.stroke();
-        ctx.fillStyle = "#e8dcc8";
-        ctx.fillRect(
-          player.facing > 0 ? hx + hit.w - 6 : hx,
-          y + 14,
-          6,
-          8
-        );
+        const hx = sx(hit.x);
+        const hy = sy(hit.y) + 2;
+        const len = Math.max(2, Math.floor(hit.w / SCALE));
+        const startX = flip ? x + 1 : x + 9;
+        for (let i = 0; i < len; i++) {
+          const yy = hy + ((i % 3) === 1 ? -1 : 0);
+          px(flip ? startX - i : startX + i, yy, 1, 1, i % 2 ? PAL.gold : PAL.goldDk);
+        }
+        px(flip ? hx : hx + len - 1, hy - 1, 2, 3, PAL.bone);
       }
     } else {
-      // idle whip coil
-      ctx.strokeStyle = "#8a7030";
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.arc(x + (player.facing > 0 ? 20 : 2), y + 22, 6, 0, Math.PI * 2);
-      ctx.stroke();
+      px(flip ? x : x + 9, y + 7, 2, 2, PAL.goldDk);
     }
   }
 
   function drawEnemy(e) {
-    const cam = state.cameraX;
-    const x = e.x - cam;
-    if (x + e.w < -40 || x > W + 40) return;
+    const x = sx(e.x);
+    const y = sy(e.y);
+    if (x < -20 || x > VW + 10) return;
     const flash = e.hurt > 0;
 
     if (e.type === "bat") {
-      ctx.fillStyle = flash ? "#fff" : "#4a3a55";
-      ctx.beginPath();
-      ctx.ellipse(x + 10, e.y + 8, 8, 5, 0, 0, Math.PI * 2);
-      ctx.fill();
-      const wing = Math.sin(state.time * 12 + e.t) * 8;
-      ctx.beginPath();
-      ctx.moveTo(x + 4, e.y + 8);
-      ctx.lineTo(x - 8, e.y + 8 - wing);
-      ctx.lineTo(x + 4, e.y + 12);
-      ctx.fill();
-      ctx.beginPath();
-      ctx.moveTo(x + 16, e.y + 8);
-      ctx.lineTo(x + 28, e.y + 8 - wing);
-      ctx.lineTo(x + 16, e.y + 12);
-      ctx.fill();
-      ctx.fillStyle = "#c43c3c";
-      ctx.fillRect(x + 8, e.y + 6, 2, 2);
-      ctx.fillRect(x + 12, e.y + 6, 2, 2);
+      const flap = Math.sin(state.time * 14 + e.t) > 0;
+      const map = flash ? { b: PAL.white, B: PAL.white, r: PAL.blood } : MAP_BAT;
+      blitSprite(x, y, flap ? SPR_BAT_A : SPR_BAT_B, map, false);
     } else if (e.type === "skel") {
-      ctx.fillStyle = flash ? "#fff" : "#d8d0c0";
-      ctx.fillRect(x + 5, e.y + 8, 12, 18);
-      ctx.fillRect(x + 6, e.y, 10, 10);
-      ctx.fillStyle = "#1a1014";
-      ctx.fillRect(x + 8, e.y + 3, 2, 3);
-      ctx.fillRect(x + 12, e.y + 3, 2, 3);
-      ctx.fillStyle = flash ? "#fff" : "#a09080";
-      ctx.fillRect(x + (e.facing > 0 ? 16 : -4), e.y + 14, 10, 3);
+      const map = flash ? { w: PAL.white } : MAP_SKEL;
+      blitSprite(x, y - 1, SPR_SKEL, map, e.facing < 0);
+      // bone sword
+      px(e.facing > 0 ? x + 7 : x - 2, y + 4, 4, 1, flash ? PAL.white : PAL.boneDk);
     } else if (e.type === "boss") {
-      ctx.fillStyle = flash ? "#fff" : e.enraged ? "#4a1020" : "#2a2030";
-      ctx.fillRect(x + 4, e.y + 12, 28, 36);
-      ctx.fillStyle = flash ? "#fff" : "#3a2a20";
-      ctx.fillRect(x + 8, e.y, 20, 16);
-      // horns
-      ctx.fillStyle = "#c9a227";
-      ctx.fillRect(x + 6, e.y - 8, 4, 12);
-      ctx.fillRect(x + 26, e.y - 8, 4, 12);
-      ctx.fillStyle = e.enraged ? "#ff4455" : "#c43c3c";
-      ctx.fillRect(x + 12, e.y + 6, 3, 3);
-      ctx.fillRect(x + 20, e.y + 6, 3, 3);
+      const map = flash
+        ? { g: PAL.white, b: PAL.white, B: PAL.white, r: PAL.blood }
+        : e.enraged
+          ? MAP_BOSS_RAGE
+          : MAP_BOSS;
+      blitSprite(x - 1, y - 4, SPR_BOSS, map, e.facing < 0);
       // HP bar
-      const bw = 48;
-      ctx.fillStyle = "rgba(0,0,0,0.5)";
-      ctx.fillRect(x - 6, e.y - 18, bw, 6);
-      ctx.fillStyle = "#c43c3c";
-      ctx.fillRect(x - 6, e.y - 18, bw * (e.hp / e.maxHp), 6);
-      ctx.strokeStyle = "#c9a227";
-      ctx.strokeRect(x - 6, e.y - 18, bw, 6);
-      ctx.fillStyle = "#c9a227";
-      ctx.font = "10px Cinzel, serif";
-      ctx.fillText(e.enraged ? "Capataz enfurecido" : "Capataz de Valdrak", x - 10, e.y - 22);
+      const bw = 18;
+      px(x - 2, y - 8, bw, 2, PAL.black);
+      px(x - 2, y - 8, Math.max(1, Math.floor(bw * (e.hp / e.maxHp))), 2, PAL.blood);
+      px(x - 2, y - 9, bw, 1, PAL.goldDk);
+      g.fillStyle = PAL.gold;
+      g.font = "5px monospace";
+      g.fillText(e.enraged ? "CAPATAZ!!" : "CAPATAZ", x - 2, y - 10);
     }
 
-    // small hp for normal enemies when hurt
     if (e.type !== "boss" && e.hp < e.maxHp) {
-      ctx.fillStyle = "rgba(0,0,0,0.45)";
-      ctx.fillRect(x, e.y - 8, e.w, 4);
-      ctx.fillStyle = "#c43c3c";
-      ctx.fillRect(x, e.y - 8, e.w * (e.hp / e.maxHp), 4);
+      const bw = 8;
+      px(x, y - 3, bw, 1, PAL.black);
+      px(x, y - 3, Math.max(1, Math.floor(bw * (e.hp / e.maxHp))), 1, PAL.blood);
     }
   }
 
   function drawEliasHint() {
-    if (!state.decisionDone || state.path !== "mercy") return;
-    // wounded then later standing near boss
-    const cam = state.cameraX;
-    if (!state.bossSpawned) {
-      // empty chapel body already used
-      return;
-    }
+    if (!state.decisionDone || state.path !== "mercy" || !state.bossSpawned) return;
     const boss = state.entities.find((e) => e.type === "boss" && !e.dead);
     if (!boss) return;
-    const x = boss.x - 70 - cam;
-    const y = 420 - 36;
-    ctx.fillStyle = "#3a4050";
-    ctx.fillRect(x + 4, y + 10, 14, 20);
-    ctx.fillStyle = "#e0c8a8";
-    ctx.fillRect(x + 6, y + 2, 10, 10);
-    ctx.fillStyle = "#c9a227";
-    ctx.fillRect(x + 16, y + 14, 12, 3);
-    ctx.fillStyle = "#7ec8a3";
-    ctx.font = "11px IBM Plex Sans, sans-serif";
-    ctx.fillText("Elias", x, y - 6);
+    const x = sx(boss.x - 70);
+    const y = sy(420 - 36);
+    blitSprite(x, y, SPR_ELIAS, MAP_ELIAS, false);
+    g.fillStyle = PAL.gold;
+    g.font = "5px monospace";
+    g.fillText("ELIAS", x, y - 2);
   }
 
   function drawDecisionNpc() {
     if (state.decisionDone) return;
     const t = state.triggers.find((tr) => tr.id === "decision");
     if (!t) return;
-    const cam = state.cameraX;
-    const x = t.x - cam;
-    // Elias on floor
-    ctx.fillStyle = "#3a4050";
-    ctx.fillRect(x + 20, 400, 28, 12);
-    ctx.fillStyle = "#e0c8a8";
-    ctx.fillRect(x + 40, 396, 10, 8);
-    ctx.fillStyle = "#c43c3c";
-    ctx.fillRect(x + 28, 402, 8, 3);
-    // prompt
+    const x = sx(t.x);
+    // wounded Elias on floor
+    px(x + 6, 136, 10, 3, PAL.armor);
+    px(x + 14, 134, 4, 3, PAL.skin);
+    px(x + 8, 137, 3, 1, PAL.blood);
     if (Math.abs(player.x - t.x) < 140) {
-      ctx.fillStyle = "#c9a227";
-      ctx.font = "13px Cinzel, serif";
-      ctx.fillText("Acércate — decisión", x - 10, 360 + Math.sin(state.time * 3) * 3);
+      g.fillStyle = PAL.gold;
+      g.font = "6px monospace";
+      const bob = Math.floor(Math.sin(state.time * 4) * 1);
+      g.fillText("! DECISION", x - 4, 118 + bob);
     }
   }
 
   function drawFx() {
-    const cam = state.cameraX;
     for (const p of state.particles) {
-      ctx.globalAlpha = Math.max(0, p.life * 2);
-      ctx.fillStyle = p.color;
-      ctx.fillRect(p.x - cam, p.y, p.size, p.size);
-      ctx.globalAlpha = 1;
+      const x = sx(p.x);
+      const y = sy(p.y);
+      px(x, y, 1, 1, p.color === "#c9a227" ? PAL.gold : p.color === "#c43c3c" ? PAL.blood : PAL.bone);
     }
+    g.textAlign = "center";
+    g.font = "6px monospace";
     for (const f of state.floats) {
-      ctx.globalAlpha = Math.max(0, f.t);
-      ctx.fillStyle = f.color;
-      ctx.font = "12px IBM Plex Sans, sans-serif";
-      ctx.textAlign = "center";
-      ctx.fillText(f.text, f.x - cam, f.y);
-      ctx.textAlign = "left";
-      ctx.globalAlpha = 1;
+      g.globalAlpha = Math.max(0, Math.min(1, f.t));
+      g.fillStyle = f.color.includes("7ec8") ? "#60c090" : f.color.includes("c9a") ? PAL.gold : PAL.bone;
+      g.fillText(f.text, sx(f.x), sy(f.y));
+      g.globalAlpha = 1;
     }
+    g.textAlign = "left";
 
     if (state.messageT > 0 && state.message) {
-      ctx.fillStyle = "rgba(0,0,0,0.55)";
-      ctx.fillRect(W / 2 - 220, H - 56, 440, 36);
-      ctx.strokeStyle = "rgba(201,162,39,0.4)";
-      ctx.strokeRect(W / 2 - 220, H - 56, 440, 36);
-      ctx.fillStyle = "#e8dcc8";
-      ctx.font = "13px IBM Plex Sans, sans-serif";
-      ctx.textAlign = "center";
-      ctx.fillText(state.message, W / 2, H - 33);
-      ctx.textAlign = "left";
+      px(20, VH - 18, VW - 40, 12, PAL.black);
+      px(20, VH - 18, VW - 40, 1, PAL.goldDk);
+      g.fillStyle = PAL.bone;
+      g.font = "6px monospace";
+      g.textAlign = "center";
+      g.fillText(state.message.slice(0, 52), VW / 2, VH - 9);
+      g.textAlign = "left";
     }
   }
 
   function drawTitleBackdrop() {
+    // freeze cam for title art
+    const saved = state.cameraX;
+    state.cameraX = 400;
     drawBackground();
-    // decorative ground
-    ctx.fillStyle = "#1a1014";
-    ctx.fillRect(0, 420, W, 120);
-    ctx.fillStyle = "#2e1c22";
-    ctx.fillRect(0, 420, W, 12);
-    // silhouette hunter
-    ctx.fillStyle = "#1a1018";
-    ctx.fillRect(W / 2 - 20, 360, 24, 50);
-    ctx.fillRect(W / 2 - 16, 348, 16, 14);
-    ctx.strokeStyle = "#c9a227";
-    ctx.lineWidth = 2;
-    ctx.beginPath();
-    ctx.moveTo(W / 2 + 4, 375);
-    ctx.quadraticCurveTo(W / 2 + 50, 350, W / 2 + 80, 378);
-    ctx.stroke();
+    drawSolids();
+    state.cameraX = saved;
+    // hunter pose
+    blitSprite(VW / 2 - 5, 110, SPR_HUNTER, MAP_HUNTER, false);
+    for (let i = 0; i < 16; i++) {
+      px(VW / 2 + 5 + i, 116 + (i % 3 === 0 ? -1 : 0), 1, 1, i % 2 ? PAL.gold : PAL.goldDk);
+    }
+    g.fillStyle = PAL.gold;
+    g.font = "8px monospace";
+    g.textAlign = "center";
+    g.fillText("16-BIT VALDRAK", VW / 2, 28);
+    g.textAlign = "left";
+  }
+
+  function present() {
+    ctx.imageSmoothingEnabled = false;
+    if (state.shake > 0) {
+      const ox = ((Math.random() * 2) | 0) - 0;
+      const oy = ((Math.random() * 2) | 0) - 0;
+      ctx.drawImage(low, ox * SCALE, oy * SCALE, W, H);
+    } else {
+      ctx.drawImage(low, 0, 0, W, H);
+    }
+  }
+
+  function renderScene(fullPlay) {
+    g.imageSmoothingEnabled = false;
+    drawBackground();
+    drawSolids();
+    if (fullPlay) drawDecisionNpc();
+    for (const e of state.entities) if (!e.dead) drawEnemy(e);
+    drawEliasHint();
+    if (state.mode !== "title") drawPlayer();
+    drawFx();
+    if (fullPlay) {
+      g.fillStyle = PAL.goldDk;
+      g.font = "5px monospace";
+      const labels = [
+        { x: 100, t: "ATRIO" },
+        { x: 1280, t: "CAPILLA" },
+        { x: 2550, t: "PATIO" },
+      ];
+      for (const l of labels) {
+        const x = sx(l.x);
+        if (x > 0 && x < VW - 20) g.fillText(l.t, x, 22);
+      }
+    }
   }
 
   function render() {
-    ctx.save();
-    if (state.shake > 0) {
-      ctx.translate((Math.random() - 0.5) * 8, (Math.random() - 0.5) * 8);
-    }
-
-    if (state.mode === "title" || state.mode === "defeat" || state.mode === "victory" || state.mode === "decision") {
-      if (state.mode === "title") drawTitleBackdrop();
-      else {
-        drawBackground();
-        drawSolids();
-        for (const e of state.entities) if (!e.dead) drawEnemy(e);
-        drawPlayer();
-        drawEliasHint();
-        drawFx();
-      }
-      ctx.restore();
+    if (state.mode === "title") {
+      drawTitleBackdrop();
+      present();
       return;
     }
-
-    drawBackground();
-    drawSolids();
-    drawDecisionNpc();
-    for (const e of state.entities) if (!e.dead) drawEnemy(e);
-    drawEliasHint();
-    drawPlayer();
-    drawFx();
-
-    // zone labels
-    ctx.fillStyle = "rgba(201,162,39,0.55)";
-    ctx.font = "11px Cinzel, serif";
-    const labels = [
-      { x: 100, t: "Atrio" },
-      { x: 1280, t: "Capilla Rota" },
-      { x: 2550, t: "Patio del Capataz" },
-    ];
-    for (const l of labels) {
-      const x = l.x - state.cameraX;
-      if (x > 0 && x < W) ctx.fillText(l.t, x, 70);
-    }
-
-    ctx.restore();
+    renderScene(state.mode === "play");
+    present();
   }
 
   // Loop

@@ -1,6 +1,6 @@
 # Juramento Nocturno — prototipo
 
-Vertical slice de acción lateral estilo Castlevania con rol ligero y una decisión que cambia el final de la run.
+Vertical slice de acción lateral estilo Castlevania **16-bit** (buffer 320×180 + upscale nearest-neighbor) con rol ligero y una decisión que cambia el final de la run.
 
 ## Cómo jugar
 
