@@ -116,6 +116,7 @@ const I18N = {
     entries: "Ranking",
     "news.title": "Noticias",
     "news.archive": "Archivo de noticias",
+    "news.all": "Todas las noticias (páginas individuales)",
     "news.archive.empty": "Todavía no hay noticias archivadas.",
     "news.empty": "Todavía no hay noticias.",
     "news.source": "Fuente",
@@ -224,6 +225,7 @@ const I18N = {
     entries: "Ranking",
     "news.title": "News",
     "news.archive": "News archive",
+    "news.all": "All news (individual pages)",
     "news.archive.empty": "No archived news yet.",
     "news.empty": "No news yet.",
     "news.source": "Source",
@@ -780,6 +782,12 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
       const link = document.createElement("a");
       link.className = "news-title-link";
       link.href = `#${game.id}`;
+      link.textContent = copy.title;
+      heading.append(link);
+    } else if (selector !== "#previews-lista") {
+      const link = document.createElement("a");
+      link.className = "news-title-link";
+      link.href = `${lang === "en" ? "/en" : ""}/noticias/${encodeURIComponent(item.id)}/`;
       link.textContent = copy.title;
       heading.append(link);
     } else {
@@ -1462,6 +1470,8 @@ function applyLanguage() {
   const news = splitNews();
   renderNews("#noticias-lista", news.recent);
   renderNews("#noticias-archivo-lista", news.archive, "news.archive.empty", true);
+  const allNews = document.querySelector("#all-news-link");
+  if (allNews) allNews.href = lang === "en" ? "/en/noticias/" : "/noticias/";
   renderNews("#previews-lista", PREVIEWS, "previews.empty");
   renderCommunity();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
