@@ -126,7 +126,7 @@ const GAMES = [
       "fps"
     ],
     "aka": "samus metroidvania prime 4 beyond",
-    "image": "https://www.bigw.com.au/medias/sys_master/images/images/h6a/h74/102961617895454.jpg",
+    "image": "https://i.ytimg.com/vi/0R_e6GdaOwE/hqdefault.jpg",
     "coverPosition": "center",
     "trailer": "https://www.youtube.com/watch?v=0R_e6GdaOwE",
     "scores": {
@@ -486,7 +486,7 @@ const GAMES = [
     playedOn: "Nintendo Switch 2",
     genres: ["adventure"],
     aka: "zelda hyrule remake ocarina switch 2 1998",
-    image: "https://images.nintendolife.com/a0578912d2c1e/eu.900x.jpg",
+    image: "images/ocarina-of-time.jpg",
     photos: [
       "images/ocarina-of-time/01.jpg",
       "images/ocarina-of-time/02.jpg",
