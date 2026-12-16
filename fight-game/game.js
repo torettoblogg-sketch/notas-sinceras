@@ -11,10 +11,17 @@
 
   const ASSETS = {
     bg: "assets/tenkaichi-budokai-bg.jpg",
-    frames: Array.from({ length: 8 }, (_, i) =>
+    // 30-frame Final Flash sequence (interpolated from original 8 keyframes)
+    frames: Array.from({ length: 30 }, (_, i) =>
       `assets/final-flash/frame-${String(i + 1).padStart(2, "0")}.png`
     ),
   };
+
+  const FLASH_FRAME_COUNT = 30;
+  const FLASH_DURATION = 1.15; // seconds to play all 30 frames
+  // Beam fires near old keyframe 5 (~index 14 in the 30-frame stretch)
+  const FLASH_BEAM_FRAME = 14;
+  const FLASH_GLOW_FRAME = 11;
 
   const keys = Object.create(null);
   const justPressed = Object.create(null);
@@ -394,7 +401,7 @@
     }
 
     if (f.action === "punch") {
-      f.frameIndex = f.actionT < 0.12 ? 1 : 2;
+      f.frameIndex = f.actionT < 0.12 ? 3 : 6;
       if (f.actionT >= 0.32) {
         f.action = "idle";
         f.actionT = 0;
@@ -404,7 +411,7 @@
     }
 
     if (f.action === "kick") {
-      f.frameIndex = f.actionT < 0.14 ? 2 : 3;
+      f.frameIndex = f.actionT < 0.14 ? 7 : 10;
       if (f.actionT >= 0.4) {
         f.action = "idle";
         f.actionT = 0;
@@ -414,19 +421,21 @@
     }
 
     if (f.action === "flash") {
-      // Play frames 01–08 across ~0.85s
-      const t = clamp(f.actionT / 0.85, 0, 1);
-      f.frameIndex = Math.min(7, Math.floor(t * 8));
+      // Play frames 01–30 across FLASH_DURATION
+      const t = clamp(f.actionT / FLASH_DURATION, 0, 1);
+      f.frameIndex = Math.min(
+        FLASH_FRAME_COUNT - 1,
+        Math.floor(t * FLASH_FRAME_COUNT)
+      );
       f.vx *= 0.85;
 
-      // Beam launches mid-animation (frames 4–6)
-      if (!f.flashHitDone && f.frameIndex >= 4) {
+      if (!f.flashHitDone && f.frameIndex >= FLASH_BEAM_FRAME) {
         f.flashHitDone = true;
         launchFinalFlashBeam(f);
         shake = Math.max(shake, 8);
       }
 
-      if (f.actionT >= 0.9) {
+      if (f.actionT >= FLASH_DURATION + 0.05) {
         f.action = "idle";
         f.actionT = 0;
         f.frameIndex = 0;
@@ -625,7 +634,7 @@
       ctx.rotate(-0.12 * f.facing);
     }
 
-    if (f.action === "flash" && f.frameIndex >= 3) {
+    if (f.action === "flash" && f.frameIndex >= FLASH_GLOW_FRAME) {
       ctx.shadowColor = "#ffe566";
       ctx.shadowBlur = 24;
     }
@@ -634,7 +643,7 @@
     ctx.restore();
 
     // charge aura
-    if (f.action === "flash" && f.frameIndex < 4) {
+    if (f.action === "flash" && f.frameIndex < FLASH_BEAM_FRAME) {
       const pulse = 0.5 + Math.sin(f.actionT * 30) * 0.5;
       ctx.save();
       ctx.globalAlpha = 0.25 + pulse * 0.25;

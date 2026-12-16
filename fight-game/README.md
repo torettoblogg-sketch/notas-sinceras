@@ -1,6 +1,6 @@
 # Tenkaichi Duel
 
-A small browser fighting game: Vegeta vs a tinted Shadow Vegeta on the Tenkaichi Budokai stage. Final Flash uses the included 8-frame sprite sequence.
+A small browser fighting game: Vegeta vs a tinted Shadow Vegeta on the Tenkaichi Budokai stage. Final Flash uses a 30-frame sprite sequence (interpolated from the original 8 keyframes).
 
 ## Run locally
 
@@ -39,4 +39,4 @@ On touch devices, on-screen buttons appear under the stage.
 Copied into `assets/` for a self-contained build:
 
 - `tenkaichi-budokai-bg.jpg` — stage background
-- `final-flash/frame-01.png` … `frame-08.png` — Vegeta / Final Flash animation
+- `final-flash/frame-01.png` … `frame-30.png` — Vegeta / Final Flash animation (30 frames)
