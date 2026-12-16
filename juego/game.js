@@ -721,18 +721,30 @@
 
 
   // ——— Modern indie look (full-res, soft lighting, asset backgrounds) ———
+  // Superpowers RPG sheets (CC0) + hall backdrop
   const assets = {
     bg: new Image(),
-    knight: new Image(),
+    player: new Image(),
     boss: new Image(),
     bat: new Image(),
     skel: new Image(),
+    ally: new Image(),
   };
   assets.bg.src = "assets/valdrak_cavern_bg.jpg";
-  assets.knight.src = "assets/valdrak_knight.jpg";
-  assets.boss.src = "assets/valdrak_boss.jpg";
-  assets.bat.src = "assets/valdrak_bat.jpg";
-  assets.skel.src = "assets/valdrak_skel.jpg";
+  assets.player.src = "assets/pack/rpg2/player/sheet.png";
+  assets.boss.src = "assets/pack/rpg2/boss/sheet.png";
+  assets.bat.src = "assets/pack/rpg2/bat/sheet.png";
+  assets.skel.src = "assets/pack/rpg2/skel/sheet.png";
+  assets.ally.src = "assets/pack/rpg2/ally/sheet.png";
+
+  const SHEETS = {
+    player: { fw: 249, fh: 100, cols: 6, rows: 7, scale: 0.85 },
+    bat: { fw: 112, fh: 93, cols: 6, rows: 5, scale: 0.7 },
+    skel: { fw: 192, fh: 163, cols: 5, rows: 6, scale: 0.55 },
+    boss: { fw: 385, fh: 318, cols: 8, rows: 4, scale: 0.48 },
+    ally: { fw: 183, fh: 123, cols: 6, rows: 5, scale: 0.55 },
+  };
+
   const keyedCache = new WeakMap();
 
   /** Remove only the void background (edge-connected dark pixels), keep dark armor. */
@@ -916,72 +928,87 @@
     ctx.closePath();
   }
 
+  function drawSheetFrame(img, meta, col, row, dx, dy, flip, flash) {
+    if (!img.width) return null;
+    const fw = meta.fw;
+    const fh = meta.fh;
+    const dw = fw * meta.scale;
+    const dh = fh * meta.scale;
+    const sx = Math.min(meta.cols - 1, Math.max(0, col)) * fw;
+    const sy = Math.min(meta.rows - 1, Math.max(0, row)) * fh;
+    ctx.save();
+    ctx.imageSmoothingEnabled = false;
+    if (flip) {
+      ctx.translate(dx + dw / 2, 0);
+      ctx.scale(-1, 1);
+      ctx.drawImage(img, sx, sy, fw, fh, -dw / 2, dy, dw, dh);
+      if (flash) {
+        ctx.globalCompositeOperation = "lighter";
+        ctx.globalAlpha = 0.35;
+        ctx.drawImage(img, sx, sy, fw, fh, -dw / 2, dy, dw, dh);
+      }
+    } else {
+      ctx.drawImage(img, sx, sy, fw, fh, dx, dy, dw, dh);
+      if (flash) {
+        ctx.globalCompositeOperation = "lighter";
+        ctx.globalAlpha = 0.35;
+        ctx.drawImage(img, sx, sy, fw, fh, dx, dy, dw, dh);
+      }
+    }
+    ctx.restore();
+    return { dw, dh };
+  }
+
   function drawPlayer(cam) {
     // Only flicker when actually hurt, not during start grace
     if (player.invuln > 0 && player.invuln < INVULN && Math.floor(state.time * 20) % 2 === 0) return;
     const x = player.x - cam;
     const y = player.y;
     const flip = player.facing < 0;
-    const spr = keyedSprite(assets.knight);
+    const meta = SHEETS.player;
 
-    // soft shadow + warm rim so dark armor reads on dark halls
     ctx.fillStyle = "rgba(0,0,0,0.45)";
     ctx.beginPath();
-    ctx.ellipse(x + player.w / 2, y + player.h + 2, 22, 6, 0, 0, Math.PI * 2);
+    ctx.ellipse(x + player.w / 2, y + player.h + 2, 26, 7, 0, 0, Math.PI * 2);
     ctx.fill();
-    softOrb(x + player.w / 2, y + 8, 70, "rgba(180,60,80,0.45)", 0.45);
-    softOrb(x + player.w / 2, y + 16, 40, "rgba(201,162,39,0.35)", 0.35);
+    softOrb(x + player.w / 2, y + 10, 50, "rgba(201,162,39,0.3)", 0.35);
 
-    if (spr) {
-      const h = 110;
-      const w = h * (spr.width / spr.height);
-      ctx.save();
-      if (flip) {
-        ctx.translate(x + player.w / 2, 0);
-        ctx.scale(-1, 1);
-        ctx.drawImage(spr, -w / 2, y - 58, w, h);
-      } else {
-        ctx.drawImage(spr, x + player.w / 2 - w / 2, y - 58, w, h);
-      }
-      if (player.flash > 0) {
-        ctx.globalCompositeOperation = "lighter";
-        ctx.globalAlpha = 0.4;
-        if (flip) ctx.drawImage(spr, -w / 2, y - 58, w, h);
-        else ctx.drawImage(spr, x + player.w / 2 - w / 2, y - 58, w, h);
-      }
-      ctx.restore();
-    } else {
-      // fallback soft knight
-      ctx.fillStyle = player.flash > 0 ? "#fff" : "#141820";
-      ctx.beginPath();
-      ctx.ellipse(x + 11, y + 22, 10, 16, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.fillStyle = "#e8f0f2";
-      ctx.beginPath();
-      ctx.arc(x + 11, y + 8, 7, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.fillStyle = "#0a0c10";
-      ctx.fillRect(x + 8, y + 6, 2, 3);
-      ctx.fillRect(x + 13, y + 6, 2, 3);
+    // row 0 idle, row 1-2 attack-ish, row 3-4 walk — cycle by state
+    let row = 0;
+    let col = Math.floor(state.time * 8) % meta.cols;
+    if (player.whipT > 0) {
+      row = 1;
+      col = Math.min(meta.cols - 1, Math.floor((1 - player.whipT / WHIP_ACTIVE) * meta.cols));
+    } else if (Math.abs(player.vx) > 20) {
+      row = 3;
+      col = Math.floor(state.time * 10) % meta.cols;
     }
 
-    // soul whip
+    const dw = meta.fw * meta.scale;
+    const dh = meta.fh * meta.scale;
+    const dx = x + player.w / 2 - dw / 2;
+    const dy = y + player.h - dh + 4;
+    if (assets.player.width) {
+      drawSheetFrame(assets.player, meta, col, row, dx, dy, flip, player.flash > 0);
+    }
+
+    // soul whip arc overlay
     if (player.whipT > 0) {
       const hit = whipHitbox();
       if (hit) {
         const hx = hit.x - cam;
         ctx.save();
-        ctx.strokeStyle = "rgba(158,240,232,0.95)";
+        ctx.strokeStyle = "rgba(200,80,120,0.95)";
         ctx.lineWidth = 2.5;
-        ctx.shadowColor = "#7ec8c0";
-        ctx.shadowBlur = 14;
+        ctx.shadowColor = "#c05078";
+        ctx.shadowBlur = 12;
         ctx.beginPath();
         const startX = flip ? x : x + player.w;
         const endX = flip ? hx : hx + hit.w;
         ctx.moveTo(startX, y + 16);
         ctx.quadraticCurveTo((startX + endX) / 2, y - 10, endX, y + 18);
         ctx.stroke();
-        softOrb(endX, y + 18, 14, "rgba(158,240,232,0.9)", 0.6);
+        softOrb(endX, y + 18, 12, "rgba(220,100,140,0.9)", 0.55);
         ctx.restore();
       }
     }
@@ -993,101 +1020,68 @@
     const flash = e.hurt > 0;
 
     if (e.type === "bat") {
-      const spr = keyedSprite(assets.bat);
-      softOrb(x + 10, e.y + 8, 22, "rgba(160,40,60,0.35)", 0.4);
-      if (spr) {
-        const bob = Math.sin(state.time * 10 + e.t) * 4;
-        const h = 48;
-        const w = h * (spr.width / spr.height);
-        ctx.save();
-        ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 18 + bob, w, h);
-        if (flash) {
-          ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = 0.35;
-          ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 18 + bob, w, h);
-        }
-        ctx.restore();
-      } else {
-        const wing = Math.sin(state.time * 14 + e.t) * 10;
-        ctx.fillStyle = flash ? "#fff" : "#4a6070";
-        ctx.beginPath();
-        ctx.ellipse(x + 10, e.y + 8, 9, 6, 0, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.beginPath();
-        ctx.moveTo(x + 2, e.y + 8);
-        ctx.quadraticCurveTo(x - 12, e.y + 8 - wing, x + 2, e.y + 14);
-        ctx.fill();
-        ctx.beginPath();
-        ctx.moveTo(x + 18, e.y + 8);
-        ctx.quadraticCurveTo(x + 32, e.y + 8 - wing, x + 18, e.y + 14);
-        ctx.fill();
-      }
+      const meta = SHEETS.bat;
+      softOrb(x + 10, e.y + 8, 22, "rgba(160,40,60,0.3)", 0.35);
+      const col = Math.floor(state.time * 10 + e.t) % meta.cols;
+      const row = 0;
+      const dw = meta.fw * meta.scale;
+      const dh = meta.fh * meta.scale;
+      const bob = Math.sin(state.time * 10 + e.t) * 4;
+      drawSheetFrame(
+        assets.bat,
+        meta,
+        col,
+        row,
+        x + e.w / 2 - dw / 2,
+        e.y + e.h / 2 - dh / 2 + bob,
+        false,
+        flash
+      );
     } else if (e.type === "skel") {
-      const spr = keyedSprite(assets.skel);
-      softOrb(x + 11, e.y + 16, 28, "rgba(126,200,192,0.22)", 0.3);
-      if (spr) {
-        const h = 72;
-        const w = h * (spr.width / spr.height);
-        ctx.save();
-        if (e.facing < 0) {
-          ctx.translate(x + e.w / 2, 0);
-          ctx.scale(-1, 1);
-          ctx.drawImage(spr, -w / 2, e.y - 28, w, h);
-        } else {
-          ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 28, w, h);
-        }
-        if (flash) {
-          ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = 0.35;
-          if (e.facing < 0) ctx.drawImage(spr, -w / 2, e.y - 28, w, h);
-          else ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 28, w, h);
-        }
-        ctx.restore();
-      } else {
-        ctx.fillStyle = flash ? "#fff" : "#8a989e";
-        roundRect(x + 4, e.y + 10, 14, 22, 4);
-        ctx.fill();
-        ctx.beginPath();
-        ctx.arc(x + 11, e.y + 8, 7, 0, Math.PI * 2);
-        ctx.fill();
-      }
+      const meta = SHEETS.skel;
+      softOrb(x + 11, e.y + 16, 28, "rgba(201,162,39,0.2)", 0.25);
+      const moving = Math.abs(e.vx || 0) > 5;
+      const col = Math.floor(state.time * (moving ? 8 : 5)) % meta.cols;
+      const row = moving ? 1 : 0;
+      const dw = meta.fw * meta.scale;
+      const dh = meta.fh * meta.scale;
+      drawSheetFrame(
+        assets.skel,
+        meta,
+        col,
+        row,
+        x + e.w / 2 - dw / 2,
+        e.y + e.h - dh + 6,
+        e.facing < 0,
+        flash
+      );
     } else if (e.type === "boss") {
-      const spr = keyedSprite(assets.boss);
-      softOrb(x + 18, e.y + 20, 70, e.enraged ? "rgba(200,80,90,0.35)" : "rgba(126,200,192,0.3)", 0.4);
-      if (spr) {
-        const h = 140;
-        const w = h * (spr.width / spr.height);
-        ctx.save();
-        if (e.facing < 0) {
-          ctx.translate(x + e.w / 2, 0);
-          ctx.scale(-1, 1);
-          ctx.drawImage(spr, -w / 2, e.y - 50, w, h);
-        } else {
-          ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 50, w, h);
-        }
-        if (flash) {
-          ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = 0.35;
-          if (e.facing < 0) ctx.drawImage(spr, -w / 2, e.y - 50, w, h);
-          else ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 50, w, h);
-        }
-        ctx.restore();
-      } else {
-        ctx.fillStyle = flash ? "#fff" : e.enraged ? "#503040" : "#243038";
-        roundRect(x, e.y, e.w, e.h, 6);
-        ctx.fill();
-      }
-      // HP bar
-      const bw = 64;
+      const meta = SHEETS.boss;
+      softOrb(x + 18, e.y + 20, 80, e.enraged ? "rgba(200,80,90,0.35)" : "rgba(201,162,39,0.28)", 0.4);
+      const col = Math.floor(state.time * 6) % meta.cols;
+      const row = e.enraged ? 1 : 0;
+      const dw = meta.fw * meta.scale;
+      const dh = meta.fh * meta.scale;
+      drawSheetFrame(
+        assets.boss,
+        meta,
+        col,
+        row,
+        x + e.w / 2 - dw / 2,
+        e.y + e.h - dh + 10,
+        e.facing < 0,
+        flash
+      );
+      const bw = 72;
       ctx.fillStyle = "rgba(0,0,0,0.55)";
-      roundRect(x - 10, e.y - 28, bw, 8, 3);
+      roundRect(x - 14, e.y - 28, bw, 8, 3);
       ctx.fill();
-      ctx.fillStyle = e.enraged ? "#c05060" : "#7ec8c0";
-      roundRect(x - 10, e.y - 28, bw * (e.hp / e.maxHp), 8, 3);
+      ctx.fillStyle = e.enraged ? "#c05060" : "#c9a227";
+      roundRect(x - 14, e.y - 28, bw * (e.hp / e.maxHp), 8, 3);
       ctx.fill();
-      ctx.fillStyle = "#7ec8c0";
+      ctx.fillStyle = "#c9a227";
       ctx.font = "600 11px Cinzel, serif";
-      ctx.fillText(e.enraged ? "Capataz enfurecido" : "Capataz de Valdrak", x - 10, e.y - 34);
+      ctx.fillText(e.enraged ? "Capataz enfurecido" : "Capataz de Valdrak", x - 14, e.y - 34);
     }
 
     if (e.type !== "boss" && e.hp < e.maxHp) {
@@ -1102,19 +1096,17 @@
     if (!state.decisionDone || state.path !== "mercy" || !state.bossSpawned) return;
     const boss = state.entities.find((e) => e.type === "boss" && !e.dead);
     if (!boss) return;
-    const x = boss.x - 80 - cam;
-    const y = 420 - 40;
-    softOrb(x + 12, y + 10, 28, "rgba(126,200,192,0.3)", 0.35);
-    ctx.fillStyle = "#1a222a";
-    roundRect(x + 4, y + 10, 16, 24, 4);
-    ctx.fill();
-    ctx.fillStyle = "#e8f0f2";
-    ctx.beginPath();
-    ctx.arc(x + 12, y + 8, 6, 0, Math.PI * 2);
-    ctx.fill();
+    const meta = SHEETS.ally;
+    const dw = meta.fw * meta.scale;
+    const dh = meta.fh * meta.scale;
+    const x = boss.x - 90 - cam;
+    const y = 420 - dh + 4;
+    softOrb(x + dw / 2, y + dh / 2, 36, "rgba(126,200,192,0.3)", 0.35);
+    const col = Math.floor(state.time * 7) % meta.cols;
+    drawSheetFrame(assets.ally, meta, col, 0, x, y, false, false);
     ctx.fillStyle = "#7ec8c0";
     ctx.font = "600 11px IBM Plex Sans, sans-serif";
-    ctx.fillText("Elias", x, y - 6);
+    ctx.fillText("Elias", x + 8, y - 6);
   }
 
   function drawDecisionNpc(cam) {
@@ -1185,19 +1177,29 @@
     drawParallaxBg(state.cameraX);
     drawSolids(state.cameraX);
     state.cameraX = saved;
-    // knight center
-    const spr = keyedSprite(assets.knight);
-    if (spr) {
-      const h = 220;
-      const w = h * (spr.width / spr.height);
-      softOrb(W / 2, H * 0.55, 120, "rgba(126,200,192,0.35)", 0.45);
-      ctx.drawImage(spr, W / 2 - w / 2, H * 0.38, w, h);
+    softOrb(W / 2, H * 0.55, 120, "rgba(201,162,39,0.35)", 0.45);
+    const meta = SHEETS.player;
+    const dw = meta.fw * 1.6;
+    const dh = meta.fh * 1.6;
+    if (assets.player.width) {
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(
+        assets.player,
+        0,
+        0,
+        meta.fw,
+        meta.fh,
+        W / 2 - dw / 2,
+        H * 0.42,
+        dw,
+        dh
+      );
     }
     drawVignette();
-    ctx.fillStyle = "rgba(126,200,192,0.85)";
+    ctx.fillStyle = "rgba(201,162,39,0.9)";
     ctx.font = "600 13px Cinzel, serif";
     ctx.textAlign = "center";
-    ctx.fillText("INDIE · ATMÓSFERA CONTEMPORÁNEA", W / 2, 48);
+    ctx.fillText("SPRITES SUPERPOWERS · PACK RPG", W / 2, 48);
     ctx.textAlign = "left";
   }
 
