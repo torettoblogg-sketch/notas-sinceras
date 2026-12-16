@@ -14,6 +14,44 @@ const LANG_KEY = "notas-sinceras-lang";
 // Avances editoriales bilingües; mismo formato de contenido que NEWS, sin notas finales.
 const PREVIEWS = [
   {
+    "id": "luna-abyss-first-impressions",
+    "date": "2026-12-16",
+    "image": "https://i.ytimg.com/vi/tUm25qcTYOA/maxresdefault.jpg",
+    "trailer": "https://www.youtube.com/watch?v=tUm25qcTYOA",
+    "trailerTitle": {
+      "es": "Tráiler oficial de lanzamiento",
+      "en": "Official launch trailer"
+    },
+    "source": {
+      "name": "Kwalee · Luna Abyss",
+      "url": "https://www.lunaabyss.com/"
+    },
+    "text": {
+      "es": {
+        "title": "Luna Abyss — Primeras impresiones: correcto, pero sin conseguir destacar",
+        "body": [
+          "Tras nuestras primeras horas con Luna Abyss, las sensaciones son algo agridulces. No nos ha parecido un mal juego, pero tampoco ha conseguido transmitirnos nada especial.",
+          "La jugabilidad es buena y tiene un aire a Destiny, especialmente por las sensaciones que transmite su combate. Gráficamente es correcto, con un diseño artístico bastante particular, aunque resulta repetitivo.",
+          "En cuanto a la historia, nos ha parecido bastante extraña durante nuestros primeros compases, mientras que el apartado sonoro cumple correctamente.",
+          "El rendimiento en PC con nuestra RTX 4080 Super ha sido bueno, aunque no hemos conseguido jugar con mando durante nuestras pruebas.",
+          "En definitiva, Luna Abyss nos parece una propuesta correcta, pero que no ha conseguido despertar especialmente nuestro interés. Las sensaciones que transmite nos recuerdan tanto a Destiny que, puestos a elegir, preferimos jugar directamente al título de Bungie.",
+          "Primeras impresiones realizadas en PC. Sin puntuación definitiva."
+        ]
+      },
+      "en": {
+        "title": "Luna Abyss — First impressions: decent, but fails to stand out",
+        "body": [
+          "After our first few hours with Luna Abyss, our impressions are somewhat mixed. It doesn't strike us as a bad game, but it hasn't made a particularly strong impression either.",
+          "The gameplay is good and has a Destiny-like feel, particularly in its combat. The visuals are decent, with a distinctive art direction that nevertheless feels repetitive.",
+          "The story has struck us as rather strange in its opening stages, while the audio does its job.",
+          "Performance on our RTX 4080 Super-equipped PC has been good, although we haven't managed to play with a controller during our testing.",
+          "Ultimately, Luna Abyss seems like a decent game, but it hasn't really captured our interest. It reminds us so much of Destiny that, given the choice, we'd rather play Bungie's game itself.",
+          "First impressions on PC. No final score."
+        ]
+      }
+    }
+  },
+  {
     "id": "exodus-who-lives-forever",
     "image": "https://assets.exodusgame.com/4c6432d7e814cad44f20b36671579e74d1762ac0/dd8f38967b3601e1811786d7e55b4d6bdf2f92f8.jpg",
     "date": "2026-12-14",
