@@ -113,8 +113,10 @@
       this.beep(620, 0.05, "square", 0.08);
     },
     hit() {
-      this.beep(180, 0.07, "square", 0.14);
-      this.noise(0.06, 0.14, 1000);
+      // chunkier impact: low thump + mid crack + noise
+      this.beep(90, 0.11, "sine", 0.22);
+      this.beep(220, 0.06, "square", 0.12);
+      this.noise(0.09, 0.2, 700);
     },
     block() {
       this.beep(300, 0.05, "triangle", 0.1);
@@ -574,16 +576,18 @@
     } else {
       const dmg = dmgBase + Math.floor(Math.random() * 3);
       defender.hp = Math.max(0, defender.hp - dmg);
-      defender.hitstun = kind === "special" ? 0.45 : 0.28;
+      defender.hitstun = kind === "special" ? 0.5 : kind === "kick" ? 0.36 : 0.32;
       defender.vy = kind === "special" ? -280 : -120;
       defender.vx = attacker.facing * (kind === "special" ? 280 : 160);
-      defender.flash = 0.2;
-      defender.invuln = 0.12;
+      defender.flash = kind === "special" ? 0.35 : 0.28;
+      defender.invuln = 0.1;
       attacker.meter = Math.min(100, attacker.meter + (kind === "special" ? 5 : 12));
       AudioFX.hit();
-      state.shake = kind === "special" ? 0.25 : 0.12;
-      state.freeze = kind === "special" ? 0.08 : 0.04;
-      burst(defender.x + defender.w / 2, defender.y + defender.h * 0.4, "#e8dcc8", kind === "special" ? 16 : 8);
+      // readable hit weight (was ~2–5 frames — felt like mush)
+      state.shake = kind === "special" ? 0.35 : kind === "kick" ? 0.22 : 0.18;
+      state.freeze = kind === "special" ? 0.16 : kind === "kick" ? 0.12 : 0.1;
+      burst(defender.x + defender.w / 2, defender.y + defender.h * 0.4, "#fff3c4", kind === "special" ? 20 : 12);
+      burst(defender.x + defender.w / 2, defender.y + defender.h * 0.35, "#ff7043", kind === "special" ? 10 : 6);
     }
     updateHud();
   }
@@ -1128,7 +1132,8 @@
   function render() {
     ctx.save();
     if (state.shake > 0) {
-      ctx.translate((Math.random() - 0.5) * 6, (Math.random() - 0.5) * 6);
+      const amp = 4 + Math.min(14, state.shake * 40);
+      ctx.translate((Math.random() - 0.5) * amp, (Math.random() - 0.5) * amp);
     }
     drawBg();
     if (state.mode === "title") {
