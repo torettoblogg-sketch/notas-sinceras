@@ -791,7 +791,11 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
       link.textContent = copy.title;
       heading.append(link);
     } else {
-      heading.textContent = copy.title;
+      const link = document.createElement("a");
+      link.className = "news-title-link";
+      link.href = `${lang === "en" ? "/en" : ""}/previews/${encodeURIComponent(item.id)}/`;
+      link.textContent = copy.title;
+      heading.append(link);
     }
     const hour = newsHour(item.time);
     if (hour) {
@@ -1333,6 +1337,9 @@ function openReview(game, opener) {
     identity.append(el("p", "review-kicker", t("review.playedOn", { platform: game.playedOn })));
   }
   if (text.verdict) identity.append(el("p", "review-verdict", text.verdict));
+  const permalink = el("a", "news-title-link", lang === "en" ? "Permanent review link" : "Enlace permanente al análisis");
+  permalink.href = `${lang === "en" ? "/en" : ""}/analisis/${encodeURIComponent(game.id)}/`;
+  identity.append(permalink);
   if (game.image) {
     const cover = document.createElement("img");
     cover.className = "review-cover";
@@ -1472,6 +1479,10 @@ function applyLanguage() {
   renderNews("#noticias-archivo-lista", news.archive, "news.archive.empty", true);
   const allNews = document.querySelector("#all-news-link");
   if (allNews) allNews.href = lang === "en" ? "/en/noticias/" : "/noticias/";
+  const allReviews = document.querySelector("#all-reviews-link");
+  const allPreviews = document.querySelector("#all-previews-link");
+  if (allReviews) { allReviews.href = lang === "en" ? "/en/analisis/" : "/analisis/"; allReviews.textContent = lang === "en" ? "All reviews" : "Todos los análisis"; }
+  if (allPreviews) { allPreviews.href = lang === "en" ? "/en/previews/" : "/previews/"; allPreviews.textContent = lang === "en" ? "All previews" : "Todas las previews"; }
   renderNews("#previews-lista", PREVIEWS, "previews.empty");
   renderCommunity();
   if (openGame && dialog.open) openReview(openGame, lastOpener);

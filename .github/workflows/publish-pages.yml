@@ -24,10 +24,14 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html app.js news.js games.js styles.css CNAME robots.txt sitemap.xml _site/
-          cp -R images noticias en _site/
+          cp -R images noticias analisis previews en _site/
           test -s _site/sitemap.xml
           test -s _site/noticias/index.html
           test -s _site/en/noticias/index.html
+          test -s _site/analisis/index.html
+          test -s _site/en/analisis/index.html
+          test -s _site/previews/index.html
+          test -s _site/en/previews/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

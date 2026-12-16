@@ -46,3 +46,6 @@ const news=JSON.parse(raw.slice(raw.indexOf("["),raw.lastIndexOf("]")+1));
 const files=generate(news);
 for (const [file,content] of Object.entries(files)) { fs.mkdirSync(path.dirname(file),{recursive:true}); fs.writeFileSync(file,content); }
 console.log("Generated "+Object.keys(files).length+" files");
+
+// Keep the full sitemap in sync whenever news is regenerated.
+require("./generate-editorial.cjs");
