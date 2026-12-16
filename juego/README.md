@@ -13,9 +13,11 @@ python3 -m http.server 8080
 
 Abre [http://localhost:8080](http://localhost:8080).
 
-**Muestra visual** (atmósfera Hollow Knight, arte propio): [http://localhost:8080/showcase.html](http://localhost:8080/showcase.html)
+- **RPG por turnos** (Final Fantasy × Castlevania): [http://localhost:8080/turnos.html](http://localhost:8080/turnos.html)
+- Acción lateral: [http://localhost:8080/](http://localhost:8080/)
+- Muestra visual: [http://localhost:8080/showcase.html](http://localhost:8080/showcase.html)
 
-En GitHub Pages / CriticGaming: `/juego/` y `/juego/showcase.html`.
+En GitHub Pages / CriticGaming: `/juego/turnos.html`, `/juego/`, `/juego/showcase.html`.
 
 ### Controles
 
@@ -36,9 +38,9 @@ En GitHub Pages / CriticGaming: `/juego/` y `/juego/showcase.html`.
 
 ## Archivos
 
-- `index.html` — shell y HUD
-- `style.css` — presentación
-- `game.js` — lógica del prototipo
+- `turnos.html` / `turnos.js` / `turnos.css` — **RPG por turnos** (mapa Valdrak, combate FF, juramento)
+- `index.html` — acción lateral (slice original)
+- `style.css` / `game.js` — presentación y lógica de la versión acción
 - `assets/pack/` — sprites Superpowers / RPG Battle (CC0; ver CREDIT/LICENSE)
-- `assets/pixel/` — hall, tileset y tiles de entorno (estilo a juego con los sprites)
+- `assets/pixel/` — hall, tileset y tiles de entorno
 - `showcase.html` — muestra visual
