@@ -1,6 +1,6 @@
 # Juramento Nocturno — prototipo
 
-Vertical slice de acción lateral estilo Castlevania con look **indie 2D contemporáneo** (atmósfera tipo Hollow Knight: cavernas, soul-teal, caballero — arte propio, sin assets oficiales). Full-res + iluminación suave. Rol ligero y una decisión que cambia el final de la run.
+Vertical slice de acción lateral estilo Castlevania con **sprites pixel RPG** (Superpowers CC0), fondo de castillo pixel a juego, música gótica sintetizada y SFX. Rol ligero y una decisión que cambia el final de la run.
 
 ## Cómo jugar
 
@@ -25,6 +25,7 @@ En GitHub Pages / CriticGaming: `/juego/` y `/juego/showcase.html`.
 | W / Espacio / ↑ | Saltar |
 | J / K / clic | Látigo |
 | Enter | Confirmar en menús |
+| M | Sonido on/off |
 
 ## Qué incluye esta slice
 
@@ -39,4 +40,5 @@ En GitHub Pages / CriticGaming: `/juego/` y `/juego/showcase.html`.
 - `style.css` — presentación
 - `game.js` — lógica del prototipo
 - `assets/pack/` — sprites Superpowers / RPG Battle (CC0; ver CREDIT/LICENSE)
+- `assets/pixel/` — hall, tileset y tiles de entorno (estilo a juego con los sprites)
 - `showcase.html` — muestra visual

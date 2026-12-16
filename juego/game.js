@@ -33,6 +33,304 @@
   const keys = new Set();
   let mouseDown = false;
 
+  // ——— Audio: música gótica + SFX (Web Audio, sin assets externos) ———
+  const AudioFX = {
+    ctx: null,
+    master: null,
+    musicGain: null,
+    sfxGain: null,
+    muted: false,
+    unlocked: false,
+    musicStarted: false,
+    _timers: [],
+    _osc: [],
+
+    ensure() {
+      if (this.ctx) return this.ctx;
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      this.ctx = new AC();
+      this.master = this.ctx.createGain();
+      this.master.gain.value = 0.7;
+      this.master.connect(this.ctx.destination);
+      this.musicGain = this.ctx.createGain();
+      this.musicGain.gain.value = 0.22;
+      this.musicGain.connect(this.master);
+      this.sfxGain = this.ctx.createGain();
+      this.sfxGain.gain.value = 0.55;
+      this.sfxGain.connect(this.master);
+      return this.ctx;
+    },
+
+    unlock() {
+      const c = this.ensure();
+      if (!c) return;
+      if (c.state === "suspended") c.resume();
+      this.unlocked = true;
+      if (!this.musicStarted && !this.muted) this.startMusic();
+    },
+
+    setMuted(m) {
+      this.muted = m;
+      if (!this.ensure()) return;
+      this.master.gain.setTargetAtTime(m ? 0 : 0.7, this.ctx.currentTime, 0.05);
+      if (!m && this.unlocked && !this.musicStarted) this.startMusic();
+      const btn = document.getElementById("mute-btn");
+      if (btn) {
+        btn.textContent = m ? "Sonido: off" : "Sonido: on";
+        btn.setAttribute("aria-pressed", m ? "true" : "false");
+      }
+    },
+
+    toggleMute() {
+      this.setMuted(!this.muted);
+    },
+
+    _env(gainNode, t0, a, peak, hold, release) {
+      const g = gainNode.gain;
+      g.cancelScheduledValues(t0);
+      g.setValueAtTime(0.0001, t0);
+      g.exponentialRampToValueAtTime(Math.max(0.0001, peak), t0 + a);
+      g.exponentialRampToValueAtTime(Math.max(0.0001, peak * 0.7), t0 + a + hold);
+      g.exponentialRampToValueAtTime(0.0001, t0 + a + hold + release);
+    },
+
+    beep(freq, dur, type = "square", vol = 0.2, detune = 0) {
+      if (this.muted || !this.unlocked) return;
+      const c = this.ensure();
+      if (!c) return;
+      const t0 = c.currentTime;
+      const o = c.createOscillator();
+      const g = c.createGain();
+      o.type = type;
+      o.frequency.value = freq;
+      o.detune.value = detune;
+      o.connect(g);
+      g.connect(this.sfxGain);
+      this._env(g, t0, 0.01, vol, dur * 0.35, dur * 0.55);
+      o.start(t0);
+      o.stop(t0 + dur + 0.08);
+    },
+
+    noise(dur, vol = 0.15, band = 1200) {
+      if (this.muted || !this.unlocked) return;
+      const c = this.ensure();
+      if (!c) return;
+      const n = Math.floor(c.sampleRate * dur);
+      const buf = c.createBuffer(1, n, c.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < n; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / n);
+      const src = c.createBufferSource();
+      src.buffer = buf;
+      const filter = c.createBiquadFilter();
+      filter.type = "bandpass";
+      filter.frequency.value = band;
+      filter.Q.value = 0.8;
+      const g = c.createGain();
+      src.connect(filter);
+      filter.connect(g);
+      g.connect(this.sfxGain);
+      const t0 = c.currentTime;
+      g.gain.setValueAtTime(vol, t0);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      src.start(t0);
+      src.stop(t0 + dur);
+    },
+
+    whip() {
+      this.noise(0.12, 0.22, 2800);
+      this.beep(180, 0.08, "sawtooth", 0.08);
+      this.beep(420, 0.06, "square", 0.06);
+    },
+    hit() {
+      this.beep(220, 0.07, "square", 0.14);
+      this.beep(110, 0.12, "triangle", 0.1);
+      this.noise(0.06, 0.12, 900);
+    },
+    hurt() {
+      this.beep(140, 0.16, "sawtooth", 0.16);
+      this.beep(90, 0.22, "triangle", 0.12);
+    },
+    jump() {
+      if (this.muted || !this.unlocked) return;
+      const c = this.ensure();
+      if (!c) return;
+      const t0 = c.currentTime;
+      const o = c.createOscillator();
+      const g = c.createGain();
+      o.type = "square";
+      o.frequency.setValueAtTime(260, t0);
+      o.frequency.exponentialRampToValueAtTime(480, t0 + 0.1);
+      o.connect(g);
+      g.connect(this.sfxGain);
+      this._env(g, t0, 0.01, 0.1, 0.04, 0.1);
+      o.start(t0);
+      o.stop(t0 + 0.18);
+    },
+    kill() {
+      this.beep(330, 0.08, "triangle", 0.12);
+      this.beep(494, 0.12, "triangle", 0.1);
+      this.noise(0.1, 0.1, 700);
+    },
+    level() {
+      [523, 659, 784, 1046].forEach((f, i) => {
+        setTimeout(() => this.beep(f, 0.12, "triangle", 0.12), i * 70);
+      });
+    },
+    boss() {
+      this.beep(55, 0.4, "sawtooth", 0.18);
+      this.beep(73, 0.35, "square", 0.1);
+      this.noise(0.25, 0.2, 200);
+    },
+    decision() {
+      [392, 466, 523].forEach((f, i) => {
+        setTimeout(() => this.beep(f, 0.2, "triangle", 0.14), i * 110);
+      });
+    },
+    mercy() {
+      [523, 659, 784].forEach((f, i) => {
+        setTimeout(() => this.beep(f, 0.18, "sine", 0.12), i * 90);
+      });
+    },
+    ambition() {
+      [392, 311, 246].forEach((f, i) => {
+        setTimeout(() => this.beep(f, 0.2, "sawtooth", 0.12), i * 100);
+      });
+    },
+    victory() {
+      [523, 659, 784, 1046, 784, 1046].forEach((f, i) => {
+        setTimeout(() => this.beep(f, 0.16, "triangle", 0.13), i * 100);
+      });
+    },
+    defeat() {
+      [392, 349, 311, 220].forEach((f, i) => {
+        setTimeout(() => this.beep(f, 0.28, "sawtooth", 0.14), i * 160);
+      });
+    },
+    ui() {
+      this.beep(660, 0.05, "square", 0.08);
+    },
+    toast() {
+      this.beep(440, 0.05, "triangle", 0.06);
+    },
+
+    startMusic() {
+      if (this.musicStarted || this.muted) return;
+      const c = this.ensure();
+      if (!c || !this.unlocked) return;
+      this.musicStarted = true;
+      const t0 = c.currentTime;
+
+      // Drone gótico (Re menor)
+      const drone = c.createOscillator();
+      const drone2 = c.createOscillator();
+      const dg = c.createGain();
+      drone.type = "sawtooth";
+      drone2.type = "triangle";
+      drone.frequency.value = 73.42; // D2
+      drone2.frequency.value = 110; // A2
+      drone.connect(dg);
+      drone2.connect(dg);
+      dg.gain.value = 0.35;
+      const droneFilter = c.createBiquadFilter();
+      droneFilter.type = "lowpass";
+      droneFilter.frequency.value = 420;
+      dg.connect(droneFilter);
+      droneFilter.connect(this.musicGain);
+      drone.start(t0);
+      drone2.start(t0);
+      this._osc.push(drone, drone2);
+
+      // Pulso lento
+      const pulse = c.createOscillator();
+      const pg = c.createGain();
+      pulse.type = "square";
+      pulse.frequency.value = 36.71; // D1
+      pulse.connect(pg);
+      pg.connect(this.musicGain);
+      const pulseLfo = c.createOscillator();
+      const pulseLfoG = c.createGain();
+      pulseLfo.frequency.value = 1.05;
+      pulseLfoG.gain.value = 0.08;
+      pulseLfo.connect(pulseLfoG);
+      pulseLfoG.connect(pg.gain);
+      pg.gain.value = 0.09;
+      pulse.start(t0);
+      pulseLfo.start(t0);
+      this._osc.push(pulse, pulseLfo);
+
+      // Arpegio menor fantasmal
+      const notes = [146.83, 174.61, 220, 261.63, 220, 174.61]; // D3 A3…
+      let step = 0;
+      const tick = () => {
+        if (!this.musicStarted || this.muted) return;
+        const ctx = this.ensure();
+        if (!ctx) return;
+        const t = ctx.currentTime;
+        const o = ctx.createOscillator();
+        const g = ctx.createGain();
+        const f = ctx.createBiquadFilter();
+        o.type = "triangle";
+        o.frequency.value = notes[step % notes.length];
+        // leve variación boss / play
+        if (state.bossSpawned && state.mode === "play") {
+          o.frequency.value *= 1.02;
+          f.frequency.value = 1800;
+        } else {
+          f.frequency.value = 1200;
+        }
+        f.type = "lowpass";
+        o.connect(f);
+        f.connect(g);
+        g.connect(this.musicGain);
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(0.12, t + 0.03);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.38);
+        o.start(t);
+        o.stop(t + 0.4);
+        step++;
+        this._timers.push(setTimeout(tick, state.bossSpawned ? 320 : 420));
+      };
+      this._timers.push(setTimeout(tick, 400));
+
+      // Campanas lejanas cada ~6s
+      const bell = () => {
+        if (!this.musicStarted || this.muted) return;
+        const ctx = this.ensure();
+        if (!ctx) return;
+        const t = ctx.currentTime;
+        [392, 311].forEach((freq, i) => {
+          const o = ctx.createOscillator();
+          const g = ctx.createGain();
+          o.type = "sine";
+          o.frequency.value = freq;
+          o.connect(g);
+          g.connect(this.musicGain);
+          const t1 = t + i * 0.35;
+          g.gain.setValueAtTime(0.0001, t1);
+          g.gain.exponentialRampToValueAtTime(0.07, t1 + 0.02);
+          g.gain.exponentialRampToValueAtTime(0.0001, t1 + 1.4);
+          o.start(t1);
+          o.stop(t1 + 1.5);
+        });
+        this._timers.push(setTimeout(bell, 5600 + Math.random() * 1800));
+      };
+      this._timers.push(setTimeout(bell, 2200));
+    },
+
+    stopMusic() {
+      this.musicStarted = false;
+      for (const t of this._timers) clearTimeout(t);
+      this._timers = [];
+      for (const o of this._osc) {
+        try {
+          o.stop();
+        } catch (_) {}
+      }
+      this._osc = [];
+    },
+  };
+
   const state = {
     mode: "title", // title | play | decision | victory | defeat
     path: null, // mercy | ambition | null
@@ -100,6 +398,7 @@
       player.hp = player.maxHp;
       floatText(player.x + player.w / 2, player.y - 18, `Nivel ${player.level}!`, "#e8dcc8");
       toast(`Subes a nivel ${player.level}. VIT/ATQ mejoran.`);
+      AudioFX.level();
       burst(player.x + player.w / 2, player.y + 10, "#c9a227", 14);
     }
     updateHud();
@@ -108,6 +407,7 @@
   function toast(text) {
     state.message = text;
     state.messageT = 2.8;
+    AudioFX.toast();
   }
 
   function floatText(x, y, text, color) {
@@ -268,6 +568,8 @@
   }
 
   function startRun() {
+    AudioFX.unlock();
+    AudioFX.ui();
     resetPlayerCombat();
     buildLevel();
     state.mode = "play";
@@ -325,7 +627,7 @@
     hud.hidden = true;
     showOverlay(
       "Juramento Nocturno",
-      "Vertical slice con atmósfera tipo Hollow Knight (arte propio, no assets oficiales).\n\nExplora Valdrak, gana experiencia y decide el destino de Elias. Tu juramento cambia el duelo final.",
+      "Castillo gótico pixel · música y combate lateral.\n\nExplora Valdrak, gana experiencia y decide el destino de Elias. Tu juramento cambia el duelo final.",
       [
         { label: "Entrar al castillo", primary: true, onClick: startRun },
         {
@@ -344,6 +646,7 @@
 
   function openDecision() {
     state.mode = "decision";
+    AudioFX.decision();
     showOverlay(
       "La Capilla Rota",
       "Elias, un caballero herido del pacto, yace bajo un vitral. Su pecho guarda un Sello de Sangre.\n\nPuedes usar tu frasco de vitalidad para salvarlo… o tomar el sello y ganar poder.",
@@ -370,12 +673,14 @@
     if (path === "mercy") {
       player.hasVial = false;
       player.ally = true;
+      AudioFX.mercy();
       toast("Elias se retira a curarse. Te cubrirá contra el Capataz.");
       floatText(player.x + 20, player.y - 10, "Aliado ganado", "#7ec8a3");
     } else {
       player.bloodSeal = true;
       player.hasVial = true;
       player.atk += 0; // seal bonus applied in damage calc
+      AudioFX.ambition();
       toast("El Sello late en tu mano. Algo en el castillo se enfurece.");
       floatText(player.x + 20, player.y - 10, "+2 ATQ (Sello)", "#c43c3c");
       burst(player.x + 11, player.y + 10, "#c43c3c", 16);
@@ -392,6 +697,7 @@
     player.vx = fromX < player.x ? 180 : -180;
     player.vy = -220;
     state.shake = 0.25;
+    AudioFX.hurt();
     floatText(player.x + 11, player.y, `-${reduced}`, "#c43c3c");
     burst(player.x + 11, player.y + 16, "#c43c3c", 8);
     updateHud();
@@ -418,10 +724,12 @@
     if (player.whipCd > 0 || player.whipT > 0) return;
     player.whipT = WHIP_ACTIVE;
     player.whipCd = WHIP_COOLDOWN;
+    AudioFX.whip();
   }
 
   function defeat() {
     state.mode = "defeat";
+    AudioFX.defeat();
     showOverlay(
       "Caíste en Valdrak",
       `Nivel ${player.level} · Camino: ${pathLabel()}\n\nLa noche gana esta vez. Vuelve a jurar y prueba otra decisión.`,
@@ -448,6 +756,7 @@
           : "Cruzaste el corredor sin juramento. Valdrak recuerda a los indecisos.";
 
     state.ending = ending;
+    AudioFX.victory();
     showOverlay(
       "Fin de la noche",
       `${ending}\n\nNivel ${player.level} · ATQ ${player.atk + (player.bloodSeal ? 2 : 0)} · DEF ${player.def} · XP restante ${player.xp}/${player.xpToNext}`,
@@ -476,6 +785,7 @@
         : "El Capataz aparece. Elias se prepara a tu espalda."
     );
     state.shake = 0.4;
+    AudioFX.boss();
   }
 
   function updatePlayer(dt) {
@@ -501,6 +811,7 @@
     if (jump && player.onGround) {
       player.vy = JUMP_V;
       player.onGround = false;
+      AudioFX.jump();
     }
 
     player.vy += GRAVITY * dt;
@@ -521,6 +832,7 @@
           e.hp -= dmg;
           e.hurt = 0.2;
           e.vx = player.facing * 120;
+          AudioFX.hit();
           floatText(e.x + e.w / 2, e.y, `-${dmg}`, "#e8dcc8");
           burst(e.x + e.w / 2, e.y + e.h / 2, "#e8dcc8", 6);
           state.shake = Math.max(state.shake, 0.12);
@@ -564,6 +876,7 @@
   function killEnemy(e) {
     e.dead = true;
     e.hp = 0;
+    AudioFX.kill();
     gainXp(e.xp);
     burst(e.x + e.w / 2, e.y + e.h / 2, e.type === "boss" ? "#c9a227" : "#9aa0b0", 18);
     if (e.type === "boss") {
@@ -723,27 +1036,44 @@
   // ——— Modern indie look (full-res, soft lighting, asset backgrounds) ———
   // Superpowers RPG sheets (CC0) + hall backdrop
   const assets = {
-    bg: new Image(),
     player: new Image(),
     boss: new Image(),
     bat: new Image(),
     skel: new Image(),
     ally: new Image(),
+    hall: new Image(),
+    tileset: new Image(),
+    brick: new Image(),
+    floor: new Image(),
+    plat: new Image(),
+    torch: new Image(),
+    window: new Image(),
   };
-  assets.bg.src = "assets/valdrak_cavern_bg.jpg";
   assets.player.src = "assets/pack/rpg2/player/sheet.png";
   assets.boss.src = "assets/pack/rpg2/boss/sheet.png";
   assets.bat.src = "assets/pack/rpg2/bat/sheet.png";
   assets.skel.src = "assets/pack/rpg2/skel/sheet.png";
   assets.ally.src = "assets/pack/rpg2/ally/sheet.png";
+  assets.hall.src = "assets/pixel/hall-md.png";
+  assets.tileset.src = "assets/pixel/tileset.png";
+  assets.brick.src = "assets/pixel/tiles/brick_a.png";
+  assets.floor.src = "assets/pixel/tiles/floor_a.png";
+  assets.plat.src = "assets/pixel/tiles/plat.png";
+  assets.torch.src = "assets/pixel/tiles/torch.png";
+  assets.window.src = "assets/pixel/tiles/window.png";
 
+  // Packs miran a la IZQUIERDA por defecto → voltear al ir a la derecha
   const SHEETS = {
-    player: { fw: 249, fh: 100, cols: 6, rows: 7, scale: 0.85 },
-    bat: { fw: 112, fh: 93, cols: 6, rows: 5, scale: 0.7 },
-    skel: { fw: 192, fh: 163, cols: 5, rows: 6, scale: 0.55 },
-    boss: { fw: 385, fh: 318, cols: 8, rows: 4, scale: 0.48 },
-    ally: { fw: 183, fh: 123, cols: 6, rows: 5, scale: 0.55 },
+    player: { fw: 249, fh: 100, cols: 6, rows: 7, scale: 0.85, facesLeft: true },
+    bat: { fw: 112, fh: 93, cols: 6, rows: 5, scale: 0.7, facesLeft: true },
+    skel: { fw: 192, fh: 153, cols: 5, rows: 7, scale: 0.55, facesLeft: true },
+    boss: { fw: 385, fh: 318, cols: 8, rows: 4, scale: 0.48, facesLeft: true },
+    ally: { fw: 182, fh: 123, cols: 6, rows: 5, scale: 0.55, facesLeft: false },
   };
+
+  function shouldFlip(meta, facing) {
+    return meta.facesLeft ? facing > 0 : facing < 0;
+  }
 
   const keyedCache = new WeakMap();
 
@@ -817,104 +1147,130 @@
     ctx.restore();
   }
 
-  function drawParallaxBg(cam) {
-    ctx.fillStyle = "#05060a";
-    ctx.fillRect(0, 0, W, H);
-    if (assets.bg.width) {
-      const layers = [
-        { z: 0.12, a: 0.45, s: 1.08, y: -30 },
-        { z: 0.35, a: 0.7, s: 1.14, y: -10 },
-        { z: 0.7, a: 1, s: 1.2, y: 0 },
-      ];
-      for (const L of layers) {
-        const dw = W * L.s;
-        const dh = H * L.s;
-        const ox = -cam * L.z;
-        ctx.save();
-        ctx.globalAlpha = L.a;
-        // tile-ish cover
-        const img = assets.bg;
-        const ir = img.width / img.height;
-        const tr = dw / dh;
-        let sw = img.width, sh = img.height, sx = 0, sy = 0;
-        if (ir > tr) { sw = img.height * tr; sx = (img.width - sw) / 2; }
-        else { sh = img.width / tr; sy = (img.height - sh) / 2; }
-        ctx.drawImage(img, sx, sy, sw, sh, ox - (dw - W) * 0.3, L.y - (dh - H) / 2, dw, dh);
-        ctx.restore();
-      }
-    } else {
-      const g = ctx.createLinearGradient(0, 0, 0, H);
-      g.addColorStop(0, "#0a1218");
-      g.addColorStop(1, "#05060a");
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, W, H);
-    }
-
-    // ambient soul shafts
-    ctx.save();
-    ctx.globalCompositeOperation = "lighter";
-    const shaftX = 520 + Math.sin(state.time * 0.35) * 60 - cam * 0.05;
-    const shaft = ctx.createLinearGradient(shaftX, 0, shaftX - 100, H);
-    shaft.addColorStop(0, "rgba(126,200,192,0.10)");
-    shaft.addColorStop(1, "rgba(0,0,0,0)");
-    ctx.fillStyle = shaft;
-    ctx.beginPath();
-    ctx.moveTo(shaftX - 40, 0);
-    ctx.lineTo(shaftX + 100, 0);
-    ctx.lineTo(shaftX + 20, H);
-    ctx.lineTo(shaftX - 160, H);
-    ctx.closePath();
-    ctx.fill();
-    ctx.restore();
-
-    // floating motes
-    for (let i = 0; i < 24; i++) {
-      const x = ((i * 97 + state.time * 12 - cam * 0.2) % (W + 40)) - 20;
-      const y = 40 + (i * 37) % 280;
-      softOrb(x, y, 3 + (i % 3), "rgba(158,240,232,0.9)", 0.25 + (i % 4) * 0.08);
-    }
+  function pxFill(x, y, w, h, color) {
+    ctx.fillStyle = color;
+    ctx.fillRect(Math.floor(x), Math.floor(y), Math.ceil(w), Math.ceil(h));
   }
 
-  function drawSolids(cam) {
-    for (const s of state.solids) {
-      const x = s.x - cam;
-      if (x + s.w < -40 || x > W + 40) continue;
-      if (s.kind === "plat") {
-        ctx.fillStyle = "rgba(40,55,65,0.92)";
-        roundRect(x, s.y, s.w, s.h, 4);
-        ctx.fill();
-        ctx.fillStyle = "rgba(126,200,192,0.35)";
-        ctx.fillRect(x + 4, s.y + 2, s.w - 8, 2);
-        softOrb(x + s.w / 2, s.y, 30, "rgba(126,200,192,0.25)", 0.2);
-      } else if (s.y >= 400) {
-        // soft ground band
-        const g = ctx.createLinearGradient(0, s.y - 8, 0, H);
-        g.addColorStop(0, "rgba(30,42,50,0)");
-        g.addColorStop(0.08, "rgba(28,40,48,0.95)");
-        g.addColorStop(0.25, "#121820");
-        g.addColorStop(1, "#05060a");
-        ctx.fillStyle = g;
-        ctx.fillRect(x, s.y - 8, s.w, H - s.y + 8);
-        // moss/teal edge
-        ctx.fillStyle = "rgba(90,140,130,0.35)";
-        for (let tx = 0; tx < s.w; tx += 48) {
-          ctx.fillRect(x + tx + 8, s.y - 3, 18, 3);
+  function drawTiled(img, camZ, cam, y, tileW, tileH, alpha = 1) {
+    if (!img.width) return false;
+    ctx.save();
+    ctx.imageSmoothingEnabled = false;
+    ctx.globalAlpha = alpha;
+    const offset = ((cam * camZ) % tileW + tileW) % tileW;
+    for (let x = -offset - tileW; x < W + tileW; x += tileW) {
+      ctx.drawImage(img, Math.floor(x), Math.floor(y), tileW, tileH);
+    }
+    ctx.restore();
+    return true;
+  }
+
+  /** Fondo con assets pixel (hall + tiles) a juego con los sprites. */
+  function drawParallaxBg(cam) {
+    ctx.imageSmoothingEnabled = false;
+    pxFill(0, 0, W, H, "#0b1020");
+
+    if (assets.hall.width) {
+      // capa lejana
+      const farW = W * 1.15;
+      const farH = H * 0.95;
+      const ox = -((cam * 0.18) % farW);
+      ctx.save();
+      ctx.globalAlpha = 0.55;
+      ctx.drawImage(assets.hall, Math.floor(ox - farW * 0.1), -20, farW, farH);
+      ctx.drawImage(assets.hall, Math.floor(ox - farW * 0.1 + farW * 0.92), -20, farW, farH);
+      ctx.restore();
+
+      // capa principal del corredor
+      const midW = W * 1.05;
+      const midH = H * 0.92;
+      const ox2 = -((cam * 0.55) % (midW * 0.85));
+      ctx.save();
+      ctx.globalAlpha = 0.92;
+      ctx.drawImage(assets.hall, Math.floor(ox2), 8, midW, midH);
+      ctx.drawImage(assets.hall, Math.floor(ox2 + midW * 0.82), 8, midW, midH);
+      ctx.restore();
+
+      // tinte para unificar con sprites
+      ctx.fillStyle = "rgba(8,12,24,0.18)";
+      ctx.fillRect(0, 0, W, H);
+    } else {
+      // fallback procedural si no cargan assets
+      pxFill(0, 0, W, 180, "#12182c");
+      for (let row = 0; row < 8; row++) {
+        const y = 200 + row * 28;
+        for (let col = -2; col < 36; col++) {
+          const x = Math.floor(col * 32 - ((cam * 0.55) % 32));
+          pxFill(x, y, 30, 26, "#232c40");
         }
       }
     }
 
-    // lanterns
-    for (let i = 0; i < 18; i++) {
-      const lx = 180 + i * 160 - cam;
-      if (lx < -20 || lx > W + 20) continue;
-      ctx.fillStyle = "#1a2228";
-      ctx.fillRect(lx, 390, 3, 28);
-      const pulse = 0.55 + Math.sin(state.time * 3 + i) * 0.25;
-      softOrb(lx + 1.5, 386, 16, "rgba(158,240,232,0.85)", pulse * 0.55);
-      ctx.fillStyle = `rgba(200,255,245,${0.7 * pulse})`;
-      ctx.beginPath();
-      ctx.arc(lx + 1.5, 388, 2.5, 0, Math.PI * 2);
-      ctx.fill();
+    // muro de ladrillo tileado encima (textura a juego)
+    if (assets.brick.width) {
+      const th = 64;
+      for (let row = 0; row < 4; row++) {
+        drawTiled(assets.brick, 0.7, cam, 210 + row * (th - 8), th, th, 0.35 + row * 0.05);
+      }
+    }
+
+    // ventanas / antorchas del pack de tiles
+    for (let i = 0; i < 14; i++) {
+      const worldX = 160 + i * 220;
+      const x = Math.floor(worldX - cam * 0.85);
+      if (x < -80 || x > W + 80) continue;
+      if (assets.window.width && i % 2 === 0) {
+        ctx.imageSmoothingEnabled = false;
+        ctx.drawImage(assets.window, x - 10, 230, 56, 56);
+        softOrb(x + 18, 258, 28, "rgba(126,200,192,0.45)", 0.4 + 0.15 * Math.sin(state.time * 2 + i));
+      }
+      if (assets.torch.width) {
+        const pulse = 0.5 + 0.3 * Math.sin(state.time * 6 + i);
+        ctx.drawImage(assets.torch, x + 40, 300, 40, 40);
+        softOrb(x + 58, 312, 18, "rgba(255,160,80,0.7)", pulse * 0.55);
+      }
+    }
+
+    // motas
+    for (let i = 0; i < 16; i++) {
+      const x = ((i * 97 + state.time * 14 - cam * 0.25) % (W + 40)) - 20;
+      const y = 70 + (i * 41) % 280;
+      pxFill(x, y, 2, 2, "rgba(158,240,232,0.5)");
+    }
+  }
+
+  function drawSolids(cam) {
+    ctx.imageSmoothingEnabled = false;
+    for (const s of state.solids) {
+      const x = s.x - cam;
+      if (x + s.w < -40 || x > W + 40) continue;
+      if (s.kind === "plat") {
+        if (assets.plat.width) {
+          const tw = 48;
+          for (let tx = 0; tx < s.w; tx += tw) {
+            const dw = Math.min(tw, s.w - tx);
+            ctx.drawImage(assets.plat, 0, 0, assets.plat.width * (dw / tw), assets.plat.height, x + tx, s.y - 6, dw, 28);
+          }
+        } else {
+          pxFill(x, s.y, s.w, s.h, "#2a3448");
+          pxFill(x, s.y, s.w, 3, "#7ec8c0");
+        }
+        softOrb(x + s.w / 2, s.y, 24, "rgba(126,200,192,0.28)", 0.22);
+      } else if (s.y >= 400) {
+        pxFill(x, s.y + 16, s.w, H - s.y, "#0a0e16");
+        if (assets.floor.width) {
+          const tw = 64;
+          for (let tx = 0; tx < s.w; tx += tw) {
+            const sx = x + tx;
+            if (sx > W + 40 || sx + tw < -40) continue;
+            ctx.drawImage(assets.floor, sx, s.y - 8, tw, 48);
+          }
+        } else {
+          for (let tx = 0; tx < s.w; tx += 32) {
+            pxFill(x + tx, s.y, 30, 18, "#2a3344");
+          }
+        }
+      }
     }
   }
 
@@ -964,8 +1320,8 @@
     if (player.invuln > 0 && player.invuln < INVULN && Math.floor(state.time * 20) % 2 === 0) return;
     const x = player.x - cam;
     const y = player.y;
-    const flip = player.facing < 0;
     const meta = SHEETS.player;
+    const flip = shouldFlip(meta, player.facing);
 
     ctx.fillStyle = "rgba(0,0,0,0.45)";
     ctx.beginPath();
@@ -1052,7 +1408,7 @@
         row,
         x + e.w / 2 - dw / 2,
         e.y + e.h - dh + 6,
-        e.facing < 0,
+        shouldFlip(meta, e.facing),
         flash
       );
     } else if (e.type === "boss") {
@@ -1069,7 +1425,7 @@
         row,
         x + e.w / 2 - dw / 2,
         e.y + e.h - dh + 10,
-        e.facing < 0,
+        shouldFlip(meta, e.facing),
         flash
       );
       const bw = 72;
@@ -1199,7 +1555,7 @@
     ctx.fillStyle = "rgba(201,162,39,0.9)";
     ctx.font = "600 13px Cinzel, serif";
     ctx.textAlign = "center";
-    ctx.fillText("SPRITES SUPERPOWERS · PACK RPG", W / 2, 48);
+    ctx.fillText("ASSETS PIXEL · HALL + TILESET VALDRAK", W / 2, 48);
     ctx.textAlign = "left";
   }
 
@@ -1254,10 +1610,18 @@
   }
 
   // Input
+  function unlockAudioOnce() {
+    AudioFX.unlock();
+  }
   window.addEventListener("keydown", (e) => {
+    unlockAudioOnce();
     keys.add(e.key);
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].includes(e.key)) {
       e.preventDefault();
+    }
+    if (e.key === "m" || e.key === "M") {
+      AudioFX.toggleMute();
+      return;
     }
     if (e.key === "Enter") {
       const btn = panelActions.querySelector("button.choice.primary") || panelActions.querySelector("button");
@@ -1266,18 +1630,27 @@
   });
   window.addEventListener("keyup", (e) => keys.delete(e.key));
   canvas.addEventListener("mousedown", () => {
+    unlockAudioOnce();
     mouseDown = true;
     tryWhip();
   });
   window.addEventListener("mouseup", () => {
     mouseDown = false;
   });
+  const muteBtn = document.getElementById("mute-btn");
+  if (muteBtn) {
+    muteBtn.addEventListener("click", () => {
+      unlockAudioOnce();
+      AudioFX.toggleMute();
+    });
+  }
 
   // Touch: tap to whip, simple left/right thirds
   canvas.addEventListener(
     "touchstart",
     (e) => {
       e.preventDefault();
+      unlockAudioOnce();
       const t = e.changedTouches[0];
       const rect = canvas.getBoundingClientRect();
       const nx = (t.clientX - rect.left) / rect.width;

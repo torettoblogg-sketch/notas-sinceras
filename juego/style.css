@@ -38,6 +38,33 @@ html, body {
   align-items: end;
 }
 
+.mute-btn {
+  appearance: none;
+  align-self: center;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, #1a242c, #0c1218);
+  color: var(--teal);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.45rem 0.75rem;
+  min-height: 40px;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+}
+
+.mute-btn:hover,
+.mute-btn:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+  outline: none;
+}
+
+.mute-btn[aria-pressed="true"] {
+  color: var(--mist);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
 .eyebrow {
   margin: 0 0 0.2rem;
   letter-spacing: 0.14em;
