@@ -90,10 +90,12 @@ const GAMES = [
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/442a7a88ce56547b328c32a66b24f511f166f01e/library_capsule.jpg",
     "coverPosition": "center",
     "photos": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/extras/bf295e1a400793bf4a3122ffc3abf2ff.avif?t=1796401127",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/extras/2641c34edd7ee1ecd4bdb74587b2b717.avif?t=1796401127",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/extras/2003836b799c294341fc39f25214dd9c.avif?t=1796401127",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/extras/e051d191b5c17e33581685abdd284153.avif?t=1796401127"
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000111542/67252d712ed6cda9dd7b4471e13b0a17c11a78bb676609d19968ee3292c11ad6",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000111542/f85cff793e793eb824234d1fa3abedf336eaab5055ed2bbe12577ffe10ef6786",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000111542/24af3e632daf48676981860f0f270c5d33538238034a196fa4d518821d527053",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000111542/a977219003ffa85b3de688131f57afca73f2f1426a92148e27dcc5427cd71c31",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000111542/772d48d74aed69e23075b358c69591af5bf375f9aa5ff7542292ac99cd2eb3ff",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000111542/bebad3045e749d306e04fd46ebdbf80753a8e370793b9b8be08af0057cfacc5a"
     ],
     "trailer": "https://www.youtube.com/watch?v=BMMjk0lLbKs",
     "metacritic": {
