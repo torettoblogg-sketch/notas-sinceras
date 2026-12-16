@@ -384,6 +384,7 @@
       crouch: false,
       blocking: false,
       attackT: 0,
+      attackTotal: 0,
       attackKind: null,
       attackHit: false,
       hitstun: 0,
@@ -481,16 +482,29 @@
     }
   }
 
+  function attackProgress(f) {
+    if (f.attackT <= 0 || !f.attackTotal) return 0;
+    return 1 - f.attackT / f.attackTotal;
+  }
+
   function attackBox(f) {
     if (f.attackT <= 0 || !f.attackKind) return null;
-    // active frames: middle of attack
-    const total = f.attackKind === "punch" ? 0.28 : f.attackKind === "kick" ? 0.36 : 0.48;
-    const progress = 1 - f.attackT / total;
-    if (progress < 0.25 || progress > 0.72) return null;
-    const reach = f.attackKind === "punch" ? 58 : f.attackKind === "kick" ? 78 : 100;
-    const h = f.attackKind === "special" ? f.h * 0.75 : f.crouch ? f.h * 0.5 : f.h * 0.6;
-    const y = f.crouch ? f.y + f.h * 0.35 : f.y + f.h * 0.15;
-    const x = f.facing > 0 ? f.x + f.w * 0.55 : f.x + f.w * 0.45 - reach;
+    const progress = attackProgress(f);
+    // active window — punch snaps early, kick mid, special sustained
+    const activeStart = f.attackKind === "punch" ? 0.22 : f.attackKind === "kick" ? 0.28 : 0.2;
+    const activeEnd = f.attackKind === "special" ? 0.78 : 0.68;
+    if (progress < activeStart || progress > activeEnd) return null;
+    const extend = Math.sin(((progress - activeStart) / (activeEnd - activeStart)) * Math.PI);
+    const reachBase = f.attackKind === "punch" ? 62 : f.attackKind === "kick" ? 86 : 110;
+    const reach = reachBase * (0.55 + 0.45 * extend);
+    const h = f.attackKind === "special" ? f.h * 0.8 : f.attackKind === "kick" ? f.h * 0.45 : f.h * 0.4;
+    const y =
+      f.attackKind === "kick"
+        ? f.y + f.h * 0.45
+        : f.attackKind === "special"
+          ? f.y + f.h * 0.12
+          : f.y + f.h * 0.22;
+    const x = f.facing > 0 ? f.x + f.w * 0.5 : f.x + f.w * 0.5 - reach;
     return { x, y, w: reach, h };
   }
 
@@ -504,13 +518,37 @@
     return { x: f.x + 4, y, w: f.w - 8, h };
   }
 
+  function attackDuration(kind) {
+    return kind === "punch" ? 0.42 : kind === "kick" ? 0.52 : 0.72;
+  }
+
   function tryAttack(f, kind) {
     if (state.locked || f.hitstun > 0 || f.blockstun > 0 || f.attackT > 0) return;
     if (kind === "special" && f.meter < 40) return;
     f.attackKind = kind;
     f.attackHit = false;
-    f.attackT = kind === "punch" ? 0.28 : kind === "kick" ? 0.36 : 0.48;
+    f.attackTotal = attackDuration(kind);
+    f.attackT = f.attackTotal;
     f.blocking = false;
+    f.crouch = false;
+    // commit a visible lunge so the body moves with the strike
+    const lunge = kind === "punch" ? 320 : kind === "kick" ? 240 : 420;
+    f.vx = f.facing * lunge;
+    if (kind === "special" && f.onGround) f.vy = -180;
+    else if (kind === "kick" && f.onGround) f.vy = -90;
+    // motion streaks
+    for (let i = 0; i < (kind === "special" ? 10 : 5); i++) {
+      state.particles.push({
+        x: f.x + f.w / 2,
+        y: f.y + f.h * 0.4 + (Math.random() - 0.5) * 40,
+        vx: -f.facing * (40 + Math.random() * 80),
+        vy: (Math.random() - 0.5) * 60,
+        life: 0.2 + Math.random() * 0.2,
+        color: kind === "special" ? "#ffe082" : kind === "kick" ? "#4fc3f7" : "#ff8a65",
+        size: 3 + Math.random() * 4,
+        trail: true,
+      });
+    }
     if (kind === "special") {
       f.meter = Math.max(0, f.meter - 40);
       AudioFX.special();
@@ -829,30 +867,208 @@
     ctx.fillRect(0, GROUND + 2, W, H - GROUND);
   }
 
-  function drawFighter(f) {
+  function fighterDrawPose(f) {
     const img = FIGHTER_IMGS[f.id] || loadFighterImg(f.id);
-    if (!img.width) return;
+    if (!img.width) return null;
+    const progress = f.attackT > 0 ? attackProgress(f) : 0;
+    const walking = f.onGround && Math.abs(f.vx) > 40 && f.attackT <= 0;
+    const bob = walking ? Math.sin(state.time * 14) * 3 : f.attackT > 0 ? 0 : Math.sin(state.time * 3) * 1.2;
 
-    // Sprites face roughly toward camera/right — flip when facing left
+    let squashX = 1;
+    let squashY = 1;
+    let rot = 0;
+    let lunge = 0;
+    let lift = 0;
+    if (f.attackT > 0 && f.attackKind) {
+      if (progress < 0.22) {
+        const w = progress / 0.22;
+        squashX = 1.18;
+        squashY = 0.82;
+        lunge = -f.facing * 28 * w;
+        rot = -f.facing * 0.18 * w;
+      } else if (progress < 0.65) {
+        const s = (progress - 0.22) / 0.43;
+        const punch = Math.sin(s * Math.PI);
+        squashX = f.attackKind === "special" ? 1.38 : f.attackKind === "kick" ? 1.28 : 1.32;
+        squashY = f.attackKind === "kick" ? 0.78 : 0.82;
+        lunge = f.facing * (f.attackKind === "special" ? 58 : f.attackKind === "kick" ? 44 : 38) * punch;
+        rot = f.facing * (f.attackKind === "kick" ? 0.55 : f.attackKind === "special" ? 0.22 : 0.2) * punch;
+        lift =
+          f.attackKind === "kick" ? -22 * punch : f.attackKind === "special" ? -16 * punch : -4 * punch;
+      } else {
+        const r = (progress - 0.65) / 0.35;
+        squashX = 1 + 0.12 * (1 - r);
+        squashY = 1 - 0.08 * (1 - r);
+        lunge = f.facing * 14 * (1 - r);
+        rot = f.facing * 0.1 * (1 - r);
+      }
+    } else if (f.hitstun > 0) {
+      squashX = 0.88;
+      squashY = 1.14;
+      rot = -f.facing * 0.22;
+      lunge = -f.facing * 12;
+    } else if (f.crouch) {
+      squashX = 1.16;
+      squashY = 0.74;
+    } else if (walking) {
+      squashX = 1 + Math.sin(state.time * 14) * 0.05;
+      squashY = 1 - Math.sin(state.time * 14) * 0.05;
+    }
+
+    const crouchSquash = f.crouch && f.attackT <= 0 ? 0.85 : 1;
+    const dh = f.h * crouchSquash * squashY;
+    const dw = (img.width / img.height) * f.h * crouchSquash * squashX;
+    const cx = f.x + f.w / 2 + lunge;
+    const footY = f.y + f.h + bob + lift;
+    return { img, progress, squashX, squashY, rot, lunge, lift, dw, dh, cx, footY, dx: cx - dw / 2, dy: footY - dh };
+  }
+
+  function drawAttackLimb(f, pose) {
+    const { progress, dw, dh, cx, footY } = pose;
+    const kind = f.attackKind;
+    const dir = f.facing;
+    const wind = Math.min(1, progress / 0.25);
+    const strike = progress < 0.22 ? 0 : progress > 0.7 ? Math.max(0, 1 - (progress - 0.7) / 0.3) : 1;
+    const ease = Math.sin(Math.min(1, Math.max(0, (progress - 0.18) / 0.48)) * Math.PI);
+    if (strike <= 0.05 && wind < 0.4) return;
+
+    if (kind === "punch") {
+      const armY = footY - dh * 0.58;
+      const startX = cx - dir * dw * 0.08;
+      const endX = cx + dir * (dw * 0.22 + 78 * ease);
+      ctx.save();
+      ctx.lineCap = "round";
+      ctx.strokeStyle = `rgba(40,20,10,${0.35 * strike})`;
+      ctx.lineWidth = 18;
+      ctx.beginPath();
+      ctx.moveTo(startX, armY);
+      ctx.quadraticCurveTo((startX + endX) / 2, armY - 28 * wind, endX, armY + 2);
+      ctx.stroke();
+      ctx.strokeStyle = `rgba(255,150,70,${0.55 + 0.4 * strike})`;
+      ctx.lineWidth = 14;
+      ctx.beginPath();
+      ctx.moveTo(startX, armY);
+      ctx.quadraticCurveTo((startX + endX) / 2, armY - 28 * wind, endX, armY + 2);
+      ctx.stroke();
+      ctx.fillStyle = `rgba(255,230,190,${0.85})`;
+      ctx.beginPath();
+      ctx.arc(endX, armY + 2, 12 + 6 * ease, 0, Math.PI * 2);
+      ctx.fill();
+      softOrb(endX, armY + 2, 28 + 16 * ease, "rgba(255,100,40,0.95)", 0.75 * Math.max(strike, wind * 0.5));
+      for (let i = 0; i < 5; i++) {
+        ctx.strokeStyle = `rgba(255,210,140,${0.45 * strike})`;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(endX - dir * (28 + i * 12) * ease, armY - 10 + i * 5);
+        ctx.lineTo(endX - dir * (6 + i * 3), armY + i * 2);
+        ctx.stroke();
+      }
+      ctx.restore();
+    } else if (kind === "kick") {
+      const hipY = footY - dh * 0.4;
+      const tipX = cx + dir * (dw * 0.12 + 92 * ease);
+      const tipY = hipY - 18 + 36 * (1 - ease);
+      ctx.save();
+      ctx.lineCap = "round";
+      ctx.strokeStyle = `rgba(20,40,60,${0.4 * strike})`;
+      ctx.lineWidth = 20;
+      ctx.beginPath();
+      ctx.moveTo(cx - dir * 6, hipY);
+      ctx.quadraticCurveTo(cx + dir * 42 * ease, hipY - 55 * ease, tipX, tipY);
+      ctx.stroke();
+      ctx.strokeStyle = `rgba(90,200,255,${0.55 + 0.4 * strike})`;
+      ctx.lineWidth = 15;
+      ctx.beginPath();
+      ctx.moveTo(cx - dir * 6, hipY);
+      ctx.quadraticCurveTo(cx + dir * 42 * ease, hipY - 55 * ease, tipX, tipY);
+      ctx.stroke();
+      ctx.fillStyle = `rgba(240,248,255,${0.9})`;
+      ctx.beginPath();
+      ctx.ellipse(tipX, tipY, 18, 10, dir > 0 ? -0.5 : 0.5, 0, Math.PI * 2);
+      ctx.fill();
+      softOrb(tipX, tipY, 32, "rgba(60,170,255,0.9)", 0.7 * strike);
+      ctx.strokeStyle = `rgba(140,220,255,${0.55 * strike})`;
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.arc(cx + dir * 8, hipY, 48 + 28 * ease, dir > 0 ? -1.4 : Math.PI - 0.3, dir > 0 ? 0.4 : Math.PI + 1.4);
+      ctx.stroke();
+      ctx.restore();
+    } else if (kind === "special") {
+      const coreX = cx + dir * (28 + 95 * ease);
+      const coreY = footY - dh * 0.52;
+      softOrb(cx, coreY, 42 + 24 * ease, "rgba(255,230,80,0.85)", 0.7);
+      softOrb(coreX, coreY, 55 + 30 * ease, "rgba(255,160,30,0.95)", 0.85 * Math.max(strike, 0.3));
+      ctx.save();
+      const tip = coreX + dir * 70 * ease;
+      const grad = ctx.createLinearGradient(cx, coreY, tip, coreY);
+      grad.addColorStop(0, "rgba(255,255,220,0.15)");
+      grad.addColorStop(0.45, `rgba(255,210,60,${0.75 * Math.max(strike, 0.35)})`);
+      grad.addColorStop(1, "rgba(255,80,20,0.1)");
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.moveTo(cx - dir * 8, coreY - 22);
+      ctx.lineTo(tip, coreY - 36 * ease);
+      ctx.lineTo(tip, coreY + 36 * ease);
+      ctx.lineTo(cx - dir * 8, coreY + 22);
+      ctx.closePath();
+      ctx.fill();
+      // outstretched arm silhouette into the blast
+      ctx.strokeStyle = `rgba(255,200,90,${0.7})`;
+      ctx.lineWidth = 12;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(cx, coreY + 4);
+      ctx.lineTo(cx + dir * (40 + 50 * ease), coreY);
+      ctx.stroke();
+      for (let i = 0; i < 8; i++) {
+        const a = state.time * 12 + i * 0.9;
+        softOrb(coreX + Math.cos(a) * 28, coreY + Math.sin(a * 1.4) * 20, 8, "rgba(255,255,200,0.95)", 0.65 * strike);
+      }
+      ctx.restore();
+    }
+  }
+
+  function drawFighter(f) {
+    const pose = fighterDrawPose(f);
+    if (!pose) return;
+    const { img, progress, rot, lunge, dw, dh, cx, footY, dx, dy } = pose;
     const flip = f.facing < 0;
-    const bob = f.onGround && Math.abs(f.vx) > 40 ? Math.sin(state.time * 14) * 2 : 0;
-    const crouchSquash = f.crouch ? 0.85 : 1;
-    const attackLean = f.attackT > 0 ? f.facing * 6 : 0;
-
-    const dh = f.h * crouchSquash;
-    const dw = (img.width / img.height) * dh;
-    const dx = f.x + f.w / 2 - dw / 2 + attackLean;
-    const dy = f.y + f.h - dh + bob;
 
     // shadow
     ctx.fillStyle = "rgba(0,0,0,0.35)";
     ctx.beginPath();
-    ctx.ellipse(f.x + f.w / 2, GROUND + 2, dw * 0.28, 9, 0, 0, Math.PI * 2);
+    ctx.ellipse(f.x + f.w / 2 + lunge * 0.35, GROUND + 2, dw * 0.3, 9, 0, 0, Math.PI * 2);
     ctx.fill();
+
+    // afterimages during strike / special
+    if (f.attackT > 0 && progress > 0.18 && progress < 0.75) {
+      const ghosts = f.attackKind === "special" ? 4 : 3;
+      for (let g = ghosts; g >= 1; g--) {
+        const ox = -f.facing * g * 22;
+        ctx.save();
+        ctx.globalAlpha = 0.28 / g;
+        ctx.imageSmoothingEnabled = true;
+        const gdx = dx + ox;
+        ctx.translate(cx + ox, footY);
+        ctx.rotate(rot * 0.7);
+        ctx.translate(-(cx + ox), -footY);
+        if (flip) {
+          ctx.translate(gdx + dw / 2, 0);
+          ctx.scale(-1, 1);
+          ctx.drawImage(img, -dw / 2, dy, dw, dh);
+        } else {
+          ctx.drawImage(img, gdx, dy, dw, dh);
+        }
+        ctx.restore();
+      }
+    }
 
     if (!(f.flash > 0 && Math.floor(state.time * 28) % 2 === 0)) {
       ctx.save();
       ctx.imageSmoothingEnabled = true;
+      ctx.translate(cx, footY);
+      ctx.rotate(rot);
+      ctx.translate(-cx, -footY);
       if (flip) {
         ctx.translate(dx + dw / 2, 0);
         ctx.scale(-1, 1);
@@ -870,23 +1086,6 @@
           ctx.drawImage(img, dx, dy, dw, dh);
         }
       }
-      ctx.restore();
-    }
-
-    // attack aura
-    const box = attackBox(f);
-    if (box) {
-      const col =
-        f.attackKind === "special"
-          ? "rgba(255,220,80,0.55)"
-          : f.attackKind === "kick"
-            ? "rgba(80,180,255,0.45)"
-            : "rgba(255,120,80,0.45)";
-      softOrb(box.x + box.w / 2, box.y + box.h / 2, f.attackKind === "special" ? 36 : 22, col, 0.65);
-      ctx.save();
-      ctx.globalAlpha = 0.22;
-      ctx.fillStyle = col;
-      ctx.fillRect(box.x, box.y, box.w, box.h);
       ctx.restore();
     }
 
@@ -948,6 +1147,23 @@
       ctx.textAlign = "left";
     } else {
       for (const f of state.fighters) drawFighter(f);
+      // strike FX above both bodies so punches/kicks/specials read clearly
+      for (const f of state.fighters) {
+        if (f.attackT <= 0 || !f.attackKind) continue;
+        const pose = fighterDrawPose(f);
+        if (!pose) continue;
+        drawAttackLimb(f, pose);
+        const box = attackBox(f);
+        if (box) {
+          const col =
+            f.attackKind === "special"
+              ? "rgba(255,220,80,0.45)"
+              : f.attackKind === "kick"
+                ? "rgba(80,180,255,0.4)"
+                : "rgba(255,120,80,0.4)";
+          softOrb(box.x + box.w / 2, box.y + box.h / 2, f.attackKind === "special" ? 48 : 30, col, 0.65);
+        }
+      }
       for (const p of state.particles) {
         softOrb(p.x, p.y, p.size * 2, p.color, Math.max(0, p.life * 2));
       }
