@@ -15,7 +15,7 @@
     boss: new Image(),
   };
   imgs.bg.src = "assets/valdrak_cavern_bg.jpg";
-  imgs.knight.src = "assets/valdrak_knight.jpg";
+  imgs.knight.src = "assets/valdrak_hunter_castlevania.jpg";
   imgs.boss.src = "assets/valdrak_boss.jpg";
 
   const keyed = new WeakMap();
@@ -59,8 +59,8 @@
     {
       t0: 0,
       t1: 5.5,
-      title: "Las profundidades de Valdrak",
-      sub: "Cavernas, niebla y venas de alma — profundidad por capas.",
+      title: "El salón de Valdrak",
+      sub: "Pasillo gótico, vidrieras y niebla — profundidad por capas.",
       cam: (t) => ({ x: t * 18, zoom: 1.05 + t * 0.01 }),
       knight: { x: 0.28, y: 0.62, scale: 0.42, bob: true },
       boss: null,

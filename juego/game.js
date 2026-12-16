@@ -725,10 +725,14 @@
     bg: new Image(),
     knight: new Image(),
     boss: new Image(),
+    bat: new Image(),
+    skel: new Image(),
   };
   assets.bg.src = "assets/valdrak_cavern_bg.jpg";
   assets.knight.src = "assets/valdrak_knight.jpg";
   assets.boss.src = "assets/valdrak_boss.jpg";
+  assets.bat.src = "assets/valdrak_bat.jpg";
+  assets.skel.src = "assets/valdrak_skel.jpg";
   const keyedCache = new WeakMap();
 
   function keyedSprite(img, threshold = 30) {
@@ -950,36 +954,64 @@
     const flash = e.hurt > 0;
 
     if (e.type === "bat") {
-      const wing = Math.sin(state.time * 14 + e.t) * 10;
-      softOrb(x + 10, e.y + 8, 18, "rgba(100,140,160,0.35)", 0.35);
-      ctx.fillStyle = flash ? "#fff" : "#4a6070";
-      ctx.beginPath();
-      ctx.ellipse(x + 10, e.y + 8, 9, 6, 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.beginPath();
-      ctx.moveTo(x + 2, e.y + 8);
-      ctx.quadraticCurveTo(x - 12, e.y + 8 - wing, x + 2, e.y + 14);
-      ctx.fill();
-      ctx.beginPath();
-      ctx.moveTo(x + 18, e.y + 8);
-      ctx.quadraticCurveTo(x + 32, e.y + 8 - wing, x + 18, e.y + 14);
-      ctx.fill();
-      ctx.fillStyle = "#9ef0e8";
-      ctx.fillRect(x + 7, e.y + 6, 2, 2);
-      ctx.fillRect(x + 12, e.y + 6, 2, 2);
+      const spr = keyedSprite(assets.bat);
+      softOrb(x + 10, e.y + 8, 22, "rgba(160,40,60,0.35)", 0.4);
+      if (spr) {
+        const bob = Math.sin(state.time * 10 + e.t) * 4;
+        const h = 48;
+        const w = h * (spr.width / spr.height);
+        ctx.save();
+        ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 18 + bob, w, h);
+        if (flash) {
+          ctx.globalCompositeOperation = "lighter";
+          ctx.globalAlpha = 0.35;
+          ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 18 + bob, w, h);
+        }
+        ctx.restore();
+      } else {
+        const wing = Math.sin(state.time * 14 + e.t) * 10;
+        ctx.fillStyle = flash ? "#fff" : "#4a6070";
+        ctx.beginPath();
+        ctx.ellipse(x + 10, e.y + 8, 9, 6, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(x + 2, e.y + 8);
+        ctx.quadraticCurveTo(x - 12, e.y + 8 - wing, x + 2, e.y + 14);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.moveTo(x + 18, e.y + 8);
+        ctx.quadraticCurveTo(x + 32, e.y + 8 - wing, x + 18, e.y + 14);
+        ctx.fill();
+      }
     } else if (e.type === "skel") {
-      softOrb(x + 11, e.y + 16, 24, "rgba(126,200,192,0.2)", 0.25);
-      ctx.fillStyle = flash ? "#fff" : "#8a989e";
-      roundRect(x + 4, e.y + 10, 14, 22, 4);
-      ctx.fill();
-      ctx.beginPath();
-      ctx.arc(x + 11, e.y + 8, 7, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.fillStyle = "#0a0c10";
-      ctx.fillRect(x + 8, e.y + 6, 2, 3);
-      ctx.fillRect(x + 13, e.y + 6, 2, 3);
-      ctx.fillStyle = flash ? "#fff" : "#7ec8c0";
-      ctx.fillRect(x + (e.facing > 0 ? 16 : -6), e.y + 16, 12, 2);
+      const spr = keyedSprite(assets.skel);
+      softOrb(x + 11, e.y + 16, 28, "rgba(126,200,192,0.22)", 0.3);
+      if (spr) {
+        const h = 72;
+        const w = h * (spr.width / spr.height);
+        ctx.save();
+        if (e.facing < 0) {
+          ctx.translate(x + e.w / 2, 0);
+          ctx.scale(-1, 1);
+          ctx.drawImage(spr, -w / 2, e.y - 28, w, h);
+        } else {
+          ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 28, w, h);
+        }
+        if (flash) {
+          ctx.globalCompositeOperation = "lighter";
+          ctx.globalAlpha = 0.35;
+          if (e.facing < 0) ctx.drawImage(spr, -w / 2, e.y - 28, w, h);
+          else ctx.drawImage(spr, x + e.w / 2 - w / 2, e.y - 28, w, h);
+        }
+        ctx.restore();
+      } else {
+        ctx.fillStyle = flash ? "#fff" : "#8a989e";
+        roundRect(x + 4, e.y + 10, 14, 22, 4);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(x + 11, e.y + 8, 7, 0, Math.PI * 2);
+        ctx.fill();
+      }
     } else if (e.type === "boss") {
       const spr = keyedSprite(assets.boss);
       softOrb(x + 18, e.y + 20, 70, e.enraged ? "rgba(200,80,90,0.35)" : "rgba(126,200,192,0.3)", 0.4);
