@@ -107,7 +107,7 @@ const I18N = {
     skip: "Saltar al listado",
     kicker: "Proyecto personal · críticas reales",
     heading: "Índice",
-    deck: "La nota suele ser la media de cinco parámetros; las excepciones editoriales se indican en el análisis. Si el juego falla, la nota falla con él.",
+    deck: "La nota es la media de cinco parámetros. Si el juego falla, la nota falla con él.",
     "average.label": "Mi media",
     "average.missing": "Falta mi nota.",
     "average.empty": "Todavía no hay juegos terminados",
@@ -182,7 +182,7 @@ const I18N = {
     "meta.note": "No es la nota de esta página.",
     "meta.reviews": "{n} críticas",
     "meta.ratings": "{n} votos",
-    "params.reality": "Si un juego es bueno tendrá buena nota, si es mediocre tendrá una nota mediocre y si es malo tendrá mala nota. Las notas se ajustarán a la realidad. La nota final sincera suele ser la media de estas cinco, salvo valoración editorial explícita.",
+    "params.reality": "Si un juego es bueno tendrá buena nota, si es mediocre tendrá una nota mediocre y si es malo tendrá mala nota. Las notas se ajustarán a la realidad. La nota final sincera es la media de estas cinco.",
     close: "Cerrar",
     comments: "Reseñas de lectores",
     "comments.empty": "Todavía no hay reseñas de lectores.",
@@ -216,7 +216,7 @@ const I18N = {
     skip: "Skip to the list",
     kicker: "Personal project · real criticism",
     heading: "Index",
-    deck: "The score is normally the average of five criteria; editorial exceptions are stated in the review. If the game fails, the score fails with it.",
+    deck: "The score is the average of five criteria. If the game fails, the score fails with it.",
     "average.label": "My average",
     "average.missing": "My score is missing.",
     "average.empty": "No finished games yet",
@@ -291,7 +291,7 @@ const I18N = {
     "meta.note": "This is not this page's score.",
     "meta.reviews": "{n} reviews",
     "meta.ratings": "{n} ratings",
-    "params.reality": "If a game is good, it gets a good score. If it is mediocre, it gets a mediocre score. If it is bad, it gets a bad score. Scores will be adjusted to reality. The honest final score is normally the average of these five, except where an explicit editorial rating is given.",
+    "params.reality": "If a game is good, it gets a good score. If it is mediocre, it gets a mediocre score. If it is bad, it gets a bad score. Scores will be adjusted to reality. The honest final score is the average of these five.",
     close: "Close",
     comments: "Reader reviews",
     "comments.empty": "No reader reviews yet.",
@@ -385,7 +385,6 @@ function youtubeId(value) {
 }
 
 function finalScore(game) {
-  if (Number.isFinite(game.editorialScore) && game.editorialScore >= 0 && game.editorialScore <= 10) return game.editorialScore;
   const values = PARAMS.map((id) => game.scores?.[id]).filter(hasScore);
   if (!values.length) return null;
   return values.reduce((sum, score) => sum + score, 0) / values.length;
