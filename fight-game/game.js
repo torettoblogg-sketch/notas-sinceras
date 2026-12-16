@@ -401,7 +401,8 @@
     }
 
     if (f.action === "punch") {
-      f.frameIndex = f.actionT < 0.12 ? 3 : 6;
+      // Keep idle sprite — interpolated flash frames ghost if reused for melee
+      f.frameIndex = 0;
       if (f.actionT >= 0.32) {
         f.action = "idle";
         f.actionT = 0;
@@ -411,7 +412,7 @@
     }
 
     if (f.action === "kick") {
-      f.frameIndex = f.actionT < 0.14 ? 7 : 10;
+      f.frameIndex = 0;
       if (f.actionT >= 0.4) {
         f.action = "idle";
         f.actionT = 0;
@@ -603,10 +604,16 @@
     const img = images.frames[f.frameIndex] || images.frames[0];
     const duckScale = f.ducking ? 0.78 : 1;
     const hurtNudge = f.action === "hurt" ? Math.sin(f.actionT * 40) * 3 : 0;
+    const lunge =
+      f.action === "punch" && f.actionT > 0.06 && f.actionT < 0.22
+        ? 14
+        : f.action === "kick" && f.actionT > 0.08 && f.actionT < 0.28
+          ? 20
+          : 0;
     const drawH = CHAR_H * duckScale;
     const drawW = CHAR_W * duckScale;
     const feetY = f.y;
-    const cx = f.x + hurtNudge;
+    const cx = f.x + hurtNudge + f.facing * lunge;
 
     ctx.save();
     ctx.translate(cx, feetY);
