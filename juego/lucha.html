@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Juramento Nocturno — Lucha 2D</title>
+  <meta name="description" content="Juego de lucha 2D con los personajes de Valdrak: Cazador vs Capataz / Elias / Esqueleto.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lucha.css">
+</head>
+<body>
+  <div id="shell">
+    <header class="top">
+      <div>
+        <p class="eyebrow">Prototipo · CriticGaming Lab · Lucha 2D</p>
+        <h1>Duelo de Valdrak</h1>
+      </div>
+      <p class="tagline">Arena gótica · mismos personajes del castillo</p>
+      <button type="button" id="mute-btn" class="mute-btn" aria-pressed="false" title="Silenciar (M)">Sonido: on</button>
+    </header>
+
+    <div id="stage-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Arena de lucha"></canvas>
+      <div class="crt" aria-hidden="true"></div>
+
+      <div id="fight-hud" class="fight-hud" hidden>
+        <div class="fighter-hud left">
+          <div class="name" id="p1-name">Cazador</div>
+          <div class="bar"><i id="p1-hp"></i></div>
+          <div class="rounds" id="p1-rounds"></div>
+        </div>
+        <div class="timer" id="timer">99</div>
+        <div class="fighter-hud right">
+          <div class="name" id="p2-name">Capataz</div>
+          <div class="bar"><i id="p2-hp"></i></div>
+          <div class="rounds" id="p2-rounds"></div>
+        </div>
+      </div>
+
+      <div id="banner" class="banner" hidden></div>
+
+      <div id="overlay" class="panel">
+        <div id="panel-title" class="panel-title">Duelo de Valdrak</div>
+        <div id="panel-body" class="panel-body"></div>
+        <div id="panel-actions" class="panel-actions"></div>
+      </div>
+    </div>
+
+    <section class="help">
+      <p>
+        <a href="turnos.html">RPG por turnos</a> ·
+        <a href="index.html">Acción lateral</a> ·
+        <a href="showcase.html">Muestra visual</a>
+      </p>
+      <h2>Controles (Jugador 1)</h2>
+      <ul>
+        <li><kbd>A</kbd>/<kbd>D</kbd> — mover · <kbd>W</kbd> — saltar · <kbd>S</kbd> — agachar/bloquear</li>
+        <li><kbd>J</kbd> — puño · <kbd>K</kbd> — patada · <kbd>L</kbd> — especial (barra)</li>
+        <li><kbd>M</kbd> — sonido</li>
+      </ul>
+      <p>Modo vs CPU. Mejor de 3 asaltos.</p>
+    </section>
+  </div>
+  <script src="lucha.js"></script>
+</body>
+</html>

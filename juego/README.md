@@ -13,11 +13,12 @@ python3 -m http.server 8080
 
 Abre [http://localhost:8080](http://localhost:8080).
 
+- **Lucha 2D**: [http://localhost:8080/lucha.html](http://localhost:8080/lucha.html)
 - **RPG por turnos** (Final Fantasy × Castlevania): [http://localhost:8080/turnos.html](http://localhost:8080/turnos.html)
 - Acción lateral: [http://localhost:8080/](http://localhost:8080/)
 - Muestra visual: [http://localhost:8080/showcase.html](http://localhost:8080/showcase.html)
 
-En GitHub Pages / CriticGaming: `/juego/turnos.html`, `/juego/`, `/juego/showcase.html`.
+En GitHub Pages / CriticGaming: `/juego/lucha.html`, `/juego/turnos.html`, `/juego/`, `/juego/showcase.html`.
 
 ### Controles
 
@@ -38,6 +39,7 @@ En GitHub Pages / CriticGaming: `/juego/turnos.html`, `/juego/`, `/juego/showcas
 
 ## Archivos
 
+- `lucha.html` / `lucha.js` / `lucha.css` — **lucha 2D** (Cazador vs Capataz/Elias/Esqueleto)
 - `turnos.html` / `turnos.js` / `turnos.css` — **RPG por turnos** (mapa Valdrak, combate FF, juramento)
 - `index.html` — acción lateral (slice original)
 - `style.css` / `game.js` — presentación y lógica de la versión acción
