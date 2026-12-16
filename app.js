@@ -115,6 +115,8 @@ const I18N = {
     "average.many": "{n} notas, sin redondear hacia arriba",
     entries: "Ranking",
     "news.title": "Noticias",
+    "news.archive": "Archivo de noticias",
+    "news.archive.empty": "Todavía no hay noticias archivadas.",
     "news.empty": "Todavía no hay noticias.",
     "news.source": "Fuente",
     "news.prev": "Anterior",
@@ -221,6 +223,8 @@ const I18N = {
     "average.many": "{n} scores, not rounded up",
     entries: "Ranking",
     "news.title": "News",
+    "news.archive": "News archive",
+    "news.archive.empty": "No archived news yet.",
     "news.empty": "No news yet.",
     "news.source": "Source",
     "news.prev": "Previous",
@@ -729,7 +733,15 @@ function newsEntries(source = NEWS) {
   });
 }
 
-function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "news.empty") {
+// Preserve all published news; the front page shows only the ten newest, plus the contest.
+function splitNews(source = NEWS) {
+  const contest = source.filter(item => item.id === "criticgaming-sorteo-eneba-2026");
+  const regular = source.filter(item => item.id !== "criticgaming-sorteo-eneba-2026")
+    .sort((a,b) => newsStamp(b.date).localeCompare(newsStamp(a.date)));
+  return { recent: [...contest, ...regular.slice(0, 10)], archive: regular.slice(10) };
+}
+
+function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "news.empty", archiveMode = false) {
   const host = document.querySelector(selector);
   if (!host) return;
   const items = newsEntries(source);
@@ -834,8 +846,21 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
       }
       article.append(source);
     }
-    track.append(article);
+    if (archiveMode) {
+      const details = document.createElement("details");
+      details.id = `noticia-${item.id}`;
+      details.style.cssText = "border-bottom:1px solid var(--line);padding:.75rem 0";
+      const summary = document.createElement("summary");
+      summary.style.cursor = "pointer";
+      summary.textContent = `${when ? when + " · " : ""}${copy.title}`;
+      details.append(summary, article);
+      host.append(details);
+    } else {
+      track.append(article);
+    }
   });
+
+  if (archiveMode) return;
 
   const prev = document.createElement("button");
   prev.type = "button";
@@ -1434,7 +1459,9 @@ function applyLanguage() {
   renderSummary();
   renderGenres();
   renderList();
-  renderNews();
+  const news = splitNews();
+  renderNews("#noticias-lista", news.recent);
+  renderNews("#noticias-archivo-lista", news.archive, "news.archive.empty", true);
   renderNews("#previews-lista", PREVIEWS, "previews.empty");
   renderCommunity();
   if (openGame && dialog.open) openReview(openGame, lastOpener);
