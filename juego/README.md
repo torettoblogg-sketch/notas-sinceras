@@ -38,3 +38,5 @@ En GitHub Pages / CriticGaming: `/juego/` y `/juego/showcase.html`.
 - `index.html` — shell y HUD
 - `style.css` — presentación
 - `game.js` — lógica del prototipo
+- `assets/pack/` — sprites Superpowers / RPG Battle (CC0; ver CREDIT/LICENSE)
+- `showcase.html` — muestra visual
