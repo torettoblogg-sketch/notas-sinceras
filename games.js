@@ -1637,5 +1637,129 @@ const GAMES = [
         closing: "For all fans of the genre, for all Mario Kart fans, it is a game you are going to like. The innovations it makes that we say do not work do not weigh the product down either. That is, it is an extra on top. So everything else is still very fun."
       }
     }
+  },
+  {
+    "id": "phantom-blade-zero",
+    "title": "Phantom Blade Zero",
+    "year": 2026,
+    "developer": "S-GAME",
+    "platforms": "PC, PS5",
+    "playedOn": "PS5",
+    "genres": [
+      "action"
+    ],
+    "aka": "phantom blade zero",
+    "image": "images/phantom-blade-zero.jpg",
+    "photos": [
+      "images/phantom-blade-zero/01.jpg",
+      "images/phantom-blade-zero/02.jpg",
+      "images/phantom-blade-zero/03.jpg",
+      "images/phantom-blade-zero/04.jpg",
+      "images/phantom-blade-zero/05.jpg"
+    ],
+    "trailer": "https://youtu.be/cr5y9l0Wje8",
+    "metacritic": {
+      "platform": "PS5",
+      "critic": 85,
+      "criticCount": 58,
+      "user": 8.7,
+      "userCount": 3122,
+      "url": "https://www.metacritic.com/game/phantom-blade-zero/"
+    },
+    "scores": {
+      "innovation": 9,
+      "graphics": 9,
+      "sound": 9,
+      "story": 6,
+      "gameplay": 9.5
+    },
+    "text": {
+      "es": {
+        "verdict": "Una auténtica demostración de lo que todavía puede ofrecer el hack and slash.",
+        "review": [
+          "Este juego era uno de mis mas esperados del año, debido a que soy un gran fanatico de los juegos de accion mas concretamente de los hack and slash.",
+          "Es por eso que al fin ver un juego que en su primer trailer en 2023 presentaba una jugabilidad tan fluida y rapida con unas animaciones tan detalladas se me hacia dificil de creer que al fin algun estudio apostara por hacer un hack and slash de alto presupuesto de nuevo. Hasta que vi el primer gameplay y todas mis dudas se disiparon como ya pasare a comentar mas adelante.",
+          "Este juego esta desarrollado por el estudio fundado en 2011 S-GAME que a su vez esta liderado por Soulframe Liang nombre del cual no solo se inspiro para nombrar su estudio si no que tambien para el protagonista Soul.",
+          "Este hombre antes de desarrollar Phantom Blade Zero realiazo un grado en arquitectura del que posteriormente rechazaria una oferta de trabajo para dar un giro de 180 grados lanzandose en picado hacia el desarrollo de videojuegos, creando su primer juego en rpg maker llamado Rainblood: Town of Death rpg por turnos del que nacieron los primeros compases de este juego, posteriormente se dedico crear juegos para telefonos moviles que no salieron de china. Acabando ahora con el desarrollo de Phantom Blade Zero con 140 personas en el estudio, tanto asi que incluso Sony le metio mano al proyecto decidiendo invertir en el teniendo exclusividad temporal durante un año.",
+          "HISTORIA",
+          "En Phantom Blade Zero, encarnamos a Soul, un habil guerrero perteneciente a una organizacion secreta conocida como The Order.",
+          "Tras ser acusado del asesinato de su Sifu, Soul recibe una herida mortal y descubre que solo le quedan 66 dias de vida. Durante ese tiempo debera descubrir quien esta detras de la conspiracion, enfrentarse a poderosos enemigos y desentrañar los secretos de un mundo dominado por distintas dinastias, artes marciales y misteriosas fuerzas sobrenaturales.",
+          "Su aventura transcurre en un universo de fantasia oscura inspirado en el wuxia, donde las artes marciales, las traiciones y las luchas por el poder conforman el nucleo de la historia.",
+          "La narrativa de phantom blade no es su fuerte los personajes son bastantes genericos y como me gusta decir a mi coloquialmente se dedican gran parte del juego a \"farmear aura\", por no mencionar que la sucesion de eventos son muy predecibles desembocando en que la trama sea algo completamente secundario y un mero tramite entre boss y boss.",
+          "Con lo cual si buscas una buena historia este no es tu juego, aunque en algo que si tengo que darle sus flores al juego es a nivel de construccion de mundo y lore ya que todo el universo que hay montado alrededor de los personajes, clanes, las diferentes regiones, los secretos que oculta el mundo...etc. Hace que el jugador se interese lo suficiente en ver que pasa en la historia simplemente para conocer mas de su mundo, por lo tanto siendo su punto flaco considero que no llega a la insuficiencia y mas en el genero que estamos hablando.",
+          "JUGABILIDAD",
+          "Aqui es donde esta todo el jugo de este titulo, podriamos resumirlo en que hubiese pasado si la jugabilidad de Ninja Gaiden y la mecanica de parry de Sekiro se unificasen en un solo juego probablemente seria este el resultado.",
+          "Estamos hablando de un titulo que su principal caracteristica es que no contamos con combos aluso como en la vieja escuela pero que tampoco es un souls aunque los diseños de enemigos y patrones de ataque de los mismos recuerdan muchisimo a los titulos de from software por la agresividad que tienen hacia al jugador en cuanto a sus patrones de ataque y la exigencia en cuanto a los timings de las siguientes mecanicas:",
+          "Sha-Chi: el juego cuenta con una mecanica llamada Sha-Chi que seria la resistencia tanto tuya como la de los enemigos que se rompe tanto con parrys perfectos como ataques del jugador hacia los mismos, por consiguiente al tu bloquear los ataques continuamente presionando el boton de bloquear y los propiaos enemigos golpeandote tambien te la pueden romper a ti, idea muy parecida a como trata la resistencia Sekiro.",
+          "Parry: Cuentas con un contrataque a los ataques normales teniendo la particularidad de que el juego esta diseñado de tal manera que no te castiga por jugar agresivo permitiendote la gran mayoria de veces hacer parry mientras pegas o incluso cuando ya has esquivado. Esta era una de mis inquietudes mas grandes pensando que el juego iba a asemejarse en exceso a la jugabilidad castigadora y defensiva de sekiro, pero todo lo contrario ya que al ir contratacando y pegando constantemente la barra de Sha-Chi del enemigo baja con facilidad recompensandonos instantaneamente al jugador con una ejecucion. Con esto el juego consigue que no tengas miedo a jugar agresivo sin embargo te obliga a tener una minima estrategia a nivel de crowd control y a la hora de gestionar los distintos enemigos que se te pongan por delante.",
+          "Esquiva perfecta: Ademas tambien contamos con un esquiva perfecta la cual si la realizas correctamente te rellena tu barra de Sha-Chi ademas de bajar la del enemigo de la misma manera que funciona el parry.",
+          "Habilidades de Sha-Chi: Con cada arma obtendremos distintas habilidades que nos disminuiran la barra de sha-chi pero que nos ayudaran a pelear contra varios enemigos a la vez o en su defecto tambien hacerle mucho daño a enemigos por separado.",
+          "Hilos espectrales: Este tipo de arma son armas secundarias que para utilizar te requieren que gastes \"Chispas remanentes\" que vendrian ser puntos de toda la vida del señor ya que cada vez que los utilices se te iran gastando, especialmente utiles para bajar considerablemente la barra de sha-chi del enemigo.",
+          "En definitiva todas estas mecanicas giran en torno a una unica cosa: Bajar la barra de sha-chi del enemigo todos tus ataques en combate contribuyen a ese objetivo, esto es genial por que a diferencia de sekiro su principal inspiracion que enfocaba sobre todo mucho la defensa con parrys muy precisos para lograr este mismo objetivo jugar agresivo es la clave para llevar los combates por buen puerto, pudiendo asi elegir dependiendo del jugador si prefiere un estilo de juego mas defensivo o mas agresivo o para mi la mejor manera de disfrutar de este titulo una mezcla de los dos ya que habra enfrentamientos que nos haran incluso cambiar de estilo de juego y de equipamiento si es que no queremos pasarlo mal.",
+          "Una absoluta master class de como hacer que el flow del combate nunca se pierda pero que no sientas que los bosses no te pueden ni tocar como pasa en otros juegos del genero. Una de las experiencias mas freneticas que he jugado jamas junto con Sifu.",
+          "RITMO",
+          "Como se puede intuir por el apartado anterior este tampoco va a decepcionar, el juego tiene muy bien medidos los momentos en los que ponerte en una zona nueva y dejarte explorar, cuando ponerte un pasaje bloqueado y tengas que explorar un pelin la zona para desbloquearlo, cuando ponerte el siguiente boss, cuando ponerte la siguiente set piece de accion, la siguiente cinematica...etc. Esta artesanalmente creado de tal manera que las zonas no se sientan largas ni repetitivas pero tampoco cortas y con poco contenido. Por no mencionar que una gran parte del contenido del juego es secundario pudiendo saltarte gran parte de ellos si es que no exploras lo suficiente siendo claramente bajo mi punto de vista claramente un acierto.",
+          "Me encantaria hacerle un analisis individual a cada boss, en serio es de lo mejor del juego, la variedad no solo en cuanto a diseño artistico si no en patrones de ataque las armas que utilizan cada uno, mecanicas unicas diseñadas solo para ese boss en concreto... 74 bosses es una animalada que este estudio tan pequeño haya si quiera capaz de entregar esta gran cantidad y calidad en sus bosses rivalizando con Black Myth: Wukong e incluso algun dark souls en mi mas sincera opinion, aunque por supuesto sin contar con la dificultad y/o reto que supone un juego de from software.",
+          "PROGRESION",
+          "De la misma manera que los bosses el juego no se queda atras en sus armas: 55 armas en total entre principales y secundarias, con tal cantidad el juego podria presentar varios problemas que les ocurren a muchos juegos de este tipo:",
+          "Primero que al tener que subir de nivel de las armas te llegaria a resultar dificil quedarte con una y perderte las otras 54 teniendo que administrar los recursos para subir solo un arma, esto el juego lo soluciona de manera brillante dejandote restaurar el nivel del arma junto con los recursos que gastaste para subirla de nivel.",
+          "De esta manera nunca vas a tener miedo de querer probar un arma nuevo ya que siempre vas a poder restaurarla desde 0 y volver a la que tenias antes.",
+          "Segundo la clonicidad de las armas, me explico: muchos juegos toman la filosofia de darte mas cantidad que calidad en cuanto a sus armas, bueno este juego no hace eso cada arma incluso las katanas se sienten unicas por que su moveset y habilidades unicas no vas a encontrar un arma que se juegue igual que la anterior. esto hace que derrotar a un boss no solo te motive a enfrentarlo si no que ademas tienes ganas de que llegue el siguiente boss para desbloquear la siguiente arma como si fuese un patio de recreo con muchas pelotas y poder probar cual te gusta mas.",
+          "La progresion del mapa ya es algo a lo que nos tienen acostumbrados otros juegos siendo que el mapa esta cubierto por humo y a medida que vas tocando las diferentes campanas sea te va desbloqueando esa zona cercana a la campana.",
+          "APARTADO VISUAL/TECNICO",
+          "Creo que no hace falta comentar mucho en este apartado, todos los que hemos seguido el desarrollo de este juego no podiamos creer que ese nivel de animaciones fuese a ser asi en el resultado final. Lo cual a acabado desembocando en que no solo ha sido asi si no que ademas ha mejorado en comparacion a los trailers.",
+          "Aun asi mas alla de eso el juego artisticamente me ha impresionado por que las primeras horas eran un poco lo que esperaba, un juego con tendencias artisticas a la cultura china con paisajes orientales y con mucho bosque, pero mas adelante sin entrar en spoilers el juego saca a la palestra unos diseños de niveles y zonas a nivel de diseño artistico que genuinamente me han sorprendido.",
+          "Por supuesto aunque diga esto el gran foco tecnicamente de este juego son las animaciones que no exagero si menciono que estan al nivel de un titulo de capcom por la diversidad, cantidad y espectacularidad de las mismas, se siente de verdad como jugar una pelicula de kung fu en movimiento siendo de los unicos juegos que ha llegado a tal punto de fluidez en sus animaciones.",
+          "SONIDO/MUSICA",
+          "Por si no bastaba con eso el juego decide sacar a relucir su originalidad con la banda sonora: El compositor principal de la misma Caisheng Bo (薄彩生) estoy bastante seguro que se ha diverito demasiado haciendola por que si bien en su gran mayoria hay muchos compases de musica tradicional china y peliculas de kung fu, de buenas a primeras tienes melodias de los siguientes generos musicales: Rock, Heavy metal, Musica electronica y Trap. Mezclados con composiciones tradiciones chinas.",
+          "Si con todo lo mencionado anteriormente los combates eran muy gratificantes, satisfactorios y freneticos, esto era la guinda del pastel que faltaba para que directamente pasen a ser memorables. La manera en la que la musica combina no solo con las escenas de accion de las cinematicas sino en el propio combate es digno de admirar por su compositor simplemente excepcional trabajo.",
+          "CONCLUSION",
+          "Phantom Blade Zero es la prueba viva de que si apuestas por el hack and slash, es un genero que todavia tiene mucho que aportar llegando incluso a dejar huella en los jugadores como lo ha hecho este titulo que ha sido como agua de mayo para los amantes del genero ya que habiendo tenido algun destello por el camino como Ninja Gaiden 4 este juego ha sido el que realmente ha dado un golpe sobre la mesa para devolver al hack and slash tradicional a su gloria. Por supuesto es un titulo que no puede faltar en la biblioteca de todo amante de los juegos de accion."
+        ]
+      },
+      "en": {
+        "verdict": "A true demonstration of what hack and slash can still offer.",
+        "review": [
+          "This game was one of my most anticipated of the year, because I am a huge fan of action games, more specifically of hack and slash.",
+          "That is why finally seeing a game that, in its first trailer in 2023, showed such fluid and fast gameplay with such detailed animations made it hard for me to believe that a studio was finally betting on making a high-budget hack and slash again. Until I saw the first gameplay and all my doubts vanished, as I will go on to comment later.",
+          "This game is developed by the studio founded in 2011, S-GAME, which in turn is led by Soulframe Liang, a name that inspired not only the studio's name but also the protagonist, Soul.",
+          "Before developing Phantom Blade Zero, this man completed a degree in architecture, after which he would turn down a job offer to make a 180-degree turn, diving headfirst into video game development, creating his first game in RPG Maker, called Rainblood: Town of Death, a turn-based RPG from which the first steps of this game were born. He later devoted himself to making mobile games that never left China. He is now finishing the development of Phantom Blade Zero with 140 people at the studio, so much so that even Sony got involved in the project, deciding to invest in it with timed exclusivity for one year.",
+          "STORY",
+          "In Phantom Blade Zero, we play as Soul, a skilled warrior belonging to a secret organization known as The Order.",
+          "After being accused of murdering his Sifu, Soul receives a mortal wound and discovers that he has only 66 days left to live. During that time he must find out who is behind the conspiracy, face powerful enemies, and unravel the secrets of a world dominated by different dynasties, martial arts, and mysterious supernatural forces.",
+          "His adventure takes place in a dark-fantasy universe inspired by wuxia, where martial arts, betrayals, and struggles for power form the core of the story.",
+          "Phantom Blade's narrative is not its strong point. The characters are quite generic and, as I like to say colloquially, they spend a large part of the game \"farming aura\", not to mention that the sequence of events is very predictable, so the plot becomes something completely secondary and a mere formality between boss and boss.",
+          "So if you are looking for a good story, this is not your game, although one thing I do have to give the game its flowers for is world-building and lore, because the whole universe built around the characters, the clans, the different regions, the secrets the world hides, and so on, makes the player interested enough in seeing what happens in the story simply to learn more about its world. Therefore, even though it is its weak point, I consider that it does not fall to a failing grade, especially in the genre we are talking about.",
+          "GAMEPLAY",
+          "This is where all the juice of this title is. We could sum it up as what would have happened if the gameplay of Ninja Gaiden and the parry mechanic of Sekiro were brought together in a single game: this would probably be the result.",
+          "We are talking about a title whose main characteristic is that we do not have the usual combos of the old school, but it is not a souls-like either, although the enemy designs and their attack patterns are very reminiscent of FromSoftware titles because of the aggression they show toward the player in their attack patterns and the demand they place on the timing of the following mechanics:",
+          "Sha-Chi: the game has a mechanic called Sha-Chi, which would be the stamina of both you and the enemies. It breaks both with perfect parries and with the player's attacks against them. Consequently, if you keep blocking attacks by holding the block button, and the enemies themselves hit you, they can break yours too, an idea very similar to how Sekiro handles posture.",
+          "Parry: You have a counter to normal attacks, with the particularity that the game is designed in such a way that it does not punish you for playing aggressively, letting you most of the time parry while you are hitting or even when you have already dodged. This was one of my biggest concerns, thinking the game was going to resemble Sekiro's punishing and defensive gameplay too much, but it is the opposite, because as you keep countering and hitting, the enemy's Sha-Chi bar drops easily, instantly rewarding the player with an execution. With this, the game makes sure you are not afraid to play aggressively; however, it forces you to have a minimum of strategy for crowd control and when managing the different enemies in front of you.",
+          "Perfect dodge: We also have a perfect dodge which, if you perform it correctly, refills your Sha-Chi bar and also lowers the enemy's in the same way the parry works.",
+          "Sha-Chi abilities: With each weapon we get different abilities that lower our Sha-Chi bar but help us fight several enemies at once or, failing that, also deal a lot of damage to enemies one by one.",
+          "Spectral Threads: This type of weapon is a secondary weapon that, to use, requires you to spend \"Remnant Sparks\", which would be the usual points, since every time you use them they get spent. They are especially useful for lowering the enemy's Sha-Chi bar considerably.",
+          "In short, all these mechanics revolve around a single thing: lowering the enemy's Sha-Chi bar. All your attacks in combat contribute to that goal. This is great because, unlike Sekiro, its main inspiration, which focused above all on defense with very precise parries to achieve this same goal, playing aggressively is the key to bringing the fights home. You can thus choose, depending on the player, whether you prefer a more defensive style or a more aggressive one or, for me, the best way to enjoy this title, a mix of the two, since there will be encounters that even make us change playstyle and equipment if we do not want to have a hard time.",
+          "An absolute master class in how to keep the flow of combat from ever being lost, without making you feel that the bosses cannot even touch you, as happens in other games of the genre. One of the most frantic experiences I have ever played, alongside Sifu.",
+          "PACING",
+          "As can be gathered from the previous section, this one is not going to disappoint either. The game measures very well the moments when it puts you in a new area and lets you explore, when it puts a blocked passage in front of you and you have to explore the area a little to unlock it, when it puts the next boss in front of you, when it puts the next action set piece, the next cutscene, and so on. It is handcrafted so that the areas do not feel long or repetitive, but neither short and with little content. Not to mention that a large part of the game's content is optional and you can skip much of it if you do not explore enough, which is clearly, from my point of view, clearly a success.",
+          "I would love to do an individual analysis of each boss. Seriously, it is one of the best things in the game: the variety not only in artistic design but in attack patterns, the weapons each one uses, unique mechanics designed only for that specific boss... 74 bosses is an absurd amount for such a small studio to even be capable of delivering this quantity and quality in its bosses, rivaling Black Myth: Wukong and even some Dark Souls, in my most sincere opinion, although of course without the difficulty and/or challenge that a FromSoftware game entails.",
+          "PROGRESSION",
+          "In the same way as the bosses, the game does not fall behind with its weapons: 55 weapons in total, between primary and secondary. With that quantity, the game could present several problems that happen to many games of this type:",
+          "First, having to level up the weapons could make it hard for you to stick with one and miss the other 54, having to manage resources to upgrade only one weapon. The game solves this brilliantly by letting you restore the weapon's level along with the resources you spent to level it up.",
+          "This way you will never be afraid of wanting to try a new weapon, because you will always be able to restore it from zero and go back to the one you had before.",
+          "Second, the weapons being clones of each other. Let me explain: many games take the philosophy of giving you more quantity than quality in their weapons. Well, this game does not do that. Each weapon, even the katanas, feels unique, because with its moveset and unique abilities you will not find a weapon that plays the same as the previous one. This means that defeating a boss not only motivates you to face it, but you also look forward to the next boss arriving so you can unlock the next weapon, as if it were a playground with lots of balls and you could try which one you like most.",
+          "Map progression is already something other games have gotten us used to, in that the map is covered by fog and, as you ring the different bells, that area near the bell is unlocked for you.",
+          "VISUAL/TECHNICAL SIDE",
+          "I do not think there is much need to comment on this section. All of us who followed the development of this game could not believe that level of animation was going to be like that in the final result. Which has ended up meaning that not only has it been like that, but it has also improved compared with the trailers.",
+          "Even so, beyond that, the game has impressed me artistically, because the first hours were a bit what I expected, a game with artistic leanings toward Chinese culture, with oriental landscapes and a lot of forest, but later on, without going into spoilers, the game brings out level and area designs, in terms of art direction, that genuinely surprised me.",
+          "Of course, even though I say this, the great technical focus of this game is the animations. I am not exaggerating if I say they are at the level of a Capcom title for their diversity, quantity, and spectacle. It truly feels like playing a kung fu movie in motion, and it is one of the only games that has reached such a level of fluidity in its animations.",
+          "SOUND/MUSIC",
+          "As if that were not enough, the game decides to show its originality with the soundtrack: I am quite sure its main composer, Caisheng Bo (薄彩生), had too much fun making it, because although for the most part there are many passages of traditional Chinese music and kung fu films, out of nowhere you get melodies from the following musical genres: rock, heavy metal, electronic music, and trap, mixed with traditional Chinese compositions.",
+          "If, with everything mentioned above, the fights were already very rewarding, satisfying, and frantic, this was the cherry on top that was missing for them to become memorable outright. The way the music fits not only the action scenes in the cutscenes but the combat itself is worthy of admiration for its composer. Simply exceptional work.",
+          "CONCLUSION",
+          "Phantom Blade Zero is living proof that if you bet on hack and slash, it is a genre that still has a lot to offer, even leaving a mark on players, as this title has done. It has been like rain in May for fans of the genre, since, after a few flashes along the way such as Ninja Gaiden 4, this game is the one that has really slammed its hand on the table to return traditional hack and slash to its glory. Of course, it is a title that cannot be missing from the library of every lover of action games."
+        ]
+      }
+    }
   }
 ];
