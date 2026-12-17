@@ -1,5 +1,79 @@
 const GAMES = [
   {
+    "id": "princess-peach-showtime",
+    "title": "Princess Peach: Showtime!",
+    "year": 2024,
+    "developer": "Good-Feel",
+    "platforms": "Nintendo Switch",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "princess peach showtime princesa peach teatro esplendor mario nintendo",
+    "image": "https://www.nintendo.com/kr/switch/amjja/assets/img/top/keyvisual/hero.png",
+    "coverPosition": "center",
+    "photos": [
+      "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/pmp-princess-peach-showtime-23x89jas979/characters/preorder/pps-group-s-2x"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=rp4CGMbKQwU",
+    "metacritic": {
+      "platform": "Nintendo Switch",
+      "critic": 74,
+      "criticCount": 116,
+      "user": 6.8,
+      "userCount": 291,
+      "url": "https://www.metacritic.com/game/princess-peach-showtime/"
+    },
+    "scores": {
+      "innovation": 8,
+      "graphics": 6,
+      "sound": 8,
+      "story": 6,
+      "gameplay": 7
+    },
+    "text": {
+      "es": {
+        "verdict": "Una aventura muy divertida, variada y con muchísimo encanto.",
+        "review": [
+          "«Princess Peach: Showtime!» salió para Nintendo Switch el 22 de marzo de 2024, con un precio recomendado de 59,99 € tanto en formato físico como digital. Para mí es una aventura muy divertida, sencilla y llena de encanto, de esas que se disfrutan sin complicaciones y con una sonrisa constante.",
+          "Innovación. La idea de convertir cada nivel en una obra de teatro me parece muy original. Peach puede transformarse en espadachina, repostera, ninja, vaquera, patinadora, detective, ladrona veloz, superheroína, sirena y luchadora de kung fu, y cada papel cambia las reglas de la partida.",
+          "No todas las transformaciones tienen la misma profundidad, pero la variedad hace que nunca sepa exactamente qué me espera en la siguiente función. Esa sensación de sorpresa es gran parte de la diversión.",
+          "Gráficos. Artísticamente es precioso. Los escenarios parecen decorados teatrales, con fondos de cartón, telones, focos y elementos sujetos como si formaran parte de una representación real. Los trajes de Peach están muy cuidados y cada obra tiene una identidad visual propia.",
+          "El problema es el rendimiento. El juego apunta a 30 fps, pero sufre caídas en transformaciones, escenas y algunas secciones de acción. También he notado cierta borrosidad en el modelo de Peach y cargas algo lentas. No arruina la experiencia, pero técnicamente podría estar más pulido. Afortunadamente, con el modo boost de Switch 2, he notado que el juego va mucho más fluido.",
+          "Sonido. La banda sonora es uno de sus puntos fuertes. Cada obra tiene música acorde con su ambientación: jazz para el teatro y la ladrona, temas orquestales para la espadachina y sonidos orientales u occidentales para la ninja y la vaquera.",
+          "Todo suena alegre, teatral y muy Nintendo. Además, las pequeñas expresiones de Peach y los efectos de cada transformación refuerzan mucho el encanto de la aventura.",
+          "Historia. Peach acude al Teatro Esplendor, pero Grape y la Compañía Malaúva toman el lugar y capturan a las estrellas de las obras. Con la ayuda de Lucy, Peach tiene que asumir sus papeles, liberarlas y recuperar el teatro.",
+          "Es una historia sencilla y previsible, sin grandes giros, pero cumple perfectamente como excusa para vivir diez pequeñas aventuras diferentes. Lo importante no es tanto el argumento general como ver a Peach brillar en cada función.",
+          "Gameplay. Jugablemente es muy accesible. Casi todo se hace con salto, acción y pose, así que es fácil de entender desde el primer minuto. Esa sencillez hace que sea perfecto para jugar relajado, aunque también significa que apenas hay desafío para un jugador veterano.",
+          "Algunas transformaciones me han gustado más que otras. La espadachina, la ninja, la vaquera y la superheroína me parecen especialmente divertidas, mientras que otras se sienten más como minijuegos breves. La campaña dura unas 7 u 8 horas, una duración correcta, aunque me habría gustado que algunas ideas estuvieran más desarrolladas.",
+          "«Princess Peach: Showtime!» me ha parecido una aventura muy divertida, variada y con muchísimo encanto. Es fácil, breve y técnicamente mejorable, pero ver a Peach convertirse en diez heroínas diferentes tiene algo especial.",
+          "Me gustaría que Nintendo siguiera apostando por ella como protagonista. Veremos si en el futuro tiene una secuela, porque con más profundidad en las transformaciones, mejor rendimiento y un poco más de desafío, podría salir un juego todavía mejor.",
+          "Mi nota final es un 7/10."
+        ]
+      },
+      "en": {
+        "verdict": "A very fun, varied and immensely charming adventure.",
+        "review": [
+          "Princess Peach: Showtime! launched on Nintendo Switch on March 22, 2024, with a recommended price of €59.99 for both physical and digital editions. To me, it is a very enjoyable, simple and charming adventure, the kind you can enjoy without complications and with a constant smile.",
+          "Innovation. I find the idea of turning each level into a stage play very original. Peach can become a swordfighter, pâtissière, ninja, cowgirl, figure skater, detective, dashing thief, superhero, mermaid and kung fu master, with each role changing the rules of the game.",
+          "Not every transformation has the same depth, but the variety means I never know exactly what awaits me in the next performance. That sense of surprise is a large part of the fun.",
+          "Graphics. Artistically, it is beautiful. The environments look like theatrical sets, with cardboard backgrounds, curtains, spotlights and props suspended as though they were part of a real performance. Peach’s costumes are carefully designed, and each play has its own visual identity.",
+          "The problem is performance. The game targets 30 fps, but suffers drops during transformations, cutscenes and some action sections. I also noticed some softness in Peach’s character model and rather slow loading. It does not ruin the experience, but technically it could be more polished. Fortunately, with Switch 2's boost mode, I found the game runs much more smoothly.",
+          "Sound. The soundtrack is one of its strengths. Each play has music suited to its setting: jazz for the theatre and thief, orchestral themes for the swordfighter, and Eastern or Western sounds for the ninja and cowgirl.",
+          "Everything sounds cheerful, theatrical and unmistakably Nintendo. Peach’s little expressions and the effects accompanying each transformation also reinforce the adventure’s charm.",
+          "Story. Peach visits the Sparkle Theater, but Grape and the Sour Bunch take over and capture the stars of the plays. With Stella’s help, Peach must take on their roles, free them and reclaim the theatre.",
+          "It is a simple, predictable story without major twists, but it works perfectly as an excuse to experience ten small adventures. The important thing is not the overarching plot, but seeing Peach shine in every performance.",
+          "Gameplay. The game is very accessible. Almost everything is done with jump, action and pose, so it is easy to understand from the first minute. That simplicity makes it ideal for relaxed play, although it also means there is little challenge for experienced players.",
+          "I enjoyed some transformations more than others. The swordfighter, ninja, cowgirl and superhero are particularly fun to me, while others feel more like short minigames. The campaign lasts around seven or eight hours, a reasonable length, although I would have liked some ideas to be developed further.",
+          "I found Princess Peach: Showtime! a very fun, varied and immensely charming adventure. It is easy, short and technically imperfect, but there is something special about seeing Peach become ten different heroines.",
+          "I would like Nintendo to keep backing her as a protagonist. We will see whether she gets a sequel in the future, because with more depth to the transformations, better performance and a little more challenge, it could become an even better game.",
+          "My final score is 7/10."
+        ]
+      }
+    }
+  },
+  {
     "id": "yoshi-and-the-mysterious-book",
     "title": "Yoshi and the Mysterious Book",
     "year": 2026,
