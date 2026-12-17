@@ -1,0 +1,81 @@
+name: CriticGaming - Enviar notificación
+on:
+  workflow_dispatch:
+    inputs:
+      category:
+        description: Categoría del aviso
+        type: choice
+        required: true
+        options:
+          - cg_news
+          - cg_reviews
+          - cg_previews
+          - cg_contests
+      title:
+        description: Título
+        type: string
+        required: true
+        default: CriticGaming
+      body:
+        description: Mensaje del aviso
+        type: string
+        required: true
+        default: Prueba de notificaciones
+      dry_run:
+        description: Validar sin enviar a dispositivos
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  notify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Comprobar configuración
+        env:
+          PROVIDER: ${{ vars.FCM_WIF_PROVIDER }}
+          ACCOUNT: ${{ vars.FCM_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$PROVIDER" ] || [ -z "$ACCOUNT" ]; then
+            echo "::error::Faltan las variables FCM_WIF_PROVIDER y FCM_SERVICE_ACCOUNT."
+            exit 1
+          fi
+      - uses: google-github-actions/auth@v3
+        id: auth
+        with:
+          workload_identity_provider: ${{ vars.FCM_WIF_PROVIDER }}
+          service_account: ${{ vars.FCM_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/firebase.messaging
+          create_credentials_file: false
+      - name: Enviar mensaje FCM
+        env:
+          ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          CATEGORY: ${{ inputs.category }}
+          TITLE: ${{ inputs.title }}
+          BODY: ${{ inputs.body }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          category = os.environ["CATEGORY"]
+          if category not in ("cg_news", "cg_reviews", "cg_previews", "cg_contests"):
+              raise SystemExit("Categoría no válida")
+          payload = {"validate_only": os.environ["DRY_RUN"].lower() == "true",
+                     "message": {"topic": category,
+                                 "data": {"category": category, "title": os.environ["TITLE"], "body": os.environ["BODY"]},
+                                 "android": {"priority": "HIGH", "ttl": "3600s"}}}
+          req = urllib.request.Request("https://fcm.googleapis.com/v1/projects/criticgaming-50759/messages:send",
+              data=json.dumps(payload).encode(),
+              headers={"Authorization": "Bearer " + os.environ["ACCESS_TOKEN"], "Content-Type": "application/json"},
+              method="POST")
+          try:
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  print(response.read().decode())
+          except urllib.error.HTTPError as error:
+              print(error.read().decode())
+              raise SystemExit(error.code)
+          PY
