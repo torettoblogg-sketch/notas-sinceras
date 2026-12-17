@@ -1,5 +1,70 @@
 const GAMES = [
   {
+    "id": "the-lara-croft-collection",
+    "title": "The Lara Croft Collection",
+    "year": 2023,
+    "developer": "Crystal Dynamics, Feral Interactive",
+    "platforms": "Nintendo Switch",
+    "playedOn": "Nintendo Switch",
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "aka": "lara croft guardian of light temple of osiris tomb raider",
+    "image": "https://i.ytimg.com/vi/Wlq-VxMgza0/hqdefault.jpg",
+    "coverPosition": "center",
+    "photos": [],
+    "trailer": "https://www.youtube.com/watch?v=Wlq-VxMgza0",
+    "scores": {
+      "innovation": 8,
+      "graphics": 7,
+      "sound": 8,
+      "story": 7,
+      "gameplay": 10
+    },
+    "text": {
+      "es": {
+        "review": [
+          "Si te gusta Lara, pero buscas algo más directo, rápido y pensado para jugar en compañía, \"The Lara Croft Collection\" puede ser justo lo que necesitas. Aquí encontrarás \"Lara Croft and the Guardian of Light\" y \"Lara Croft and the Temple of Osiris\" en Nintendo Switch.",
+          "La colección salió en digital el 29 de junio de 2023 por 24,99 € y te ofrece dos aventuras isométricas con combate arcade y cooperativo local para dos a cuatro jugadores, según el juego. Ocupa 6,7 GB, así que no te va a llenar la consola.",
+          "No esperes los \"Tomb Raider\" principales de exploración en tercera persona. Esto es otra cosa: acción, puzles y cooperación. Y te aseguro que, si entras en su propuesta, te vas a divertir muchísimo.",
+          "Además, viene cargado de contenido. Incluye siete paquetes descargables: \"Things That Go Boom\", \"All the Trappings\" y \"Hazardous Reunion\" para \"Guardian of Light\", y \"The Twisted Gears Pack\", \"The Deus Ex Pack\", \"The Legend Pack\" y \"The Icy Death Pack\" para \"Temple of Osiris\". Eso sí, los paquetes de personajes de Kane y Lynch, Raziel y Kain, y el de \"Hitman\" no se incluyeron en la versión de Nintendo Switch, y es justo que lo sepas antes de comprarlo.",
+          "Y también tuvo su lanzamiento físico como toca, de la mano de Limited Run Games. La edición estándar costaba 39,99 dólares e incluía el juego en cartucho sin bloqueo regional y un folleto a todo color. La edición de coleccionista costaba 89,99 dólares e incluía el juego con su folleto, caja trapezoidal retro, caja metálica con aspecto de diario, CD con la banda sonora, ilustraciones impresas y una figura acrílica de Lara.",
+          "Las reservas estuvieron abiertas solo del 10 de mayo al 9 de junio de 2024, así que hoy esa edición de coleccionista ya es pieza de segunda mano y de importación. Si la ves a buen precio y eres fan de Lara, ni te lo pienses: la caja trapezoidal es un homenaje precioso a las ediciones de PC de finales de los noventa.",
+          "Innovación: 8/10",
+          "La gran idea que te vas a encontrar es el cambio de cámara a una vista isométrica y la conversión de la aventura en un twin-stick shooter cooperativo. Moverás a Lara con una palanca, dispararás con la otra, saltarás, usarás el gancho, colocarás bombas y resolverás puzles con tu compañero.",
+          "\"Guardian of Light\" fue muy valiente en 2010 y sigue funcionando de maravilla. \"Temple of Osiris\" amplía la fórmula hasta cuatro jugadores y añade el bastón de Osiris, con poderes como elevar plataformas o ralentizar mecanismos, además de un mundo central desde el que accederás a los templos y cofres con gemas.",
+          "Gráficos: 7/10",
+          "En \"Guardian of Light\" vas a encontrar un juego bonito y estable, tanto en televisor como en portátil. Sus selvas, ruinas aztecas y templos tienen mucho detalle para ser un juego originalmente descargable.",
+          "Con \"Temple of Osiris\" tengo que avisarte: es más ambicioso visualmente, pero en Switch sufre más. La resolución dinámica puede volver la imagen borrosa y notarás caídas de FPS en combates grandes o secuencias con destrucción. No es injugable, pero sí se nota que la adaptación está menos pulida que la del primer juego.",
+          "(Si juegas a través de una Switch 2, todos estos problemas no los notarás).",
+          "Sonido: 8/10",
+          "La banda sonora te va a acompañar muy bien, con temas ambientales, percusión y momentos épicos para jefes y persecuciones. Además, ambos juegos llegaron doblados al castellano, algo que siempre se agradece y que en su época no era tan habitual en juegos descargables.",
+          "Los disparos, las trampas, los mecanismos y las criaturas suenan como deben sonar. No es la banda sonora más memorable de Lara, pero mientras juegas cumple perfectamente.",
+          "Historia: 7/10",
+          "En \"Guardian of Light\" acompañarás a Lara y Totec para impedir que Xolotl use el Espejo de Humo y suma al mundo en la oscuridad. En \"Temple of Osiris\" te unirás a Lara, Carter, Isis y Horus para buscar los fragmentos de Osiris y evitar que Set esclavice a la humanidad.",
+          "Son historias sencillas, muy de película de aventuras. No vengas buscando el drama de la trilogía moderna; ven buscando pasar un buen rato, y eso lo vas a conseguir.",
+          "Gameplay: 10/10",
+          "Aquí es donde te lo vas a pasar en grande. El combate con doble palanca es rápido y adictivo, los puzles cooperativos están muy bien pensados y cada tumba esconde desafíos, artefactos, reliquias y objetivos secundarios que te invitan a rejugarla. También podrás desbloquear armas, artefactos que mejoran tus estadísticas y amuletos que aumentan tu fuerza.",
+          "Puedes jugar en solitario y funciona, pero si tienes a alguien al lado en el sofá, ahí es donde realmente brilla. Resolver un puzle entre dos, cubrirse en un combate o competir por conseguir más puntos y tesoros hace que cada partida sea distinta. Eso sí, recuerda que necesitarás un mando compatible por jugador.",
+          "La gran pega que debes conocer es que la versión de Switch eliminó el cooperativo online. Es una pérdida importante, sobre todo en \"Temple of Osiris\", pensado para cuatro jugadores. Aun así, en local sigue siendo una gozada.",
+          "Entre ambos juegos tienes unas 10 o 12 horas de aventura, y más si quieres completar todos los desafíos y los paquetes descargables incluidos.",
+          "Notas",
+          "Innovación: 8/10",
+          "Gráficos: 7/10",
+          "Sonido: 8/10",
+          "Historia: 7/10",
+          "Gameplay: 10/10",
+          "Nota final: 8/10",
+          "Veredicto",
+          "Si te gusta Lara, los puzles y jugar en compañía en el mismo sofá, te recomiendo \"The Lara Croft Collection\" sin dudarlo. \"Guardian of Light\" es el más redondo y \"Temple of Osiris\" te aporta más jugadores y escenarios.",
+          "Y si eres coleccionista, tienes la edición física estándar con folleto a todo color y la edición de coleccionista de Limited Run Games con caja trapezoidal, caja metálica tipo diario, banda sonora en CD, ilustraciones y figura acrílica. No sustituye a los \"Tomb Raider\" principales, pero como spin-off cooperativo es de lo mejor que ha hecho la saga. Pruébalo con alguien y luego me cuentas quién se quedó con más tesoros.",
+          "Mi nota final es un 8/10."
+        ]
+      }
+    }
+  },
+  {
     "id": "tomb-raider-iv-vi-remastered",
     "title": "Tomb Raider IV-VI Remastered",
     "year": 2025,
