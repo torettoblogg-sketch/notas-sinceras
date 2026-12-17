@@ -1563,7 +1563,7 @@ const GAMES = [
       innovation: 4,
       graphics: 5,
       sound: 6,
-      gameplay: 8
+      gameplay: 7
     },
     text: {
       es: {
