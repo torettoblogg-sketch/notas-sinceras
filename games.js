@@ -13,7 +13,13 @@ const GAMES = [
     "aka": "lara croft guardian of light temple of osiris tomb raider",
     "image": "https://i.ytimg.com/vi/Wlq-VxMgza0/hqdefault.jpg",
     "coverPosition": "center",
-    "photos": [],
+    "photos": [
+      "https://images.ctfassets.net/x77ixfmkpoiv/4W4w1AimpuuRsSFVHcBU4j/b8511d6d4902eb197a3659b8a265b15c/TheLaraCroft_Collection_1_.jpg",
+      "https://images.ctfassets.net/x77ixfmkpoiv/3DVnIOJyPEnpV35pVV00PC/2ea09b234d41ab69da0d13f6b9220424/TheLaraCroft_Collection_2_.jpg",
+      "https://images.ctfassets.net/x77ixfmkpoiv/624lTcVxR7L3vfq9c7eyJm/5e0b7b42739b7134041f418f241c94fb/TheLaraCroft_Collection_4_.jpg",
+      "https://images.ctfassets.net/x77ixfmkpoiv/6YX8yaXXeW3Jqqh4pkQuJI/0d0282fabe14411467ce34b4d84ce555/TheLaraCroft_Collection_5_.jpg",
+      "https://images.ctfassets.net/x77ixfmkpoiv/15UTCgcxgRTl9ANzOJoZRa/6fabc7255017ed0e0cd98f9437f96d8d/TheLaraCroft_Collection_6_.jpg"
+    ],
     "trailer": "https://www.youtube.com/watch?v=Wlq-VxMgza0",
     "scores": {
       "innovation": 8,
