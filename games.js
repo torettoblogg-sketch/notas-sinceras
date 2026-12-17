@@ -1,5 +1,85 @@
 const GAMES = [
   {
+    "id": "pragmata",
+    "title": "Pragmata",
+    "year": 2026,
+    "developer": "Capcom",
+    "platforms": "Nintendo Switch 2, PC, PlayStation 5, Xbox Series X|S",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "pragmata hugh diana ciencia ficción sci-fi hacking shooter capcom",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3357650/header.jpg",
+    "coverPosition": "center",
+    "photos": [],
+    "trailer": "https://www.youtube.com/watch?v=JqbQk_Tgk6k",
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": 89,
+      "criticCount": 24,
+      "url": "https://www.metacritic.com/game/pragmata/critic-reviews/?platform=nintendo-switch-2"
+    },
+    "scores": {
+      "innovation": 9,
+      "graphics": 7,
+      "sound": 8,
+      "story": 7,
+      "gameplay": 9
+    },
+    "text": {
+      "es": {
+        "verdict": "Una aventura muy original y con mucho corazón, con un excelente sistema de hackeo y disparos.",
+        "review": [
+          "Después de años de espera, Pragmata, la nueva aventura de ciencia ficción de Capcom, aterrizó el 17 de abril de 2026 también en Nintendo Switch 2, y tengo que reconocer que es uno de esos juegos que se quedan en la cabeza por hacer algo realmente distinto.",
+          "La edición estándar cuesta 59,99 € y la Deluxe, 69,99 €. Esta última añade el pack variado del Refugio, con atuendos para Hugh y Diana, un aspecto para la Grip Gun DS, música, gestos e ilustraciones. Todo es cosmético, así que, en mi opinión, la edición estándar es más que suficiente. Eso sí, la edición física de Switch 2 viene en una Game-Key Card y exige descargar 13,2 GB.",
+          "Innovación. Aquí Pragmata me ha sorprendido de verdad. No es simplemente otro shooter en tercera persona: mientras controlamos a Hugh, Diana hackea a los enemigos mediante una cuadrícula que tenemos que resolver en tiempo real, sin que la acción se detenga.",
+          "Esa doble tarea convierte cada combate en algo muy tenso. Tenemos que apuntar, mover el cursor por los nodos, esquivar con los propulsores y decidir si merece la pena desviarse para conseguir bonificaciones de daño o control de masas antes de disparar al punto débil. Al principio puede resultar extraño, pero cuando el sistema hace clic, es tremendamente satisfactorio.",
+          "Capcom ha conseguido que disparar y resolver un puzle no parezcan dos juegos pegados, sino dos mitades de una misma idea. Para mí, es la mecánica más original que he visto en un shooter en mucho tiempo.",
+          "Gráficos. Visualmente, la versión de Switch 2 es mejor de lo que esperaba. En modo televisor reconstruye una imagen de 1080p desde una resolución interna aproximada de 540p mediante DLSS, y el resultado puede verse sorprendentemente limpio. La dirección artística de la estación lunar, los robots y los entornos impresos en 3D tiene mucha personalidad.",
+          "El problema está en el rendimiento. Según las mediciones de Digital Foundry en el lanzamiento, la tasa de imágenes no está bloqueada y en exteriores densos suele moverse entre los 30 y los 40 fps, mientras que en interiores puede acercarse a los 50 o 60 fps. En modo portátil, la resolución interna baja hasta unos 360p y el rendimiento suele quedarse en la zona de los 30 fps.",
+          "También se notan recortes en iluminación, sombras, texturas y en el pelo de Diana frente a las versiones más potentes. Aun así, el giroscopio ayuda a apuntar con más precisión en Switch 2, y jugando en el dock la experiencia me ha parecido muy disfrutable. Le habría sentado de maravilla una opción para bloquear el juego a 30 o 40 fps y evitar tantas oscilaciones.",
+          "Sonido. El apartado sonoro acompaña muy bien la sensación de estar atrapado en una estación lunar. La música sabe mantenerse en segundo plano durante la exploración y crecer cuando el combate se complica, mientras que los zumbidos mecánicos, los pasos y las señales sonoras de los enemigos ayudan a mantener la tensión.",
+          "Las interpretaciones de Hugh y Diana son fundamentales para que su relación funcione. Diana transmite curiosidad e inocencia sin volverse pesada, y Hugh tiene ese tono seco y protector que hace creíble el vínculo entre ambos.",
+          "Mi única pega es que algunas armas suenan demasiado suaves para el daño que hacen. Les falta un poco más de contundencia, especialmente cuando por fin conseguimos abrir la coraza de un robot y descargar el arma sobre su punto débil.",
+          "Historia. La historia nos lleva a una base lunar de la corporación Delphi, donde se investigaba la fibraluna, un material capaz de imprimir casi cualquier cosa en tres dimensiones. Tras perder el contacto con la Tierra, Hugh llega a investigar, queda separado de su equipo y conoce a Diana, una androide con aspecto de niña.",
+          "Lo mejor no es tanto el misterio de la IA IDUS como la relación entre Hugh y Diana. Ella aprende qué significa ser humana mientras él pasa de verla como una máquina a protegerla casi como a una hija. Esa parte emocional funciona y es la que nos mantiene interesados hasta el final.",
+          "Sin embargo, los temas sobre inteligencia artificial, humanidad e imitación resultan bastante previsibles, y parte de la información importante queda escondida en registros en lugar de desarrollarse en las escenas principales. La campaña dura aproximadamente entre 10 y 12 horas, una duración adecuada, aunque algunos tramos se apoyan demasiado en pasillos, combates repetidos y vueltas por zonas ya conocidas.",
+          "Gameplay. Jugablemente es donde Pragmata me ha ganado. El ciclo de hackear, esquivar y disparar es adictivo, y las mejoras de Hugh, los módulos y los nuevos nodos de hackeo de Diana hacen que cada vez pueda afrontar los combates de una forma distinta.",
+          "El Refugio también me ha gustado mucho. No es solo un menú disfrazado: allí podemos mejorar el equipo, completar simulaciones de entrenamiento y pasar tiempo con Diana, lo que refuerza su relación y da un respiro entre sector y sector.",
+          "No todo es perfecto. Hay cierta repetición de enemigos, algunos jefes se reciclan y en los combates con muchos robots se puede perder la perspectiva mientras intentamos resolver el hackeo. Pero incluso con esos fallos, el sistema principal es tan bueno que siempre queremos entrar en una sala más para seguir probándolo.",
+          "Además, el amiibo de Diana desbloquea armas y objetos de recuperación adicionales. Es un extra simpático para los coleccionistas, aunque no es necesario para completar la aventura."
+        ],
+        "closing": "Pragmata me ha parecido una aventura muy original y con mucho corazón. Su sistema de hackeo y disparos funciona de maravilla, Hugh y Diana forman una pareja entrañable y la versión de Switch 2 conserva gran parte del impacto visual gracias al DLSS. No le damos más nota porque el rendimiento es demasiado variable, especialmente en modo portátil, y la historia es previsible. Aun así, si buscas un shooter diferente y te gusta la ciencia ficción, es un juego que recomiendo sin dudar."
+      },
+      "en": {
+        "verdict": "A highly original adventure with a lot of heart and an excellent hacking and shooting system.",
+        "review": [
+          "After years of waiting, Pragmata, Capcom's new science-fiction adventure, also arrived on Nintendo Switch 2 on April 17, 2026. I have to admit that it is one of those games that stays with you because it does something genuinely different.",
+          "The Standard Edition costs €59.99 and the Deluxe Edition €69.99. The latter adds the Shelter Variety Pack, with outfits for Hugh and Diana, a Grip Gun DS skin, music, gestures and illustrations. Everything is cosmetic, so in my opinion the Standard Edition is more than enough. The physical Switch 2 edition comes on a Game-Key Card and requires a 13.2 GB download.",
+          "Innovation. Pragmata has genuinely surprised me here. It is not simply another third-person shooter: while we control Hugh, Diana hacks enemies using a grid that we must solve in real time, without stopping the action.",
+          "That dual task makes every fight tense. We have to aim, move the cursor through nodes, dodge using thrusters and decide whether it is worth taking a detour to gain damage or crowd-control bonuses before shooting a weak point. It may feel strange at first, but once the system clicks, it is tremendously satisfying.",
+          "Capcom has made shooting and solving a puzzle feel like two halves of the same idea rather than two games stuck together. To me, it is the most original mechanic I have seen in a shooter in a long time.",
+          "Graphics. Visually, the Switch 2 version is better than I expected. In TV mode, DLSS reconstructs a 1080p image from an internal resolution of approximately 540p, and the result can look surprisingly clean. The art direction of the lunar station, robots and 3D-printed environments has a great deal of personality.",
+          "Performance is the problem. According to Digital Foundry's launch measurements, the frame rate is unlocked and tends to fluctuate between 30 and 40 fps in dense outdoor areas, while interiors can approach 50 or 60 fps. In handheld mode, the internal resolution drops to around 360p and performance tends to hover around 30 fps.",
+          "There are also noticeable cuts to lighting, shadows, textures and Diana's hair compared with more powerful versions. Even so, gyro aiming helps improve precision on Switch 2, and I found playing docked very enjoyable. An option to lock the game to 30 or 40 fps would have helped enormously to avoid such fluctuations.",
+          "Sound. The audio reinforces the feeling of being trapped in a lunar station. The music knows when to stay in the background during exploration and when to build as combat becomes complicated, while mechanical hums, footsteps and enemy audio cues help maintain tension.",
+          "Hugh and Diana's performances are essential to making their relationship work. Diana conveys curiosity and innocence without becoming irritating, and Hugh's dry, protective tone makes their bond believable.",
+          "My only complaint is that some weapons sound too soft for the damage they deal. They need a little more punch, especially when we finally open a robot's armour and unload into its weak point.",
+          "Story. The story takes us to a lunar base belonging to the Delphi Corporation, where research was underway into lunafilament, a material capable of printing almost anything in three dimensions. After contact with Earth is lost, Hugh arrives to investigate, becomes separated from his team and meets Diana, a childlike android.",
+          "The best part is not so much the mystery of the IDUS AI as the relationship between Hugh and Diana. She learns what it means to be human, while he goes from seeing her as a machine to protecting her almost as a daughter. That emotional side works and keeps us interested until the end.",
+          "However, the themes of artificial intelligence, humanity and imitation are fairly predictable, and some important information is hidden in logs rather than developed in the main scenes. The campaign lasts approximately 10 to 12 hours, an appropriate length, although some sections rely too heavily on corridors, repeated fights and revisiting familiar areas.",
+          "Gameplay. This is where Pragmata won me over. The cycle of hacking, dodging and shooting is addictive, and Hugh's upgrades, modules and Diana's new hacking nodes allow me to approach fights differently as the game progresses.",
+          "I also really liked the Shelter. It is not just a menu in disguise: we can upgrade equipment, complete training simulations and spend time with Diana, strengthening their relationship and providing a breather between sectors.",
+          "Not everything is perfect. There is some enemy repetition, certain bosses are recycled, and in fights with many robots it is possible to lose track of the action while solving the hack. But even with those flaws, the core system is so good that we always want to enter one more room to keep experimenting.",
+          "The Diana amiibo also unlocks additional weapons and recovery items. It is a nice extra for collectors, but it is not necessary to complete the adventure."
+        ],
+        "closing": "I found Pragmata to be a highly original adventure with a lot of heart. Its hacking and shooting system works wonderfully, Hugh and Diana make an endearing pair, and the Switch 2 version retains much of the visual impact thanks to DLSS. We have not scored it higher because performance is too variable, particularly in handheld mode, and the story is predictable. Even so, if you are looking for a different kind of shooter and enjoy science fiction, it is a game I recommend without hesitation."
+      }
+    }
+  },
+  {
     "id": "007-first-light",
     "title": "007 First Light",
     "year": 2026,
