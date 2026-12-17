@@ -1651,6 +1651,11 @@ const GAMES = [
     "aka": "phantom blade zero",
     "image": "images/phantom-blade-zero.jpg",
     "photos": [
+      "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/1ae965673d5c47e4ee5e6646c49eb450d328bbeb83ef6c0d.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/00988865728c2c7b81b8ff11614fc8860694e089925ff3ee.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/93b3cb54f0625c2f7542aba9c3a89d7e5cb27ed1039a7164.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/ab8263b41dab5461640bc7a82b37f4a7313b9fc979906ffb.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/45d82f1236dcbd61cfec008452bea031722ed1c22b92bdab.jpg",
       "images/phantom-blade-zero/01.jpg",
       "images/phantom-blade-zero/02.jpg",
       "images/phantom-blade-zero/03.jpg",
