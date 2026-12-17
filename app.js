@@ -1385,11 +1385,11 @@ function openReview(game, opener) {
       );
       meta.append(critic);
     }
-    if (game.metacritic.user != null && game.metacritic.userCount != null) {
+    if (game.metacritic.user != null) {
       const users = el("p", "breakdown-row");
       users.append(
         el("span", null, t("meta.users")),
-        el("span", null, `${formatScore(game.metacritic.user)} · ${t("meta.ratings", { n: game.metacritic.userCount.toLocaleString(locale()) })}`)
+        el("span", null, game.metacritic.userCount != null ? `${formatScore(game.metacritic.user)} · ${t("meta.ratings", { n: game.metacritic.userCount.toLocaleString(locale()) })}` : formatScore(game.metacritic.user))
       );
       meta.append(users);
     }
