@@ -25,6 +25,9 @@ async function complete(g){const old=[...new Set((g.photos||[]).filter(Boolean))
  for(const src of [...new Set(candidates)]){if(chosen.length>=5)break;await take(src);}
  if(chosen.length<5&&old.length>=5){let extra=[];if(steam[g.id])extra.push(...await storePhotos(steam[g.id]));for(const page of nintendo[g.id]||[])extra.push(...await officialNintendo(page));for(const src of [...new Set(extra)]){if(chosen.length>=5)break;await take(src);}}
  g.photos=chosen;
+ // Ensure at least six display paragraphs when the existing text allows it.
+ // Split only at sentence boundaries; preserve every word and punctuation mark.
+ for(const copy of Object.values(g.text||{})){const ps=copy.review;if(!Array.isArray(ps))continue;while(ps.length<6){let best=null;for(let i=0;i<ps.length;i++){const value=ps[i];if(typeof value!=="string")continue;for(const m of value.matchAll(/[.!?…]\s+(?=[A-ZÁÉÍÓÚÜÑ¿¡])/gu)){const cut=m.index+m[0].length;const a=value.slice(0,cut).trimEnd(),b=value.slice(cut);if(a.length<45||b.length<45)continue;const score=Math.min(a.length,b.length);if(!best||score>best.score)best={i,a,b,score};}}if(!best)break;ps.splice(best.i,1,best.a,best.b);}}
  console.log(g.id+": "+chosen.length+"/5 verified distinct photos");
  return {id:g.id,count:chosen.length};
 }
