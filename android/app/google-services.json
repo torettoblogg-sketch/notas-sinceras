@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849261154498",
+    "project_id": "criticgaming-50759",
+    "storage_bucket": "criticgaming-50759.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849261154498:android:c157ca4d49387fec97eb5b",
+        "android_client_info": {
+          "package_name": "com.criticgaming.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsacfkQyfhiBJQtvqSXcUyabKVl4Cf5p4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
