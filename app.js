@@ -1377,11 +1377,11 @@ function openReview(game, opener) {
     link.rel = "noreferrer";
     link.textContent = t("meta.title", { platform: game.metacritic.platform });
     meta.append(link);
-    if (game.metacritic.critic != null && game.metacritic.criticCount != null) {
+    if (game.metacritic.critic != null) {
       const critic = el("p", "breakdown-row");
       critic.append(
         el("span", null, t("meta.critic")),
-        el("span", null, `${game.metacritic.critic} · ${t("meta.reviews", { n: game.metacritic.criticCount.toLocaleString(locale()) })}`)
+        el("span", null, game.metacritic.criticCount != null ? `${game.metacritic.critic} · ${t("meta.reviews", { n: game.metacritic.criticCount.toLocaleString(locale()) })}` : String(game.metacritic.critic))
       );
       meta.append(critic);
     }
@@ -1392,6 +1392,16 @@ function openReview(game, opener) {
         el("span", null, game.metacritic.userCount != null ? `${formatScore(game.metacritic.user)} · ${t("meta.ratings", { n: game.metacritic.userCount.toLocaleString(locale()) })}` : formatScore(game.metacritic.user))
       );
       meta.append(users);
+    }
+    if (game.metacritic.critic == null) {
+      const row = el("p", "breakdown-row");
+      row.append(el("span", null, t("meta.critic")), el("span", null, lang === "en" ? "Not verified" : "Pendiente de verificar"));
+      meta.append(row);
+    }
+    if (game.metacritic.user == null) {
+      const row = el("p", "breakdown-row");
+      row.append(el("span", null, t("meta.users")), el("span", null, lang === "en" ? "Not verified" : "Pendiente de verificar"));
+      meta.append(row);
     }
     meta.append(el("p", "review-kicker", t("meta.note")));
     parts.push(meta);
