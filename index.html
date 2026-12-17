@@ -63,6 +63,19 @@
     #cg-featured :focus-visible{outline:2px solid #fff;outline-offset:3px}
     .cg-feature-grid.no-image{grid-template-columns:1fr}
     @media(max-width:640px){.cg-feature-grid{grid-template-columns:1fr}.cg-feature-visual{min-height:0;aspect-ratio:16/9}.cg-feature-copy{padding:1.15rem;gap:.5rem}.cg-feature-copy h2{font-size:2rem}.cg-feature-verdict{font-size:1rem}}
+
+    /* Two featured reviews, equal editorial cards */
+    #cg-featured{background:transparent;color:var(--ink);box-shadow:none;border-radius:0;overflow:visible}
+    .cg-feature-section-title{font-family:var(--sans);font-weight:700;font-size:clamp(1.55rem,2.6vw,2.15rem);line-height:1.15;margin:0 0 .85rem;padding:0 0 .65rem .8rem;border-bottom:1px solid var(--line);position:relative}
+    .cg-feature-section-title::before{content:"";position:absolute;left:0;top:.12em;height:1em;width:4px;background:var(--stamp);border-radius:3px}
+    .cg-feature-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    .cg-feature-cards.single{grid-template-columns:1fr}
+    .cg-feature-cards .cg-feature-grid{display:flex;flex-direction:column;min-width:0;background:#111722;color:#fff;border-radius:12px;overflow:hidden;box-shadow:0 5px 20px #11172220}
+    .cg-feature-cards .cg-feature-visual{min-height:0;aspect-ratio:16/9}
+    .cg-feature-cards .cg-feature-copy{flex:1;justify-content:flex-start;padding:clamp(1rem,2.4vw,1.55rem)}
+    .cg-feature-copy h3{font-family:var(--sans);font-weight:700;color:#fff;font-size:clamp(1.65rem,2.6vw,2.4rem);line-height:1.08;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere}
+    .cg-feature-cards .cg-feature-actions{margin-top:auto;padding-top:.45rem}
+    @media(max-width:640px){.cg-feature-cards{grid-template-columns:1fr;gap:.85rem}}
   </style>
 </head>
 <body>
@@ -236,11 +249,16 @@
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const game = GAMES.find(entry => entry && entry.id && entry.title && entry.text);
-        if (!game) { host.hidden = true; return; }
+        const games = GAMES.filter(entry => entry && entry.id && entry.title && entry.text).slice(0, 2);
+        if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
+        const title = el("h2", "cg-feature-section-title", english ? "Latest reviews" : "Últimos análisis");
+        title.id = "cg-featured-title";
+        const cards = el("div", "cg-feature-cards");
+        if (games.length === 1) cards.classList.add("single");
+        games.forEach((game, index) => {
         const copy = copyOf(game);
-        const grid = el("div", "cg-feature-grid");
+        const grid = el("article", "cg-feature-grid");
         const images = [...(Array.isArray(game.photos) ? game.photos : []), game.image]
           .filter(src => typeof src === "string" && src.trim()).filter((src, i, all) => all.indexOf(src) === i);
         if (images.length) {
@@ -248,7 +266,7 @@
           const photo = el("img");
           photo.alt = "";
           photo.decoding = "async";
-          photo.setAttribute("fetchpriority", "high");
+          if (index === 0) photo.setAttribute("fetchpriority", "high");
           let imageIndex = 0;
           photo.addEventListener("error", () => {
             imageIndex += 1;
@@ -260,8 +278,7 @@
           photo.src = images[0];
         } else grid.classList.add("no-image");
         const content = el("div", "cg-feature-copy");
-        const heading = el("h2", null, game.title);
-        heading.id = "cg-featured-title";
+        const heading = el("h3", null, game.title);
         content.append(el("p", "cg-feature-label", english ? "Featured review" : "Análisis destacado"), heading);
         const meta = [game.developer, game.playedOn || game.platforms].filter(Boolean).join(" · ");
         if (meta) content.append(el("p", "cg-feature-meta", meta));
@@ -280,7 +297,9 @@
         }
         content.append(actions);
         grid.append(content);
-        host.replaceChildren(grid);
+        cards.append(grid);
+        });
+        host.replaceChildren(title, cards);
         host.hidden = false;
       }
       renderFeatured();
