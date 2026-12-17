@@ -13,7 +13,13 @@ const GAMES = [
     "aka": "lara croft tomb raider 1 2 3 remastered trilogia",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg",
     "coverPosition": "center",
-    "photos": [],
+    "photos": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_473d64db7b83d6eaf8d47cadec83dd55bc1e9b5e.1920x1080.jpg?t=1782771572",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_fd88ae668700a7e33697f5e229457c68f7126902.1920x1080.jpg?t=1782771572",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_94e9d8a9ec810dc9ec0672a4d77842c71c08073c.1920x1080.jpg?t=1782771572",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_0dec52e8aa45c4886f7bf07589c5a78fe70bcfb2.1920x1080.jpg?t=1782771572",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_a372ef35737091310af7c9ce9fb79ea6cb05df96.1920x1080.jpg?t=1782771572"
+    ],
     "trailer": "https://www.youtube.com/watch?v=LagLcro52Ls",
     "metacritic": {
       "platform": "Nintendo Switch",
@@ -100,7 +106,8 @@ const GAMES = [
     "image": "https://www.nintendo.com/kr/switch/amjja/assets/img/top/keyvisual/hero.png",
     "coverPosition": "center",
     "photos": [
-      "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/pmp-princess-peach-showtime-23x89jas979/characters/preorder/pps-group-s-2x"
+      "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/pmp-princess-peach-showtime-23x89jas979/characters/preorder/pps-group-s-2x",
+      "https://www.nintendo.com/ph/news/assets/article/Oe0VlEnTzjzcEoGdAxHlu/5.jpg"
     ],
     "trailer": "https://www.youtube.com/watch?v=rp4CGMbKQwU",
     "metacritic": {
@@ -249,7 +256,9 @@ const GAMES = [
     "aka": "pragmata hugh diana ciencia ficción sci-fi hacking shooter capcom",
     "image": "https://assets.topics.apps-jp.nintendo.com/image/2026/02/04044416629885/800/6fec0a0a70184a2398cdbab0dbc6a68f.jpg",
     "coverPosition": "center",
-    "photos": [],
+    "photos": [
+      "https://images.nintendolife.com/0985da57371aa/pragmata.large.jpg"
+    ],
     "trailer": "https://www.youtube.com/watch?v=JqbQk_Tgk6k",
     "metacritic": {
       "platform": "Nintendo Switch 2",
@@ -539,6 +548,9 @@ const GAMES = [
     ],
     "aka": "harry potter wizarding world hogwarts",
     "image": "https://myshopville.com/cdn/shop/files/hogwarts-legacy-nintendo-switch-2-box-cover_7.jpg",
+    "photos": [
+      "https://contentful.harrypotter.com/usf1vwtuqyxm/2JIOEAfvJSLIVKivvpYZmh/3c156f3aec192df652226517ce38ab42/Screenshot_2023-01-24_at_16.02.01.png?fm=jpg&q=75&w=914"
+    ],
     "coverPosition": "center",
     "trailer": "https://www.youtube.com/watch?v=kE8eSMi2gWg",
     "scores": {
@@ -590,6 +602,9 @@ const GAMES = [
     ],
     "aka": "samus metroidvania prime 4 beyond",
     "image": "https://i.ytimg.com/vi/0R_e6GdaOwE/hqdefault.jpg",
+    "photos": [
+      "https://www.nintendo.se/images/products_25/sw_ns2_metroid_prime_4_beyond_NS2E/screenshots/MetroidPrime4Beyond-NintendoSwitch2Edition-scrn-07.jpg"
+    ],
     "coverPosition": "center",
     "trailer": "https://www.youtube.com/watch?v=0R_e6GdaOwE",
     "scores": {
@@ -696,6 +711,9 @@ const GAMES = [
     genres: ["platform"],
     aka: "dk bananza",
     image: "images/donkey-kong-bananza.jpg",
+    "photos": [
+      "https://www.nintendo.dk/images/products_25/sw_ns2_donkey_kong_bananza/screenshots/DonkeyKongBananza-scrn-05.jpg"
+    ],
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 91,
@@ -748,6 +766,11 @@ const GAMES = [
     genres: ["fps"],
     aka: "robocop rogue city",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/6UAdMRqRpbS6J6f6VIBI2kMD.jpg",
+    "photos": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/ss_da94f75261caa350d676265699ea7d9cb86de740.1920x1080.jpg?t=1778174302",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/ss_e0209a1154436c29bf3ccf4bf4b30e9f9224e9fc.1920x1080.jpg?t=1778174302",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/ss_0a90680a3b4de18543a3139172b6af64d1088028.1920x1080.jpg?t=1778174302"
+    ],
     coverPosition: "center",
     metacritic: {
       platform: "PC",
@@ -801,6 +824,11 @@ const GAMES = [
     genres: ["adventure"],
     aka: "definitive edition lara croft reboot switch 2 crystal dynamics",
     image: "images/tomb-raider.webp",
+    "photos": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_65861a8ea2efcb01fca8aa4b1233663bb053ab54.1920x1080.jpg?t=1765220424",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_cd920308517efb19c11b44e251af89e40fb412d5.1920x1080.jpg?t=1765220424",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_8f34a87469f3a0c73049cbd0469bdff6e3d22713.1920x1080.jpg?t=1765220424"
+    ],
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 73,
@@ -851,6 +879,9 @@ const GAMES = [
     genres: ["adventure"],
     aka: "20 year celebration lara croft siberia switch 2 crystal dynamics blood ties",
     image: "images/rise-of-the-tomb-raider.jpg",
+    "photos": [
+      "https://images.cgames.de/images/gamestar/287/rise-of-the-tomb-raider-pc_2734162.jpg"
+    ],
     coverPosition: "center",
     metacritic: {
       platform: "Nintendo Switch 2",
@@ -900,6 +931,9 @@ const GAMES = [
     genres: ["adventure"],
     aka: "definitive edition lara croft paititi switch 2 eidos montreal",
     image: "images/shadow-of-the-tomb-raider.png",
+    "photos": [
+      "https://www.tombraider.com/_next/image?q=75&url=https%3A%2F%2Fimages.ctfassets.net%2Fx77ixfmkpoiv%2F6j9NuwH7GMKiU5MoV47D4c%2F4d5369dfc1978dd10d715f1efa93d032%2FSotTR_2018_06_10_scr02.jpg&w=1080"
+    ],
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 76,
@@ -1066,6 +1100,9 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake deluxe biohazard raccoon city leon claire switch 2 re2",
     image: "images/resident-evil-2.jpg",
+    "photos": [
+      "https://www.techspot.com/images/products/2019/pc-games/org/2019-01-22-product-12.jpg"
+    ],
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 93,
@@ -1116,6 +1153,9 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake nemesis jill valentine carlos oliveira biohazard switch 2 re3",
     image: "images/resident-evil-3.jpg",
+    "photos": [
+      "https://www.consollection.com/image/visuel/resident-evil-3-9340-6636.jpg"
+    ],
     metacritic: {
       platform: "Nintendo Switch 2",
       critic: 75,
@@ -1277,6 +1317,9 @@ const GAMES = [
     genres: ["fps"],
     aka: "bungie extraction shooter tau ceti runner shell",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202512/1601/f7208f81e14bf03f53488f31d0a9bbe1c12ddc1256beb78b.jpg",
+    "photos": [
+      "https://gamingtrend.com/content/images/size/w2400/2025/04/2025_Marathon_Reveal_Press_Kit_LARGE_001-1.png"
+    ],
     trailer: "https://youtu.be/hWwXSb7dlnQ",
     metacritic: {
       platform: "PC",
@@ -1328,6 +1371,9 @@ const GAMES = [
     genres: ["action"],
     aka: "complete edition shift up eve naytiba sony hack slash switch 2",
     image: "images/stellar-blade.jpg",
+    "photos": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/extras/6eb438ae996a475a048ab832123f7a8c.poster.avif?t=1776466244"
+    ],
     trailer: "https://youtu.be/r7FaHEZZaAo",
     metacritic: {
       platform: "Nintendo Switch 2",
