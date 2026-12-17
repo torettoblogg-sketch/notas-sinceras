@@ -1,5 +1,81 @@
 const GAMES = [
   {
+    "id": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "developer": "Good-Feel",
+    "platforms": "Nintendo Switch 2",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "platform"
+    ],
+    "aka": "yoshi mario profesor leo mr e nintendo plataformas",
+    "image": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/d2b11f86775f1c75383f6ac30aa63ca8b2ee2f70f5d977aed0216b7b299f1ce2",
+    "coverPosition": "center",
+    "photos": [
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/b85301d5f8074b6db36ba928328807c7467ddde8badc7ed51aa311a430d567ee",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/7f0de9f8889db511aa981af5d4178ff45f699b9300d25da9bc159c75d02e1ac2"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=UJzzt3iSI_I",
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": 80,
+      "criticCount": 120,
+      "user": 8.1,
+      "userCount": 271,
+      "url": "https://www.metacritic.com/game/yoshi-and-the-mysterious-book/?platform=nintendo-switch-2"
+    },
+    "scores": {
+      "innovation": 5,
+      "graphics": 8,
+      "sound": 6,
+      "story": 3,
+      "gameplay": 3
+    },
+    "text": {
+      "es": {
+        "verdict": "Un experimento precioso pero vacío, demasiado fácil, repetitivo y pasivo.",
+        "review": [
+          "Con «Yoshi and the Mysterious Book» me ha pasado algo que hacía tiempo no me ocurría con un juego de la saga Mario: me ha decepcionado. Salió para Nintendo Switch 2 el 21 de mayo de 2026, con la edición física a 69,99 € y la digital a 59,99 €. Para ese precio esperaba un plataformas de Yoshi con sustancia, pero mi sensación durante casi toda la partida ha sido que realmente no hacemos nada.",
+          "Innovación. La idea de entrar en las páginas de una enciclopedia viviente y descubrir criaturas suena original sobre el papel. Cada capítulo presenta seres con comportamientos distintos y tenemos que interactuar con ellos para registrar descubrimientos.",
+          "El problema es que esa idea no se convierte en un juego interesante. La mayoría de descubrimientos ocurren casi solos mientras caminamos, saltamos o tocamos a las criaturas. Hay muchas ideas pequeñas, pero ninguna llega a desarrollarse lo suficiente como para que sintamos que estamos dominando una mecánica o superando un reto.",
+          "Gráficos. Visualmente sí es delicioso. El estilo de libro ilustrado, los contornos de lápiz y la animación con aspecto de stop-motion le dan una personalidad muy bonita. En modo televisor se mueve a 1080p y 60 fps, y en pantalla grande se ve realmente bien.",
+          "En modo portátil la imagen se vuelve más blanda, a 720p, y los bordes de tinta pueden verse algo pixelados en movimiento. Aun así, es lo mejor del juego: una presentación preciosa para una experiencia que, por dentro, me ha parecido demasiado vacía.",
+          "Sonido. La música es agradable, acústica y relajante, con flautas, piano e instrumentos de viento que encajan con el ambiente de cuento. También me gusta que la melodía vaya completándose a medida que hago descubrimientos.",
+          "Pero, igual que el resto del juego, acaba resultando demasiado discreta y repetitiva. Acompaña bien, aunque no hay temas que se queden grabados ni momentos sonoros que eleven la aventura.",
+          "Historia. Un libro parlante, el Profesor Leo, cae en la isla de los Yoshi y necesita ayuda para recuperar el conocimiento de sus páginas, mientras Bowser Jr. y Kamek aparecen como antagonistas de fondo.",
+          "Es una excusa simpática, pero apenas hay historia. Los villanos casi no tienen peso, no hay tensión y todo funciona como un marco para entrar en capítulos y tocar criaturas. En un juego de Yoshi no necesitamos una trama compleja, pero aquí ni siquiera sentimos que estemos avanzando hacia algo importante.",
+          "Gameplay. Este es el gran problema. No hay barra de vida, ni vidas, ni temporizador, y si caemos en un agujero reaparecemos cerca al instante. La invencibilidad es obligatoria y la recuperación tras las caídas es automática, hasta el punto de ser uno de los juegos más fáciles publicados por Nintendo.",
+          "Entiendo que quiera ser accesible, pero para mí se pasa de frenada. Caminamos, interactuamos un poco, conseguimos estrellas casi sin darnos cuenta y desbloqueamos más páginas para repetir lo mismo. No sentimos peligro, ni desafío, ni satisfacción al completar un nivel. Literalmente, muchas veces tendremos la sensación de que el juego se está jugando solo.",
+          "Además, la estructura se vuelve repetitiva y la falta de cooperativo hace que pierda parte del encanto que tenían entregas anteriores. Puede durar muchas horas si buscamos todos los descubrimientos, pero alargar una experiencia vacía no la convierte en una experiencia mejor.",
+          "«Yoshi and the Mysterious Book» es bonito y tiene una idea curiosa, pero como juego es una decepción. Es demasiado fácil, repetitivo y pasivo: entramos en una página, tocamos unas criaturas, conseguimos estrellas y seguimos adelante sin sentir que hayamos superado nada.",
+          "Para un niño muy pequeño o para alguien que busque una experiencia totalmente relajante puede funcionar. Para mí, que esperaba un plataformas de Yoshi en Switch 2 con niveles, reto y diversión de verdad, se queda en un experimento precioso pero vacío.",
+          "Mi nota final es un 5/10 pelado."
+        ]
+      },
+      "en": {
+        "verdict": "A beautiful but empty experiment, too easy, repetitive and passive.",
+        "review": [
+          "Yoshi and the Mysterious Book has done something that a Mario-series game has not done to me in a long time: it has disappointed me. It launched on Nintendo Switch 2 on May 21, 2026, with the physical edition priced at €69.99 and the digital edition at €59.99. For that price I expected a substantial Yoshi platformer, but throughout most of the game I felt as though we were hardly doing anything.",
+          "Innovation. The idea of entering the pages of a living encyclopedia and discovering creatures sounds original on paper. Each chapter introduces beings with different behaviours, and we have to interact with them to record discoveries.",
+          "The problem is that the idea never becomes an interesting game. Most discoveries happen almost by themselves as we walk, jump or touch creatures. There are lots of small ideas, but none develops enough to make us feel we are mastering a mechanic or overcoming a challenge.",
+          "Graphics. Visually, it is delightful. The illustrated-book style, pencil outlines and stop-motion-like animation give it a lovely personality. In TV mode it runs at 1080p and 60 fps, and looks really good on a large screen.",
+          "In handheld mode the image becomes softer at 720p, and ink outlines can look somewhat pixelated in motion. Even so, this is the best part of the game: a beautiful presentation for an experience that feels too empty underneath.",
+          "Sound. The music is pleasant, acoustic and relaxing, with flutes, piano and wind instruments that fit the storybook atmosphere. I also like how the melody gradually fills out as I make discoveries.",
+          "But like the rest of the game, it ends up being too subdued and repetitive. It accompanies the action well, but there are no memorable themes or audio moments that elevate the adventure.",
+          "Story. A talking book, Mr. E, falls onto Yoshi's island and needs help recovering the knowledge contained in its pages, while Bowser Jr. and Kamek appear as background antagonists.",
+          "It is a charming premise, but there is barely a story. The villains have little weight, there is no tension and everything serves as a framework for entering chapters and touching creatures. A Yoshi game does not need a complex plot, but here we never even feel as if we are progressing towards something important.",
+          "Gameplay. This is the main problem. There is no health bar, no lives and no timer; if we fall into a pit, we instantly respawn nearby. Invincibility is mandatory and recovery from falls is automatic, making this one of the easiest games Nintendo has published.",
+          "I understand the desire for accessibility, but to me it goes too far. We walk, interact a little, earn stars almost without noticing and unlock more pages to repeat the process. There is no sense of danger, challenge or satisfaction in completing a level. Often it literally feels as though the game is playing itself.",
+          "The structure also becomes repetitive, and the lack of co-op takes away some of the charm of earlier entries. It can last many hours if we seek out every discovery, but extending an empty experience does not make it a better one.",
+          "Yoshi and the Mysterious Book is beautiful and has an intriguing idea, but as a game it is a disappointment. It is too easy, repetitive and passive: we enter a page, touch a few creatures, earn stars and move on without feeling we have overcome anything.",
+          "It may work for a very young child or someone seeking a completely relaxing experience. For me, expecting a Switch 2 Yoshi platformer with real levels, challenge and fun, it remains a beautiful but empty experiment.",
+          "My final score is a bare 5/10."
+        ]
+      }
+    }
+  },
+  {
     "id": "pragmata",
     "title": "Pragmata",
     "year": 2026,
