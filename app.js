@@ -753,9 +753,10 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
     return;
   }
 
+  const cardMode = selector === "#noticias-lista" && !archiveMode;
   const carousel = el("div", "news-carousel");
   const viewport = el("div", "news-viewport");
-  const track = el("div", "news-track");
+  const track = el("div", cardMode ? "cg-news-grid" : "news-track");
   let index = 0;
 
   function show(next) {
@@ -770,6 +771,7 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
   items.forEach((item) => {
     const copy = newsCopy(item);
     const article = el("article", "news-item");
+    if (cardMode) article.id = `noticia-${item.id}`;
     const when = newsDate(item.date);
     if (when) {
       const time = el("time", "news-date", when);
@@ -804,12 +806,27 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
     }
     article.append(heading);
     const trailerId = youtubeId(item.trailer);
-    if ((!trailerId || selector === "#previews-lista") && typeof item.image === "string" && item.image.trim()) {
+    const imageSrc = typeof item.image === "string" && item.image.trim() ? item.image.trim() : (cardMode && trailerId ? "https://i.ytimg.com/vi/" + trailerId + "/hqdefault.jpg" : "");
+    if (imageSrc && (cardMode || !trailerId || selector === "#previews-lista")) {
       const photo = document.createElement("img");
       photo.className = "news-photo";
-      photo.src = item.image.trim();
       photo.alt = copy.title;
-      article.append(photo);
+      photo.loading = "lazy";
+      photo.decoding = "async";
+      photo.addEventListener("error", () => {
+        if (cardMode) {
+          const fallback = el("div", "cg-news-placeholder", item.source?.name || "CriticGaming");
+          fallback.setAttribute("aria-hidden", "true");
+          photo.replaceWith(fallback);
+        } else photo.remove();
+      });
+      photo.src = imageSrc;
+      if (cardMode) article.prepend(photo);
+      else article.append(photo);
+    } else if (cardMode) {
+      const placeholder = el("div", "cg-news-placeholder", item.source?.name || "CriticGaming");
+      placeholder.setAttribute("aria-hidden", "true");
+      article.prepend(placeholder);
     }
     if (trailerId) {
       const trailerTitle = item.trailerTitle?.[lang] || item.trailerTitle?.es || t("review.trailer");
@@ -873,6 +890,7 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
   });
 
   if (archiveMode) return;
+  if (cardMode) { host.append(track); return; }
 
   const prev = document.createElement("button");
   prev.type = "button";
