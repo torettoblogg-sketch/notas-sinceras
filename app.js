@@ -740,7 +740,8 @@ function splitNews(source = NEWS) {
   const contest = source.filter(item => item.id === "criticgaming-sorteo-eneba-2026");
   const regular = source.filter(item => item.id !== "criticgaming-sorteo-eneba-2026")
     .sort((a,b) => newsStamp(b.date).localeCompare(newsStamp(a.date)));
-  return { recent: [...contest, ...regular.slice(0, 10)], archive: regular.slice(10) };
+  const limit = Number.isInteger(regular[0]?.editionSize) ? regular[0].editionSize : 10;
+  return { recent: [...contest, ...regular.slice(0, limit)], archive: regular.slice(limit) };
 }
 
 function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "news.empty", archiveMode = false) {

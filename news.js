@@ -1,5 +1,4 @@
-// Mantener todas las noticias publicadas; app.js separa las diez más recientes del archivo.
-// Fechas de publicación en CriticGaming; fuentes de los anuncios enlazadas.
+// Archivo de noticias; edición actual y concurso en portada.
 const NEWS = [
   {
     "id": "criticgaming-sorteo-eneba-2026",
@@ -28,6 +27,214 @@ const NEWS = [
     }
   },
   {
+    "id": "steam-winter-sale-2026",
+    "date": "2026-12-17",
+    "image": "https://i0.wp.com/gamebeacon.co/wp-content/uploads/2026/12/steam-winter-sale-2026-official-art-valve.jpg?fit=1080%2C590&ssl=1",
+    "source": {
+      "name": "Valve / Steamworks",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=english"
+    },
+    "text": {
+      "es": {
+        "title": "Hoy comienzan las rebajas de invierno de Steam",
+        "body": [
+          "Valve inicia sus descuentos de invierno este 17 de diciembre a las 19:00 (hora peninsular española). La promoción terminará el 4 de enero de 2027 a la misma hora y coincidirá con la votación de los Steam Awards."
+        ]
+      },
+      "en": {
+        "title": "Steam Winter Sale starts today",
+        "body": [
+          "Valve's winter discounts begin on December 17 at 10 a.m. Pacific and run until January 4, 2027 at the same time, alongside Steam Awards voting."
+        ]
+      }
+    },
+    "editionSize": 9
+  },
+  {
+    "id": "dokev-gameplay-december-2026",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/hqdefault.jpg",
+    "source": {
+      "name": "Pearl Abyss / Games Press",
+      "url": "https://www.gamespress.com/Pearl-Abyss-Reveals-DokeV-Gameplay-in-a-new-2026-Development-Update-Vi"
+    },
+    "text": {
+      "es": {
+        "title": "DokeV muestra nuevo gameplay y apunta a 2028",
+        "body": [
+          "Pearl Abyss publicó el 16 de diciembre un vídeo de desarrollo de su aventura de mundo abierto. Muestra escenarios inspirados en Corea, combates con criaturas Dokebi y actividades de exploración. El estudio prevé el lanzamiento en 2028."
+        ]
+      },
+      "en": {
+        "title": "DokeV showcases new gameplay and targets 2028",
+        "body": [
+          "Pearl Abyss released a development video on December 16 showing Korean-inspired environments, combat alongside Dokebi creatures and open-world activities. The studio is targeting a 2028 release."
+        ]
+      }
+    }
+  },
+  {
+    "id": "stranger-than-heaven-special-show",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/vBXkYqZRIm0/hqdefault.jpg",
+    "source": {
+      "name": "SEGA / RGG Studio",
+      "url": "https://ryu-ga-gotoku.com/asia_en/info/detail/004853.html"
+    },
+    "text": {
+      "es": {
+        "title": "Stranger Than Heaven tendrá hoy una presentación especial",
+        "body": [
+          "SEGA y RGG Studio han programado una emisión a las 15:00 de este 17 de diciembre (hora peninsular española), con novedades importantes sobre el juego. Su lanzamiento está previsto para el 15 de enero de 2027."
+        ]
+      },
+      "en": {
+        "title": "Stranger Than Heaven gets a special showcase today",
+        "body": [
+          "SEGA and RGG Studio have scheduled a December 17 broadcast at 6 a.m. Pacific, promising major announcements ahead of the January 15, 2027 launch."
+        ]
+      }
+    }
+  },
+  {
+    "id": "soulframe-thawtide-2026",
+    "date": "2026-12-17",
+    "image": "https://imgeucdn.gamespress.com/cdn/files/Games%20Press/2026/12/161410-b94b2ceb/SF_Thawtide2026Items_GlamourShot_1920x1080.png?bgcolor=transparent&format=png&mode=max&otf=y&quality=90&sky=fc90e5b8bac6f7b2779ec627e6718d7f7df6afa7fb15a93f8f5c419cbc6d5beb&w=533",
+    "source": {
+      "name": "Digital Extremes / Games Press",
+      "url": "https://www.gamespress.com/Digital-Extremes-Launches-Free-Festive-Update-on-PC-for-Soulframe"
+    },
+    "text": {
+      "es": {
+        "title": "Soulframe recibe una actualización navideña gratuita",
+        "body": [
+          "Digital Extremes ha presentado A Thawtide Most Fowl para Soulframe Open Preludes en PC. La actualización incorpora actividades de temporada, recompensas, cosméticos y una aventura para rescatar aves atrapadas."
+        ]
+      },
+      "en": {
+        "title": "Soulframe receives a free festive update",
+        "body": [
+          "Digital Extremes has released A Thawtide Most Fowl for Soulframe Open Preludes on PC, adding seasonal activities, rewards, cosmetics and an adventure to rescue trapped birds."
+        ]
+      }
+    }
+  },
+  {
+    "id": "aliens-fireteam-elite-2-switch-2",
+    "date": "2026-12-17",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26-320x180.jpg",
+    "source": {
+      "name": "Gematsu / Daybreak Game Company",
+      "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions"
+    },
+    "text": {
+      "es": {
+        "title": "Aliens: Fireteam Elite 2 ya tiene fecha en Switch 2",
+        "body": [
+          "Daybreak y Cold Iron Studios anunciaron el 15 de diciembre que la versión de Switch 2 llegará el 9 de marzo de 2027. Ese día también se publicarán las ediciones físicas para PS5, Xbox Series y Switch 2, esta última en tarjeta llave."
+        ]
+      },
+      "en": {
+        "title": "Aliens: Fireteam Elite 2 gets a Switch 2 release date",
+        "body": [
+          "Daybreak and Cold Iron Studios announced on December 15 that the Switch 2 version arrives on March 9, 2027, alongside physical editions for PS5, Xbox Series and Switch 2, the latter on a Game-Key Card."
+        ]
+      }
+    }
+  },
+  {
+    "id": "roblox-reality-preview",
+    "date": "2026-12-17",
+    "image": "https://cms-media.roblox.com/assets/f0e38c8a-f5a0-488f-bc98-2e10a893aafd.webp",
+    "source": {
+      "name": "Roblox",
+      "url": "https://about.roblox.com/newsroom/2026/12/inside-roblox-realitys-first-player-preview"
+    },
+    "text": {
+      "es": {
+        "title": "Roblox prueba gráficos realistas mediante IA",
+        "body": [
+          "Roblox presentó el 16 de diciembre una prueba limitada de su tecnología Reality para algunos suscriptores Plus de Estados Unidos. Un modelo de vídeo transforma la apariencia de las imágenes mientras el motor mantiene la lógica, física y multijugador. No es un lanzamiento general."
+        ]
+      },
+      "en": {
+        "title": "Roblox tests AI-powered photorealistic visuals",
+        "body": [
+          "On December 16, Roblox introduced a limited research preview of Reality for selected US Plus subscribers. A video model changes the visual presentation while the engine retains game logic, physics and multiplayer. This is not a general release."
+        ]
+      }
+    }
+  },
+  {
+    "id": "palworld-side-by-side-1-1",
+    "date": "2026-12-17",
+    "image": "https://cdn.getshifter.co/4cf51f4bd2c52300046e22057221adc8e88f21a9/uploads/2026/12/Palworld1.1_KV-1024x576.png",
+    "source": {
+      "name": "Pocketpair",
+      "url": "https://pocketpair.jp/en/game-news/palworld-side-by-side-is-out-now/"
+    },
+    "text": {
+      "es": {
+        "title": "Palworld estrena su gran actualización 1.1",
+        "body": [
+          "Disponible desde el 15 de diciembre, Side by Side añade misiones para reclutar jefes de torre, 22 aspectos para los Pals y una dificultad extrema para determinados jefes, junto a mejoras de gestión de bases y exploración."
+        ]
+      },
+      "en": {
+        "title": "Palworld launches its major 1.1 update",
+        "body": [
+          "Available since December 15, Side by Side adds missions to recruit tower bosses, 22 Pal skins and an Extreme difficulty for selected bosses, alongside base management and exploration improvements."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fatal-fury-reina-dlc",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/DsKLICAsKfY/hqdefault.jpg",
+    "source": {
+      "name": "SNK",
+      "url": "https://www.snk-corp.co.jp/us/press/2026/tekken-8-newcomer-reina-the-mysterious-purple-lightning-electrifies-in-fatal-fury-city-of-the-wolves-character-trailer-out-now/"
+    },
+    "text": {
+      "es": {
+        "title": "Reina de Tekken 8 llega hoy a Fatal Fury",
+        "body": [
+          "El personaje invitado se incorpora el 17 de diciembre a Fatal Fury: City of the Wolves como último luchador descargable del tercer pase de temporada. Incluye historias propias en Arcade y Episodes of South Town."
+        ]
+      },
+      "en": {
+        "title": "Tekken 8's Reina joins Fatal Fury today",
+        "body": [
+          "The guest fighter joins Fatal Fury: City of the Wolves on December 17 as the final DLC character in Season Pass 3, with dedicated Arcade and Episodes of South Town stories."
+        ]
+      }
+    }
+  },
+  {
+    "id": "nightholme-closed-playtest",
+    "date": "2026-12-17",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4108680/43a12c07b5af9fe75d499fb6624f5803b3c1678a/header.jpg?t=1797439875",
+    "source": {
+      "name": "Studio Ellipsis / Games Press",
+      "url": "https://www.gamespress.com/STUDIO-ELLIPSIS-ANNOUNCES-NIGHTHOLMES-FIRST-CLOSED-PLAYTEST-DECEMBER-1"
+    },
+    "text": {
+      "es": {
+        "title": "Nightholme inicia hoy su primera prueba cerrada en PC",
+        "body": [
+          "El juego de terror y extracción para 12 participantes comienza su prueba en Steam a las 20:00 del 17 de diciembre en España peninsular. Finalizará el lunes 21 a las 08:59. Es necesario solicitar acceso y el registro no garantiza una plaza."
+        ]
+      },
+      "en": {
+        "title": "Nightholme begins its first closed PC playtest today",
+        "body": [
+          "The 12-player extraction horror game begins its Steam playtest on December 17 at 11 a.m. Pacific, ending December 20 at 11:59 p.m. Pacific. Players must request access and registration does not guarantee entry."
+        ]
+      }
+    }
+  },
+  {
     "id": "tomb-raider-legacy-of-atlantis-doblaje-castellano",
     "date": "2026-12-17",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1797006732",
@@ -50,29 +257,6 @@ const NEWS = [
           "The Change.org petition launched on December 12, 2025, has reached 19,307 verified signatures as of December 17, 2026. Fans are asking Amazon Game Studios, Crystal Dynamics, Flying Wild Hog and Embracer Group to expand the game's voice language options.",
           "The official website and Steam listing confirm European Spanish interface text and subtitles but no dedicated voice track at launch. Latin American Spanish and Polish voice acting are among the confirmed options. The game is scheduled for February 12, 2027.",
           "At CriticGaming, we support the initiative and believe players should be able to choose between both Spanish variants, alongside a wider range of languages. Readers who share this view can sign the petition using the source link."
-        ]
-      }
-    }
-  },
-  {
-    "id": "squadron-42-release-date-2027",
-    "date": "2026-12-17",
-    "image": "https://i.ytimg.com/vi/D2PJzlonUYw/hqdefault.jpg",
-    "source": {
-      "name": "Cloud Imperium Games / comunicado oficial",
-      "url": "https://www.gamespress.com/PREPARE-FOR-LAUNCH-SQUADRON-42-SETS-COURSE-FOR-JUNE-30-2027-RELEASE"
-    },
-    "text": {
-      "es": {
-        "title": "Squadron 42 confirma su fecha de lanzamiento",
-        "body": [
-          "Cloud Imperium Games anunció el 16 de diciembre que la campaña individual ambientada en el universo de Star Citizen llegará a PC el 30 de junio de 2027, a través de Steam y RSI. El anuncio viene acompañado de un nuevo tráiler."
-        ]
-      },
-      "en": {
-        "title": "Squadron 42 confirms its release date",
-        "body": [
-          "On December 16, Cloud Imperium Games announced that the single-player campaign set in the Star Citizen universe will launch on PC on June 30, 2027, via Steam and RSI, alongside a new trailer."
         ]
       }
     }
@@ -119,29 +303,6 @@ const NEWS = [
         "title": "EXODUS surpasses one million wishlists",
         "body": [
           "On December 15, the studio announced that its sci-fi RPG has exceeded one million wishlists and 650,000 demo downloads. The game is scheduled to launch on April 7, 2027."
-        ]
-      }
-    }
-  },
-  {
-    "id": "dokev-gameplay-december-2026",
-    "date": "2026-12-17",
-    "image": "https://i.ytimg.com/vi/wFZ0w9mhCec/hqdefault.jpg",
-    "source": {
-      "name": "Pearl Abyss",
-      "url": "https://www.youtube.com/watch?v=wFZ0w9mhCec"
-    },
-    "text": {
-      "es": {
-        "title": "DokeV reaparece con nuevo gameplay y apunta a 2028",
-        "body": [
-          "Pearl Abyss mostró el 16 de diciembre nuevos fragmentos de su aventura de mundo abierto centrada en la captura de criaturas. El estudio apunta a 2028 para su llegada a PC, PS5 y Xbox Series."
-        ]
-      },
-      "en": {
-        "title": "DokeV returns with new gameplay and targets 2028",
-        "body": [
-          "On December 16, Pearl Abyss showcased new footage of its open-world creature-collecting adventure. The studio is targeting a 2028 release on PC, PS5 and Xbox Series."
         ]
       }
     }
@@ -279,28 +440,6 @@ const NEWS = [
         "title": "Pragmata surpasses three million copies sold",
         "body": [
           "Capcom has announced that its new sci-fi IP has surpassed three million units sold worldwide. The game launched in April 2026 and combines action with puzzles during combat."
-        ]
-      }
-    }
-  },
-  {
-    "id": "steam-winter-sale-2026",
-    "date": "2026-12-16",
-    "source": {
-      "name": "Valve / Steamworks",
-      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=english"
-    },
-    "text": {
-      "es": {
-        "title": "Las rebajas de invierno de Steam comienzan el 17 de diciembre",
-        "body": [
-          "Valve confirma que su campaña de descuentos comenzará a las 19:00 en España peninsular y se prolongará hasta el 4 de enero de 2027. También se podrá votar en los Premios Steam."
-        ]
-      },
-      "en": {
-        "title": "Steam Winter Sale starts December 17",
-        "body": [
-          "Valve confirms its seasonal sale begins at 10 a.m. Pacific and runs until January 4, 2027. Players can also vote in the Steam Awards."
         ]
       }
     }

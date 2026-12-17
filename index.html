@@ -255,17 +255,17 @@
     <p class="noscript">Esta página necesita JavaScript para mostrar el listado.</p>
   </noscript>
   <script src="games.js?v=100"></script>
-  <script src="news.js?v=46"></script>
-  <script src="app.js?v=67"></script>
+  <script src="news.js?v=47"></script>
+  <script src="app.js?v=68"></script>
   <script>
     (() => {
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const games = GAMES.filter(entry => entry && entry.id && entry.title && entry.text).slice(0, 1);
+        const games = GAMES.filter(entry => entry && entry.id === "rayman-legends-retold" && entry.title && entry.text).slice(0, 1);
         if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
-        const title = el("h2", "cg-feature-section-title", english ? "Latest review" : "Último análisis");
+        const title = el("h2", "cg-feature-section-title", english ? "Featured review" : "Análisis destacado");
         title.id = "cg-featured-title";
         const cards = el("div", "cg-feature-cards");
         if (games.length === 1) cards.classList.add("single");
