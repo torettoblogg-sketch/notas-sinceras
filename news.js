@@ -27,6 +27,29 @@ const NEWS = [
     }
   },
   {
+    "id": "prueba-prueba-notificaciones",
+    "date": "2026-12-17",
+    "editionSize": 10,
+    "source": {
+      "name": "CriticGaming.com",
+      "url": "https://criticgaming.com/"
+    },
+    "text": {
+      "es": {
+        "title": "Prueba prueba",
+        "body": [
+          "Publicación temporal de prueba del sistema de noticias y notificaciones de CriticGaming. No es una noticia editorial."
+        ]
+      },
+      "en": {
+        "title": "Test test",
+        "body": [
+          "Temporary test of the CriticGaming news and notification system. This is not an editorial news item."
+        ]
+      }
+    }
+  },
+  {
     "id": "steam-winter-sale-2026",
     "date": "2026-12-17",
     "image": "https://i0.wp.com/gamebeacon.co/wp-content/uploads/2026/12/steam-winter-sale-2026-official-art-valve.jpg?fit=1080%2C590&ssl=1",
