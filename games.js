@@ -11,7 +11,7 @@ const GAMES = [
       "adventure"
     ],
     "aka": "pragmata hugh diana ciencia ficción sci-fi hacking shooter capcom",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3357650/header.jpg",
+    "image": "https://assets.topics.apps-jp.nintendo.com/image/2026/02/04044416629885/800/6fec0a0a70184a2398cdbab0dbc6a68f.jpg",
     "coverPosition": "center",
     "photos": [],
     "trailer": "https://www.youtube.com/watch?v=JqbQk_Tgk6k",
