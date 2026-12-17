@@ -28,6 +28,33 @@ const NEWS = [
     }
   },
   {
+    "id": "tomb-raider-legacy-of-atlantis-doblaje-castellano",
+    "date": "2026-12-17",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1797006732",
+    "source": {
+      "name": "Change.org — Firmar la petición / Sign the petition",
+      "url": "https://www.change.org/p/add-spanish-spain-italian-polish-and-more-dubbing-to-tomb-raider-legacy-of-atlantis"
+    },
+    "text": {
+      "es": {
+        "title": "Más de 19.000 jugadores piden el doblaje al castellano de Tomb Raider: Legacy of Atlantis",
+        "body": [
+          "La petición iniciada el 12 de diciembre de 2025 en Change.org suma 19.307 firmas verificadas a 17 de diciembre de 2026. La comunidad pide a Amazon Game Studios, Crystal Dynamics, Flying Wild Hog y Embracer Group que amplíen el doblaje del nuevo Tomb Raider.",
+          "La web oficial y la ficha de Steam confirman que el español de España contará con textos y subtítulos, pero no con voces propias de lanzamiento. Sí habrá doblaje en español latinoamericano y polaco, entre otros idiomas. El estreno está previsto para el 12 de febrero de 2027.",
+          "Desde CriticGaming apoyamos la iniciativa y defendemos que los jugadores puedan elegir entre ambas variantes del español, así como una mayor diversidad de idiomas. Animamos a quienes compartan esta petición a firmarla a través del enlace de la fuente."
+        ]
+      },
+      "en": {
+        "title": "Over 19,000 fans call for European Spanish voice acting in Tomb Raider: Legacy of Atlantis",
+        "body": [
+          "The Change.org petition launched on December 12, 2025, has reached 19,307 verified signatures as of December 17, 2026. Fans are asking Amazon Game Studios, Crystal Dynamics, Flying Wild Hog and Embracer Group to expand the game's voice language options.",
+          "The official website and Steam listing confirm European Spanish interface text and subtitles but no dedicated voice track at launch. Latin American Spanish and Polish voice acting are among the confirmed options. The game is scheduled for February 12, 2027.",
+          "At CriticGaming, we support the initiative and believe players should be able to choose between both Spanish variants, alongside a wider range of languages. Readers who share this view can sign the petition using the source link."
+        ]
+      }
+    }
+  },
+  {
     "id": "squadron-42-release-date-2027",
     "date": "2026-12-17",
     "image": "https://i.ytimg.com/vi/D2PJzlonUYw/hqdefault.jpg",
