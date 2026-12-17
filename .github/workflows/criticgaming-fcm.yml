@@ -1,5 +1,8 @@
 name: CriticGaming - Enviar notificación
 on:
+  push:
+    branches: [main]
+    paths: ['.github/criticgaming-push-test.txt']
   workflow_dispatch:
     inputs:
       category:
@@ -45,10 +48,10 @@ jobs:
       - name: Enviar mensaje FCM
         env:
           ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
-          CATEGORY: ${{ inputs.category }}
-          TITLE: ${{ inputs.title }}
-          BODY: ${{ inputs.body }}
-          DRY_RUN: ${{ inputs.dry_run }}
+          CATEGORY: ${{ inputs.category || 'cg_news' }}
+          TITLE: ${{ inputs.title || 'CriticGaming' }}
+          BODY: ${{ inputs.body || 'Prueba técnica de notificaciones de CriticGaming' }}
+          DRY_RUN: ${{ github.event_name == 'push' && 'false' || format('{0}', inputs.dry_run) }}
         run: |
           python3 - <<'PY'
           import json, os, urllib.request, urllib.error
