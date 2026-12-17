@@ -1421,23 +1421,25 @@ function openReview(game, opener) {
   }
   if (text.review.length) {
     const body = el("div", "review-body");
-    const photos = Array.isArray(game.photos) ? game.photos : [];
-    const gaps = Math.max(text.review.length - 1, 0);
+    const photos = [...new Set(Array.isArray(game.photos) ? game.photos.filter(Boolean) : [])].slice(0, 5);
+    const slots = new Map();
+    const gaps = Math.max(text.review.length - 1, 1);
+    photos.forEach((src, i) => {
+      const slot = Math.min(gaps - 1, Math.max(0, Math.round((i + 1) * (gaps + 1) / (photos.length + 1)) - 1));
+      if (!slots.has(slot)) slots.set(slot, []);
+      slots.get(slot).push(src);
+    });
     text.review.forEach((paragraph, index) => {
       body.append(el("p", null, paragraph));
-      if (index >= gaps || !photos[index]) return;
-      const photo = document.createElement("img");
-      photo.className = "review-photo";
-      photo.src = photos[index];
-      photo.alt = "";
-      body.append(photo);
-    });
-    photos.slice(gaps).forEach((src) => {
-      const photo = document.createElement("img");
-      photo.className = "review-photo";
-      photo.src = src;
-      photo.alt = "";
-      body.append(photo);
+      (slots.get(index) || []).forEach(src => {
+        const photo = document.createElement("img");
+        photo.className = "review-photo";
+        photo.src = src;
+        photo.alt = game.title;
+        photo.loading = "lazy";
+        photo.decoding = "async";
+        body.append(photo);
+      });
     });
     if (game.id === "mario-kart-world") parts.push(body);
     else parts.push(el("h3", "comments-title", t("review.short")), body);
