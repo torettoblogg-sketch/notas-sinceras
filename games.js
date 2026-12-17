@@ -351,7 +351,9 @@ const GAMES = [
       "platform": "PC",
       "critic": 84,
       "criticCount": 54,
-      "url": "https://www.metacritic.com/game/007-first-light/critic-reviews/?platform=pc"
+      "url": "https://www.metacritic.com/game/007-first-light/critic-reviews/?platform=pc",
+      "user": 8.1,
+      "userCount": 309
     },
     "scores": {
       "innovation": 8,
@@ -553,6 +555,14 @@ const GAMES = [
     ],
     "coverPosition": "center",
     "trailer": "https://www.youtube.com/watch?v=kE8eSMi2gWg",
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": 82,
+      "criticCount": 17,
+      "user": 8,
+      "userCount": 26,
+      "url": "https://www.metacritic.com/game/hogwarts-legacy/user-reviews/?platform=nintendo-switch-2"
+    },
     "scores": {
       "innovation": 7.5,
       "graphics": 8,
@@ -607,6 +617,14 @@ const GAMES = [
     ],
     "coverPosition": "center",
     "trailer": "https://www.youtube.com/watch?v=0R_e6GdaOwE",
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": 78,
+      "criticCount": 126,
+      "user": 7.8,
+      "userCount": 2514,
+      "url": "https://www.metacritic.com/game/metroid-prime-4-beyond/"
+    },
     "scores": {
       "innovation": 7,
       "graphics": 8.5,
