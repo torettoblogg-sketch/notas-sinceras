@@ -18,12 +18,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Completar y verificar galerías de análisis
+        run: node scripts/complete-review-galleries.cjs
       - name: Generar noticias y sitemap
         run: node scripts/generate-news.cjs
       - name: Preparar archivos públicos
         run: |
           mkdir -p _site
-          cp index.html app.js news.js games.js styles.css CNAME robots.txt sitemap.xml favicon.webp _site/
+          cp index.html app.js news.js games.js styles.css CNAME robots.txt sitemap.xml favicon.webp review-gallery-report.json _site/
           cp -R images noticias analisis previews en _site/
           test -s _site/sitemap.xml
           test -s _site/favicon.webp
