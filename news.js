@@ -27,29 +27,6 @@ const NEWS = [
     }
   },
   {
-    "id": "cg-notification-test-20261217-2",
-    "date": "2026-12-17",
-    "editionSize": 10,
-    "source": {
-      "name": "CriticGaming.com",
-      "url": "https://criticgaming.com/"
-    },
-    "text": {
-      "es": {
-        "title": "Prueba de notificación automática",
-        "body": [
-          "Noticia temporal para comprobar que la aplicación de CriticGaming avisa automáticamente al publicar una noticia nueva. No es una noticia editorial."
-        ]
-      },
-      "en": {
-        "title": "Automatic notification test",
-        "body": [
-          "Temporary test article to check that the CriticGaming app automatically sends an alert when a new story is published. This is not editorial news."
-        ]
-      }
-    }
-  },
-  {
     "id": "steam-winter-sale-2026",
     "date": "2026-12-17",
     "image": "https://i0.wp.com/gamebeacon.co/wp-content/uploads/2026/12/steam-winter-sale-2026-official-art-valve.jpg?fit=1080%2C590&ssl=1",
@@ -71,7 +48,214 @@ const NEWS = [
         ]
       }
     },
-    "editionSize": 9
+    "editionSize": 10
+  },
+  {
+    "id": "where-winds-meet-ray-tracing-december",
+    "date": "2026-12-17",
+    "image": "https://www.nvidia.com/content/dam/en-zz/nvidiaweb/geforce/news/where-winds-meet-ray-tracing-geforce-now-spark-dlss-ray-reconstruction/where-winds-meet-ray-tracing-dlss-ray-reconstruction-geforce-rtx-screenshot-001.jpg",
+    "source": {
+      "name": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/news/where-winds-meet-ray-tracing-geforce-now-spark-dlss-ray-reconstruction/"
+    },
+    "text": {
+      "es": {
+        "title": "Where Winds Meet recibirá ray tracing el 25 de diciembre",
+        "body": [
+          "NVIDIA ha confirmado una actualización gratuita que añade iluminación, sombras y reflejos con trazado de rayos, además de DLSS Ray Reconstruction en equipos compatibles."
+        ]
+      },
+      "en": {
+        "title": "Where Winds Meet gets ray tracing on December 25",
+        "body": [
+          "NVIDIA confirms a free update adding ray-traced lighting, shadows and reflections, alongside DLSS Ray Reconstruction on compatible hardware."
+        ]
+      }
+    }
+  },
+  {
+    "id": "control-resonant-demo-update-15",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/db4jhb1W9cg/hqdefault.jpg",
+    "source": {
+      "name": "NVIDIA / Remedy",
+      "url": "https://www.nvidia.com/en-us/geforce/news/where-winds-meet-ray-tracing-geforce-now-spark-dlss-ray-reconstruction/"
+    },
+    "text": {
+      "es": {
+        "title": "NVIDIA destaca la demo gratuita y la actualización 1.5 de Control Resonant",
+        "body": [
+          "El repaso de NVIDIA del 17 de diciembre destaca la demo de Steam y sus opciones de path tracing y DLSS. La actualización 1.5 añade modo fotografía, dificultad historia y mejoras de rendimiento. La demo y el parche ya se habían anunciado anteriormente."
+        ]
+      },
+      "en": {
+        "title": "NVIDIA highlights the free CONTROL Resonant demo and Update 1.5",
+        "body": [
+          "NVIDIA's December 17 roundup highlights the Steam demo with path tracing and DLSS. Update 1.5 adds Photo Mode, Story difficulty and performance improvements. Both the demo and update were previously announced."
+        ]
+      }
+    }
+  },
+  {
+    "id": "scream-operator-release-date",
+    "date": "2026-12-17",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4480080/d5b104a7428b253b7797bc25c1e92e1bc2dcaebb/header.jpg?t=1797351393",
+    "source": {
+      "name": "JF Games PR (comunicado recibido por CriticGaming) / Steam",
+      "url": "https://store.steampowered.com/app/4480080/Scream_Operator_Haunted_House_Manager/"
+    },
+    "text": {
+      "es": {
+        "title": "Scream Operator llegará a Steam el 26 de enero",
+        "body": [
+          "Japhet Interactive y Level Up Gaming anuncian en un comunicado remitido a CriticGaming que su simulador de una casa encantada llegará a Windows y macOS el 26 de enero de 2027. Tendremos que gestionar visitantes, energía, sustos y mejoras de la atracción. Ya hay una demo gratuita."
+        ]
+      },
+      "en": {
+        "title": "Scream Operator launches on Steam on January 26",
+        "body": [
+          "In a press release sent to CriticGaming, Japhet Interactive and Level Up Gaming confirm their haunted attraction management game will launch on Windows and macOS on January 26, 2027. Players manage visitors, power, scares and ride upgrades. A free demo is available."
+        ]
+      }
+    }
+  },
+  {
+    "id": "falcom-trails-horizon-ii-remakes",
+    "date": "2026-12-17",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-Beyond-Horizon-2-Ann_12-17-26-320x180.jpg",
+    "source": {
+      "name": "Falcom / Gematsu",
+      "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced"
+    },
+    "text": {
+      "es": {
+        "title": "Falcom anuncia Trails beyond the Horizon II y dos remakes",
+        "body": [
+          "La nueva entrega cerrará el arco de Calvard y llegará a Japón en 2027 para PS5, Switch 2 y PC. Falcom también ha confirmado remakes de Trails in the Sky the 3rd y Trails from Zero, todavía sin fecha de lanzamiento."
+        ]
+      },
+      "en": {
+        "title": "Falcom announces Trails beyond the Horizon II and two remakes",
+        "body": [
+          "The next entry concludes the Calvard arc and launches in Japan in 2027 for PS5, Switch 2 and PC. Falcom has also confirmed remakes of Trails in the Sky the 3rd and Trails from Zero, without release dates."
+        ]
+      }
+    }
+  },
+  {
+    "id": "the-precinct-switch-2-launch",
+    "date": "2026-12-17",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Precinct-Switch-2_12-08-26-320x180.jpg",
+    "source": {
+      "name": "Kwalee / Games Press",
+      "url": "https://www.gamespress.com/es/Patrol-the-Streets-of-Averno-City-on-Nintendo-Switch-2-The-Precinct-Ar"
+    },
+    "text": {
+      "es": {
+        "title": "The Precinct llega a Nintendo Switch 2",
+        "body": [
+          "El juego policial de Fallen Tree Games y Kwalee se estrena hoy en Switch 2. Su ciudad de inspiración ochentera propone patrullas, persecuciones e investigación de delitos en un entorno abierto."
+        ]
+      },
+      "en": {
+        "title": "The Precinct arrives on Nintendo Switch 2",
+        "body": [
+          "Fallen Tree Games and Kwalee's police action game launches on Switch 2 today, featuring patrols, pursuits and crime investigations in an open, 1980s-inspired city."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ridge-racer-2-arcade-archives",
+    "date": "2026-12-17",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arcade-Archives-RR2_12-16-26-320x180.jpg",
+    "source": {
+      "name": "HAMSTER",
+      "url": "https://www.hamster.co.jp/en/release/10002/"
+    },
+    "text": {
+      "es": {
+        "title": "Ridge Racer 2 regresa a consolas y PC",
+        "body": [
+          "El arcade de Namco de 1994 llega el 17 de diciembre a Switch, Switch 2, PS4, PS5, Xbox Series y Windows mediante Arcade Archives y Arcade Archives 2."
+        ]
+      },
+      "en": {
+        "title": "Ridge Racer 2 returns to consoles and PC",
+        "body": [
+          "Namco's 1994 arcade racer arrives December 17 on Switch, Switch 2, PS4, PS5, Xbox Series and Windows via Arcade Archives and Arcade Archives 2."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ark-dragontopia-expansion",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/OSDfokjc-DA/hqdefault.jpg",
+    "source": {
+      "name": "Studio Wildcard / Steam",
+      "url": "https://store.steampowered.com/news/app/2399830/view/712293936786309803"
+    },
+    "text": {
+      "es": {
+        "title": "ARK amplía su universo con Dragontopia",
+        "body": [
+          "La expansión, disponible desde la semana pasada y destacada hoy por NVIDIA, incorpora islas flotantes, doce dragones y aeronaves personalizables. ARK: Survival Ascended también ofrece tecnologías DLSS en equipos compatibles."
+        ]
+      },
+      "en": {
+        "title": "ARK expands its universe with Dragontopia",
+        "body": [
+          "The expansion, released last week and highlighted by NVIDIA today, introduces floating islands, twelve dragons and customizable airships. ARK: Survival Ascended also supports DLSS technologies on compatible hardware."
+        ]
+      }
+    }
+  },
+  {
+    "id": "epic-mystery-game-december-17",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/9Ukl9fsj0-s/hqdefault.jpg",
+    "source": {
+      "name": "Epic Games Store / calendario de promociones",
+      "url": "https://store.epicgames.com/es-ES/free-games"
+    },
+    "text": {
+      "es": {
+        "title": "Epic Games Store prepara otro juego gratuito",
+        "body": [
+          "La segunda promoción misteriosa de Navidad se desbloquea el 17 de diciembre a las 17:00 (hora peninsular española), según el calendario de promociones, y está prevista durante 24 horas. Consulta la tienda para conocer el título disponible."
+        ]
+      },
+      "en": {
+        "title": "Epic Games Store prepares another free game",
+        "body": [
+          "The holiday promotion calendar lists the second mystery giveaway for December 17 at 16:00 UTC, with a 24-hour claim window. Check the store to discover the available title."
+        ]
+      }
+    }
+  },
+  {
+    "id": "magical-girl-witch-trials-localization-delay",
+    "date": "2026-12-17",
+    "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76833-header.jpg",
+    "source": {
+      "name": "Acacia / Automaton West",
+      "url": "https://automaton-media.com/en/news/magical-girl-witch-trials-localization-delayed-to-sometime-between-january-and-march-2027-as-developers-work-on-final-touches/"
+    },
+    "text": {
+      "es": {
+        "title": "Magical Girl Witch Trials retrasa su traducción al español",
+        "body": [
+          "Acacia ha aplazado las traducciones al español, inglés, francés y coreano hasta el primer trimestre de 2027. Llegarán mediante una actualización gratuita para Steam y Nintendo Switch."
+        ]
+      },
+      "en": {
+        "title": "Magical Girl Witch Trials delays its localization",
+        "body": [
+          "Acacia has postponed the Spanish, English, French and Korean localizations to the first quarter of 2027. They will be delivered as a free update for Steam and Nintendo Switch."
+        ]
+      }
+    }
   },
   {
     "id": "dokev-gameplay-december-2026",
@@ -831,29 +1015,6 @@ const NEWS = [
         "title": "GTA VI releases its original score by Justice",
         "body": [
           "Rockstar confirms the original score, composed by Justice, is now available to stream and download. The digital release includes 51 tracks. The announcement does not reveal a PC version."
-        ]
-      }
-    }
-  },
-  {
-    "id": "control-resonant-demo-update-15",
-    "date": "2026-12-10",
-    "image": "https://i.ytimg.com/vi/db4jhb1W9cg/hqdefault.jpg",
-    "source": {
-      "name": "Remedy Entertainment / Steam",
-      "url": "https://store.steampowered.com/app/3669870/CONTROL_Resonant/"
-    },
-    "text": {
-      "es": {
-        "title": "Control Resonant recibe una demo gratuita y modo fotografía",
-        "body": [
-          "Remedy publica una demo de PC en Steam y la actualización 1.5, que añade modo fotografía, modo historia, cosméticos y soporte QSSR en PS5."
-        ]
-      },
-      "en": {
-        "title": "Control Resonant receives a free demo and photo mode",
-        "body": [
-          "Remedy releases a free PC demo on Steam and update 1.5, adding photo mode, story mode, cosmetics and QSSR support on PS5."
         ]
       }
     }
