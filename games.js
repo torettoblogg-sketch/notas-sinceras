@@ -262,7 +262,7 @@ const GAMES = [
       "adventure"
     ],
     "aka": "princess peach showtime princesa peach teatro esplendor mario nintendo",
-    "image": "https://www.nintendo.com/kr/switch/amjja/assets/img/top/keyvisual/hero.png",
+    "image": "https://www.abc.cl/dw/image/v2/BCPP_PRD/on/demandware.static/-/Sites-master-catalog/default/dwb291dbb7/images/large/3CC27507298.jpg?sh=1200&sm=fit&sw=1200",
     "coverPosition": "center",
     "photos": [
       "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/pmp-princess-peach-showtime-23x89jas979/characters/preorder/pps-group-s-2x",
@@ -413,7 +413,7 @@ const GAMES = [
       "adventure"
     ],
     "aka": "pragmata hugh diana ciencia ficción sci-fi hacking shooter capcom",
-    "image": "https://assets.topics.apps-jp.nintendo.com/image/2026/02/04044416629885/800/6fec0a0a70184a2398cdbab0dbc6a68f.jpg",
+    "image": "https://i5.walmartimages.com/asr/7b6db99f-4b35-45da-9ce2-7ead45f32aae.c2cf8a18c094d00ade3e9be060c3d506.jpeg",
     "coverPosition": "center",
     "photos": [
       "https://images.nintendolife.com/0985da57371aa/pragmata.large.jpg"
@@ -496,7 +496,7 @@ const GAMES = [
       "adventure"
     ],
     "aka": "james bond 007 first light espionaje stealth hitman",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+    "image": "https://media.4rgos.it/s/Argos/7768204_R_SET/1?fmt=webp&h=540&qlt=75&w=540",
     "coverPosition": "center",
     "photos": [
       "https://cms.ioi.dk/media/rnravgag/bond-closeup-web2.jpg?hmac=c77cafaf0a2d9fb94d1bdf9948a94e5cbef942e3bf2888504cd5a831cc07b1f8&quality=78",
@@ -770,7 +770,7 @@ const GAMES = [
       "fps"
     ],
     "aka": "samus metroidvania prime 4 beyond",
-    "image": "https://i.ytimg.com/vi/0R_e6GdaOwE/hqdefault.jpg",
+    "image": "https://i5.walmartimages.com/asr/a12f6658-b793-471e-979a-5c3fbce2a0c8.bde49391a609b960f9e0b5c422d04b27.jpeg",
     "photos": [
       "https://www.nintendo.se/images/products_25/sw_ns2_metroid_prime_4_beyond_NS2E/screenshots/MetroidPrime4Beyond-NintendoSwitch2Edition-scrn-07.jpg"
     ],
