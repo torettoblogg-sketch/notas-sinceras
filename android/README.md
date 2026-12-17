@@ -1,5 +1,5 @@
-# CriticGaming Android — 0.1.0 (beta)
-Aplicación híbrida: Activity y navegación nativas de Android, contenidos y cuentas del sitio en WebView HTTPS. No cambia la web pública. Android 8 o posterior. El registro y el acceso por contraseña usan el sitio; la confirmación y recuperación por email pueden abrir el navegador y no se han probado en un dispositivo. No incluye notificaciones push, modo offline ni publicación en Google Play.
+# CriticGaming Android — 0.2.0 (beta)
+Aplicación híbrida: Activity y navegación nativas de Android, contenidos y cuentas del sitio en WebView HTTPS. No cambia la web pública. Versión 0.2.0: navegación con iconos y selección, cabecera compacta, compartir, adaptación visual exclusiva del WebView. Android 8 o posterior. El registro y el acceso por contraseña usan el sitio; la confirmación y recuperación por email pueden abrir el navegador y no se han probado en un dispositivo. No incluye notificaciones push, modo offline ni publicación en Google Play.
 
 ## Compilación
 Java 17, Gradle 8.11.1 y SDK Android 35. El workflow de la rama android-app genera una APK de depuración para pruebas. Para compilar localmente desde la raíz:
