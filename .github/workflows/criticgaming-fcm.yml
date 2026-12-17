@@ -34,20 +34,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Comprobar configuración
-        env:
-          PROVIDER: ${{ vars.FCM_WIF_PROVIDER }}
-          ACCOUNT: ${{ vars.FCM_SERVICE_ACCOUNT }}
-        run: |
-          if [ -z "$PROVIDER" ] || [ -z "$ACCOUNT" ]; then
-            echo "::error::Faltan las variables FCM_WIF_PROVIDER y FCM_SERVICE_ACCOUNT."
-            exit 1
-          fi
       - uses: google-github-actions/auth@v3
         id: auth
         with:
-          workload_identity_provider: ${{ vars.FCM_WIF_PROVIDER }}
-          service_account: ${{ vars.FCM_SERVICE_ACCOUNT }}
+          workload_identity_provider: projects/849261154498/locations/global/workloadIdentityPools/criticgaming-github-fcm/providers/github
+          service_account: criticgaming-fcm@criticgaming-50759.iam.gserviceaccount.com
           token_format: access_token
           access_token_scopes: https://www.googleapis.com/auth/firebase.messaging
           create_credentials_file: false
