@@ -145,6 +145,7 @@ const NEWS = [
   {
     "id": "ubisoft-roger-collum-creative-house-4",
     "date": "2026-12-17",
+    "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/2klg8Z5enqURGmInI5ZHMH/495189637863ba0124ebf7ece440cc14/Roger-Collum_Headshot.jpg",
     "source": {
       "name": "Ubisoft",
       "url": "https://news.ubisoft.com/en-gb/article/pjp4lMB6KURRZrKYpGpBc/ubisoft-appoints-roger-collum-as-general-manager-for-creative-house-4"
