@@ -1,5 +1,59 @@
 const GAMES = [
   {
+    "id": "helldivers-2",
+    "title": "Helldivers 2",
+    "year": 2024,
+    "developer": "Arrowhead Game Studios",
+    "platforms": "PC, PS5, Xbox Series X/S",
+    "genres": [
+      "action"
+    ],
+    "aka": "helldivers ii shooter cooperativo pve",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/99c6a0ff44e7460b1c501ea6feefc34129c91a44/header.jpg?t=1796723888",
+    "coverPosition": "center",
+    "photos": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/aed08979e15f54798f287dd8820fb5838476b5fa/ss_aed08979e15f54798f287dd8820fb5838476b5fa.1920x1080.jpg?t=1796723888",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/71ef7c65fcf63ff974ce42150190c0420c66c72b/ss_71ef7c65fcf63ff974ce42150190c0420c66c72b.1920x1080.jpg?t=1796723888",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/6c8b61a7c63479b6f526d285af6687a362d5d7ae/ss_6c8b61a7c63479b6f526d285af6687a362d5d7ae.1920x1080.jpg?t=1796723888",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/ss_0c79f56fc7be1bd0102f2ca1c92c8f0900daf4fb.1920x1080.jpg?t=1796723888",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/ss_33e684e9cb2517af1599f0ca2b57d65ee82c2e51.1920x1080.jpg?t=1796723888"
+    ],
+    "scores": {
+      "innovation": 9.5,
+      "graphics": 8,
+      "sound": 8,
+      "story": 7,
+      "gameplay": 9
+    },
+    "text": {
+      "es": {
+        "review": [
+          "¿Recuerdas Starship Troopers?",
+          "Helldivers 2 es un divertido shooter multijugador de hasta cuatro jugadores en cooperativo, en el que nos pondremos en el rol de un soldado del futuro para hacer frente a los enemigos de la humanidad. En este caso, son tres facciones: robots, alienígenas y bichos.",
+          "El juego nos propone descender desde nuestra nave capital, que sirve como base, a un mapa donde podremos extraer recursos y cumplir diversas misiones.",
+          "Lo gracioso será hacerlas en cooperativo con nuestros compañeros. ¡Suerte! Hay fuego amigo activado y explosivos de muy alto octanaje.",
+          "Dependiendo de la dificultad, esta tarea puede pasar de ser un paseo por el campo a una batalla realmente complicada.",
+          "Tenemos varios tipos de misiones y tácticas que podremos ir desbloqueando, pero el juego no dispone de una historia como tal.",
+          "Innovación",
+          "No existe ningún otro juego como este. Su mezcla de mecánicas es única. Podría parecerse a un extraction shooter tipo The Division, pero tampoco es exactamente así. Es más divertido como PvE.",
+          "Gráficos",
+          "Sin ser los gráficos más punteros de la historia, el juego es cumplidor, especialmente por las multitudes y el caos que representa en ocasiones.",
+          "Como detalle a mencionar, el apartado artístico es excelente, inspirado en películas como la comentada anteriormente, Starship Troopers.",
+          "Historia",
+          "Se trata de un juego multijugador PvE y, lo cierto es que, como tal, nos presenta una serie de misiones que iremos realizando, pero no hay más que una historia que explica un poco el trasfondo del juego.",
+          "Lo bueno es que realmente la historia la haremos nosotros mismos mientras salimos de patrulla junto a los otros Helldivers.",
+          "Sonido",
+          "Tanto el sonido como los efectos sonoros son excelentes y la banda sonora es muy épica, pero algo corta. Se echan de menos más temas musicales.",
+          "Jugabilidad",
+          "Muy divertido de jugar. Haremos uso de un montón de armas y estratagemas, entre las que encontramos explosivos, drones y un largo etcétera.",
+          "Veredicto",
+          "Helldivers 2 es uno de los mejores juegos multijugador PvE que hay en el mercado. Te lo recomendamos tanto para jugarlo con colegas como para unirte a otros tres locos mediante el matchmaking.",
+          "¡Por la democracia!"
+        ]
+      }
+    }
+  },
+  {
     "id": "the-lara-croft-collection",
     "title": "The Lara Croft Collection",
     "year": 2023,
