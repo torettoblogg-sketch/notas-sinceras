@@ -182,6 +182,9 @@ public final class MainActivity extends Activity {
         });
         LinearLayout.LayoutParams shareParams=new LinearLayout.LayoutParams(dp(48),dp(48));
         shareParams.leftMargin=dp(6);header.addView(share,shareParams);
+        FrameLayout bell = iconAction(R.drawable.ic_notifications,"Notificaciones",v -> notificationSettings());
+        LinearLayout.LayoutParams bellParams=new LinearLayout.LayoutParams(dp(42),dp(48));
+        bellParams.leftMargin=dp(4);header.addView(bell,bellParams);
         root.addView(header);
         progress = new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);
         progress.setProgressTintList(ColorStateList.valueOf(RED));
@@ -292,6 +295,44 @@ public final class MainActivity extends Activity {
         selectTab(0);
         if(state==null || web.restoreState(state)==null) open("");
         else syncTab(web.getUrl());
+        PushSettings.channels(this);
+        handlePush(getIntent());
+    }
+    private void notificationSettings() {
+        boolean[] chosen=new boolean[PushSettings.TOPICS.length];
+        for(int i=0;i<chosen.length;i++) chosen[i]=PushSettings.enabled(this,i);
+        android.app.AlertDialog.Builder dialog=new android.app.AlertDialog.Builder(this).setTitle("Notificaciones");
+        if(!PushSettings.configured(this)) {
+            dialog.setMessage("Firebase aún no está configurado en esta versión. Los avisos push no están activos.")
+                .setPositiveButton("Cerrar",null).show();
+            return;
+        }
+        dialog.setMultiChoiceItems(PushSettings.LABELS,chosen,(d,i,checked)->chosen[i]=checked)
+            .setNegativeButton("Cancelar",null)
+            .setPositiveButton("Guardar",(d,w)->{
+                android.content.SharedPreferences.Editor edit=PushSettings.prefs(this).edit();
+                for(int i=0;i<chosen.length;i++) edit.putBoolean(PushSettings.TOPICS[i],chosen[i]);
+                edit.apply();
+                if(PushSettings.any(this) && !PushSettings.permitted(this)) {
+                    if(android.os.Build.VERSION.SDK_INT>=33 && checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS)!=android.content.pm.PackageManager.PERMISSION_GRANTED)
+                        requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS},301);
+                    else startActivity(new Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE,getPackageName()));
+                }
+                PushSettings.sync(this);
+            }).show();
+    }
+    @Override public void onRequestPermissionsResult(int code,String[] permissions,int[] results) {
+        super.onRequestPermissionsResult(code,permissions,results);
+        if(code==301) PushSettings.sync(this);
+    }
+    private void handlePush(Intent intent) {
+        if(intent==null || web==null)return;
+        int i=PushSettings.index(intent.getStringExtra("cg_push_category"));
+        intent.removeExtra("cg_push_category");
+        if(i>=0 && PushSettings.enabled(this,i)) open(PushSettings.ROUTES[i]);
+    }
+    @Override protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);setIntent(intent);handlePush(intent);
     }
     private void hideVideo() {
         if(videoView==null) return;
@@ -302,7 +343,7 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onSaveInstanceState(Bundle out){web.saveState(out);super.onSaveInstanceState(out);}
     @Override protected void onPause(){super.onPause();web.onPause();CookieManager.getInstance().flush();}
-    @Override protected void onResume(){super.onResume();if(web!=null)web.onResume();}
+    @Override protected void onResume(){super.onResume();if(web!=null)web.onResume();PushSettings.sync(this);}
     @Override public void onBackPressed(){
         if(videoView!=null)hideVideo();
         else if(errorPanel.getVisibility()==View.VISIBLE)open("");

@@ -25,6 +25,13 @@ jobs:
         run: |
           mkdir -p android/app/src/main/res/drawable-nodpi
           cp favicon.webp android/app/src/main/res/drawable-nodpi/cg_logo.webp
+      - name: Configurar Firebase si está disponible
+        env:
+          CG_FIREBASE_CONFIG: ${{ secrets.CG_FIREBASE_CONFIG }}
+        run: |
+          if [ -n "$CG_FIREBASE_CONFIG" ]; then
+            printf '%s' "$CG_FIREBASE_CONFIG" > android/app/google-services.json
+          fi
       - name: Compilar beta
         working-directory: android
         run: gradle :app:assembleDebug --no-daemon
