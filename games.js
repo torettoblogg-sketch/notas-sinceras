@@ -22,7 +22,6 @@ const GAMES = [
       "innovation": 9.5,
       "graphics": 8,
       "sound": 8,
-      "story": 7,
       "gameplay": 9
     },
     "text": {
