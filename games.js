@@ -1,5 +1,91 @@
 const GAMES = [
   {
+    "id": "tomb-raider-i-iii-remastered",
+    "title": "Tomb Raider I-III Remastered",
+    "year": 2024,
+    "developer": "Aspyr",
+    "platforms": "Nintendo Switch, Nintendo Switch 2, PC, PlayStation, Xbox",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "aka": "lara croft tomb raider 1 2 3 remastered trilogia",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg",
+    "coverPosition": "center",
+    "photos": [],
+    "trailer": "https://www.youtube.com/watch?v=LagLcro52Ls",
+    "metacritic": {
+      "platform": "Nintendo Switch",
+      "critic": 71,
+      "criticCount": 16,
+      "url": "https://www.metacritic.com/game/tomb-raider-i-iii-remastered-starring-lara-croft/critic-reviews/?platform=nintendo-switch"
+    },
+    "scores": {
+      "innovation": 9,
+      "graphics": 9,
+      "sound": 9,
+      "story": 9,
+      "gameplay": 9
+    },
+    "text": {
+      "es": {
+        "verdict": "Una carta de amor a Lara Croft y a la aventura clásica.",
+        "review": [
+          "Si creciste con Lara Croft, o si siempre has tenido curiosidad por conocer sus primeras aventuras, tienes que probar «Tomb Raider I-III Remastered». Para mí es una forma fantástica de volver a la trilogía original, y en Nintendo Switch 2 se juega mejor que nunca en una consola de Nintendo.",
+          "La colección salió en digital el 14 de febrero de 2024 por 29,99 € y llegó a Nintendo Switch 2 el 12 de marzo de 2026. Y aquí quiero aclararte algo importante: si ya tenías la versión de la Nintendo Switch original, pudiste actualizar gratis a la versión de Nintendo Switch 2.",
+          "Esa actualización te ofrece 1440p a 60 fps en modo televisor y 1080p a 120 fps en modo portátil. Además, una actualización posterior hizo que incluso el modo de gráficos clásicos funcionara a 60 fps en consolas. Juegues como juegues, vas a notar una fluidez que los originales ni soñaban.",
+          "Dentro encontrarás «Tomb Raider» con «Unfinished Business», «Tomb Raider II» con «Golden Mask» y «Tomb Raider III» con «The Lost Artifact». También podrás pasear por la mansión Croft, completar cada juego para desbloquear el Nuevo Juego + y seguir jugando con el modo Desafío, que te permite personalizar modificadores y desbloquear diez trajes nuevos para Lara.",
+          "En cuanto al idioma, debes saber que los dos primeros juegos tienen textos en español y voces en inglés, mientras que en el tercero sí puedes escuchar a Lara en castellano. Es fiel a lo que ocurrió en su época, aunque me habría gustado un doblaje completo para toda la trilogía.",
+          "Y como sé que a muchos os gusta tener el juego en la estantería, te aclaro también las ediciones físicas. La edición estándar de Nintendo Switch salió el 24 de septiembre de 2024 por 34,99 €. La edición Deluxe, disponible para Nintendo Switch y PlayStation 5, costó 54,99 € e incluía el juego físico, una caja metálica, un libro de mapas de exploración de más de 80 páginas, una caja coleccionable y la banda sonora. En Europa, además de las bandas sonoras en formato digital, la Deluxe incluía un CD físico de grandes éxitos.",
+          "Por encima de esa estuvo la edición de coleccionista de Limited Run Games, exclusiva de su tienda y con reservas limitadas entre el 21 de mayo y el 23 de junio de 2024. Costaba 199,99 dólares e incluía el juego físico, caja metálica, dos réplicas de las pistolas de Lara en una caja iluminada, tres pósteres, cartas coleccionables, la banda sonora en CD y en digital, el libro de mapas y figuras poligonales de Lara de cada título. Ojo, porque esas ediciones físicas eran de la Nintendo Switch original, no una edición física nativa de Switch 2.",
+          "Innovación. No esperes un remake que cambie los juegos por completo, porque no es eso. Lo que te ofrece es algo mejor para los fans: respeto. Puedes alternar al instante entre los gráficos clásicos y los remasterizados, elegir entre el control tanque tradicional o un control moderno, usar el modo foto y ver las barras de salud de los jefes.",
+          "El modo foto te permite colocar a Lara en 21 poses con las armas y trajes desbloqueados, además de mirar los niveles con calma para encontrar objetos y secretos. Y si quieres sufrir como en los noventa, el Nuevo Juego + aumenta mucho la dificultad; si prefieres una experiencia más cómoda, también tienes opciones para ti.",
+          "Gráficos. Cuando cambies al modo remasterizado vas a notar el salto enseguida. Lara, los enemigos, las texturas, la iluminación y los escenarios están mucho más detallados, pero seguirás reconociendo cada sala y cada trampa.",
+          "En Switch 2, los 1440p a 60 fps en el televisor hacen que todo se vea nítido y muy fluido. Y si juegas en portátil, los 1080p a 120 fps te van a sorprender, sobre todo pensando que son juegos nacidos en los años noventa.",
+          "Eso sí, te aviso de una cosa: algunos interruptores y objetos pueden quedar más escondidos con la nueva iluminación, y a veces tendrás que cambiar momentáneamente a los gráficos clásicos para verlos mejor. No es grave, pero conviene que lo sepas antes de quedarte dando vueltas por una sala.",
+          "Sonido. Prepárate para que se te ponga la piel de gallina. La música de Nathan McCree sigue siendo mágica: tranquila, misteriosa y melancólica. Esos temas hacen que explorar una tumba en silencio tenga una atmósfera que muy pocos juegos actuales consiguen.",
+          "También reconocerás los pasos de Lara, los disparos, las trampas y los sonidos de los animales. Todo conserva ese sabor clásico que, si jugaste en su época, te va a transportar directamente a tu infancia.",
+          "Historia. Aquí no vienes buscando una historia complicada, vienes buscando aventura de la buena. Artefactos legendarios, civilizaciones perdidas y lugares imposibles te esperan en Perú, Grecia, Egipto, Venecia, el Tíbet, la India, Nevada, Londres y muchos otros escenarios.",
+          "Cada juego tiene su propia personalidad y las expansiones añaden todavía más niveles. Si te gusta ese espíritu de película clásica de aventuras, vas a estar en tu salsa.",
+          "Gameplay. Aquí está la verdadera magia, y también el aviso más importante que te puedo dar: estos juegos no te llevan de la mano. Vas a tener que observar, pensar, explorar, equivocarte y volver a intentarlo. Los saltos están medidos, las palancas escondidas y los secretos bien guardados.",
+          "Si eres nuevo, el control moderno te ayudará a entrar. Pero si quieres jugar como se diseñaron originalmente, te recomiendo el control clásico para los saltos precisos. Tener las dos opciones es la mejor solución para todos.",
+          "La duración total ronda las 60 horas si cuentas los tres juegos y las expansiones, así que tienes aventura para mucho tiempo. Y si te atascas de verdad, hasta puedes usar los trucos clásicos de salto de nivel, aunque te bloquearán el resto de logros de esa partida.",
+          "Veredicto. Si me preguntas si merece la pena, mi respuesta es clara: sí. «Tomb Raider I-III Remastered» respeta los originales, incluye las expansiones, te deja elegir gráficos y controles, y con la actualización de Switch 2 lo juegas a 60 fps en televisor y hasta 120 fps en portátil.",
+          "Además, si eres coleccionista, tienes donde elegir: edición estándar, Deluxe con caja metálica y libro de mapas, y una edición de coleccionista de Limited Run Games que hoy ya es pieza de vitrina. Es una carta de amor a Lara Croft y a una época en la que explorar una tumba era realmente peligroso.",
+          "Mi nota final es un 9/10."
+        ]
+      },
+      "en": {
+        "verdict": "A love letter to Lara Croft and classic adventure.",
+        "review": [
+          "If you grew up with Lara Croft, or have always been curious about her earliest adventures, you have to try Tomb Raider I-III Remastered. To me, it is a fantastic way to revisit the original trilogy, and on Nintendo Switch 2 it plays better than ever on a Nintendo console.",
+          "The collection launched digitally on February 14, 2024 for €29.99 and arrived on Nintendo Switch 2 on March 12, 2026. Importantly, owners of the original Nintendo Switch version could upgrade to the Nintendo Switch 2 version for free.",
+          "That upgrade offers 1440p at 60 fps in TV mode and 1080p at 120 fps in handheld mode. A subsequent update also made classic graphics run at 60 fps on consoles. However you play, you will notice a fluidity the originals could only dream of.",
+          "The collection includes Tomb Raider with Unfinished Business, Tomb Raider II with Golden Mask, and Tomb Raider III with The Lost Artifact. You can also explore Croft Manor, complete each game to unlock New Game Plus, and continue with Challenge Mode, which lets you customise modifiers and unlock ten new outfits for Lara.",
+          "Regarding language options, the first two games have Spanish text and English voices, while the third includes Spanish voice acting for Lara. This is faithful to the original releases, although I would have liked full Spanish dubbing across the trilogy.",
+          "For those who like to keep games on their shelves, the standard physical Nintendo Switch edition launched on September 24, 2024 for €34.99. The Deluxe edition, available on Nintendo Switch and PlayStation 5, cost €54.99 and included the physical game, a steelbook, an exploration map book of more than 80 pages, a collector’s box and the soundtrack. In Europe it also included a physical greatest-hits CD in addition to digital soundtracks.",
+          "Above that was Limited Run Games’ Collector’s Edition, exclusive to its store with pre-orders from May 21 to June 23, 2024. It cost $199.99 and included the physical game, steelbook, two replicas of Lara’s pistols in a light-up box, three posters, collectible cards, the soundtrack on CD and digitally, the map book and polygonal Lara figures from each game. These physical editions were for the original Nintendo Switch, not native Switch 2 physical editions.",
+          "Innovation. Do not expect a remake that completely changes the games. This offers something better for fans: respect. You can instantly switch between classic and remastered graphics, choose traditional tank controls or modern controls, use photo mode and see boss health bars.",
+          "Photo mode lets you place Lara in 21 poses with unlocked weapons and outfits, and inspect levels at leisure to find items and secrets. If you want to suffer like in the nineties, New Game Plus greatly increases the difficulty; if you prefer a more comfortable experience, there are options for you too.",
+          "Graphics. Switching to remastered mode immediately reveals the improvement. Lara, enemies, textures, lighting and environments are far more detailed, yet you will recognise every room and trap.",
+          "On Switch 2, 1440p at 60 fps on the TV makes everything look sharp and smooth. In handheld mode, 1080p at 120 fps will surprise you, especially considering these games originated in the nineties.",
+          "One warning: some switches and objects can be harder to see with the new lighting, and sometimes you will need to switch briefly to classic graphics to spot them. It is not a major issue, but it is worth knowing before you spend ages wandering around a room.",
+          "Sound. Get ready for goosebumps. Nathan McCree’s music remains magical: calm, mysterious and melancholic. Those themes give the quiet exploration of a tomb an atmosphere that very few modern games achieve.",
+          "You will also recognise Lara’s footsteps, gunfire, traps and animal sounds. Everything retains that classic flavour that will transport you back to childhood if you played the originals.",
+          "Story. You are not here for a complicated plot, but for a proper adventure. Legendary artefacts, lost civilisations and impossible locations await in Peru, Greece, Egypt, Venice, Tibet, India, Nevada, London and many other places.",
+          "Each game has its own personality and the expansions add even more levels. If you love the spirit of classic adventure films, you will be in your element.",
+          "Gameplay. This is where the real magic lies, and also the most important warning: these games do not hold your hand. You will need to observe, think, explore, make mistakes and try again. Jumps are carefully measured, levers are hidden and secrets are well guarded.",
+          "If you are new, modern controls will help you get started. But if you want to play as originally intended, I recommend classic controls for precise jumps. Having both options is the best solution for everyone.",
+          "The total duration is around 60 hours including all three games and their expansions, so there is plenty of adventure. If you get truly stuck, you can even use the classic level-skip cheats, although they will block the remaining achievements in that playthrough.",
+          "Verdict. If you ask whether it is worth it, my answer is clear: yes. Tomb Raider I-III Remastered respects the originals, includes the expansions, lets you choose graphics and controls, and with the Switch 2 update you can play at 60 fps on TV and up to 120 fps in handheld mode.",
+          "Collectors also have a choice: standard edition, Deluxe with steelbook and map book, and a Limited Run Games Collector’s Edition that is now a display piece. It is a love letter to Lara Croft and an era when exploring a tomb was genuinely dangerous.",
+          "My final score is 9/10."
+        ]
+      }
+    }
+  },
+  {
     "id": "princess-peach-showtime",
     "title": "Princess Peach: Showtime!",
     "year": 2024,
