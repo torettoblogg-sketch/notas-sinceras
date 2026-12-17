@@ -75,7 +75,9 @@
     .cg-feature-cards .cg-feature-copy{flex:1;justify-content:flex-start;padding:clamp(1rem,2.4vw,1.55rem)}
     .cg-feature-copy h3{font-family:var(--sans);font-weight:700;color:#fff;font-size:clamp(1.65rem,2.6vw,2.4rem);line-height:1.08;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere}
     .cg-feature-cards .cg-feature-actions{margin-top:auto;padding-top:.45rem}
-    @media(max-width:640px){.cg-feature-cards{grid-template-columns:1fr;gap:.85rem}}
+    .cg-feature-cards.single .cg-feature-grid:not(.no-image){display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+    .cg-feature-cards.single .cg-feature-visual{min-height:17rem;aspect-ratio:auto}
+    @media(max-width:640px){.cg-feature-cards{grid-template-columns:1fr;gap:.85rem}.cg-feature-cards.single .cg-feature-grid:not(.no-image){grid-template-columns:1fr}.cg-feature-cards.single .cg-feature-visual{min-height:0;aspect-ratio:16/9}}
   </style>
 </head>
 <body>
@@ -249,10 +251,10 @@
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const games = GAMES.filter(entry => entry && entry.id && entry.title && entry.text).slice(0, 2);
+        const games = GAMES.filter(entry => entry && entry.id && entry.title && entry.text).slice(0, 1);
         if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
-        const title = el("h2", "cg-feature-section-title", english ? "Latest reviews" : "Últimos análisis");
+        const title = el("h2", "cg-feature-section-title", english ? "Latest review" : "Último análisis");
         title.id = "cg-featured-title";
         const cards = el("div", "cg-feature-cards");
         if (games.length === 1) cards.classList.add("single");
