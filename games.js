@@ -19,6 +19,7 @@ const GAMES = [
       "platform": "Nintendo Switch 2",
       "critic": 89,
       "criticCount": 24,
+      "user": 8.9,
       "url": "https://www.metacritic.com/game/pragmata/critic-reviews/?platform=nintendo-switch-2"
     },
     "scores": {
