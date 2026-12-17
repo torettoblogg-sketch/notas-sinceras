@@ -1,0 +1,4 @@
+.gradle/
+**/build/
+local.properties
+app/src/main/res/drawable-nodpi/cg_logo.webp
