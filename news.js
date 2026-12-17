@@ -27,7 +27,7 @@ const NEWS = [
     }
   },
   {
-    "id": "prueba-prueba-notificaciones",
+    "id": "cg-notification-test-20261217-2",
     "date": "2026-12-17",
     "editionSize": 10,
     "source": {
@@ -36,15 +36,15 @@ const NEWS = [
     },
     "text": {
       "es": {
-        "title": "Prueba prueba",
+        "title": "Prueba de notificación automática",
         "body": [
-          "Publicación temporal de prueba del sistema de noticias y notificaciones de CriticGaming. No es una noticia editorial."
+          "Noticia temporal para comprobar que la aplicación de CriticGaming avisa automáticamente al publicar una noticia nueva. No es una noticia editorial."
         ]
       },
       "en": {
-        "title": "Test test",
+        "title": "Automatic notification test",
         "body": [
-          "Temporary test of the CriticGaming news and notification system. This is not an editorial news item."
+          "Temporary test article to check that the CriticGaming app automatically sends an alert when a new story is published. This is not editorial news."
         ]
       }
     }
