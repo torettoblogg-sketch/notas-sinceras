@@ -1,5 +1,93 @@
 const GAMES = [
   {
+    "id": "tomb-raider-iv-vi-remastered",
+    "title": "Tomb Raider IV-VI Remastered",
+    "year": 2025,
+    "developer": "Aspyr, Crystal Dynamics",
+    "platforms": "Nintendo Switch, PC, PS4, PS5, Xbox One, Xbox Series X/S",
+    "playedOn": "Nintendo Switch",
+    "genres": [
+      "adventure",
+      "action"
+    ],
+    "aka": "tomb raider 4 5 6 lara croft darkness trilogy",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2525380/library_600x900.jpg?t=1782771604",
+    "coverPosition": "center",
+    "photos": [],
+    "trailer": "https://www.youtube.com/watch?v=vF9-JeSRRaI",
+    "metacritic": {
+      "platform": "PC",
+      "critic": 70,
+      "criticCount": 30,
+      "user": 7.9,
+      "userCount": 82,
+      "url": "https://www.metacritic.com/game/tomb-raider-iv-vi-remastered/?platform=pc"
+    },
+    "scores": {
+      "innovation": 7,
+      "graphics": 8,
+      "sound": 9,
+      "story": 8,
+      "gameplay": 8
+    },
+    "text": {
+      "es": {
+        "verdict": "Imperfecto, oscuro y muy especial: una colección valiosa para los fans de Lara.",
+        "review": [
+          "Si ya terminaste la primera trilogía y quieres seguir acompañando a Lara en su etapa más oscura, «Tomb Raider IV-VI Remastered» es tu siguiente parada. Aquí encontrarás «Tomb Raider: The Last Revelation», «Tomb Raider: Chronicles» y «Tomb Raider: The Angel of Darkness», además del nivel exclusivo «The Times Exclusive» de la cuarta entrega.",
+          "La colección salió en digital el 14 de febrero de 2025 para Nintendo Switch y otras plataformas, con un precio de salida de 29,99 €. Te lo digo desde ya: no todos los juegos tienen el mismo nivel, pero como colección es muy valiosa, sobre todo por el trabajo de restauración realizado en «The Angel of Darkness».",
+          "Una cosa que debes saber es que esta colección sí llega con textos y voces en español de España. Para mí es un punto muy importante, porque escuchar a Lara en castellano en estos tres juegos le da un valor especial a la recopilación.",
+          "Y también tuvo su lanzamiento físico como toca. En España, la edición física para Nintendo Switch, PlayStation 4 y PlayStation 5 llegó el 19 de septiembre de 2025, distribuida por Meridiem Games. La edición estándar traía el juego en cartucho o disco, y la edición Deluxe costaba 54,99 €.",
+          "La Deluxe incluía el juego físico, caja metálica, un libro de mapas de exploración de más de 150 páginas con los mapas de los tres juegos y sus expansiones, un CD oficial de música y una caja coleccionable con acabado metálico bronce. Si te gusta tener las dos trilogías juntas en la estantería, esta edición queda de maravilla al lado de la Deluxe de la primera.",
+          "Pero la cosa no se quedó ahí. Limited Run Games lanzó también una edición de coleccionista exclusiva, con reservas hasta el 15 de junio de 2025 y lanzamiento previsto para enero de 2026. Costaba 80 dólares e incluía el juego, una caja trapezoidal, banda sonora seleccionada, litografías de las pinturas Obscura, un llavero metálico con las pistolas de Lara y pines esmaltados del Amuleto de Horus y de Iris. Esa edición sí estuvo disponible también para Xbox y PC, siendo la única edición física de PC.",
+          "Innovación. Vas a encontrar las mejores ideas de la colección anterior: cambio instantáneo entre gráficos clásicos y remasterizados, controles clásicos o modernos, modo foto, barras de salud para jefes y logros. En total son 168 logros entre los tres juegos y el nivel exclusivo, así que si eres de completarlo todo, tienes faena.",
+          "También regresa el Nuevo Juego + y se añade el creador de cámaras Flyby, una herramienta para crear tus propias cinemáticas. Es una función muy de nicho, pero como detalle para los fans me parece estupenda.",
+          "Lo más interesante para ti, si conoces la historia de la saga, es la restauración de contenido eliminado de «The Angel of Darkness»: la ruta alternativa de las callejuelas parisinas, las pistolas dobles de Lara, el Chirugai de Kurtis, voces no utilizadas y tiendas donde por fin puedes comprar armas y accesorios. No esperes una fórmula nueva; lo que tienes es un trabajo de recuperación que, como fan, se agradece muchísimo.",
+          "Gráficos. En «The Last Revelation» y «Chronicles» vas a notar una mejora clara: nuevos modelos, texturas más detalladas e iluminación renovada. Y como puedes volver a los gráficos clásicos en cualquier momento, podrás comparar ambos estilos sin salir de la partida.",
+          "En «The Angel of Darkness» la mejora es más sutil, aunque los personajes y escenarios también están más pulidos. Además, el modo clásico puede funcionar a 60 fps gracias a la opción Retro FPS, algo que vas a agradecer.",
+          "Te aviso también de que la iluminación remasterizada a veces oscurece demasiado algunas zonas. Si te pierdes, cambia un segundo al modo clásico y probablemente verás lo que te faltaba.",
+          "Sonido. Aquí te vas a llevar una de las mayores sorpresas de la colección. Peter Connelly hizo un trabajo enorme en estos tres juegos, mezclando sintetizadores con elementos orquestales para crear una atmósfera más oscura y cinematográfica.",
+          "Y espera a escuchar «The Angel of Darkness». Su banda sonora fue la primera de la saga grabada con una orquesta real, la London Symphony Orchestra, en Abbey Road. Su tema principal me parece uno de los mejores de toda la franquicia.",
+          "Eso sí, tengo que contarte también la polémica: un parche posterior añadió voces generadas con inteligencia artificial sin el consentimiento de algunas actrices de doblaje, Aspyr pidió disculpas y una corrección de septiembre eliminó esas voces manteniendo el resto del parche. Es importante que lo sepas, porque el respeto a los actores de doblaje también forma parte de cuidar una saga.",
+          "Historia. En «The Last Revelation» acompañarás a Lara cuando libera accidentalmente al dios Set y provoca una profecía que sume al mundo en la oscuridad. Es una aventura larga, muy egipcia y con un final que, si eres fan veterano, seguro que recuerdas.",
+          "En «Chronicles» vivirás una serie de recuerdos contados tras dar a Lara por muerta. Es más irregular, pero te ofrece niveles muy variados.",
+          "Y en «The Angel of Darkness» te encontrarás la historia más ambiciosa: Lara es acusada de asesinato, se convierte en fugitiva y descubre una conspiración relacionada con artefactos antiguos. El contenido restaurado te ayudará a entender mejor la trama, aunque seguirás notando que el proyecto original quedó incompleto.",
+          "Gameplay. Si buscas el juego más sólido de los tres, quédate con «The Last Revelation»: exploración, puzles, tumbas enormes, balanceo con cuerdas por primera vez en la saga y esa sensación de estar realmente perdido en Egipto. «Chronicles» es más corto y lineal, pero te aporta variedad con sigilo, infiltración y hasta un submarino ruso.",
+          "Con «The Angel of Darkness» tengo que ser sincero contigo: los controles han mejorado, puedes cambiar de arma y guardar rápidamente con combinaciones de botones, y el contenido restaurado lo hace más completo, pero Lara se mueve con lentitud, el sigilo es torpe y todavía encontrarás errores y momentos de clipping.",
+          "Aun así, como conjunto tienes decenas de horas de aventura. No llega al nivel de la primera trilogía, pero si quieres conocer la etapa más oscura de Lara, merece mucho la pena."
+        ],
+        "closing": "No te voy a engañar: «Tomb Raider IV-VI Remastered» no es tan redondo como la primera colección. Pero si eres fan, te recomiendo darle una oportunidad. «The Last Revelation» sigue siendo un juegazo, «Chronicles» te aporta variedad y «The Angel of Darkness», con todo su contenido restaurado, por fin puedes jugarlo en su mejor versión. Y si eres coleccionista, tienes la edición estándar, la Deluxe con caja metálica, libro de mapas de más de 150 páginas y CD de música, y la edición de coleccionista de Limited Run Games con caja trapezoidal, litografías y pines. Es imperfecto, oscuro y muy especial. Y precisamente por eso, creo que te va a gustar. Mi nota final es un 8/10."
+      },
+      "en": {
+        "verdict": "Imperfect, dark and very special: a valuable collection for Lara’s fans.",
+        "review": [
+          "If you have finished the first trilogy and want to follow Lara into her darkest era, Tomb Raider IV-VI Remastered is your next stop. It includes Tomb Raider: The Last Revelation, Tomb Raider: Chronicles and Tomb Raider: The Angel of Darkness, along with The Times Exclusive bonus level from the fourth game.",
+          "The collection launched digitally on February 14, 2025, for Nintendo Switch and other platforms at €29.99. Not all three games are equally strong, but the collection is very valuable, especially for the restoration work done on The Angel of Darkness.",
+          "One thing worth knowing is that this collection includes both text and voice acting in European Spanish. For me, that is very important: hearing Lara speak Spanish across these three games gives the collection special value.",
+          "It also received a proper physical release. In Spain, the Nintendo Switch, PlayStation 4 and PlayStation 5 physical editions arrived on September 19, 2025, distributed by Meridiem Games. The standard edition included the game on cartridge or disc, while the Deluxe Edition cost €54.99.",
+          "The Deluxe Edition included the physical game, a steelbook, an exploration map book of more than 150 pages covering all three games and their expansions, an official music CD and a collectible box with a metallic bronze finish. If you like keeping both trilogies on your shelf, it looks wonderful next to the first collection’s Deluxe Edition.",
+          "Limited Run Games also offered an exclusive Collector’s Edition, with pre-orders until June 15, 2025, and a planned January 2026 release. It cost $80 and included the game, a trapezoidal box, a selected soundtrack, lithographs of the Obscura paintings, a metal keychain featuring Lara’s pistols, and enamel pins of the Amulet of Horus and Iris. This edition was also offered for Xbox and PC, making it the only physical PC edition.",
+          "Innovation. You will find the best ideas from the previous collection: instant switching between classic and remastered graphics, classic or modern controls, photo mode, boss health bars and achievements. There are 168 achievements across the three games and the exclusive level, so completionists have plenty to do.",
+          "New Game Plus also returns, and the Flyby camera creator lets you make your own cinematics. It is a niche feature, but I think it is a wonderful touch for fans.",
+          "If you know the series’ history, the most interesting feature is the restoration of cut content from The Angel of Darkness: an alternative route through the Parisian backstreets, Lara’s dual pistols, Kurtis’s Chirugai, unused voice lines and shops where you can finally buy weapons and accessories. Do not expect a new formula; this is a restoration effort that fans can really appreciate.",
+          "Graphics. The Last Revelation and Chronicles show clear improvements: new models, more detailed textures and revamped lighting. You can return to the classic graphics whenever you like, comparing both styles without leaving the game.",
+          "In The Angel of Darkness the improvements are subtler, although the characters and environments are also more polished. The classic mode can run at 60 fps thanks to the Retro FPS option, something you will appreciate.",
+          "The remastered lighting sometimes makes certain areas too dark. If you get lost, switch briefly to classic mode and you will probably spot what you were missing.",
+          "Sound. This is one of the collection’s biggest surprises. Peter Connelly did tremendous work on these three games, combining synthesizers and orchestral elements to create a darker, more cinematic atmosphere.",
+          "Just wait until you hear The Angel of Darkness. Its soundtrack was the first in the series recorded with a real orchestra, the London Symphony Orchestra, at Abbey Road. Its main theme is, in my opinion, one of the best in the entire franchise.",
+          "There was also a controversy worth mentioning: a later patch introduced AI-generated voices without the consent of some voice actresses. Aspyr apologized, and a September correction removed those voices while retaining the rest of the patch. Respecting voice actors is also part of taking care of a series.",
+          "Story. In The Last Revelation, Lara accidentally unleashes the god Set, triggering a prophecy that plunges the world into darkness. It is a long, deeply Egyptian adventure with an ending that veteran fans will surely remember.",
+          "Chronicles presents a series of memories recounted after Lara is presumed dead. It is more uneven, but offers a wide variety of levels.",
+          "The Angel of Darkness has the most ambitious story: Lara is accused of murder, becomes a fugitive and uncovers a conspiracy involving ancient artifacts. The restored content helps you understand the plot, although you can still tell that the original project was left unfinished.",
+          "Gameplay. If you want the strongest of the three games, choose The Last Revelation: exploration, puzzles, enormous tombs, rope swinging for the first time in the series, and the feeling of being truly lost in Egypt. Chronicles is shorter and more linear, but adds variety through stealth, infiltration and even a Russian submarine.",
+          "With The Angel of Darkness, the controls have improved, you can switch weapons and save quickly with button combinations, and the restored content makes it more complete. However, Lara moves slowly, stealth is clumsy, and you will still encounter bugs and clipping.",
+          "Even so, the collection offers dozens of hours of adventure. It does not reach the level of the first trilogy, but if you want to explore Lara’s darkest era, it is well worth playing."
+        ],
+        "closing": "Tomb Raider IV-VI Remastered is not as consistently excellent as the first collection. But if you are a fan, I recommend giving it a chance. The Last Revelation remains a great game, Chronicles adds variety, and with all its restored content, The Angel of Darkness can finally be played in its best version. Collectors can choose the standard edition, the Deluxe Edition with steelbook, a map book of more than 150 pages and a music CD, or the Limited Run Games Collector’s Edition with its trapezoidal box, lithographs and pins. It is imperfect, dark and very special. That is precisely why I think you will enjoy it. My final score is 8/10."
+      }
+    }
+  },
+  {
     "id": "tomb-raider-i-iii-remastered",
     "title": "Tomb Raider I-III Remastered",
     "year": 2024,
