@@ -1,2 +1,4 @@
 Prueba de notificaciones solicitada el 17 de diciembre de 2026.
 Segunda prueba de sonido solicitada el 17 de diciembre de 2026 a las 11:54 CET.
+
+Prueba de recepción solicitada tras activar avisos automáticos, 17 de diciembre de 2026.
