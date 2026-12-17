@@ -2,7 +2,7 @@ name: CriticGaming - Enviar notificación
 on:
   push:
     branches: [main]
-    paths: ['.github/criticgaming-push-test.txt']
+    paths: ['.github/criticgaming-push-test.txt', 'games.js', 'news.js', 'app.js']
   workflow_dispatch:
     inputs:
       category:
@@ -37,7 +37,71 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Detectar publicaciones nuevas
+        id: detect
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          CATEGORY: ${{ inputs.category || 'cg_news' }}
+          TITLE: ${{ inputs.title || 'CriticGaming' }}
+          BODY: ${{ inputs.body || 'Prueba técnica de notificaciones de CriticGaming' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          def read(ref, path):
+              result = subprocess.run(["git", "show", f"{ref}:{path}"], capture_output=True, text=True)
+              return result.stdout if result.returncode == 0 else None
+          def entries(src, name):
+              match = re.search(r"\bconst\s+" + name + r"\s*=\s*\[", src or "")
+              if not match:
+                  return {}
+              segment = src[match.end():].split("\n];", 1)[0]
+              out = {}
+              for part in re.split(r"(?m)^  \{\s*$", segment):
+                  key = re.search(r'(?m)^    ["\']?id["\']?\s*:\s*"([^"]+)"', part)
+                  if not key:
+                      continue
+                  title = re.search(r'(?m)^\s*["\']?title["\']?\s*:\s*("(?:[^"\\]|\\.)*")', part)
+                  out[key.group(1)] = json.loads(title.group(1)) if title else key.group(1)
+              return out
+          notices = []
+          if os.environ["EVENT"] == "workflow_dispatch":
+              notices.append({"category": os.environ["CATEGORY"], "title": os.environ["TITLE"], "body": os.environ["BODY"]})
+          else:
+              before = os.environ["BEFORE"]
+              for path, name, category, label in [
+                  ("games.js", "GAMES", "cg_reviews", "Nuevos análisis"),
+                  ("news.js", "NEWS", "cg_news", "Nuevas noticias"),
+                  ("app.js", "PREVIEWS", "cg_previews", "Nuevas previews")]:
+                  previous = read(before, path)
+                  current = read("HEAD", path)
+                  if previous is None or current is None:
+                      continue
+                  old, new = entries(previous, name), entries(current, name)
+                  added = [(k, v) for k, v in new.items() if k not in old and not k.startswith("prueba-")]
+                  if category == "cg_news":
+                      contests = [v for k, v in added if "sorteo" in k or "concurso" in k]
+                      if contests:
+                          notices.append({"category":"cg_contests","title":"Nuevo concurso · CriticGaming","body":" · ".join(contests)[:240]})
+                      added = [(k,v) for k,v in added if "sorteo" not in k and "concurso" not in k]
+                  if added:
+                      body = " · ".join(v for k,v in added[:3])
+                      if len(added) > 3:
+                          body += f" y {len(added)-3} más"
+                      notices.append({"category":category,"title":label+" · CriticGaming","body":body[:240]})
+              test = ".github/criticgaming-push-test.txt"
+              if read(before, test) != read("HEAD", test):
+                  notices.append({"category":"cg_news","title":"CriticGaming","body":"Prueba técnica de notificaciones de CriticGaming"})
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print("notices="+json.dumps(notices, ensure_ascii=True), file=out)
+              print("send="+str(bool(notices)).lower(), file=out)
+          print("Notificaciones nuevas:", len(notices))
+          PY
       - uses: google-github-actions/auth@v3
+        if: steps.detect.outputs.send == 'true'
         id: auth
         with:
           workload_identity_provider: projects/849261154498/locations/global/workloadIdentityPools/criticgaming-github-fcm/providers/github
@@ -46,30 +110,30 @@ jobs:
           access_token_scopes: https://www.googleapis.com/auth/firebase.messaging
           create_credentials_file: false
       - name: Enviar mensaje FCM
+        if: steps.detect.outputs.send == 'true'
         env:
           ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
-          CATEGORY: ${{ inputs.category || 'cg_news' }}
-          TITLE: ${{ inputs.title || 'CriticGaming' }}
-          BODY: ${{ inputs.body || 'Prueba técnica de notificaciones de CriticGaming' }}
+          NOTICES: ${{ steps.detect.outputs.notices }}
           DRY_RUN: ${{ github.event_name == 'push' && 'false' || format('{0}', inputs.dry_run) }}
         run: |
           python3 - <<'PY'
           import json, os, urllib.request, urllib.error
-          category = os.environ["CATEGORY"]
-          if category not in ("cg_news", "cg_reviews", "cg_previews", "cg_contests"):
-              raise SystemExit("Categoría no válida")
-          payload = {"validate_only": os.environ["DRY_RUN"].lower() == "true",
-                     "message": {"topic": category,
-                                 "data": {"category": category, "title": os.environ["TITLE"], "body": os.environ["BODY"]},
-                                 "android": {"priority": "HIGH", "ttl": "3600s"}}}
-          req = urllib.request.Request("https://fcm.googleapis.com/v1/projects/criticgaming-50759/messages:send",
-              data=json.dumps(payload).encode(),
-              headers={"Authorization": "Bearer " + os.environ["ACCESS_TOKEN"], "Content-Type": "application/json"},
-              method="POST")
-          try:
-              with urllib.request.urlopen(req, timeout=30) as response:
-                  print(response.read().decode())
-          except urllib.error.HTTPError as error:
-              print(error.read().decode())
-              raise SystemExit(error.code)
+          for notice in json.loads(os.environ["NOTICES"]):
+              category = notice["category"]
+              if category not in ("cg_news", "cg_reviews", "cg_previews", "cg_contests"):
+                  raise SystemExit("Categoría no válida")
+              payload = {"validate_only": os.environ["DRY_RUN"].lower() == "true",
+                         "message": {"topic": category,
+                                     "data": {"category": category, "title": notice["title"], "body": notice["body"]},
+                                     "android": {"priority": "HIGH", "ttl": "3600s"}}}
+              req = urllib.request.Request("https://fcm.googleapis.com/v1/projects/criticgaming-50759/messages:send",
+                  data=json.dumps(payload).encode(),
+                  headers={"Authorization": "Bearer " + os.environ["ACCESS_TOKEN"], "Content-Type": "application/json"},
+                  method="POST")
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as response:
+                      print(response.read().decode())
+              except urllib.error.HTTPError as error:
+                  print(error.read().decode())
+                  raise SystemExit(error.code)
           PY
