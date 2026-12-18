@@ -1,5 +1,69 @@
 const GAMES = [
   {
+    "id": "tokyo-scramble",
+    "title": "Tokyo Scramble",
+    "year": 2026,
+    "developer": "Adglobe",
+    "platforms": "Nintendo Switch 2",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "tokyo scramble sigilo supervivencia puzles anne zino",
+    "image": "https://assets.nintendo.com/image/upload/q_auto%3Abest/f_auto/dpr_2.0/ncom/en_US/articles/2026/outwit-a-prehistoric-threat-to-survive-in-tokyo-scramble-only-on-nintendo-switch-2/2250x1266_hero",
+    "coverPosition": "center",
+    "photos": [
+      "https://images.nintendolife.com/c6aa326d023cd/tokyo-scramble.large.jpg",
+      "https://nfapi.noobfeed.com/storage/gallery/51731/Tokyo-Scramble-1.jpg",
+      "https://prcdn.freetls.fastly.net/release_image/70355/31/70355-31-30cd0e09b8c6be317ba19fe6b84707a5-1920x1080.png?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
+      "https://img.game8.co/4414898/1f519c38ed40a8809ef7503f7e86b422.jpeg/show",
+      "https://i3.gamebiz.jp/media/09db9971-cd41-4880-9b0a-a50119f908c0.jpg"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=mK-NNwccy1g",
+    "scores": {
+      "innovation": 6,
+      "graphics": 3,
+      "sound": 4,
+      "story": 3,
+      "gameplay": 4
+    },
+    "text": {
+      "es": {
+        "review": [
+          "Te voy a ser sincero desde el principio: \"Tokyo Scramble\" me ha parecido uno de esos juegos que da vergüenza que una desarrolladora haya sacado en Nintendo Switch 2. No porque la idea sea mala, que sobre el papel hasta puede sonar interesante, sino porque la ejecución está tan poco pulida que cuesta creer que esto se presentara como un exclusivo de la consola.",
+          "El juego salió el 11 de febrero de 2026, desarrollado por Adglobe y publicado por Binary Haze Interactive. En España cuesta 29,99 euros y solo está disponible en formato digital en la Nintendo eShop, con un tamaño de descarga de 15,2 GB. No hay edición física, ni edición Deluxe, ni edición coleccionista.",
+          "Innovación",
+          "La idea de partida tiene su gracia. Controlas a Anne, una estudiante de 18 años que cae a un mundo subterráneo bajo Tokio después de un accidente de metro y tiene que escapar de unas criaturas prehistóricas llamadas Zino. No tienes armas, así que debes usar el sigilo, el entorno y las aplicaciones de tu reloj inteligente para distraerlas, aturdirlas o abrirte camino.",
+          "También intenta aprovechar GameShare y GameChat de Nintendo Switch 2 con un cooperativo para hasta cuatro jugadores en el que cada persona controla una parte de Anne: uno se encarga del movimiento, otro de la cámara, otro de las aplicaciones y otro de acciones como agacharse o correr. Como curiosidad, puede provocar risas durante un rato, pero como forma seria de jugar es un caos y se agota enseguida.",
+          "El problema es que innovar no es simplemente mezclar ideas raras. Aquí se mezclan sigilo, puzles, supervivencia, drama adolescente y cooperativo compartiendo un mismo personaje, pero casi nada encaja bien. La sensación que me dejó es la de un experimento que nadie terminó de ordenar antes de ponerlo a la venta.",
+          "Gráficos",
+          "Gráficamente, \"Tokyo Scramble\" no parece un juego pensado para lucir Nintendo Switch 2. Los Zino tienen diseños llamativos y algunos momentos de iluminación en los túneles consiguen crear cierta atmósfera, pero en cuanto te fijas un poco empiezan a aparecer las costuras por todas partes.",
+          "Las texturas son pobres, muchos escenarios se ven planos y repetitivos, hay objetos que se atraviesan entre sí y las animaciones de Anne pueden ser directamente ridículas. Al correr y parar, a veces parece que se desliza como si llevara ruedas. Al cruzar vigas, puede flotar hasta colocarse en la posición correcta. Y cuando un Zino te ataca, sus garras pueden atravesar el cuerpo de Anne antes de que caiga al suelo de una forma muy poco natural.",
+          "Además, el rendimiento no siempre acompaña. Hay tirones, caídas de fluidez y enemigos lejanos que se mueven a trompicones, como si su animación funcionara a muy pocos fotogramas por segundo. La actualización 1.0.3 mejoró algunos errores y aspectos jugables y técnicos, pero ni siquiera con esos arreglos consigue parecer un exclusivo digno de la consola. Para mí, visualmente está más cerca de un juego mal pulido de hace dos generaciones que de una demostración de lo que puede hacer Nintendo Switch 2.",
+          "Sonido",
+          "El juego tiene textos en castellano y voces en inglés o japonés, pero no doblaje al español de España. Anne habla bastante durante la aventura, así que si no dominas el inglés tendrás que estar pendiente de los subtítulos mientras intentas que no te detecte un Zino.",
+          "La ambientación sonora intenta crear tensión con pasos, gruñidos, ruidos del subsuelo y temas musicales propios para cada tipo de enemigo. Esa idea está bien, porque en un juego de sigilo escuchar a las criaturas debería ayudarte a saber dónde están y qué peligro corres.",
+          "El problema es que algunos efectos se repiten hasta hacerse insoportables, especialmente en los niveles difíciles en los que mueres una y otra vez. Las actuaciones de voz tampoco ayudan, porque muchos diálogos suenan forzados o directamente absurdos. No culpo solo a los actores: el material que tienen que interpretar ya viene torcido de fábrica. El resultado es un apartado sonoro que a veces crea tensión, pero otras veces te saca por completo de la experiencia.",
+          "Historia",
+          "La historia intenta mezclar terror subterráneo con un drama adolescente contado mediante mensajes de texto entre Anne y sus amigos. Sobre el papel podría haber funcionado: una chica atrapada bajo Tokio, criaturas prehistóricas acechándola y sus amistades intentando ayudarla desde la superficie mientras hablan de sus sueños y de su futuro.",
+          "En la práctica, casi nunca funciona. Los amigos aparecen principalmente como burbujas de mensajes de colores, así que cuesta preocuparse por ellos o creerse la relación que tienen con Anne. El tono salta del peligro mortal a conversaciones juveniles que desentonan muchísimo, y muchas decisiones del guion parecen puestas ahí solo porque sí.",
+          "Anne tampoco consigue sostener la aventura. Está atrapada en un lugar imposible, rodeada de monstruos que pueden matarla de un golpe, pero gran parte de lo que dice o hace no transmite la gravedad que debería. La historia no es misteriosa ni emocionante: es confusa, rara en el mal sentido y muy difícil de tomar en serio. Cuando llegas al final, más que satisfacción por haber escapado, sientes alivio por haber terminado.",
+          "Gameplay",
+          "Aquí está el mayor problema. \"Tokyo Scramble\" es un juego de sigilo sin armas, en el que casi cualquier Zino puede matarte de un solo golpe. Tienes que observar sus patrones, moverte agachado, controlar el ruido, vigilar el ritmo cardíaco de Anne y usar las aplicaciones del reloj para distraer o aturdir a las criaturas. También puedes activar objetos del entorno, como máquinas o ventiladores, para crear oportunidades.",
+          "La idea podría haber dado lugar a puzles tensos e inteligentes, pero el diseño se basa demasiado en el ensayo y error. Muchas veces no mueres porque hayas jugado mal, sino porque el juego te pone una sorpresa que no podías prever. Otras veces, la inteligencia artificial de los Zino se comporta de forma impredecible: unas veces parece detectarte sin sentido y otras se queda mirando como si no hubiera pasado nada.",
+          "La dificultad está muy mal equilibrada. Hay niveles aburridos y demasiado fáciles, y de repente aparecen picos de dificultad frustrantes en los que repetirás la misma zona una y otra vez. Los puntos de control son generosos y evitan que pierdas demasiado progreso, pero eso no arregla el problema de fondo: gran parte del juego se siente como una tarea pesada.",
+          "El destello del reloj es tan útil que muchas veces compensa gastar la batería en él y olvidarse del resto de aplicaciones. Además, los objetivos secundarios de cada nivel a veces te destripan las soluciones antes de que puedas descubrirlas por ti mismo. Si el objetivo te dice que uses una máquina concreta para distraer a los monstruos, ya no hay descubrimiento ni ingenio: solo tienes que seguir la instrucción.",
+          "La aventura tiene 22 niveles y dura unas cinco horas y media, con una dificultad superior y el cooperativo como intentos de darle rejugabilidad. Pero, sinceramente, cuando el sigilo principal ya se hace repetitivo en la primera vuelta, no apetece repetirlo. El cooperativo compartiendo el control de Anne puede ser gracioso una vez, pero no salva el conjunto.",
+          "Veredicto",
+          "\"Tokyo Scramble\" tenía una premisa curiosa y alguna idea aprovechable, especialmente el uso del reloj, los distintos sentidos de los Zino y el cooperativo compartiendo el control de Anne. Pero todo está ejecutado con tan poco pulido que la experiencia se viene abajo: gráficos pobres, animaciones vergonzosas, rendimiento irregular, una historia que no consigue que te importen sus personajes y un sigilo basado en repetir hasta memorizar.",
+          "Que sea exclusivo de Nintendo Switch 2 no lo hace especial; al contrario, hace que sus fallos duelan más, porque no aprovecha la consola ni como escaparate técnico ni como juego. Y encima solo está en digital, sin edición física que puedas guardar en tu colección.",
+          "Para mí se queda en un 4 pelado sobre 10. No es injugable de principio a fin, pero sí es uno de esos lanzamientos que te hacen preguntarte cómo nadie frenó esto antes de sacarlo a la venta."
+        ]
+      }
+    }
+  },
+  {
     "id": "lollipop-chainsaw-repop-switch-2",
     "title": "Lollipop Chainsaw RePOP - Nintendo Switch 2 Edition",
     "year": 2026,
