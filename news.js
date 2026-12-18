@@ -28,27 +28,234 @@ const NEWS = [
   },
   {
     "id": "steam-winter-sale-2026",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "image": "https://i0.wp.com/gamebeacon.co/wp-content/uploads/2026/12/steam-winter-sale-2026-official-art-valve.jpg?fit=1080%2C590&ssl=1",
     "source": {
       "name": "Valve / Steamworks",
-      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=english"
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
     },
     "text": {
       "es": {
-        "title": "Hoy comienzan las rebajas de invierno de Steam",
+        "title": "Ya están disponibles las rebajas de invierno de Steam",
         "body": [
-          "Valve inicia sus descuentos de invierno este 17 de diciembre a las 19:00 (hora peninsular española). La promoción terminará el 4 de enero de 2027 a la misma hora y coincidirá con la votación de los Steam Awards."
+          "La campaña de Valve comenzó el 17 de diciembre y estará activa hasta el 4 de enero de 2027 a las 19:00 (hora peninsular española). Los jugadores pueden consultar los descuentos directamente en Steam."
         ]
       },
       "en": {
-        "title": "Steam Winter Sale starts today",
+        "title": "Steam Winter Sale is now live",
         "body": [
-          "Valve's winter discounts begin on December 17 at 10 a.m. Pacific and run until January 4, 2027 at the same time, alongside Steam Awards voting."
+          "Valve's sale began December 17 and runs until January 4, 2027 at 10 a.m. Pacific. Players can browse the discounts directly on Steam."
         ]
       }
     },
     "editionSize": 10
+  },
+  {
+    "id": "epic-sandrock-december-18",
+    "date": "2026-12-18",
+    "image": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/2x1_NSwitch_MyTimeAtSandrock.jpg",
+    "source": {
+      "name": "Epic Games Store / Vandal",
+      "url": "https://vandal.elespanol.com/noticia-amp/2026351037/ya-disponible-gratis-el-nuevo-juego-misterioso-de-epic-games-store-que-inaugura-los-juegos-gratuitos-diarios/"
+    },
+    "text": {
+      "es": {
+        "title": "My Time at Sandrock, gratis en Epic Games Store hasta las 17:00",
+        "body": [
+          "La promoción del RPG de construcción y exploración comenzó el 17 de diciembre. Puede reclamarse para PC hasta las 17:00 del 18 de diciembre, hora peninsular española. Después se activará el siguiente regalo navideño."
+        ]
+      },
+      "en": {
+        "title": "My Time at Sandrock is free on Epic Games Store until 4 p.m. UTC",
+        "body": [
+          "The building and exploration RPG became free to claim on December 17. PC players have until 4 p.m. UTC on December 18, when the next holiday giveaway begins."
+        ]
+      }
+    }
+  },
+  {
+    "id": "company-of-heroes-definitive-date",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/7YjvPhj-YOY/hqdefault.jpg",
+    "source": {
+      "name": "Relic Entertainment / Steam",
+      "url": "https://store.steampowered.com/news/app/4691270/view/693154906269286932"
+    },
+    "text": {
+      "es": {
+        "title": "Company of Heroes: Definitive Edition llegará el 11 de febrero de 2027",
+        "body": [
+          "Relic anunció el 17 de diciembre que la edición mejorada del clásico de estrategia incluirá las expansiones Opposing Fronts y Tales of Valor, mejoras visuales, controles modernizados y soporte de 64 bits."
+        ]
+      },
+      "en": {
+        "title": "Company of Heroes: Definitive Edition launches February 11, 2027",
+        "body": [
+          "On December 17, Relic confirmed the enhanced strategy classic will include Opposing Fronts and Tales of Valor, upgraded visuals, modernized controls and 64-bit support."
+        ]
+      }
+    }
+  },
+  {
+    "id": "stranger-than-heaven-prologue-demo",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/9ER340WZoxY/hqdefault.jpg",
+    "source": {
+      "name": "SEGA / Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/"
+    },
+    "text": {
+      "es": {
+        "title": "Stranger Than Heaven ya tiene una demo gratuita",
+        "body": [
+          "SEGA y RGG Studio publicaron el 17 de diciembre el prólogo jugable en PS5 y Xbox Series X|S. El progreso podrá trasladarse al juego completo, previsto para el 15 de enero de 2027. La demo para PC llegará coincidiendo con el lanzamiento."
+        ]
+      },
+      "en": {
+        "title": "Stranger Than Heaven gets a free playable prologue",
+        "body": [
+          "SEGA and RGG Studio released a playable prologue for PS5 and Xbox Series X|S on December 17. Progress can carry over to the full game, scheduled for January 15, 2027. The PC demo is due at launch."
+        ]
+      }
+    }
+  },
+  {
+    "id": "conscript-directors-cut-console",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/r9Byg6VbGQY/hqdefault.jpg",
+    "source": {
+      "name": "Team17",
+      "url": "https://www.team17.com/news/the-free-conscript-directors-cut-update"
+    },
+    "text": {
+      "es": {
+        "title": "CONSCRIPT: Director’s Cut se amplía a consolas y más tiendas de PC",
+        "body": [
+          "La actualización gratuita llegó el 17 de diciembre a consolas, GOG y Epic Games Store. La edición Director’s Cut ya estaba disponible en Steam, donde también se publica la versión 2.2."
+        ]
+      },
+      "en": {
+        "title": "CONSCRIPT: Director’s Cut expands to consoles and more PC stores",
+        "body": [
+          "The free update arrived on consoles, GOG and Epic Games Store on December 17. The Director’s Cut was already available on Steam, which also receives version 2.2."
+        ]
+      }
+    }
+  },
+  {
+    "id": "falcom-trails-horizon-ii-remakes",
+    "date": "2026-12-18",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-Beyond-Horizon-2-Ann_12-17-26-320x180.jpg",
+    "source": {
+      "name": "Falcom / Gematsu",
+      "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc"
+    },
+    "text": {
+      "es": {
+        "title": "Falcom anuncia Trails beyond the Horizon II",
+        "body": [
+          "Anunciado el 17 de diciembre, el nuevo JRPG cerrará el arco de Calvard y llegará a Japón en 2027 para PS5, Nintendo Switch 2 y PC. Falcom también ha anunciado remakes de Trails in the Sky the 3rd y Trails from Zero."
+        ]
+      },
+      "en": {
+        "title": "Falcom announces Trails beyond the Horizon II",
+        "body": [
+          "Announced December 17, the new JRPG concludes the Calvard arc and is scheduled for Japan in 2027 on PS5, Nintendo Switch 2 and PC. Falcom also announced remakes of Trails in the Sky the 3rd and Trails from Zero."
+        ]
+      }
+    }
+  },
+  {
+    "id": "toxic-crusaders-release-date",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/ejHpC3BkkvI/hqdefault.jpg",
+    "source": {
+      "name": "Retroware / Games Press",
+      "url": "https://www.gamespress.com/Toxic-Crusaders-Finally-Irradiates-Consoles-and-Steam-in-April"
+    },
+    "text": {
+      "es": {
+        "title": "Toxic Crusaders confirma su lanzamiento para el 1 de abril de 2027",
+        "body": [
+          "Retroware anunció el 17 de diciembre la fecha de su juego de lucha cooperativo para cuatro jugadores. Llegará a PS4, PS5, Xbox One, Xbox Series, Switch, Switch 2 y Steam."
+        ]
+      },
+      "en": {
+        "title": "Toxic Crusaders confirms April 1, 2027 release",
+        "body": [
+          "On December 17, Retroware announced the release date for its four-player cooperative beat ’em up, coming to PS4, PS5, Xbox One, Xbox Series, Switch, Switch 2 and Steam."
+        ]
+      }
+    }
+  },
+  {
+    "id": "nintendo-eshop-christmas-2026",
+    "date": "2026-12-18",
+    "image": "https://assets.nintendo.com/image/upload/c_fill%2Cw_1200/q_auto%3Abest/f_auto/dpr_2.0/store/software/switch2/70010000095417/1474ec0ae203ee7a392f89ad9cf9d630b7f2d13b1300c65d27e435a607c0bda5",
+    "source": {
+      "name": "Nintendo / HobbyConsolas",
+      "url": "https://www.hobbyconsolas.com/videojuegos/nintendo-lanza-las-ofertas-navidad-eshop-con-descuentos-como-resident-evil-requiem-50-ea-fc-27-ultimate-mitad-precio-ffvii-remake-por-10-euros_7074996_0.html"
+    },
+    "text": {
+      "es": {
+        "title": "Nintendo activa sus ofertas navideñas en la eShop",
+        "body": [
+          "Las ofertas iniciadas el 17 de diciembre incluyen juegos de Nintendo Switch y Switch 2. Hogwarts Legacy para Switch 2 figura a 17,99 € en España, un descuento del 70 %. Consulta los precios y fechas de cada promoción en la eShop."
+        ]
+      },
+      "en": {
+        "title": "Nintendo launches its holiday eShop sale",
+        "body": [
+          "The sale that started December 17 includes Nintendo Switch and Switch 2 games. Hogwarts Legacy for Switch 2 is listed at €17.99 in Spain, a 70% discount. Check the eShop for individual prices and end dates."
+        ]
+      }
+    }
+  },
+  {
+    "id": "gungrave-blood-heat-release",
+    "date": "2026-12-18",
+    "image": "https://image.gamebase.com.tw/gb_img/3/004/479/4479343.jpg",
+    "source": {
+      "name": "IGGYMOB / Gematsu",
+      "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027"
+    },
+    "text": {
+      "es": {
+        "title": "Gungrave G.O.R.E: Blood Heat confirma su fecha de lanzamiento",
+        "body": [
+          "El juego de acción reconstruido llegará el 25 de marzo de 2027 a PS5, Xbox Series X|S y PC. El anuncio del 17 de diciembre estuvo acompañado de un nuevo tráiler."
+        ]
+      },
+      "en": {
+        "title": "Gungrave G.O.R.E: Blood Heat confirms its release date",
+        "body": [
+          "The rebuilt action game arrives March 25, 2027 on PS5, Xbox Series X|S and PC. The December 17 announcement was accompanied by a new trailer."
+        ]
+      }
+    }
+  },
+  {
+    "id": "gamergy-madrid-2026-start",
+    "date": "2026-12-18",
+    "image": "https://www.ifema.es/gamergy/img/m/nos-vemos-2026---gamergy/mos-vemos-gamergy.webp",
+    "source": {
+      "name": "IFEMA Madrid",
+      "url": "https://www.ifema.es/gamergy"
+    },
+    "text": {
+      "es": {
+        "title": "GAMERGY 2026 abre sus puertas en Madrid",
+        "body": [
+          "Del 18 al 20 de diciembre, el pabellón 6 de IFEMA MADRID acoge torneos, competiciones de esports, actividades de videojuegos y encuentros con creadores de contenido."
+        ]
+      },
+      "en": {
+        "title": "GAMERGY 2026 opens in Madrid",
+        "body": [
+          "From December 18 to 20, IFEMA MADRID's Hall 6 hosts tournaments, esports competitions, gaming activities and creator meetups."
+        ]
+      }
+    }
   },
   {
     "id": "where-winds-meet-ray-tracing-december",
@@ -115,29 +322,6 @@ const NEWS = [
         "title": "Scream Operator launches on Steam on January 26",
         "body": [
           "In a press release sent to CriticGaming, Japhet Interactive and Level Up Gaming confirm their haunted attraction management game will launch on Windows and macOS on January 26, 2027. Players manage visitors, power, scares and ride upgrades. A free demo is available."
-        ]
-      }
-    }
-  },
-  {
-    "id": "falcom-trails-horizon-ii-remakes",
-    "date": "2026-12-17",
-    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-Beyond-Horizon-2-Ann_12-17-26-320x180.jpg",
-    "source": {
-      "name": "Falcom / Gematsu",
-      "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced"
-    },
-    "text": {
-      "es": {
-        "title": "Falcom anuncia Trails beyond the Horizon II y dos remakes",
-        "body": [
-          "La nueva entrega cerrará el arco de Calvard y llegará a Japón en 2027 para PS5, Switch 2 y PC. Falcom también ha confirmado remakes de Trails in the Sky the 3rd y Trails from Zero, todavía sin fecha de lanzamiento."
-        ]
-      },
-      "en": {
-        "title": "Falcom announces Trails beyond the Horizon II and two remakes",
-        "body": [
-          "The next entry concludes the Calvard arc and launches in Japan in 2027 for PS5, Switch 2 and PC. Falcom has also confirmed remakes of Trails in the Sky the 3rd and Trails from Zero, without release dates."
         ]
       }
     }
@@ -212,29 +396,6 @@ const NEWS = [
     }
   },
   {
-    "id": "epic-mystery-game-december-17",
-    "date": "2026-12-17",
-    "image": "https://i.ytimg.com/vi/9Ukl9fsj0-s/hqdefault.jpg",
-    "source": {
-      "name": "Epic Games Store / calendario de promociones",
-      "url": "https://store.epicgames.com/es-ES/free-games"
-    },
-    "text": {
-      "es": {
-        "title": "Epic Games Store prepara otro juego gratuito",
-        "body": [
-          "La segunda promoción misteriosa de Navidad se desbloquea el 17 de diciembre a las 17:00 (hora peninsular española), según el calendario de promociones, y está prevista durante 24 horas. Consulta la tienda para conocer el título disponible."
-        ]
-      },
-      "en": {
-        "title": "Epic Games Store prepares another free game",
-        "body": [
-          "The holiday promotion calendar lists the second mystery giveaway for December 17 at 16:00 UTC, with a 24-hour claim window. Check the store to discover the available title."
-        ]
-      }
-    }
-  },
-  {
     "id": "magical-girl-witch-trials-localization-delay",
     "date": "2026-12-17",
     "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76833-header.jpg",
@@ -276,29 +437,6 @@ const NEWS = [
         "title": "DokeV showcases new gameplay and targets 2028",
         "body": [
           "Pearl Abyss released a development video on December 16 showing Korean-inspired environments, combat alongside Dokebi creatures and open-world activities. The studio is targeting a 2028 release."
-        ]
-      }
-    }
-  },
-  {
-    "id": "stranger-than-heaven-special-show",
-    "date": "2026-12-17",
-    "image": "https://i.ytimg.com/vi/vBXkYqZRIm0/hqdefault.jpg",
-    "source": {
-      "name": "SEGA / RGG Studio",
-      "url": "https://ryu-ga-gotoku.com/asia_en/info/detail/004853.html"
-    },
-    "text": {
-      "es": {
-        "title": "Stranger Than Heaven tendrá hoy una presentación especial",
-        "body": [
-          "SEGA y RGG Studio han programado una emisión a las 15:00 de este 17 de diciembre (hora peninsular española), con novedades importantes sobre el juego. Su lanzamiento está previsto para el 15 de enero de 2027."
-        ]
-      },
-      "en": {
-        "title": "Stranger Than Heaven gets a special showcase today",
-        "body": [
-          "SEGA and RGG Studio have scheduled a December 17 broadcast at 6 a.m. Pacific, promising major announcements ahead of the January 15, 2027 launch."
         ]
       }
     }
