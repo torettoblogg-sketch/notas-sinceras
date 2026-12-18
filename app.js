@@ -875,6 +875,7 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
       const trailerTitle = item.trailerTitle?.[lang] || item.trailerTitle?.es || t("review.trailer");
       const trailer = el("div", "review-trailer");
       const frame = document.createElement("iframe");
+      frame.loading = "lazy";
       frame.src = `https://www.youtube.com/embed/${trailerId}`;
       frame.title = trailerTitle;
       frame.setAttribute("allowfullscreen", "");
@@ -999,8 +1000,10 @@ function renderList() {
       row.classList.add("has-cover");
       const cover = document.createElement("img");
       cover.className = "cover";
-      cover.src = game.image;
       cover.alt = "";
+      cover.loading = "lazy";
+      cover.decoding = "async";
+      cover.src = game.image;
       if (game.coverPosition) cover.style.objectPosition = game.coverPosition;
       button.append(cover);
     }
@@ -1404,8 +1407,9 @@ function openReview(game, opener) {
   if (game.image) {
     const cover = document.createElement("img");
     cover.className = "review-cover";
-    cover.src = game.image;
     cover.alt = "";
+    cover.decoding = "async";
+    cover.src = game.image;
     if (game.coverPosition) cover.style.objectPosition = game.coverPosition;
     head.append(cover);
   }
@@ -1453,6 +1457,7 @@ function openReview(game, opener) {
   if (trailerId) {
     const trailer = el("div", "review-trailer");
     const frame = document.createElement("iframe");
+    frame.loading = "lazy";
     frame.src = `https://www.youtube.com/embed/${trailerId}`;
     frame.title = `${game.title} · ${t("review.trailer")}`;
     frame.setAttribute("allowfullscreen", "");
@@ -1476,10 +1481,10 @@ function openReview(game, opener) {
       (slots.get(index) || []).forEach(src => {
         const photo = document.createElement("img");
         photo.className = "review-photo";
-        photo.src = src;
         photo.alt = game.title;
         photo.loading = "lazy";
         photo.decoding = "async";
+        photo.src = src;
         body.append(photo);
       });
     });
