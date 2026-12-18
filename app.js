@@ -36,6 +36,7 @@ const PREVIEWS = [
           "Pues lo cierto es que no pinta muy bien. Cuando vi que era un supuesto AAA, pensé que este juego se la va a pegar en su salida.",
           "Tanto los personajes como los enemigos son repetitivos y feos, el combate es malo y ortopédico y los objetivos resultan confusos…",
           "No sé qué puede aportar este juego de cara a 2027, teniendo otras posibles propuestas como Back 4 Blood 2.",
+          "Si no cambia mucho de aquí a su lanzamiento, Nightholme podría convertirse en una de las grandes decepciones de 2027.",
           "Dicho todo esto… Pruébalo tú mismo en su beta cerrada y opina."
         ]
       },
@@ -48,6 +49,7 @@ const PREVIEWS = [
           "The truth is, it doesn't look very promising. When I saw that it was supposedly a AAA game, I thought this game was going to flop at launch.",
           "Both the characters and the enemies are repetitive and ugly, the combat is bad and clunky, and the objectives are confusing…",
           "I don't know what this game can bring to the table in 2027, with other possible offerings such as Back 4 Blood 2.",
+          "Unless it changes significantly before launch, Nightholme could become one of the biggest disappointments of 2027.",
           "That said… Try it yourself in the closed beta and make up your own mind."
         ]
       }
