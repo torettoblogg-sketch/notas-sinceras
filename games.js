@@ -1,5 +1,67 @@
 const GAMES = [
   {
+    "id": "lollipop-chainsaw-repop-switch-2",
+    "title": "Lollipop Chainsaw RePOP - Nintendo Switch 2 Edition",
+    "year": 2026,
+    "developer": "Dragami Games",
+    "platforms": "Nintendo Switch 2",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "action"
+    ],
+    "aka": "lollipop chainsaw repop juliet starling hack and slash",
+    "image": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/lollipopchainsawrepopnintendoswitch2edition/16x9_LOLLIPOPCHAINSAWRePOPNintendoSwitch2Edition_image1600w.jpg",
+    "coverPosition": "center",
+    "photos": [
+      "https://pbs.twimg.com/media/G5s294mbgAAKy-_.jpg",
+      "https://videogamesplus.ca/cdn/shop/files/lollipop-chainsaw-repop-nintendo-switch-2-edition-multilanguage-900147.3_1494x840.jpg?v=1767979498",
+      "https://repop.lollipopchainsaw.com/en/img/system/scr_weapon.jpg",
+      "https://repop.lollipopchainsaw.com/en/img/story/img3.jpg",
+      "https://image.gamer.ne.jp/news/2026/20260109/0003de7a482fa2d272e70cb251b4bf127bfa/o/3.jpg"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=khhPiMuBFH4",
+    "scores": {
+      "innovation": 5,
+      "graphics": 7,
+      "sound": 5,
+      "story": 6,
+      "gameplay": 7
+    },
+    "text": {
+      "es": {
+        "review": [
+          "Si te gustan los juegos raros, gamberros y con personalidad, seguro que alguna vez te has fijado en \"Lollipop Chainsaw\". Yo he jugado a su edición para Nintendo Switch 2, lanzada el 28 de mayo de 2026, y te adelanto que Juliet Starling sigue siendo tan divertida como siempre, aunque el paso del tiempo se nota demasiado en algunos apartados.",
+          "En España, la edición digital salió por 49,99 euros. Si ya tenías la versión de Nintendo Switch, puedes actualizarla con el paquete de mejora por 4,99 euros. En físico no tuvimos una edición española normal como tal: la versión que se encuentra en tiendas como GAME es la de Limited Run Games de importación, que ahora mismo puede verse por 89,99 euros, aunque su precio original fue de 59,99 dólares. Incluye un libro de arte de más de 48 páginas dentro de la caja y, esto para mí es muy importante, viene en cartucho completo. El cartucho contiene el juego de Nintendo Switch y la mejora de Nintendo Switch 2, así que no dependes de una descarga obligatoria para conservarlo en tu estantería.",
+          "Innovación",
+          "Aquí tengo que ser claro contigo: \"Lollipop Chainsaw RePOP - Nintendo Switch 2 Edition\" no innova prácticamente nada. Es una remasterización del juego de 2012 creado por Grasshopper Manufacture, con Goichi Suda, Suda51, y James Gunn detrás de aquella locura original. La propuesta sigue siendo única, porque no hay muchos juegos en los que una animadora decapite zombis con una motosierra mientras lleva la cabeza viva de su novio colgando del cinturón, pero esa originalidad ya estaba en el juego original.",
+          "Las novedades de RePOP son el modo RePOP, con efectos visuales de colores, corazones y arcoíris en lugar de tanta sangre, el sistema Chain Hit Hunting, que acelera los ataques cuando encadenas golpes, el disparo automático del Chainsaw Blaster, más trajes y algunas mejoras de calidad de vida. La edición de Nintendo Switch 2 añade el modo Gun Shooting Mode, una especie de minijuego arcade de disparos por oleadas que se desbloquea al terminar el modo Original o el modo RePOP y que puede jugarse con el control tipo ratón de los Joy-Con 2.",
+          "Está bien como extra, pero no cambia la experiencia principal. Si ya jugaste al original o a la versión de Nintendo Switch, no vas a encontrar una aventura nueva, sino el mismo juego con mejor rendimiento y un modo adicional. Por eso, en innovación se queda corto.",
+          "Gráficos",
+          "En Nintendo Switch 2, el juego por fin se mueve como debería en una consola de Nintendo. La resolución se ha aumentado hasta Full HD, la calidad gráfica ha mejorado y funciona a 60 fps tanto en modo televisor como en modo portátil. Comparado con la versión de Nintendo Switch, que iba a 30 fps y sufría caídas, problemas de texturas y una fluidez bastante pobre, el salto es evidente.",
+          "El colorido sigue siendo una de sus mayores virtudes. Todo es rosa, exagerado, brillante y con ese estilo pop que hace que cada combate parezca una viñeta de cómic pasada de vueltas. Juliet, los zombis, los jefes y los escenarios tienen mucha personalidad, y el modo RePOP refuerza todavía más esa estética con corazones, estrellas y efectos de colores.",
+          "Pero no te voy a engañar: sigue siendo un juego de 2012 con una capa de pintura nueva. Algunos modelados, texturas y animaciones se ven antiguos, y hay momentos en los que la imagen no es tan limpia como debería. La cámara también puede jugarte malas pasadas y dejarte vendido cuando tienes enemigos alrededor. Aun así, para mí esta es la mejor forma de jugarlo en Nintendo, porque los 60 fps le sientan de maravilla y hacen que la acción se sienta mucho más ágil.",
+          "Sonido",
+          "El apartado sonoro es donde más se nota lo que se ha perdido por el camino. El juego tiene textos en español, pero no doblaje al castellano, así que tendrás que jugarlo con voces en inglés. Las interpretaciones mantienen ese tono absurdo y pasado de vueltas que le sienta tan bien a la historia, y los efectos de la motosierra, los gritos y los golpes siguen siendo muy satisfactorios.",
+          "El problema está en la música. Gran parte de las canciones licenciadas del original desaparecieron por problemas de derechos y fueron sustituidas por temas nuevos. Se echan mucho de menos canciones como \"Hey Mickey\", \"You Spin Me Round\" o \"Cherry Bomb\", que formaban parte de la identidad del juego y hacían que algunos momentos fueran inolvidables. La nueva banda sonora intenta mantener el espíritu rockero y desenfadado, pero para mí no tiene la misma fuerza ni se te queda grabada de la misma manera.",
+          "Esto afecta especialmente a los jefes, porque cada uno representa un estilo musical distinto y en el original la música ayudaba muchísimo a definirlos. Aquí siguen teniendo carisma, pero han perdido parte de su personalidad. Es una lástima, porque en un juego tan musical como este, cambiar la banda sonora es casi como cambiarle el alma.",
+          "Historia",
+          "La historia es sencilla, absurda y muy divertida si entras en su juego. Juliet Starling cumple 18 años, va a reunirse con su novio Nick y descubre que su instituto, San Romero, ha sido invadido por zombis. Juliet pertenece a una familia de cazadores de zombis, así que saca su motosierra y se pone a repartir justicia. Cuando Nick es mordido, ella le corta la cabeza y realiza un ritual para mantenerlo vivo, y a partir de ahí lo lleva colgando del cinturón mientras avanza por el instituto y sus alrededores.",
+          "No esperes una historia profunda ni giros que te dejen pensando durante días. Lo que te ofrece es humor negro, diálogos gamberros, personajes exagerados y situaciones cada vez más locas. Juliet tiene mucho carisma y Nick funciona muy bien como contrapunto, porque está viviendo la peor experiencia de su vida mientras ella se lo toma casi como un día normal de trabajo.",
+          "La campaña dura unas cinco o seis horas, así que se hace corta, sobre todo si la comparas con lo que cuesta la edición física de importación. Tiene rejugabilidad si quieres mejorar puntuaciones, desbloquear trajes, completar desafíos o probar dificultades superiores, pero la historia principal se termina demasiado pronto. Aun así, si te gusta el humor de Suda51 y James Gunn, te vas a reír más de una vez.",
+          "Gameplay",
+          "Jugablemente, \"Lollipop Chainsaw RePOP - Nintendo Switch 2 Edition\" es un hack and slash directo y muy entretenido. Avanzas por escenarios lineales, te enfrentas a hordas de zombis, encadenas combos con la motosierra, usas patadas de animadora para aturdir enemigos y rematas a varios zombis a la vez para conseguir mejores recompensas. El sistema Chain Hit Hunting hace que, cuanto más encadenes golpes, más rápida se vuelva Juliet, y eso le da un ritmo muy agradable a los combates.",
+          "También tienes el Chainsaw Blaster para disparar a distancia, mejoras que comprar en las tiendas, nuevos combos, trajes, música, arte y hasta 30 trajes con 750 combinaciones posibles entre ropa, colores de pelo y motosierras. Además, el juego mezcla la acción con minijuegos y situaciones absurdas, como arrasar zombis con una cosechadora, jugar al baloncesto con cabezas o participar en secuencias de béisbol. Esa variedad ayuda a que no todo sea pulsar botones sin pensar.",
+          "Pero también tiene problemas claros. El combate puede volverse repetitivo, la cámara a veces te deja en mala posición, algunas cajas de impacto no son todo lo precisas que deberían y los puntos de control podrían estar mejor repartidos. Los eventos de tiempo rápido y algunas fases especiales tampoco han envejecido especialmente bien. No es un juego difícil de dominar, pero tampoco tiene la profundidad de los grandes hack and slash.",
+          "El modo Gun Shooting Mode es un añadido curioso y el control tipo ratón de los Joy-Con 2 funciona bien para apuntar, pero es un extra menor. No justifica por sí solo la compra si ya tenías otra versión. Lo que sí justifica esta edición es jugar por fin a 60 fps en Nintendo y tenerlo en cartucho completo si eres coleccionista.",
+          "Veredicto",
+          "\"Lollipop Chainsaw RePOP - Nintendo Switch 2 Edition\" es la mejor versión para jugar en Nintendo, con Full HD, 60 fps en televisor y portátil, mejor rendimiento que en Nintendo Switch y una edición física en cartucho completo que, como coleccionista, valoro muchísimo. Juliet sigue siendo carismática, la historia es una locura divertida y el combate, sin ser profundo, entretiene mucho.",
+          "Pero también es una remasterización conservadora de un juego corto y repetitivo, con una cámara mejorable, problemas de precisión en algunos momentos y una banda sonora que ha perdido gran parte de las canciones que hacían especial al original. Si eres fan de Juliet o te gustan los hack and slash gamberros, te lo vas a pasar bien. Si buscas una aventura larga, innovadora y pulida al nivel de los grandes del género, probablemente te sepa a poco.",
+          "Para mí se queda en un 6 sobre 10: un juego de culto con mucho encanto, pero también con demasiadas costuras visibles para darle una nota más alta."
+        ]
+      }
+    }
+  },
+  {
     "id": "helldivers-2",
     "title": "Helldivers 2",
     "year": 2024,
