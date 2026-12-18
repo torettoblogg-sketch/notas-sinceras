@@ -9,6 +9,7 @@ function generateEditorial(games,previews,sitemap) {
  const prefix=(lang,kind)=>`/${lang==="en"?"en/":""}${kind}/`, route=(lang,kind,id)=>prefix(lang,kind)+(id?id+"/":"");
  const num=(v,l)=>v.toLocaleString(l==="es"?"es-ES":"en-US",{minimumFractionDigits:1,maximumFractionDigits:2});
  const rInvalid=entity=>entity.reviewRating&&(!Number.isFinite(entity.reviewRating.ratingValue)||entity.reviewRating.ratingValue<0||entity.reviewRating.ratingValue>10);
+ const description=(v,max=160)=>{const t=String(v??"").replace(/\s+/g," ").trim();if(t.length<=max)return t;const cut=t.slice(0,max-1),i=cut.lastIndexOf(" ");return (i>max-40?cut.slice(0,i):cut).replace(/[.,;:!?]+$/,"")+"…"};
  const rating=g=>{const values=params.map(k=>g.scores?.[k]).filter(Number.isFinite);return values.length?values.reduce((a,b)=>a+b,0)/values.length:null};
  const photo=(v,alt,cl="review-photo")=>safe(v)?`<img class="${cl}" src="${esc(safe(v))}" alt="${esc(alt)}" loading="lazy" style="max-width:100%;height:auto">`:"";
  const trailer=(v,title)=>{if(!safe(v))return "";try{let u=new URL(v),id=u.hostname==="youtu.be"?u.pathname.slice(1):u.searchParams.get("v")||u.pathname.match(/^\/embed\/([^/]+)/)?.[1];if(!/^[\w-]{11}$/.test(id||""))return `<p><a href="${esc(safe(v))}">${esc(title)}</a></p>`;return `<h2 class="comments-title">${esc(title)}</h2><div class="review-trailer"><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}" title="${esc(title)}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`}catch{return ""}};
@@ -28,7 +29,7 @@ function generateEditorial(games,previews,sitemap) {
    const listTitle=kind==="analisis"?(en?"Video game reviews":"Análisis de videojuegos"):(en?"Video game previews":"Previews de videojuegos");
    const links=data.map(x=>`<li style="margin:.85rem 0"><a href="${route(l,kind,x.id)}">${esc(kind==="analisis"?x.title:(x.text[l]||x.text.es).title)}</a>${kind==="analisis"&&rating(x)!==null?` · ${num(rating(x),l)}/10`:""}</li>`).join("");
    put(l,kind,"",listTitle,listTitle+" · CriticGaming",`<h1>${esc(listTitle)}</h1><ul>${links}</ul>`);
-   for(const x of data){const copy=x.text[l]||x.text.es;if(!copy)throw Error("Missing editorial text "+x.id);const isReview=kind==="analisis",title=isReview?`${x.title} — ${en?"Review":"Análisis"}`:copy.title, p=route(l,kind,x.id), head=`<nav aria-label="${en?"Breadcrumb":"Ruta de navegación"}"><p><a href="${prefix(l,kind)}">${esc(listTitle)}</a> › <span aria-current="page">${esc(title)}</span></p></nav><article><h1 style="font-size:clamp(2rem,5vw,3rem);line-height:1.12">${esc(title)}</h1>`, desc=(isReview?(copy.verdict||copy.review?.[0]):copy.body?.[0])||title;
+   for(const x of data){const copy=x.text[l]||x.text.es;if(!copy)throw Error("Missing editorial text "+x.id);const isReview=kind==="analisis",title=isReview?`${x.title} — ${en?"Review":"Análisis"}${x.playedOn?` ${en?"on":"en"} ${x.playedOn}`:""}`:copy.title, p=route(l,kind,x.id), head=`<nav aria-label="${en?"Breadcrumb":"Ruta de navegación"}"><p><a href="${prefix(l,kind)}">${esc(listTitle)}</a> › <span aria-current="page">${esc(title)}</span></p></nav><article><h1 style="font-size:clamp(2rem,5vw,3rem);line-height:1.12">${esc(title)}</h1>`, desc=isReview?`${title}. ${copy.verdict||copy.review?.[0]||""}`:(copy.body?.[0]||title);
     let body=head, ld;
     if(isReview){const r=rating(x);body+=`<p class="review-kicker">${esc(x.developer)} · ${esc(x.year)} · ${esc(x.platforms)}</p>${x.playedOn?`<p class="review-kicker">${en?"Reviewed on":"Analizado en"} ${esc(x.playedOn)}</p>`:""}${photo(x.image,x.title,"review-cover")}${copy.verdict?`<p class="review-verdict">${esc(copy.verdict)}</p>`:""}${r!==null?`<p class="review-score">${num(r,l)}/10</p>`:""}<ul class="breakdown">${params.map((k,i)=>Number.isFinite(x.scores?.[k])||x.unscored?.includes(k)?`<li class="breakdown-row"><span>${labels[l][i]}</span><span>${Number.isFinite(x.scores?.[k])?num(x.scores[k],l):"—"}</span></li>`:"").join("")}</ul>`;
      if(x.metacritic){const m=x.metacritic;body+=`<section class="metacritic"><p><a href="${esc(safe(m.url))}">Metacritic (${esc(m.platform)})</a></p><p>${en?"Critics":"Crítica"}: ${m.critic!=null?esc(m.critic)+"/100":en?"Not verified":"Pendiente de verificar"}</p><p>${en?"Users":"Usuarios"}: ${m.user!=null?esc(m.user)+"/10":en?"Not verified":"Pendiente de verificar"}</p></section>`}
@@ -39,7 +40,8 @@ function generateEditorial(games,previews,sitemap) {
     const breadcrumb={"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:listTitle,item:origin+prefix(l,kind)},{"@type":"ListItem",position:2,name:title,item:origin+p}]};
     const {"@context":context,...entity}=ld;
     if(isReview&&rInvalid(entity))throw Error("Invalid review rating "+x.id);
-    put(l,kind,x.id,title,desc.slice(0,160),body+"</article>",{"@context":context,"@graph":[entity,breadcrumb]},x.image,isReview?null:x.date);
+    if(isReview){const tags=new Set(x.genres||[]);const related=games.filter(g=>g.id!==x.id).map(g=>({g,score:(g.genres||[]).filter(t=>tags.has(t)).length*3+(x.playedOn&&g.playedOn===x.playedOn?1:0)})).filter(v=>v.score>0).sort((a,b)=>b.score-a.score).slice(0,4);if(related.length)body+=`<section aria-label="${en?"Related reviews":"Análisis relacionados"}"><h2>${en?"Related reviews":"Análisis relacionados"}</h2><ul>${related.map(({g})=>`<li><a href="${route(l,"analisis",g.id)}">${esc(g.title)}${g.playedOn?` — ${esc(g.playedOn)}`:""}</a></li>`).join("")}</ul></section>`;}
+    put(l,kind,x.id,title,description(desc),body+"</article>",{"@context":context,"@graph":[entity,breadcrumb]},x.image,isReview?null:x.date);
    }
   }
  }
@@ -47,7 +49,7 @@ function generateEditorial(games,previews,sitemap) {
  output["sitemap.xml"]=sitemap.replace(/^\s*<url><loc>https:\/\/criticgaming\.com\/(?:en\/)?(?:analisis|previews)\/[^<]*<\/loc>(?:<lastmod>[^<]*<\/lastmod>)?<\/url>\s*$/gm,"").replace("</urlset>",entries.join("\n")+"\n</urlset>");
  const locations=Array.from(output["sitemap.xml"].matchAll(/<loc>([^<]+)<\/loc>/g),m=>m[1]);
  if(new Set(locations).size!==locations.length)throw Error("Duplicate sitemap URL");
- for(const file of Object.keys(output)){if(file==="sitemap.xml")continue;const url=origin+"/"+file.replace(/index\.html$/,"");if(!locations.includes(url))throw Error("Missing editorial URL from sitemap: "+url);}
+ for(const file of Object.keys(output)){if(file==="sitemap.xml")continue;const url=origin+"/"+file.replace(/index\.html$/,"");if(!locations.includes(url))throw Error("Missing editorial URL from sitemap: "+url);if(!output[file].includes(`<link rel="canonical" href="${url}">`))throw Error("Missing canonical: "+url);}
  return output;
 }
 const games=vm.runInNewContext(fs.readFileSync("games.js","utf8")+"\nGAMES",Object.create(null),{timeout:1000});
