@@ -14,6 +14,46 @@ const LANG_KEY = "notas-sinceras-lang";
 // Avances editoriales bilingües; mismo formato de contenido que NEWS, sin notas finales.
 const PREVIEWS = [
   {
+    "id": "nightholme-first-impressions",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/EvGTQ5ofnbw/hqdefault.jpg",
+    "trailer": "https://www.youtube.com/watch?v=EvGTQ5ofnbw",
+    "trailerTitle": {
+      "es": "Tráiler oficial de anuncio",
+      "en": "Official announcement trailer"
+    },
+    "source": {
+      "name": "Studio Ellipsis · Steam",
+      "url": "https://store.steampowered.com/app/4108680/Nightholme/"
+    },
+    "text": {
+      "es": {
+        "title": "Nightholme — Primeras impresiones",
+        "body": [
+          "Hoy os traemos la preview de Nightholme.",
+          "Nightholme es un juego multijugador de extracción que nos pone en la piel de un personaje que puede convertirse en monstruo para poder acabar la partida.",
+          "Dicho esto, ¿qué tal el juego?",
+          "Pues lo cierto es que no pinta muy bien. Cuando vi que era un supuesto AAA, pensé que este juego se la va a pegar en su salida.",
+          "Tanto los personajes como los enemigos son repetitivos y feos, el combate es malo y ortopédico y los objetivos resultan confusos…",
+          "No sé qué puede aportar este juego de cara a 2027, teniendo otras posibles propuestas como Back 4 Blood 2.",
+          "Dicho todo esto… Pruébalo tú mismo en su beta cerrada y opina."
+        ]
+      },
+      "en": {
+        "title": "Nightholme — First impressions",
+        "body": [
+          "Today we bring you our Nightholme preview.",
+          "Nightholme is a multiplayer extraction game in which we play a character who can transform into a monster to complete the run.",
+          "So, how is the game?",
+          "The truth is, it doesn't look very promising. When I saw that it was supposedly a AAA game, I thought this game was going to flop at launch.",
+          "Both the characters and the enemies are repetitive and ugly, the combat is bad and clunky, and the objectives are confusing…",
+          "I don't know what this game can bring to the table in 2027, with other possible offerings such as Back 4 Blood 2.",
+          "That said… Try it yourself in the closed beta and make up your own mind."
+        ]
+      }
+    }
+  },
+  {
     "id": "luna-abyss-first-impressions",
     "date": "2026-12-16",
     "image": "https://i.ytimg.com/vi/tUm25qcTYOA/maxresdefault.jpg",
