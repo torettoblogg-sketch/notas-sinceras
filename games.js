@@ -1,5 +1,71 @@
 const GAMES = [
   {
+    "id": "kena-bridge-of-spirits-switch-2",
+    "title": "Kena: Bridge of Spirits",
+    "year": 2026,
+    "developer": "Ember Lab",
+    "platforms": "Nintendo Switch 2",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "kena bridge of spirits rot aventura ember lab",
+    "image": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kenabridgeofspirits/16x9KenaBridgeOfSpirits.jpg",
+    "coverPosition": "center",
+    "photos": [
+      "https://multiplayer.net-cdn.it/thumbs/images/2026/03/28/kena_bridges_of_spirits_screenshot_switch_2_2_jpg_800x0_crop_upscale_q85.jpg",
+      "https://gamingtrend.com/content/images/2026/03/d84b6537-d9de-4876-95c3-d9e0aa8d864f.jpg",
+      "https://i3.gamebiz.jp/media/4394d81b-075b-4ba3-ac45-ec97bdb11ca1.jpg",
+      "https://media.vandal.net/m/3-2026/19/20263191711838_1.jpg",
+      "https://i.blogs.es/7d754e/jizokidsceneimage2/840_560.jpeg"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=gIe-lvI2vzU",
+    "scores": {
+      "innovation": 7,
+      "graphics": 8,
+      "sound": 9,
+      "story": 8,
+      "gameplay": 8
+    },
+    "text": {
+      "es": {
+        "review": [
+          "Si te gustan las aventuras de acción con exploración, puzles, combates exigentes y un apartado artístico que parece sacado de una película de animación, tienes que darle una oportunidad a \"Kena: Bridge of Spirits\". Yo he jugado a su versión para Nintendo Switch 2, lanzada el 26 de marzo de 2026, y me ha parecido una aventura preciosa, emotiva y mucho más desafiante de lo que aparenta.",
+          "En España salió en la Nintendo eShop por 39,99 euros, aunque durante el lanzamiento estuvo rebajado a 31,99 euros hasta el 2 de abril de 2026. Ocupa 13,3 GB e incluye todo el contenido posterior al lanzamiento: el DLC Anniversary, con las piedras de encantamiento, las Pruebas de Guía Espiritual, trajes para Kena y mejoras de accesibilidad, además del modo Nueva Partida Plus.",
+          "Innovación",
+          "\"Kena: Bridge of Spirits\" no inventa un género nuevo y, si has jugado a aventuras como \"The Legend of Zelda\" o a otros juegos de acción en tercera persona, reconocerás muchas de sus ideas. Exploras zonas conectadas, resuelves puzles ambientales, desbloqueas habilidades, mejoras a tu personaje y te enfrentas a jefes que te obligan a aprender sus patrones.",
+          "Donde sí tiene personalidad propia es en los Rot, esos pequeños espíritus negros que te acompañan durante toda la aventura. No están ahí solo para que digas que son adorables, aunque lo son, sino que forman parte de la exploración y del combate. Te ayudan a mover objetos, activar mecanismos, despejar caminos, aturdir enemigos, atacar en grupo y curarte en los momentos más complicados.",
+          "La versión de Nintendo Switch 2 no añade mecánicas nuevas pensadas para la consola. No aprovecha el giroscopio para apuntar con el arco ni el modo ratón de los Joy-Con 2, y eso me parece una oportunidad perdida. A cambio, sí llega completa, con el DLC Anniversary y la Nueva Partida Plus incluidos desde el principio. No es una versión revolucionaria, pero sí es la forma más completa de jugarlo en una consola de Nintendo.",
+          "Gráficos",
+          "Visualmente, \"Kena: Bridge of Spirits\" sigue siendo una maravilla. Ember Lab venía del mundo de la animación y se nota en cada escena: los personajes parecen sacados de una película, las expresiones están muy cuidadas, los escenarios están llenos de vegetación y color, y las cinemáticas tienen una calidad que todavía impresiona.",
+          "En Nintendo Switch 2, el juego funciona a 30 fps tanto en modo televisor como en modo portátil. No hay modo rendimiento ni opción a 60 fps. En televisor parte de una resolución interna de 864p y usa reescalado DLSS para construir la imagen final, mientras que en portátil parte de 540p nativos antes del reescalado. Digital Foundry también señaló recortes en la densidad de la vegetación frente a PlayStation 4 y cierta inestabilidad de la imagen cuando la cámara se mueve o aparecen muchos detalles finos.",
+          "Te lo digo claro: no es la versión más potente ni la más limpia. Si lo comparas con PlayStation 5, notarás menos resolución, menos fluidez y algunos recortes. Pero también te digo que, jugando, la dirección artística aguanta el tipo de sobra. Los bosques, las aldeas abandonadas, la corrupción y los Rot siguen viéndose preciosos, sobre todo en modo portátil, donde la pantalla más pequeña disimula mejor los recortes.",
+          "Para mí, el problema no es que se vea mal, porque no se ve mal. El problema es que podría haberse aprovechado más Nintendo Switch 2. Un modo a 40 fps o a 60 fps, aunque fuera con más recortes, habría ayudado mucho en un juego donde esquivar, bloquear y contraatacar en el momento justo es tan importante.",
+          "Sonido",
+          "El apartado sonoro es uno de los puntos más fuertes del juego. La banda sonora de Jason Gallaty mezcla temas ambientales tranquilos con sonidos e instrumentos de inspiración balinesa, y encaja perfectamente con el tono espiritual de la aventura. Cuando exploras, la música te envuelve sin imponerse. Cuando llega un combate importante, gana fuerza y acompaña la tensión sin tapar lo que está pasando en pantalla.",
+          "El juego tiene textos en español, pero las voces están en inglés, así que no hay doblaje al castellano de España. Es una pena, porque las cinemáticas tienen mucho peso emocional y escucharlas en nuestro idioma habría ayudado a conectar todavía más con Kena y con los espíritus a los que ayuda.",
+          "Aun así, las interpretaciones en inglés están bien y los efectos de sonido cumplen de sobra: los Rot, la corrupción, el bastón, el arco y los enemigos tienen presencia sin resultar molestos. Es un apartado que no busca lucirse a base de ruido, sino crear atmósfera, y lo consigue.",
+          "Historia",
+          "La historia te pone en la piel de Kena, una joven guía espiritual que llega a una aldea abandonada en busca del Santuario de la Montaña. Por el camino descubre que muchos espíritus están atrapados por la corrupción y que necesita ayudarles a encontrar la paz para poder seguir avanzando.",
+          "No es una historia llena de giros imposibles ni de explicaciones complicadas. Es sencilla, emotiva y muy fácil de seguir. Cada zona importante gira alrededor de un espíritu o de un conflicto del pasado, y poco a poco vas entendiendo qué ocurrió en la aldea y por qué todo quedó cubierto por la corrupción.",
+          "A mí me funcionó porque no intenta ser más grande de lo que es. Habla del duelo, de la culpa, de aprender a soltar y de ayudar a otros a descansar, y lo hace con una sensibilidad que encaja muy bien con su aspecto de película de animación. Los Rot aportan el toque tierno y divertido que evita que la aventura se vuelva demasiado triste.",
+          "La campaña principal dura unas diez horas. Si te dedicas a buscar los 100 Rot, completar desafíos, encontrar coleccionables y desbloquear trajes y sombreros, puedes alargarla bastante más. Además, la Nueva Partida Plus te permite empezar otra vez conservando habilidades y enfrentándote a combates más duros, así que tienes motivos para volver si te quedas con ganas de más.",
+          "Gameplay",
+          "Jugablemente, \"Kena: Bridge of Spirits\" mezcla exploración, plataformas, puzles y combates en tercera persona. Kena puede atacar con su bastón, bloquear, hacer parry, esquivar, usar un arco espiritual y apoyarse en los Rot para resolver situaciones o salir de un apuro.",
+          "No te dejes engañar por su aspecto adorable: los combates pueden ser bastante duros. Los enemigos son agresivos, los jefes exigen paciencia y aprender patrones, y curarte depende de usar bien a los Rot en el momento adecuado. Si entras en una pelea pulsando botones sin pensar, lo vas a pasar mal.",
+          "El diseño de niveles está muy bien pensado. Las primeras zonas son más guiadas, pero poco a poco se abren y esconden secretos, Rot, coleccionables y caminos secundarios. El viaje rápido ayuda a volver atrás cuando consigues una habilidad nueva, y los puzles suelen estar bien integrados en el entorno, sin romper el ritmo.",
+          "También tiene sus fallos. El sistema de fijado de objetivos es automático y no siempre elige al enemigo que tú quieres, algo que puede desesperarte cuando hay varios rivales alrededor. La cámara tampoco ayuda siempre en espacios estrechos. Y como ya te he dicho, la ausencia de giroscopio para el arco es una oportunidad perdida en Nintendo Switch 2.",
+          "El árbol de habilidades es sencillo, con 14 mejoras para Kena y solo 4 mejoras directas para los Rot. No es un juego de construir personajes complejos ni de pasarte horas en menús. Su gracia está en explorar, encontrar Rot, mejorar poco a poco y dominar un combate que exige más de lo que parece.",
+          "Veredicto",
+          "\"Kena: Bridge of Spirits\" en Nintendo Switch 2 es una aventura preciosa, emotiva y muy disfrutable. Tiene una dirección artística de película de animación, una banda sonora que te envuelve, una historia sencilla pero con corazón, unos Rot adorables que de verdad sirven para jugar y unos combates mucho más exigentes de lo que su aspecto sugiere.",
+          "Sus principales pegas están en la conversión: solo está en digital, no hay edición física para tu estantería, funciona a 30 fps sin modo rendimiento, parte de resoluciones internas bajas con reescalado y no aprovecha ni el giroscopio ni el modo ratón de los Joy-Con 2. Aun así, llega completo, con el DLC Anniversary y la Nueva Partida Plus incluidos, y se juega muy bien tanto en televisor como en portátil.",
+          "Para mí se queda en un 8 sobre 10. No es la versión técnicamente perfecta, pero sí es una aventura con alma que encaja de maravilla en Nintendo Switch 2 y que te recomiendo si te gustan los juegos de acción y exploración con encanto, puzles y jefes que te obligan a esforzarte."
+        ]
+      }
+    }
+  },
+  {
     "id": "tokyo-scramble",
     "title": "Tokyo Scramble",
     "year": 2026,
