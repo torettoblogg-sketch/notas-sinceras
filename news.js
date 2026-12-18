@@ -27,6 +27,236 @@ const NEWS = [
     }
   },
   {
+    "id": "007-first-light-sequel",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/jfRZRwu4aEc/hqdefault.jpg",
+    "source": {
+      "name": "IO Interactive / The Guardian",
+      "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development"
+    },
+    "text": {
+      "es": {
+        "title": "Confirmada la secuela de 007 First Light",
+        "body": [
+          "IO Interactive y Amazon MGM Studios confirman que una nueva aventura de James Bond está en desarrollo. Patrick Gibson volverá como 007; todavía no se ha anunciado título ni fecha de lanzamiento."
+        ]
+      },
+      "en": {
+        "title": "007 First Light sequel confirmed",
+        "body": [
+          "IO Interactive and Amazon MGM Studios confirm that a new James Bond adventure is in development. Patrick Gibson will return as 007; no title or release date has been announced."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "zelda-movie-direct-december-22",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/vCSXGgZgC1g/hqdefault.jpg",
+    "source": {
+      "name": "Nintendo",
+      "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g"
+    },
+    "text": {
+      "es": {
+        "title": "Nintendo anuncia un Direct dedicado a la película de Zelda",
+        "body": [
+          "Nintendo emitirá una presentación dedicada a la película de imagen real el 22 de diciembre a las 15:00, hora peninsular española. Mostrará un primer vistazo al mundo de la adaptación cinematográfica."
+        ]
+      },
+      "en": {
+        "title": "Nintendo announces a Direct for the Zelda movie",
+        "body": [
+          "Nintendo will stream a presentation dedicated to the live-action movie on December 22 at 6 a.m. Pacific, offering a first look at its world."
+        ]
+      }
+    }
+  },
+  {
+    "id": "epic-plateup-december-18",
+    "date": "2026-12-18",
+    "image": "https://clan.fastly.steamstatic.com/images/40419839/12773f93843510221139922a2e83eb4d72cb9f1a.jpg",
+    "source": {
+      "name": "Epic Games Store / GameDeals",
+      "url": "https://www.reddit.com/r/GameDeals/comments/1ynyyv4/epic_games_plateup_100_off_free/"
+    },
+    "text": {
+      "es": {
+        "title": "PlateUp! es el nuevo regalo navideño de Epic Games Store",
+        "body": [
+          "La promoción diaria de Epic del 18 de diciembre ofrece el juego de gestión de restaurantes y cocina cooperativa para PC, según los avisos de la comunidad. Consulta la tienda para confirmar la oferta, prevista hasta las 17:00 del 19 de diciembre."
+        ]
+      },
+      "en": {
+        "title": "PlateUp! is the latest Epic Games Store holiday giveaway",
+        "body": [
+          "The December 18 daily giveaway features the cooperative restaurant management game, according to community reports. Check the store to confirm availability; the promotion is scheduled to end December 19 at 4 p.m. UTC."
+        ]
+      }
+    }
+  },
+  {
+    "id": "moonblade-indie-spotlight",
+    "date": "2026-12-18",
+    "source": {
+      "name": "DivertissezVous / Alchymic",
+      "url": "https://www.divertissez-vous.com/jeu/moonblade-the-goddess-of-the-abyss/"
+    },
+    "text": {
+      "es": {
+        "title": "Moonblade: The Goddess of the Abyss, un metroidvania 3D a seguir",
+        "body": [
+          "El proyecto de Alchymic propone explorar un mundo subterráneo con templos mecánicos, criaturas y combate con alabarda y pistola. La ficha consultada se actualizó el 8 de diciembre; no se ha verificado un anuncio nuevo hoy ni una fecha de estreno."
+        ]
+      },
+      "en": {
+        "title": "Moonblade: The Goddess of the Abyss, a 3D metroidvania to watch",
+        "body": [
+          "Alchymic's project features an underground world with mechanical temples, strange creatures, and halberd and pistol combat. The listing consulted was updated December 8; a new announcement today and a release date have not been verified."
+        ]
+      }
+    }
+  },
+  {
+    "id": "romancing-saga-3-destinies-details",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/ltcuGGKR8aU/hqdefault.jpg",
+    "source": {
+      "name": "Square Enix",
+      "url": "https://www.square-enix.com/saga/en-us/games/romancing-saga-3-destinies-united/"
+    },
+    "text": {
+      "es": {
+        "title": "Romancing SaGa 3: Destinies United repasa su aventura y sus protagonistas",
+        "body": [
+          "El remake de Square Enix permite elegir entre ocho protagonistas y explorar una historia amenazada por los Cuatro Sinistrals. El lanzamiento está previsto para el 4 de febrero de 2027. La información oficial consultada no permite fechar hoy los detalles adicionales del modo de guerra."
+        ]
+      },
+      "en": {
+        "title": "Romancing SaGa 3: Destinies United revisits its adventure and heroes",
+        "body": [
+          "Square Enix's remake features eight protagonists and a world threatened by the Four Sinistrals. Release is scheduled for February 4, 2027. The official material consulted does not establish a date for the additional War Mode details."
+        ]
+      }
+    }
+  },
+  {
+    "id": "dispatch-switch-uncensored",
+    "date": "2026-12-18",
+    "image": "https://images.nintendolife.com/screenshots/161591/large.jpg",
+    "source": {
+      "name": "AdHoc Studio / Nintendo Everything",
+      "url": "https://nintendoeverything.com/dispatch-dev-announces-switch-2-and-switch-versions-going-fully-uncensored-after-nintendo-reaches-out/"
+    },
+    "text": {
+      "es": {
+        "title": "Dispatch prepara una versión sin censura en Switch y Switch 2",
+        "body": [
+          "AdHoc Studio anunció el 17 de diciembre que Nintendo ha autorizado llevar la versión sin censura a América, Europa, Australia y Nueva Zelanda. La actualización permitirá disfrutar del contenido íntegro en los territorios indicados."
+        ]
+      },
+      "en": {
+        "title": "Dispatch prepares an uncensored version for Switch and Switch 2",
+        "body": [
+          "On December 17, AdHoc Studio said Nintendo had approved bringing the uncensored version to the Americas, Europe, Australia and New Zealand."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bioshock-remake-million-wishlists",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/pu-ofqVOFwU/hqdefault.jpg",
+    "source": {
+      "name": "2K España — comunicado recibido por CriticGaming",
+      "url": "https://newsroom-es.2k.com/materiales/bioshock-1-million-wishlists"
+    },
+    "text": {
+      "es": {
+        "title": "El remake de BioShock supera el millón de listas de deseados",
+        "body": [
+          "2K y Lightkeeper han comunicado a CriticGaming que el remake de BioShock, previsto para 2028, ha superado el millón de registros en listas de deseados menos de una semana después de su presentación en The Game Awards."
+        ]
+      },
+      "en": {
+        "title": "BioShock remake surpasses one million wishlists",
+        "body": [
+          "In a press release sent to CriticGaming, 2K and Lightkeeper confirm that the BioShock remake, scheduled for 2028, surpassed one million wishlists less than a week after its Game Awards reveal."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ace-combat-8-demo",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/0r_tnVK6aCg/hqdefault.jpg",
+    "source": {
+      "name": "Bandai Namco / Gematsu",
+      "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available"
+    },
+    "text": {
+      "es": {
+        "title": "Ace Combat 8 estrena una demo gratuita",
+        "body": [
+          "La demo de Wings of Theve ya está disponible para PS5, Xbox Series y PC. Incluye la campaña hasta la misión 4 y permite transferir el progreso al juego completo. No incluye el modo en línea."
+        ]
+      },
+      "en": {
+        "title": "Ace Combat 8 launches a free demo",
+        "body": [
+          "The Wings of Theve demo is now available on PS5, Xbox Series and PC. It includes the campaign through Mission 4 and supports progress transfer to the full game. Online play is unavailable."
+        ]
+      }
+    }
+  },
+  {
+    "id": "lords-of-the-fallen-ii-aggression",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/ZQCi0ekM3Tc/hqdefault.jpg",
+    "source": {
+      "name": "CI Games / PLAION",
+      "url": "https://press.plaion.com/es/Lords-of-the-Fallen-II-Reveals-New-Aggression-System---the-Driving-For"
+    },
+    "text": {
+      "es": {
+        "title": "Lords of the Fallen II muestra su nuevo sistema de agresividad",
+        "body": [
+          "CI Games presentó el 17 de diciembre un sistema que convierte la agresividad en un recurso de combate y recompensa la iniciativa ofensiva. Un nuevo vídeo muestra su funcionamiento."
+        ]
+      },
+      "en": {
+        "title": "Lords of the Fallen II reveals its aggression system",
+        "body": [
+          "On December 17, CI Games revealed a system that turns aggression into a combat resource and rewards offensive initiative. A new video showcases its mechanics."
+        ]
+      }
+    }
+  },
+  {
+    "id": "teyon-20-anniversary",
+    "date": "2026-12-18",
+    "image": "https://www.gamereactor.eu/media/34/worlddarknessexpand_4853493b.jpg",
+    "source": {
+      "name": "TEYON — comunicado recibido por CriticGaming",
+      "url": "https://teyon.com/news/blog-20-years-of-teyon/"
+    },
+    "text": {
+      "es": {
+        "title": "TEYON celebra 20 años y trabaja en dos proyectos",
+        "body": [
+          "El estudio de RoboCop: Rogue City celebra dos décadas de trayectoria. Su blog de aniversario confirma que sus dos equipos desarrollan Hunter: The Reckoning – Deathwish, un RPG de acción en primera persona, y otro título aún sin anunciar. Su responsable de comunicación ha compartido el aniversario con CriticGaming."
+        ]
+      },
+      "en": {
+        "title": "TEYON celebrates 20 years and works on two projects",
+        "body": [
+          "The studio behind RoboCop: Rogue City celebrates two decades. Its anniversary blog confirms that its teams are working on Hunter: The Reckoning – Deathwish, a first-person action RPG, and another unannounced game. Its communications manager shared the anniversary with CriticGaming."
+        ]
+      }
+    }
+  },
+  {
     "id": "steam-winter-sale-2026",
     "date": "2026-12-18",
     "image": "https://i0.wp.com/gamebeacon.co/wp-content/uploads/2026/12/steam-winter-sale-2026-official-art-valve.jpg?fit=1080%2C590&ssl=1",
