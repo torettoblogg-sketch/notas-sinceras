@@ -536,6 +536,39 @@ const cgClient = import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.10
   .catch(() => null);
 const cgText = (es, en) => lang === "en" ? en : es;
 
+// English translations of published community reviews, keyed by the exact original.
+// Edited or new reviews retain their original text until a translation is available.
+const communityReviewTranslations = new Map([
+  [
+    "El RE4 original es parte de mis recuerdos, siempre tendré un cariño especial por aquellas tardes jugando en casa de mi primo. Por eso, este remake tiene algo especial: es volver a ese juego que tanto disfrutábamos, pero con tantos cambios que no se siente repetitivo. Nos hace revivir aquella nostalgia y recordar por qué nos gustaba tanto. Se siente como volver un poquito a la infancia mientras disfrutas de su ambientación impecable, sus enemigos y la evolución de León Kennedy",
+    "The original RE4 is part of my memories, and I will always have a special fondness for those afternoons playing at my cousin's house. That's why this remake has something special: it's a return to the game we enjoyed so much, but with enough changes that it doesn't feel repetitive. It brings back that nostalgia and reminds us why we liked it so much. It feels like revisiting a little piece of childhood while enjoying its impeccable atmosphere, enemies and Leon Kennedy's evolution."
+  ],
+  [
+    "Sinceramente es de los mejores juegos que he jugado en mi vida y mira que he jugado muchísimos dejarme explicarme. La historia nos presenta un Leon Kennedy mucho más mayor y con más experiencia que en R2, lo cual da paso a una rama de habilidades nuevas que nos permiten disfrutar mucho más de lo que lo habíamos hecho en R2. León sigue teniendo el carisma que tenía aunque un poco más maduro dado el paso del tiempo y eso se agradece. Visualmente es para mí el mejor resident Evil ya que no es ultra realista como el village o el 9 pero tampoco es una castaña como sería otro juego menos realista.",
+    "Honestly, this is one of the best games I've played in my life, and I've played a great many. Let me explain. The story introduces a much older and more experienced Leon Kennedy than in RE2, opening up a new range of abilities that let us enjoy it much more than we did RE2. Leon still has his old charisma, but he's a little more mature with the passage of time, which is welcome. Visually, it's the best Resident Evil for me: it's not ultra-realistic like Village or RE9, but it doesn't look awful like a less realistic game might."
+  ],
+  [
+    "Uno de los mejores contenidos secundarios que he visto en un juego de mundo abierto, Narrativa espectacular de principio a fin personajes que aunque algunos caigan en ciertos estereotipos se sienten como personas reales por las increibles actuaciones de los actores de captura de movimiento, Elementos RPG y Progresion muy trabajados y satisfactorios de  combinar para realizar distintas builds que cambian el juego por completo. Grafica y artisticamente aun a dia de hoy sigue siendo top, su punto flaco es que su mundo es mas decorativo que reactivo. Encima cuenta con el mejor dlc que he jugado.",
+    "Some of the best side content I've seen in an open-world game, with spectacular storytelling from start to finish and characters who, even if some fall into stereotypes, feel like real people thanks to the incredible performances of the motion-capture actors. Its RPG elements and progression are very well designed and satisfying to combine into different builds that completely change the game. Visually and artistically, it is still top-tier today. Its weakness is that its world is more decorative than reactive. On top of that, it has the best DLC I've ever played."
+  ],
+  [
+    "Resident Evil 4 Remake consigue algo que parecia bastante complicado: coger uno de los juegos mas importantes de la historia y rehacerlo practicamente desde cero sin perder la esencia del original. Todo se siente familiar pero al mismo tiempo suficientemente renovado como para que incluso alguien que haya jugado al original decenas de veces pueda volver a disfrutarlo como si fuera la primera vez. Es uno de esos juegos que puedo terminar y tener ganas de volver a empezar inmediatamente tiene un ritmo perfecto, un sistema de combate super dinamico y frenetico. Un must play en mi opinion.",
+    "Resident Evil 4 Remake achieves something that seemed quite difficult: taking one of the most important games in history and rebuilding it practically from scratch without losing the essence of the original. Everything feels familiar yet sufficiently refreshed that even someone who has played the original dozens of times can enjoy it again as if it were their first time. It's one of those games I can finish and immediately want to start again. It has perfect pacing and a super-dynamic, frenetic combat system. A must-play in my opinion."
+  ],
+  [
+    "Una obra maestra del survival horror, la mejor campaña de toda la saga resident evil combinando secciones de accion y survival horror puro y duro. Graficamente el RE engine luce espectacular conforme mas se trabaja en el motor ademas que es practicamente el motor perfecto para resident evil ya que donde brilla es en juegos mas lineales/pasilleros. Grace es un personaje con mucho potencial del cual se podria hacer un spin off y que decir de Leon Kennedy que no sepamos ya. Lo unico malo que le pondria es que el boss final no esta a la altura del juego pero por el resto de lo mejor de la saga.",
+    "A survival horror masterpiece, with the best campaign in the entire Resident Evil series, combining action sections and pure survival horror. Graphically, the RE Engine looks spectacular as more work goes into it. It's practically the perfect engine for Resident Evil, since it shines in more linear, corridor-based games. Grace is a character with a lot of potential who could have her own spin-off, and what can be said about Leon Kennedy that we don't already know? My only complaint is that the final boss doesn't live up to the rest of the game, but otherwise it's one of the best entries in the series."
+  ]
+]);
+function communityReviewText(original) {
+  return lang === "en" ? (communityReviewTranslations.get(original) || original) : original;
+}
+function communityReviewTranslationNote(original) {
+  if (lang !== "en") return "";
+  return communityReviewTranslations.has(original) ? "English translation" : "Original review (translation not available)";
+}
+
+
 function showPasswordRecovery(client, userId) {
   if (document.getElementById("cg-password-recovery")) return;
   const modal = document.createElement("dialog");
@@ -1152,7 +1185,10 @@ function renderCommunity() {
     const item = el("article", "cg-community-review");
     const label = game.title + (hasScore(r.score) ? " · " + formatScore(r.score) : "");
     const link = communityButton(label, () => openReview(game, link));
-    item.append(link, el("p", "review-kicker", r.name || t("anonymous")), el("p", null, r.text.length > 180 ? r.text.slice(0,180) + "…" : r.text));
+    const translated = communityReviewText(r.text);
+    item.append(link, el("p", "review-kicker", r.name || t("anonymous")), el("p", null, translated.length > 180 ? translated.slice(0,180) + "…" : translated));
+    const translationNote = communityReviewTranslationNote(r.text);
+    if (translationNote) item.append(el("p", "review-kicker", translationNote));
     section.append(item);
   });
   const browse = document.createElement("a");
@@ -1174,7 +1210,11 @@ function mountComments(game, host) {
       const meta = `${comment.name || t("anonymous")} · ${formatWhen(comment.at)}`;
       head.append(el("p", "comment-meta", meta));
       article.append(head);
-      if (comment.text) article.append(el("p", "comment-text", comment.text));
+      if (comment.text) {
+        article.append(el("p", "comment-text", communityReviewText(comment.text)));
+        const translationNote = communityReviewTranslationNote(comment.text);
+        if (translationNote) article.append(el("p", "review-kicker", translationNote));
+      }
       if (comment.url) {
         const link = document.createElement("a");
         link.className = "text-button";
