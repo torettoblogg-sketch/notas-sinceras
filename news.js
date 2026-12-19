@@ -3,6 +3,7 @@ const NEWS = [
   {
     "id": "criticgaming-sorteo-eneba-2026",
     "date": "2026-12-14",
+    "image": "https://criticgaming.com/concurso-navidad.webp",
     "source": {
       "name": "CriticGaming.com",
       "url": "https://criticgaming.com/#entradas"
