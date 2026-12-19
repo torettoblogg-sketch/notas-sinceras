@@ -4,15 +4,17 @@ Borrador para criticgaming.com. Nada de esto se ha publicado ni enviado a medios
 
 Fecha de consulta de las fuentes: 19 de diciembre de 2026.
 
-El encargo hablaba de «Nightholm». El título oficial es **Nightholme**.
+El encargo hablaba de «Nightholm». El título oficial es **Nightholme**. En el texto dictado se conserva «Nightholm», tal cual.
 
-Esta preview no es una partida jugada. Lo que sigue sale de fichas, notas oficiales y cobertura publicada. Donde un dato no está confirmado, se dice.
+Los datos de ficha salen de fuentes públicas. El texto dictado por Enrique Gómez se deja palabra por palabra, sin corregir ni pulir. Donde un dato no está confirmado, se dice.
 
 ---
 
-## Preview
+## Datos de ficha
 
-Nightholme es un juego de terror y extracción en tercera persona. Studio Ellipsis lo desarrolla y lo publica. En Steam figura como Acción. El estudio lo presenta como PvEvP: doce jugadores por partida, solos o en dúo, en una ciudad que cambia de una partida a otra.
+Nightholme es un juego de terror de extracción en tercera persona. Lo desarrolla y lo publica Studio Ellipsis. Está en PC, en Steam. El lanzamiento está previsto para el primer trimestre de 2027.
+
+En Steam figura como Acción. El estudio lo presenta como PvEvP: doce jugadores por partida, solos o en dúo, en una ciudad que cambia de una partida a otra.
 
 La ficha de Steam dice esto, en resumen: cazar, saquear y extraer; pelear con habilidades, no con armas de fuego; transformarse en monstruo a cambio de cordura. El mundo es contemporáneo, de horror cósmico y ocultismo. La ciudad se llama Wraithford. El jugador es un Grimrunner. Puede aliarse con otros o cazarlos.
 
@@ -27,6 +29,10 @@ Entre partidas hay progresión: misiones, recetas, inventario, equipo, aspectos 
 La web oficial añade el Nocturn: se bebe para soltar la forma Grimspawn, y cada transformación erosiona al personaje. También presenta cazadores —Jordan «Hawk» Nkosi, Elena Mortem, Marcus Wickham— y criaturas como Void Shepherd, Wraith Hollow y Fearmonger. Eso es presentación de mundo y personajes. No hay, en las fuentes consultadas, un argumento cerrado con principio y final.
 
 Alexandre Amancio, director del estudio, dijo a Polygon en marzo de 2026 que el equipo tiene una biblia de lore de más de 160 páginas y que quiere que la historia salga de lo que el jugador encuentra y de lo que le ocurre en cada partida, no de un relato único que el juego cuente igual a todo el mundo.
+
+## Texto dictado
+
+Buenas chicos, hoy hemos probado Nightholm. Lo primero es que nos ha sorprendido probarlo, ha sido que solamente ocupaba 8 gigas, con lo cual el, nos ha parecido un poquillo extraño, pero bueno, le hemos empezado a dar, y os voy a explicar qué tal, qué tal está el juego. Bueno, lo primero de todo explicaros. Nightholm es un juego multijugador, de tipo extraction, hasta para 12 jugadores. En el cual la novedad principal que nos presentan, es que podemos convertirnos en monstruo. Para hacer un poco más de daño a los enemigos. Bueno, dicho esto, eh, ya os digo, lo primero que me sorprendió es que ocupaba muy poco espacio. Eh, lo segundo que me sorprendió es que los gráficos no son muy buenos. Los diseños de los personajes parecen curiosos, pero no, no, no acaban de ser muy buenos. Entonces, al jugar nos damos cuenta del gameplay. El gameplay es muy malo, muy malo. Eh, disponemos de un par de ataques, únicamente. Eh, no fijas bien el objetivo. Es, es un poco extraño, los enemigos son todo iguales y se repiten un montón. También, eh, comentar que bastante, andamos bastante perdidos en el juego. O sea, no hay un objetivo claro para, para jugar. El juego tiene el aspecto del juego de hace muchos años, eh, cuando jugabas por internet. Se repiten los personajes. Es bastante, bastante, poco cuidado todo. Por eso creemos que puede ser que estemos entre la sorpresa negativa del año, ante la de la decepción del año.
 
 ## Ficha, con lo confirmado y lo que no
 
@@ -44,9 +50,9 @@ Alexandre Amancio, director del estudio, dijo a Polygon en marzo de 2026 que el 
 
 **Tamaño del grupo.** El anuncio de octubre de 2025 hablaba de escuadrones de tres. La ficha actual de Steam habla de solo o en dúo. El anuncio de la prueba dice que las estatuas Umbra permiten revivir o unirse hasta con otros dos en una partida. Conviene quedarse con la ficha actual y no dar por cerrado el tamaño máximo del grupo.
 
-**Lo que no he jugado.** No hay nota. CriticGaming puntúa juegos terminados, del 0 al 10, con la media de innovación, gráficos, sonido, historia y gameplay. Nightholme no ha salido. Esta preview no pone cifra.
+**Nota.** CriticGaming puntúa juegos terminados, del 0 al 10, con la media de innovación, gráficos, sonido, historia y gameplay. Nightholme no ha salido. Esta preview no pone cifra.
 
-En criticgaming.com ya hay unas primeras impresiones publicadas el 18 de diciembre de 2026. Este borrador no las sustituye ni las reescribe. Es una ficha de prensa, con fuentes, para no mezclar opinión de partida con datos del estudio.
+En criticgaming.com ya hay unas primeras impresiones publicadas el 18 de diciembre de 2026. Este borrador no las sustituye ni las reescribe.
 
 ## Fuentes
 
@@ -67,3 +73,4 @@ En criticgaming.com ya hay unas primeras impresiones publicadas el 18 de diciemb
 15. Polygon, preview de una build pre-alpha, 31 de marzo de 2026. https://www.polygon.com/nightholme-preview/
 16. Polygon, entrevista con Alexandre Amancio, 31 de marzo de 2026. https://www.polygon.com/nightholme-studio-ellipsis-alexandre-amancio-interview/
 17. Bloody Disgusting, anuncio, 23 de octubre de 2025. https://bloody-disgusting.com/video-games/3910638/studio-ellipsis-announces-pvpve-horror-extraction-title-nightholme-trailer/
+18. Texto dictado por Enrique Gómez en la llamada del 19 de diciembre de 2026. Conservado literal en este borrador.
