@@ -21,6 +21,12 @@ const GAMES = [
       "https://i.blogs.es/7d754e/jizokidsceneimage2/840_560.jpeg"
     ],
     "trailer": "https://www.youtube.com/watch?v=gIe-lvI2vzU",
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": 79,
+      "user": 8.3,
+      "url": "https://www.metacritic.com/game/kena-bridge-of-spirits/?platform=nintendo-switch-2"
+    },
     "scores": {
       "innovation": 7,
       "graphics": 8,
@@ -156,6 +162,12 @@ const GAMES = [
       "https://image.gamer.ne.jp/news/2026/20260109/0003de7a482fa2d272e70cb251b4bf127bfa/o/3.jpg"
     ],
     "trailer": "https://www.youtube.com/watch?v=khhPiMuBFH4",
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": null,
+      "user": null,
+      "url": "https://www.metacritic.com/game/lollipop-chainsaw-repop/?platform=nintendo-switch-2"
+    },
     "scores": {
       "innovation": 5,
       "graphics": 7,
@@ -216,6 +228,12 @@ const GAMES = [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/ss_0c79f56fc7be1bd0102f2ca1c92c8f0900daf4fb.1920x1080.jpg?t=1796723888",
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/ss_33e684e9cb2517af1599f0ca2b57d65ee82c2e51.1920x1080.jpg?t=1796723888"
     ],
+    "metacritic": {
+      "platform": "PC",
+      "critic": 83,
+      "user": 6.7,
+      "url": "https://www.metacritic.com/game/helldivers-2/?platform=pc"
+    },
     "scores": {
       "innovation": 9.5,
       "graphics": 8,
@@ -272,6 +290,12 @@ const GAMES = [
       "https://images.ctfassets.net/x77ixfmkpoiv/15UTCgcxgRTl9ANzOJoZRa/6fabc7255017ed0e0cd98f9437f96d8d/TheLaraCroft_Collection_6_.jpg"
     ],
     "trailer": "https://www.youtube.com/watch?v=Wlq-VxMgza0",
+    "metacritic": {
+      "platform": "Nintendo Switch",
+      "critic": 79,
+      "user": 5.6,
+      "url": "https://www.metacritic.com/game/the-lara-croft-collection/?platform=nintendo-switch"
+    },
     "scores": {
       "innovation": 8,
       "graphics": 7,
