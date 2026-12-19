@@ -87,6 +87,12 @@ const GAMES = [
       "https://i3.gamebiz.jp/media/09db9971-cd41-4880-9b0a-a50119f908c0.jpg"
     ],
     "trailer": "https://www.youtube.com/watch?v=mK-NNwccy1g",
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": 43,
+      "user": 5.6,
+      "url": "https://www.metacritic.com/game/tokyo-scramble/?platform=nintendo-switch-2"
+    },
     "scores": {
       "innovation": 6,
       "graphics": 3,
