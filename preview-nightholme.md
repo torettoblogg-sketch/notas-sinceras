@@ -32,7 +32,15 @@ Alexandre Amancio, director del estudio, dijo a Polygon en marzo de 2026 que el 
 
 ## Texto dictado
 
-Buenas chicos, hoy hemos probado Nightholm. Lo primero es que nos ha sorprendido probarlo, ha sido que solamente ocupaba 8 gigas, con lo cual el, nos ha parecido un poquillo extraño, pero bueno, le hemos empezado a dar, y os voy a explicar qué tal, qué tal está el juego. Bueno, lo primero de todo explicaros. Nightholm es un juego multijugador, de tipo extraction, hasta para 12 jugadores. En el cual la novedad principal que nos presentan, es que podemos convertirnos en monstruo. Para hacer un poco más de daño a los enemigos. Bueno, dicho esto, eh, ya os digo, lo primero que me sorprendió es que ocupaba muy poco espacio. Eh, lo segundo que me sorprendió es que los gráficos no son muy buenos. Los diseños de los personajes parecen curiosos, pero no, no, no acaban de ser muy buenos. Entonces, al jugar nos damos cuenta del gameplay. El gameplay es muy malo, muy malo. Eh, disponemos de un par de ataques, únicamente. Eh, no fijas bien el objetivo. Es, es un poco extraño, los enemigos son todo iguales y se repiten un montón. También, eh, comentar que bastante, andamos bastante perdidos en el juego. O sea, no hay un objetivo claro para, para jugar. El juego tiene el aspecto del juego de hace muchos años, eh, cuando jugabas por internet. Se repiten los personajes. Es bastante, bastante, poco cuidado todo. Por eso creemos que puede ser que estemos entre la sorpresa negativa del año, ante la de la decepción del año.
+Buenas chicos, hoy hemos probado Nightholm. Lo primero es que nos ha sorprendido probarlo, ha sido que solamente ocupaba 8 gigas, con lo cual el, nos ha parecido un poquillo extraño, pero bueno, le hemos empezado a dar, y os voy a explicar qué tal, qué tal está el juego. Bueno, lo primero de todo explicaros. Nightholm es un juego multijugador, de tipo extraction, hasta para 12 jugadores. En el cual la novedad principal que nos presentan, es que podemos convertirnos en monstruo. Para hacer un poco más de daño a los enemigos. Bueno, dicho esto, eh, ya os digo, lo primero que me sorprendió es que ocupaba muy poco espacio. Eh, lo segundo que me sorprendió es que los gráficos no son muy buenos. Los diseños de los personajes parecen curiosos, pero no, no, no acaban de ser muy buenos. Entonces, al jugar nos damos cuenta del gameplay. El gameplay es muy malo, muy malo. Eh, disponemos de un par de ataques, únicamente. Eh, no fijas bien el objetivo. Es, es un poco extraño, los enemigos son todo iguales y se repiten un montón. También, eh, comentar que bastante, andamos bastante perdidos en el juego. O sea, no hay un objetivo claro para, para jugar. El juego tiene el aspecto del juego de hace muchos años, eh, cuando jugabas por internet. Se repiten los personajes. Es bastante, bastante, poco cuidado todo.
+
+En comparación con juegos como Back 4 Blood 2, este juego no nos presenta ningún objetivo y no nos presenta ningún camino determinado.
+
+Lo curioso es que es el primer juego de la empresa, esperamos que mejoren y que estos tres meses tengan tiempo para arreglar cosas y hacer un juego mejor.
+
+En teoría es un triple A.
+
+Por eso creemos que puede ser que estemos entre la sorpresa negativa del año, ante la de la decepción del año.
 
 ## Ficha, con lo confirmado y lo que no
 
