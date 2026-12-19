@@ -30,27 +30,13 @@ const PREVIEWS = [
       "es": {
         "title": "Nightholme — Primeras impresiones",
         "body": [
-          "Hoy os traemos la preview de Nightholme.",
-          "Nightholme es un juego multijugador de extracción que nos pone en la piel de un personaje que puede convertirse en monstruo para poder acabar la partida.",
-          "Dicho esto, ¿qué tal el juego?",
-          "Pues lo cierto es que no pinta muy bien. Cuando vi que era un supuesto AAA, pensé que este juego se la va a pegar en su salida.",
-          "Tanto los personajes como los enemigos son repetitivos y feos, el combate es malo y ortopédico y los objetivos resultan confusos…",
-          "No sé qué puede aportar este juego de cara a 2027, teniendo otras posibles propuestas como Back 4 Blood 2.",
-          "Si no cambia mucho de aquí a su lanzamiento, Nightholme podría convertirse en una de las grandes decepciones de 2027.",
-          "Dicho todo esto… Pruébalo tú mismo en su beta cerrada y opina."
+          "Buenas chicos, hoy hemos probado Nightholm. Lo primero es que nos ha sorprendido probarlo, ha sido que solamente ocupaba 8 gigas, con lo cual el, nos ha parecido un poquillo extraño, pero bueno, le hemos empezado a dar, y os voy a explicar qué tal, qué tal está el juego. Bueno, lo primero de todo explicaros. Nightholm es un juego multijugador, de tipo extraction, hasta para 12 jugadores. En el cual la novedad principal que nos presentan, es que podemos convertirnos en monstruo. Para hacer un poco más de daño a los enemigos. Bueno, dicho esto, eh, ya os digo, lo primero que me sorprendió es que ocupaba muy poco espacio. Eh, lo segundo que me sorprendió es que los gráficos no son muy buenos. Los diseños de los personajes parecen curiosos, pero no, no, no acaban de ser muy buenos. Entonces, al jugar nos damos cuenta del gameplay. El gameplay es muy malo, muy malo. Eh, disponemos de un par de ataques, únicamente. Eh, no fijas bien el objetivo. Es, es un poco extraño, los enemigos son todo iguales y se repiten un montón. También, eh, comentar que bastante, andamos bastante perdidos en el juego. O sea, no hay un objetivo claro para, para jugar. El juego tiene el aspecto del juego de hace muchos años, eh, cuando jugabas por internet. Se repiten los personajes. Es bastante, bastante, poco cuidado todo. Por eso creemos que puede ser que estemos entre la sorpresa negativa del año, ante la de la decepción del año."
         ]
       },
       "en": {
         "title": "Nightholme — First impressions",
         "body": [
-          "Today we bring you our Nightholme preview.",
-          "Nightholme is a multiplayer extraction game in which we play a character who can transform into a monster to complete the run.",
-          "So, how is the game?",
-          "The truth is, it doesn't look very promising. When I saw that it was supposedly a AAA game, I thought this game was going to flop at launch.",
-          "Both the characters and the enemies are repetitive and ugly, the combat is bad and clunky, and the objectives are confusing…",
-          "I don't know what this game can bring to the table in 2027, with other possible offerings such as Back 4 Blood 2.",
-          "Unless it changes significantly before launch, Nightholme could become one of the biggest disappointments of 2027.",
-          "That said… Try it yourself in the closed beta and make up your own mind."
+          "Buenas chicos, hoy hemos probado Nightholm. Lo primero es que nos ha sorprendido probarlo, ha sido que solamente ocupaba 8 gigas, con lo cual el, nos ha parecido un poquillo extraño, pero bueno, le hemos empezado a dar, y os voy a explicar qué tal, qué tal está el juego. Bueno, lo primero de todo explicaros. Nightholm es un juego multijugador, de tipo extraction, hasta para 12 jugadores. En el cual la novedad principal que nos presentan, es que podemos convertirnos en monstruo. Para hacer un poco más de daño a los enemigos. Bueno, dicho esto, eh, ya os digo, lo primero que me sorprendió es que ocupaba muy poco espacio. Eh, lo segundo que me sorprendió es que los gráficos no son muy buenos. Los diseños de los personajes parecen curiosos, pero no, no, no acaban de ser muy buenos. Entonces, al jugar nos damos cuenta del gameplay. El gameplay es muy malo, muy malo. Eh, disponemos de un par de ataques, únicamente. Eh, no fijas bien el objetivo. Es, es un poco extraño, los enemigos son todo iguales y se repiten un montón. También, eh, comentar que bastante, andamos bastante perdidos en el juego. O sea, no hay un objetivo claro para, para jugar. El juego tiene el aspecto del juego de hace muchos años, eh, cuando jugabas por internet. Se repiten los personajes. Es bastante, bastante, poco cuidado todo. Por eso creemos que puede ser que estemos entre la sorpresa negativa del año, ante la de la decepción del año."
         ]
       }
     }
