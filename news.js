@@ -29,6 +29,237 @@ const NEWS = [
     }
   },
   {
+    "id": "epic-1000xresist-december-19",
+    "date": "2026-12-19",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675830/header.jpg",
+    "source": {
+      "name": "Epic Games Store / seguimiento de ofertas",
+      "url": "https://ugetfix.com/free/"
+    },
+    "text": {
+      "es": {
+        "title": "1000xRESIST, regalo navideño de Epic Games Store",
+        "body": [
+          "La aventura narrativa de ciencia ficción figura como el regalo del 19 de diciembre. La promoción está prevista hasta el 20 de diciembre; comprueba el precio de la ficha de Epic antes de añadirlo a tu biblioteca."
+        ]
+      },
+      "en": {
+        "title": "1000xRESIST is Epic Games Store’s holiday giveaway",
+        "body": [
+          "The narrative sci-fi adventure is listed as the December 19 giveaway. The promotion is scheduled to run until December 20; check the Epic listing price before claiming it."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "kotor-remake-story-faithful",
+    "date": "2026-12-19",
+    "image": "https://lumiere-a.akamaihd.net/v1/images/star-wars-knights-of-the-old-republic-remake-announceme_8a09ce07.jpeg?region=0%2C0%2C1600%2C900",
+    "source": {
+      "name": "Vandal — declaraciones del director",
+      "url": "https://vandal.elespanol.com/noticia/2026353010/alivio-para-los-fans-de-star-wars-el-director-del-remake-de-kotor-asegura-que-la-historia-sera-fiel-al-original/"
+    },
+    "text": {
+      "es": {
+        "title": "KOTOR Remake mantendrá la esencia de la historia original",
+        "body": [
+          "Ivan Zorkic ha señalado que el nuevo Star Wars conservará la base narrativa del RPG clásico. El combate cambiará y todavía no hay una fecha de estreno confirmada."
+        ]
+      },
+      "en": {
+        "title": "KOTOR Remake will retain the original story’s essence",
+        "body": [
+          "Ivan Zorkic says the new Star Wars game will retain the classic RPG’s narrative foundations. Combat will change, and there is no confirmed release date yet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "clutch-series-s-performance",
+    "date": "2026-12-19",
+    "image": "https://media.vandal.net/i/240x135/12-2026/16/202612161205674_1.jpg",
+    "source": {
+      "name": "Vandal — entrevista con Mike Brown",
+      "url": "https://vandal.elespanol.com/noticia/2026353011/clutch-del-director-de-forza-horizon-5-no-funcionara-a-60-fps-en-xbox-series-s/"
+    },
+    "text": {
+      "es": {
+        "title": "Clutch apostará por los 30 FPS en Xbox Series S",
+        "body": [
+          "Maverick Games prioriza la calidad visual en Series S, mientras que PS5 y Xbox Series X tienen como objetivo 60 FPS. El juego de conducción está previsto para el 8 de marzo de 2027."
+        ]
+      },
+      "en": {
+        "title": "Clutch targets 30 FPS on Xbox Series S",
+        "body": [
+          "Maverick Games prioritises visual quality on Series S, while PS5 and Xbox Series X target 60 FPS. The driving game is scheduled for March 8, 2027."
+        ]
+      }
+    }
+  },
+  {
+    "id": "witcher-4-lady-gaga-character",
+    "date": "2026-12-19",
+    "image": "https://i.ytimg.com/vi/9m71sMCwWFU/hqdefault.jpg",
+    "source": {
+      "name": "Vandal — declaraciones de Philipp Weber",
+      "url": "https://vandal.elespanol.com/noticia/2026353007/cd-projekt-responde-sobre-lady-gaga-en-the-witcher-4-el-personaje-siempre-es-lo-primero/"
+    },
+    "text": {
+      "es": {
+        "title": "CD Projekt explica la elección de Lady Gaga para The Witcher 4",
+        "body": [
+          "El director narrativo Philipp Weber afirma que Aurelia ya estaba definida antes de elegir a la cantante para interpretarla. El RPG mantiene su ventana prevista de 2028."
+        ]
+      },
+      "en": {
+        "title": "CD Projekt explains Lady Gaga’s casting in The Witcher 4",
+        "body": [
+          "Narrative director Philipp Weber says Aurelia was already defined before the singer was cast. The RPG remains targeted for 2028."
+        ]
+      }
+    }
+  },
+  {
+    "id": "gta-vi-filming-secrecy",
+    "date": "2026-12-19",
+    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
+    "source": {
+      "name": "Vandal — declaraciones de Rafi Silver",
+      "url": "https://vandal.elespanol.com/noticia/2026353002/nadie-dijo-que-era-un-gta-durante-el-rodaje-actor-de-gta-6-habla-del-secretismo-alrededor-del-juego/"
+    },
+    "text": {
+      "es": {
+        "title": "Un actor de GTA VI revela el secretismo del rodaje",
+        "body": [
+          "Rafi Silver, intérprete de Karim, ha explicado cómo Rockstar mantuvo en secreto la identidad del proyecto durante la producción. Sus declaraciones no constituyen un anuncio de nuevo contenido."
+        ]
+      },
+      "en": {
+        "title": "GTA VI actor describes the secrecy surrounding filming",
+        "body": [
+          "Rafi Silver, who plays Karim, has discussed how Rockstar kept the project’s identity secret during production. His comments do not announce any new content."
+        ]
+      }
+    }
+  },
+  {
+    "id": "rules-of-engagement-grey-state",
+    "date": "2026-12-19",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3978820/header.jpg",
+    "source": {
+      "name": "Vandal / ficha de Steam",
+      "url": "https://vandal.elespanol.com/noticia/2026353008/es-un-nuevo-shooter-de-extraccion-gratuito-y-promete-un-universo-de-pesadillas-asi-es-rules-of-engagement/"
+    },
+    "text": {
+      "es": {
+        "title": "Rules of Engagement prepara un shooter de extracción gratuito",
+        "body": [
+          "The Grey State combina extracción y terror con distintas clases de personajes. El equipo prepara pruebas para la comunidad; todavía no está disponible en Steam."
+        ]
+      },
+      "en": {
+        "title": "Rules of Engagement prepares a free-to-play extraction shooter",
+        "body": [
+          "The Grey State combines extraction gameplay and horror with different character classes. Community tests are planned; the game is not yet available on Steam."
+        ]
+      }
+    }
+  },
+  {
+    "id": "kingdom-come-2-castle-fan-mod",
+    "date": "2026-12-19",
+    "image": "https://media.vandal.net/i/240x135/12-2026/15/2026121517122886_1.jpg",
+    "source": {
+      "name": "Vandal — información sobre el mod",
+      "url": "https://vandal.elespanol.com/noticia/2026353006/kingdom-come-deliverance-2-expande-mas-todavia-su-campana-principal-con-una-nueva-historia-hecha-por-fans/"
+    },
+    "text": {
+      "es": {
+        "title": "Kingdom Come: Deliverance II amplía su aventura con un mod",
+        "body": [
+          "Un proyecto de aficionados permite gestionar un castillo y conseguir nuevos títulos para Henry. Es contenido gratuito para PC, no una expansión oficial de Warhorse."
+        ]
+      },
+      "en": {
+        "title": "Kingdom Come: Deliverance II expands its adventure with a fan mod",
+        "body": [
+          "A fan project lets Henry manage a castle and earn new titles. It is free PC content, not an official Warhorse expansion."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cyberpunk-reflex-2-community-mod",
+    "date": "2026-12-19",
+    "image": "https://media.vandal.net/i/240x135/12-2026/15/202612151722149_1.jpg",
+    "source": {
+      "name": "Vandal — información sobre el mod",
+      "url": "https://vandal.elespanol.com/noticia/2026353005/cyberpunk-2077-sigue-rompiendo-techos-en-pc-ya-puedes-instalar-un-mod-que-anade-nvidia-reflex-2/"
+    },
+    "text": {
+      "es": {
+        "title": "Cyberpunk 2077 recibe una implementación no oficial de Reflex 2",
+        "body": [
+          "Un mod basado en ReShade busca reducir la latencia mediante NVIDIA Reflex 2. No es una actualización oficial y los resultados dependen del equipo y la configuración."
+        ]
+      },
+      "en": {
+        "title": "Cyberpunk 2077 receives unofficial Reflex 2 implementation",
+        "body": [
+          "A ReShade-based mod aims to reduce latency using NVIDIA Reflex 2. It is not an official update, and results depend on hardware and settings."
+        ]
+      }
+    }
+  },
+  {
+    "id": "elden-ring-path-tracing-community-mod",
+    "date": "2026-12-19",
+    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121712192095_1.jpg",
+    "source": {
+      "name": "Vandal — información sobre el mod",
+      "url": "https://vandal.elespanol.com/noticia/2026353003/elden-ring-se-ve-ahora-mejor-que-nunca-ya-tiene-un-espectacular-mod-de-path-tracing-completo-en-tiempo-real/"
+    },
+    "text": {
+      "es": {
+        "title": "Elden Ring estrena un mod de path tracing",
+        "body": [
+          "El proyecto comunitario modifica la iluminación, los reflejos y las sombras de la versión de PC. Su uso debe limitarse al modo sin conexión; no es una mejora oficial de FromSoftware."
+        ]
+      },
+      "en": {
+        "title": "Elden Ring receives a community path tracing mod",
+        "body": [
+          "The community project changes lighting, reflections and shadows on PC. It should only be used offline; it is not an official FromSoftware upgrade."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fallout-unity-fan-remake",
+    "date": "2026-12-19",
+    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121713854_1.jpg",
+    "source": {
+      "name": "Vandal — información sobre el proyecto",
+      "url": "https://vandal.elespanol.com/noticia/2026353004/el-sueno-de-los-fans-fallout-unity-rehace-el-fallout-original-en-primera-persona-y-con-combate-en-tiempo-real/"
+    },
+    "text": {
+      "es": {
+        "title": "Fallout Unity reimagina el clásico en primera persona",
+        "body": [
+          "Un aficionado trabaja en una reinterpretación del Fallout de 1997 con Unity y combate en tiempo real. El proyecto no tiene fecha de lanzamiento ni es un remake oficial de Bethesda."
+        ]
+      },
+      "en": {
+        "title": "Fallout Unity reimagines the classic in first person",
+        "body": [
+          "A fan is working on a Unity reinterpretation of 1997’s Fallout with real-time combat. The project has no release date and is not an official Bethesda remake."
+        ]
+      }
+    }
+  },
+  {
     "id": "onimusha-future-capcom",
     "date": "2026-12-18",
     "image": "https://cdn.mos.cms.futurecdn.net/P8znnaYBxpqbrs6dAgmAgH.jpg",
