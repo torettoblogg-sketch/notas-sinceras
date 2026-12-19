@@ -590,8 +590,11 @@ const GAMES = [
     "image": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/d2b11f86775f1c75383f6ac30aa63ca8b2ee2f70f5d977aed0216b7b299f1ce2",
     "coverPosition": "center",
     "photos": [
-      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/b85301d5f8074b6db36ba928328807c7467ddde8badc7ed51aa311a430d567ee",
-      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/7f0de9f8889db511aa981af5d4178ff45f699b9300d25da9bc159c75d02e1ac2"
+      "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/ftPkYsYidT5vi6V4td7XP284efFINQg2kvBXaArU8wpDGiKZV8ZkLt2dZRTPdF0T/09_chapters/chapter-wildwoods",
+      "https://images.nintendolife.com/screenshots/158697/large.jpg",
+      "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/yoshiandthemysteriousbook/yoshiandthemysteriousbook_1/YoshiAndTheMysteriousBook_scrn_15.png",
+      "https://assets.nintendo.com.au/image/upload/f_auto%2Cq_auto/NAL/Migration/YoshiMysteriousBook/YoshiandtheMysteriousBook_Curious_carousel_scr_04.jpg",
+      "https://i.jeuxactus.com/datas/jeux/y/o/yoshi-and-the-mysterious-book/xl/yoshi-and-the-mysterious-69ebda855ca69.jpg"
     ],
     "trailer": "https://www.youtube.com/watch?v=UJzzt3iSI_I",
     "metacritic": {
