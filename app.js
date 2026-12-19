@@ -849,7 +849,8 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
     }
     article.append(heading);
     const trailerId = youtubeId(item.trailer);
-    const imageSrc = typeof item.image === "string" && item.image.trim() ? item.image.trim() : (cardMode && trailerId ? "https://i.ytimg.com/vi/" + trailerId + "/hqdefault.jpg" : "");
+    const inlineImage = typeof item.imageInline === "string" && /^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(item.imageInline) ? item.imageInline : "";
+    const imageSrc = inlineImage || (typeof item.image === "string" && item.image.trim() ? item.image.trim() : (cardMode && trailerId ? "https://i.ytimg.com/vi/" + trailerId + "/hqdefault.jpg" : ""));
     if (imageSrc && (cardMode || !trailerId || selector === "#previews-lista")) {
       const photo = document.createElement("img");
       photo.className = "news-photo";
