@@ -37,7 +37,7 @@ const PREVIEWS = [
           "La jugabilidad nos ha parecido francamente mala. Disponemos únicamente de un par de ataques muy simples, el sistema de fijación de objetivos no funciona adecuadamente y los enemigos son todos muy similares y se repiten una y otra vez.",
           "Otro de los principales problemas es la falta de objetivos claros. Durante la prueba hemos estado bastante perdidos, sin terminar de entender qué pretende ofrecernos el estudio.",
           "El 27 de mayo de 2027 llegará Back 4 Blood 2. Aunque sabemos que no pertenece exactamente al mismo género, presenta ciertas similitudes y, por lo mostrado hasta ahora, tiene un aspecto mucho más espectacular.",
-          "Debemos tener en cuenta que Nightholme es el primer juego de Studio Ellipsis y que todavía quedan unos tres meses para su lanzamiento. Esperamos que el equipo aproveche este tiempo para corregir los problemas y mejorar la experiencia. Sin embargo, si no mejora considerablemente, podríamos estar ante una de las grandes decepciones de 2027."
+          "Debemos tener en cuenta que Nightholme es el primer juego de Studio Ellipsis y que todavía quedan unos tres meses para su lanzamiento. Esperamos que el equipo aproveche este tiempo para corregir los problemas y mejorar la experiencia. Por eso creemos que puede ser que estemos ante la decepción del año."
         ]
       },
       "en": {
@@ -50,7 +50,7 @@ const PREVIEWS = [
           "We found the gameplay frankly poor. There are only a couple of very simple attacks, the target lock-on system does not work properly, and the enemies look very similar and repeat over and over.",
           "Another major problem is the lack of clear objectives. Throughout the playtest, we felt rather lost and struggled to understand what the studio wanted to offer.",
           "Back 4 Blood 2 is due on May 27, 2027. While it is not exactly the same genre, there are similarities, and from what has been shown so far, it looks far more spectacular.",
-          "We should bear in mind that Nightholme is Studio Ellipsis's first game and that there are still around three months until its planned release. We hope the team uses that time to fix the issues and improve the experience. However, unless it improves considerably, Nightholme could become one of the biggest disappointments of 2027."
+          "We should bear in mind that Nightholme is Studio Ellipsis's first game and that there are still around three months until its planned release. We hope the team uses that time to fix the issues and improve the experience. That is why we believe this could be the disappointment of the year."
         ]
       }
     }
