@@ -26,6 +26,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,560;0,6..72,650;1,6..72,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=41">
   <style>
+    html[lang="es"] .cg-en, html[lang="en"] .cg-es{display:none}
+    .cg-latest{margin:0 0 1.6rem}
+    .cg-latest ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem;margin:0 0 .75rem;padding:0;list-style:none}
+    .cg-latest li{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper-deep)}
+    .cg-latest img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+    .cg-latest h3{margin:0;padding:.75rem;font-size:1.05rem}
     #cg-community{margin:0 0 2rem;padding:clamp(1rem,3vw,1.8rem);border:1px solid var(--line);border-top:4px solid #9c2b1a;background:var(--paper-deep);}
     #cg-community h2{margin:0 0 .45rem;font-size:clamp(1.65rem,4vw,2.4rem);line-height:1.12;}
     #cg-community p{margin:.5rem 0;}
@@ -109,6 +115,7 @@
         <a href="#noticias" data-i18n="nav.news">Noticias</a>
         <a href="#previews" data-i18n="nav.previews">Previews</a>
         <a href="#videoanalisis"><span class="cg-es">Vídeos</span><span class="cg-en">Videos</span></a>
+        <a class="cg-es" href="/analisis/">Análisis</a><a class="cg-en" href="/en/analisis/">Reviews</a>
         <a href="#entradas" data-i18n="nav.entries">Ranking</a>
         <a href="#criterio" data-i18n="nav.scale">La nota</a>
       </nav>
@@ -147,6 +154,15 @@
 
     <section id="cg-featured" aria-labelledby="cg-featured-title" hidden></section>
 
+    <section class="cg-latest" aria-labelledby="cg-latest-title">
+      <h2 id="cg-latest-title"><span class="cg-es">Últimos análisis</span><span class="cg-en">Latest reviews</span></h2>
+      <ul>
+        <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg" alt="" loading="lazy" decoding="async"><h3><a class="cg-es" href="/analisis/tomb-raider-i-iii-remastered/">Tomb Raider I–III Remastered</a><a class="cg-en" href="/en/analisis/tomb-raider-i-iii-remastered/">Tomb Raider I–III Remastered</a></h3></li>
+        <li><img src="https://www.nintendo.com/kr/switch/amjja/assets/img/top/keyvisual/hero.png" alt="" loading="lazy" decoding="async"><h3><a class="cg-es" href="/analisis/princess-peach-showtime/">Princess Peach: Showtime!</a><a class="cg-en" href="/en/analisis/princess-peach-showtime/">Princess Peach: Showtime!</a></h3></li>
+        <li><img src="https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/d2b11f86775f1c75383f6ac30aa63ca8b2ee2f70f5d977aed0216b7b299f1ce2" alt="" loading="lazy" decoding="async"><h3><a class="cg-es" href="/analisis/yoshi-and-the-mysterious-book/">Yoshi and the Mysterious Book</a><a class="cg-en" href="/en/analisis/yoshi-and-the-mysterious-book/">Yoshi and the Mysterious Book</a></h3></li>
+      </ul>
+      <a class="cg-es" href="/analisis/">Ver todos los análisis</a><a class="cg-en" href="/en/analisis/">See all reviews</a>
+    </section>
     <section id="cg-community" aria-labelledby="cg-community-title">
       <h2 id="cg-community-title">Tu opinión también cuenta</h2>
       <p>Puntúa videojuegos y publica tus propios análisis.</p>
