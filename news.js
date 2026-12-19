@@ -27,6 +27,237 @@ const NEWS = [
     }
   },
   {
+    "id": "onimusha-future-capcom",
+    "date": "2026-12-18",
+    "image": "https://cdn.mos.cms.futurecdn.net/P8znnaYBxpqbrs6dAgmAgH.jpg",
+    "source": {
+      "name": "GamesRadar+ — entrevista a Capcom",
+      "url": "https://www.gamesradar.com/games/action/capcom-wanted-another-core-pillar-for-its-gaming-franchises-and-its-found-one-in-onimusha-way-of-the-sword-having-more-regular-releases-would-be-fantastic/"
+    },
+    "text": {
+      "es": {
+        "title": "Capcom quiere dar continuidad a Onimusha tras su éxito",
+        "body": [
+          "El director Satoru Nihei y el productor Akihito Kadowaki expresaron su interés en publicar nuevas entregas con mayor regularidad tras superar los dos millones de copias de Way of the Sword. No hay secuela anunciada."
+        ]
+      },
+      "en": {
+        "title": "Capcom hopes to continue Onimusha after its success",
+        "body": [
+          "Director Satoru Nihei and producer Akihito Kadowaki expressed interest in more regular releases after Way of the Sword surpassed two million copies. No sequel has been announced."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "playstation-2027-upcoming-games",
+    "date": "2026-12-18",
+    "image": "https://i.ytimg.com/vi/A9yziN4Oxic/hqdefault.jpg",
+    "source": {
+      "name": "PlayStation — tráiler oficial",
+      "url": "https://www.youtube.com/watch?v=A9yziN4Oxic"
+    },
+    "text": {
+      "es": {
+        "title": "PlayStation muestra sus grandes juegos de 2027",
+        "body": [
+          "Sony repasa próximos lanzamientos de PS5 en un nuevo vídeo, entre ellos God of War Laufey, Final Fantasy VII Revelation, Kingdom Hearts IV y Until Dawn 2."
+        ]
+      },
+      "en": {
+        "title": "PlayStation showcases its major 2027 games",
+        "body": [
+          "Sony highlights upcoming PS5 releases in a new video, including God of War Laufey, Final Fantasy VII Revelation, Kingdom Hearts IV and Until Dawn 2."
+        ]
+      }
+    }
+  },
+  {
+    "id": "xbox-halo-warcraft-skydance",
+    "date": "2026-12-18",
+    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2027/12/XBOX_SKYDANCE_BW_1920x1080_12_18_2026-ed84a57ed3b4cb590a6c-1600x900.jpg",
+    "source": {
+      "name": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+    },
+    "text": {
+      "es": {
+        "title": "Xbox anuncia una película de Halo y una serie de Warcraft",
+        "body": [
+          "Microsoft amplía su colaboración con Skydance para desarrollar un largometraje de Halo y una serie de televisión de Warcraft. Esta última contará con Jonathan Nolan, Lisa Joy y Athena Wickham como productores ejecutivos. No se han anunciado fechas de estreno."
+        ]
+      },
+      "en": {
+        "title": "Xbox announces a Halo film and Warcraft series",
+        "body": [
+          "Microsoft is expanding its Skydance partnership to develop a Halo feature film and a Warcraft television series. Jonathan Nolan, Lisa Joy and Athena Wickham will executive produce the series. Release dates have not been announced."
+        ]
+      }
+    }
+  },
+  {
+    "id": "geforce-now-hdr10-plus",
+    "date": "2026-12-18",
+    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/17170300/Samsung-TVs-and-Displays-HDR10-ADVANCED-NVIDIA-GeForce-NOW_Main1.jpg",
+    "source": {
+      "name": "Samsung Newsroom",
+      "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+    },
+    "text": {
+      "es": {
+        "title": "Samsung y NVIDIA llevarán HDR10+ a GeForce NOW",
+        "body": [
+          "Las compañías planean incorporar HDR10+ Gaming y HDR10+ Adaptive al servicio de juego en la nube durante el primer semestre de 2027. Será necesario disponer de juegos y dispositivos compatibles."
+        ]
+      },
+      "en": {
+        "title": "Samsung and NVIDIA to bring HDR10+ to GeForce NOW",
+        "body": [
+          "The companies plan to introduce HDR10+ Gaming and HDR10+ Adaptive to the cloud gaming service in the first half of 2027. Compatible games and devices will be required."
+        ]
+      }
+    }
+  },
+  {
+    "id": "konami-style-security-breach",
+    "date": "2026-12-17",
+    "image": "https://automaton-media.com/en/wp-content/uploads/2025/01/20250131-43586-header.webp",
+    "source": {
+      "name": "Konami — comunicado oficial",
+      "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    },
+    "text": {
+      "es": {
+        "title": "Konami investiga una brecha de seguridad en su tienda japonesa",
+        "body": [
+          "La compañía advierte de una posible exposición de datos personales de unos 2,24 millones de cuentas de Konami Style. La tienda permanece cerrada mientras se investiga el incidente. La cifra corresponde a cuentas potencialmente afectadas."
+        ]
+      },
+      "en": {
+        "title": "Konami investigates a security breach at its Japanese store",
+        "body": [
+          "The company warns that personal information from approximately 2.24 million Konami Style accounts may have been exposed. The store remains closed during the investigation. The figure represents potentially affected accounts."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bethesda-six-dlc-game-pass",
+    "date": "2026-12-17",
+    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/08/Starfield-Shattered-Space-Hero-9e0b7ed5175e67a52190.jpg",
+    "source": {
+      "name": "Xbox Wire / Bethesda",
+      "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/"
+    },
+    "text": {
+      "es": {
+        "title": "Game Pass incorpora seis paquetes de contenido de Bethesda",
+        "body": [
+          "Xbox incorpora contenido adicional como Shattered Space de Starfield y The Ancient Gods de DOOM Eternal. La disponibilidad depende del plan y la plataforma; se requiere el juego base correspondiente."
+        ]
+      },
+      "en": {
+        "title": "Game Pass adds six Bethesda DLC packs",
+        "body": [
+          "Xbox adds downloadable content including Starfield: Shattered Space and DOOM Eternal: The Ancient Gods. Availability varies by plan and platform; the relevant base game is required."
+        ]
+      }
+    }
+  },
+  {
+    "id": "destiny-restoration-projects-stop",
+    "date": "2026-12-18",
+    "image": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi.jpg",
+    "source": {
+      "name": "PC Gamer — declaraciones de los proyectos",
+      "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/"
+    },
+    "text": {
+      "es": {
+        "title": "Tres proyectos de aficionados de Destiny detienen su desarrollo",
+        "body": [
+          "Golden Age, Sunrise y Dawn han comunicado su decisión de dejar de trabajar en sus proyectos tras reunirse con Bungie. Según sus responsables, fue una decisión voluntaria. La información publicada el 18 de diciembre no supone un anuncio oficial de lanzamiento de Destiny para PC."
+        ]
+      },
+      "en": {
+        "title": "Three Destiny fan projects halt development",
+        "body": [
+          "Golden Age, Sunrise and Dawn have announced that they are ending development after meeting with Bungie. Their teams describe the decision as voluntary. The December 18 report is not an official Destiny PC release announcement."
+        ]
+      }
+    }
+  },
+  {
+    "id": "echoes-aincrad-december-fixes",
+    "date": "2026-12-18",
+    "image": "https://p325k7wa.twic.pics/high/sword-art-online/echoes-of-aincrad/00-page-setup/EOA-separator.png",
+    "source": {
+      "name": "Bandai Namco Europe",
+      "url": "https://en.bandainamcoent.eu/sword-art-online/news/echoes-of-aincrad-regarding-confirmed-game-issues"
+    },
+    "text": {
+      "es": {
+        "title": "Bandai Namco prepara más correcciones para Echoes of Aincrad",
+        "body": [
+          "Tras el estreno de Genesis Maidens y la actualización gratuita 1.1.1, Bandai Namco investiga problemas detectados en el juego y prevé publicar otro parche antes de que termine 2026."
+        ]
+      },
+      "en": {
+        "title": "Bandai Namco prepares further Echoes of Aincrad fixes",
+        "body": [
+          "Following the launch of Genesis Maidens and free update 1.1.1, Bandai Namco is investigating reported issues and plans another patch before the end of 2026."
+        ]
+      }
+    }
+  },
+  {
+    "id": "paradox-generative-ai-policy",
+    "date": "2026-12-17",
+    "image": "https://cdn.mos.cms.futurecdn.net/Pqk6BtPGwLE966WgdENbad.jpg",
+    "source": {
+      "name": "PC Gamer / Vertical Slice — información y respuesta de Paradox",
+      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
+    },
+    "text": {
+      "es": {
+        "title": "Polémica en Paradox por su política de inteligencia artificial",
+        "body": [
+          "Según una investigación de Vertical Slice recogida por PC Gamer, la compañía exige que sus empleados exploren el uso de IA generativa. Paradox reconoció que parte del tono de la presentación interna fue innecesariamente agresivo y defendió que los equipos tienen flexibilidad para aplicar estas herramientas."
+        ]
+      },
+      "en": {
+        "title": "Paradox faces controversy over its AI policy",
+        "body": [
+          "According to a Vertical Slice investigation reported by PC Gamer, the company expects employees to explore generative AI. Paradox acknowledged that part of its internal presentation was unnecessarily aggressive and said teams have flexibility in applying the tools."
+        ]
+      }
+    }
+  },
+  {
+    "id": "gta-vi-sideshow-collectibles",
+    "date": "2026-12-17",
+    "image": "https://i.ytimg.com/vi/98CN4h3awvo/hqdefault.jpg",
+    "source": {
+      "name": "Sideshow Collectibles",
+      "url": "https://www.sideshow.com/blog/rockstar-product-partnership-gta-vi"
+    },
+    "text": {
+      "es": {
+        "title": "Rockstar y Sideshow anuncian coleccionables oficiales de GTA VI",
+        "body": [
+          "La colaboración prepara productos a escala 1:6 inspirados en Grand Theft Auto VI. Sideshow permite registrarse para recibir novedades, pero todavía no ha anunciado personajes concretos, precios ni fecha de lanzamiento."
+        ]
+      },
+      "en": {
+        "title": "Rockstar and Sideshow announce official GTA VI collectibles",
+        "body": [
+          "The partnership is preparing sixth-scale collectibles inspired by Grand Theft Auto VI. Sideshow offers a notification signup, but specific characters, pricing and release dates have not been announced."
+        ]
+      }
+    }
+  },
+  {
     "id": "007-first-light-sequel",
     "date": "2026-12-18",
     "image": "https://i.ytimg.com/vi/jfRZRwu4aEc/hqdefault.jpg",
