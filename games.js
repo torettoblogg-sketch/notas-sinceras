@@ -1044,6 +1044,7 @@ const GAMES = [
     ],
     "aka": "james bond 007 first light espionaje stealth hitman",
     "image": "https://media.4rgos.it/s/Argos/7768204_R_SET/1?fmt=webp&h=540&qlt=75&w=540",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/1159a696d257cbeb3f4479be3466cfba2ae938a0/library_600x900.jpg",
     "coverPosition": "center",
     "photos": [
       "https://cms.ioi.dk/media/rnravgag/bond-closeup-web2.jpg?hmac=c77cafaf0a2d9fb94d1bdf9948a94e5cbef942e3bf2888504cd5a831cc07b1f8&quality=78",
@@ -1192,6 +1193,7 @@ const GAMES = [
     ],
     "aka": "rdr2 red dead western arthur morgan",
     "image": "https://owp.klarna.com/product/640x640/1911909895/Red-Dead-Redemption-II-%28PC%29.jpg?ph=true",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
     "coverPosition": "center",
     "photos": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
@@ -1377,6 +1379,7 @@ const GAMES = [
     genres: ["rpg"],
     aka: "night city phantom liberty",
     image: "images/cyberpunk.jpg",
+    listImage: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/6399de67cce3cecadce7900e03f6e09ff910a235/library_capsule.jpg",
     photos: [
       "images/cyberpunk/01.png",
       "images/cyberpunk/02.png",
@@ -1490,6 +1493,7 @@ const GAMES = [
     genres: ["fps"],
     aka: "robocop rogue city",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/6UAdMRqRpbS6J6f6VIBI2kMD.jpg",
+    listImage: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1681430/library_600x900.jpg",
     "photos": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/ss_da94f75261caa350d676265699ea7d9cb86de740.1920x1080.jpg?t=1778174302",
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681430/ss_e0209a1154436c29bf3ccf4bf4b30e9f9224e9fc.1920x1080.jpg?t=1778174302",
@@ -1766,6 +1770,7 @@ const GAMES = [
     genres: ["fps"],
     aka: "doom dark ages slayer id software the dark ages",
     image: "images/doom-the-dark-ages.jpg",
+    listImage: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3017860/e670b2a17acb4bfd60dfb8fb6d4d8cb5b1d5c07c/library_600x900.jpg",
     photos: [
       "images/doom-the-dark-ages/01.jpg",
       "images/doom-the-dark-ages/02.jpg",
@@ -2041,6 +2046,7 @@ const GAMES = [
     genres: ["fps"],
     aka: "bungie extraction shooter tau ceti runner shell",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202512/1601/f7208f81e14bf03f53488f31d0a9bbe1c12ddc1256beb78b.jpg",
+    listImage: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/75b92a517816b2eb953b5e27e2bd0b8a0484ab6b/library_capsule.jpg",
     "photos": [
       "https://gamingtrend.com/content/images/size/w2400/2025/04/2025_Marathon_Reveal_Press_Kit_LARGE_001-1.png"
     ],
