@@ -1734,12 +1734,10 @@ const GAMES = [
     ],
     trailer: "https://youtu.be/T4Eh0M-Sh_g",
     metacritic: {
-      platform: "Nintendo 64",
-      critic: 99,
-      criticCount: 22,
-      user: 8.9,
-      userCount: 27792,
-      url: "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time/?platform=nintendo-64"
+      platform: "Nintendo Switch 2",
+      critic: 95,
+      user: 9.1,
+      url: "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/"
     },
     scores: {
       innovation: 10,
