@@ -12,6 +12,7 @@ const GAMES = [
     ],
     "aka": "marvel wolverine lobezno logan insomniac ps5",
     "image": "https://blog.playstation.com/tachyon/2028/08/c1368b16d3af613cff77ea37134315a4e0d834e4-scaled.jpg?crop_strategy=smart&resize=1088%2C612",
+    "listImage": "https://cdn.webshopapp.com/shops/105494/files/497414379/1000x1000x2/sony-interactive-entertainment-marvel-wolverine-ps.jpg",
     "coverPosition": "center",
     "photos": [
       "https://blog.playstation.com/uploads/2026/06/33a8cfe4a24c7628df80a290ed4b0209e76ba7af.jpg",
