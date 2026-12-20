@@ -447,14 +447,10 @@ function normalize(value) {
     .replace(/\p{Diacritic}/gu, "");
 }
 
-function judgement(score) {
-  if (!hasScore(score)) return t("judge.pending");
-  if (score >= 9) return t("scale.9");
-  if (score >= 7) return t("scale.7");
-  if (score >= 5.5) return t("judge.ok");
-  if (score >= 4) return t("judge.low");
-  return t("judge.no");
-}
+const cgScoreLabels = {es:["Injugable.","Desastre absoluto.","Muy mal juego. No merece tu tiempo ni tu dinero.","Mal juego. Sus defectos superan ampliamente sus virtudes.","Juego decepcionante. Difícil de recomendar.","Juego mediocre.","Buen juego, pero con matices.","Te gustará si te gusta el género.","Te gustará independientemente del género.","Obra maestra.","Top de obras maestras de todos los tiempos."],en:["Unplayable.","An absolute disaster.","A very bad game. Not worth your time or money.","A bad game. Its flaws far outweigh its strengths.","A disappointing game. Difficult to recommend.","A mediocre game.","A good game, but with caveats.","You will enjoy it if you like the genre.","You will enjoy it regardless of genre.","Masterpiece.","Among the greatest masterpieces of all time."]};
+function cgScoreTier(score) { const shown=Number(score.toFixed(2)); return shown >= 9.5 ? 10 : Math.max(0, Math.min(9, Math.floor(shown))); }
+function cgMedal(tier, language) { return tier===10 ? ["platinum",language==="en"?"Platinum":"Platino"] : tier===9 ? ["gold",language==="en"?"Gold":"Oro"] : tier===8 ? ["silver",language==="en"?"Silver":"Plata"] : null; }
+function judgement(score) { return hasScore(score) ? cgScoreLabels[lang][cgScoreTier(score)] : t("judge.pending"); }
 
 function bandOf(score) {
   if (!hasScore(score)) return null;
@@ -1424,6 +1420,11 @@ function openReview(game, opener) {
     el("p", "review-kicker", hasScore(score) ? t("review.score") : t("review.pending")),
     el("p", "review-score", formatScore(score))
   );
+  if (hasScore(score)) {
+    const medal = cgMedal(cgScoreTier(score), lang);
+    if (medal) scoreBlock.append(el("span", "cg-award cg-award--"+medal[0], medal[1]));
+    scoreBlock.append(el("p", "cg-score-verdict", judgement(score)));
+  }
   const close = el("button", "close-button", t("close"));
   close.type = "button";
   close.addEventListener("click", () => dialog.close());

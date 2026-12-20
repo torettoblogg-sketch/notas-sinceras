@@ -268,12 +268,13 @@
 
       <section class="scale" id="criterio" aria-labelledby="criterio-titulo">
         <h2 id="criterio-titulo" data-i18n="scale.title">Qué significa la nota</h2>
+        <p class="cg-editorial-policy"><span class="cg-es">En CriticGaming, un 7 es una buena nota, un 8 es una recomendación clara y un 9 es una obra maestra. Reservamos las puntuaciones de 9,5 a 10 para los mejores videojuegos de todos los tiempos.</span><span class="cg-en">At CriticGaming, a 7 is a good score, an 8 is a clear recommendation, and a 9 is a masterpiece. We reserve scores from 9.5 to 10 for the greatest video games of all time.</span></p>
         <table class="cg-score-table" aria-labelledby="criterio-titulo">
           <thead><tr><th scope="col"><span class="cg-es">Puntuación</span><span class="cg-en">Score</span></th><th scope="col"><span class="cg-es">Valoración</span><span class="cg-en">Verdict</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#166534"><span class="cg-es">9,5 – 10</span><span class="cg-en">9.5 – 10</span></span></th><td><span class="cg-es">Top de obras maestras de todos los tiempos.</span><span class="cg-en">Among the greatest masterpieces of all time.</span></td></tr>
-            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#16803c"><span class="cg-es">9 – 9,4</span><span class="cg-en">9 – 9.4</span></span></th><td><span class="cg-es">Obra maestra.</span><span class="cg-en">Masterpiece.</span></td></tr>
-            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#36842d"><span class="cg-es">8 – 8,9</span><span class="cg-en">8 – 8.9</span></span></th><td><span class="cg-es">Te gustará independientemente del género.</span><span class="cg-en">You will enjoy it regardless of genre.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#166534"><span class="cg-es">9,5 – 10</span><span class="cg-en">9.5 – 10</span></span></th><td><span class="cg-award cg-award--platinum"><span class="cg-es">Platino</span><span class="cg-en">Platinum</span></span><span class="cg-es">Top de obras maestras de todos los tiempos.</span><span class="cg-en">Among the greatest masterpieces of all time.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#16803c"><span class="cg-es">9 – 9,4</span><span class="cg-en">9 – 9.4</span></span></th><td><span class="cg-award cg-award--gold"><span class="cg-es">Oro</span><span class="cg-en">Gold</span></span><span class="cg-es">Obra maestra.</span><span class="cg-en">Masterpiece.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#36842d"><span class="cg-es">8 – 8,9</span><span class="cg-en">8 – 8.9</span></span></th><td><span class="cg-award cg-award--silver"><span class="cg-es">Plata</span><span class="cg-en">Silver</span></span><span class="cg-es">Te gustará independientemente del género.</span><span class="cg-en">You will enjoy it regardless of genre.</span></td></tr>
             <tr><th scope="row"><span class="cg-score-range" style="--score-color:#648022"><span class="cg-es">7 – 7,9</span><span class="cg-en">7 – 7.9</span></span></th><td><span class="cg-es">Te gustará si te gusta el género.</span><span class="cg-en">You will enjoy it if you like the genre.</span></td></tr>
             <tr><th scope="row"><span class="cg-score-range" style="--score-color:#8a6c12"><span class="cg-es">6 – 6,9</span><span class="cg-en">6 – 6.9</span></span></th><td><span class="cg-es">Buen juego, pero con matices.</span><span class="cg-en">A good game, but with caveats.</span></td></tr>
             <tr><th scope="row"><span class="cg-score-range" style="--score-color:#a36413"><span class="cg-es">5 – 5,9</span><span class="cg-en">5 – 5.9</span></span></th><td><span class="cg-es">Juego mediocre.</span><span class="cg-en">A mediocre game.</span></td></tr>
@@ -305,7 +306,7 @@
   </noscript>
   <script src="games.js?v=121"></script>
   <script src="news.js?v=50"></script>
-  <script src="app.js?v=76"></script>
+  <script src="app.js?v=77"></script>
   <script>
     document.querySelectorAll("[data-latest-review]").forEach(link => link.addEventListener("click", event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || typeof GAMES === "undefined" || typeof openReview !== "function") return;

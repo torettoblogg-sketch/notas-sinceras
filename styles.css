@@ -1078,3 +1078,12 @@ main:not(#inicio) .news li a {font-weight: 600; text-underline-offset: .18em;}
   .essay {grid-template-columns: 1fr;}
 }
 @media (prefers-reduced-motion: reduce) { .news-track {transition: none;} }
+
+/* CriticGaming editorial awards */
+.cg-award{display:inline-flex;align-items:center;gap:.35rem;border:1px solid currentColor;border-radius:4px;padding:.18rem .55rem;font-size:.76rem;line-height:1.5;font-weight:800;letter-spacing:.055em;text-transform:uppercase;margin:.2rem .4rem .3rem 0;vertical-align:middle;white-space:nowrap;}
+.cg-award:before{content:"◆";font-size:.85em;}
+.cg-award--platinum{color:#394e66;background:linear-gradient(120deg,#f7faff,#d6e0ed,#eef4fb);border-color:#879bb1;}
+.cg-award--gold{color:#765000;background:linear-gradient(120deg,#fff8db,#f7d56d,#fff4c4);border-color:#c49a30;}
+.cg-award--silver{color:#414950;background:linear-gradient(120deg,#f8f8f9,#d4d7da,#f2f3f5);border-color:#9ca3aa;}
+.cg-score-verdict{font-size:.94rem;font-weight:600;line-height:1.45;margin:.35rem 0 .7rem;max-width:42ch;}
+.cg-editorial-policy{line-height:1.6;margin:.75rem 0 1.2rem;}
