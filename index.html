@@ -157,9 +157,9 @@
     <section class="cg-latest" aria-labelledby="cg-latest-title">
       <h2 id="cg-latest-title"><span class="cg-es">Últimos análisis</span><span class="cg-en">Latest reviews</span></h2>
       <ul>
-        <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg" alt="" loading="lazy" decoding="async"><h3><a class="cg-es" href="/analisis/tomb-raider-i-iii-remastered/">Tomb Raider I–III Remastered</a><a class="cg-en" href="/en/analisis/tomb-raider-i-iii-remastered/">Tomb Raider I–III Remastered</a></h3></li>
-        <li><img src="https://www.nintendo.com/kr/switch/amjja/assets/img/top/keyvisual/hero.png" alt="" loading="lazy" decoding="async"><h3><a class="cg-es" href="/analisis/princess-peach-showtime/">Princess Peach: Showtime!</a><a class="cg-en" href="/en/analisis/princess-peach-showtime/">Princess Peach: Showtime!</a></h3></li>
-        <li><img src="https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/d2b11f86775f1c75383f6ac30aa63ca8b2ee2f70f5d977aed0216b7b299f1ce2" alt="" loading="lazy" decoding="async"><h3><a class="cg-es" href="/analisis/yoshi-and-the-mysterious-book/">Yoshi and the Mysterious Book</a><a class="cg-en" href="/en/analisis/yoshi-and-the-mysterious-book/">Yoshi and the Mysterious Book</a></h3></li>
+        <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/633360/header.jpg" alt="" loading="lazy" decoding="async"><h3><a href="/#remothered-tormented-fathers" data-latest-review="remothered-tormented-fathers">Remothered: Tormented Fathers</a></h3></li>
+        <li><img src="https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kenabridgeofspirits/16x9KenaBridgeOfSpirits.jpg" alt="" loading="lazy" decoding="async"><h3><a href="/#kena-bridge-of-spirits-switch-2" data-latest-review="kena-bridge-of-spirits-switch-2">Kena: Bridge of Spirits</a></h3></li>
+        <li><img src="https://assets.nintendo.com/image/upload/q_auto%3Abest/f_auto/dpr_2.0/ncom/en_US/articles/2026/outwit-a-prehistoric-threat-to-survive-in-tokyo-scramble-only-on-nintendo-switch-2/2250x1266_hero" alt="" loading="lazy" decoding="async"><h3><a href="/#tokyo-scramble" data-latest-review="tokyo-scramble">Tokyo Scramble</a></h3></li>
       </ul>
       <a class="cg-es" href="/analisis/">Ver todos los análisis</a><a class="cg-en" href="/en/analisis/">See all reviews</a>
     </section>
@@ -291,6 +291,15 @@
   <script src="games.js?v=119"></script>
   <script src="news.js?v=50"></script>
   <script src="app.js?v=76"></script>
+  <script>
+    document.querySelectorAll("[data-latest-review]").forEach(link => link.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || typeof GAMES === "undefined" || typeof openReview !== "function") return;
+      const game = GAMES.find(entry => entry.id === link.dataset.latestReview);
+      if (!game) return;
+      event.preventDefault();
+      openReview(game, link);
+    }));
+  </script>
   <script>
     (() => {
       const host = document.getElementById("cg-featured");
