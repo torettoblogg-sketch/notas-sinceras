@@ -485,6 +485,7 @@ const GAMES = [
     ],
     "aka": "helldivers ii shooter cooperativo pve",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/99c6a0ff44e7460b1c501ea6feefc34129c91a44/header.jpg?t=1796723888",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/library_600x900.jpg",
     "coverPosition": "center",
     "photos": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/aed08979e15f54798f287dd8820fb5838476b5fa/ss_aed08979e15f54798f287dd8820fb5838476b5fa.1920x1080.jpg?t=1796723888",
@@ -711,6 +712,7 @@ const GAMES = [
     ],
     "aka": "lara croft tomb raider 1 2 3 remastered trilogia",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/library_600x900.jpg?t=1788752575",
     "coverPosition": "center",
     "photos": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_473d64db7b83d6eaf8d47cadec83dd55bc1e9b5e.1920x1080.jpg?t=1782771572",
@@ -877,6 +879,7 @@ const GAMES = [
     ],
     "aka": "yoshi mario profesor leo mr e nintendo plataformas",
     "image": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/d2b11f86775f1c75383f6ac30aa63ca8b2ee2f70f5d977aed0216b7b299f1ce2",
+    "listImage": "https://www.mariowiki.com/images/thumb/3/35/Yoshi_and_the_Mysterious_Book_EU_box_art.png/370px-Yoshi_and_the_Mysterious_Book_EU_box_art.png?2a7f4=",
     "coverPosition": "center",
     "photos": [
       "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/ftPkYsYidT5vi6V4td7XP284efFINQg2kvBXaArU8wpDGiKZV8ZkLt2dZRTPdF0T/09_chapters/chapter-wildwoods",
