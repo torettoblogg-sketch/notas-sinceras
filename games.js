@@ -1,5 +1,68 @@
 const GAMES = [
   {
+    "id": "remothered-red-nuns-legacy",
+    "title": "Remothered: Red Nun's Legacy",
+    "year": 2026,
+    "developer": "Stormind Games",
+    "platforms": "PC, PlayStation 5, Xbox Series X|S, Nintendo Switch 2",
+    "playedOn": "Nintendo Switch 2",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "remothered red nuns legacy survival horror terror susan harper",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/header.jpg",
+    "coverPosition": "center",
+    "photos": [
+      "https://image.api.playstation.com/vulcan/ap/rnd/202602/2414/69db6995d67b52abb6c784149b4833f5404c46d6eddf6c0d.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202606/0720/d5814d30f532ca2fcfb3442807458564cc3b50d4046242c1.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202606/0720/e85652966457c4c9b347a349f97fc309d6d326b8591f00cc.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202606/0720/bad2914ae7b5cbcdd3ed40cfa71dfae0f1c18227f55c632d.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202606/0720/60913d4ab7f6037c7e90b7b6ddb9b6874ff97370e9079a3f.jpg"
+    ],
+    "metacritic": {
+      "platform": "Nintendo Switch 2",
+      "critic": null,
+      "user": null,
+      "url": "https://www.metacritic.com/game/remothered-red-nuns-legacy/"
+    },
+    "scores": {
+      "innovation": 7,
+      "graphics": 6,
+      "sound": 9,
+      "story": 8,
+      "gameplay": 5
+    },
+    "text": {
+      "es": {
+        "review": [
+          "Si has seguido esta saga desde \"Remothered: Tormented Fathers\", te digo desde ya que \"Remothered: Red Nun's Legacy\" es el cierre que necesitábamos, aunque no sea el juego perfecto que muchos esperábamos. Llegó a Nintendo Switch 2 el 3 de diciembre de 2026, algo más de un mes después que a PC, PlayStation 5 y Xbox Series X|S, y mantiene esa mezcla de sigilo, terror psicológico, giallo italiano y secretos familiares que ha definido a la trilogía.",
+          "En España, la edición estándar digital cuesta 29,99 euros y la Deluxe digital 39,99 euros. La Deluxe añade un libro de arte digital de casi 100 páginas y la banda sonora completa, con 25 temas y más de una hora de música de Akira Yamaoka y Aram Shahbazians. No hay edición coleccionista para Nintendo Switch 2.",
+          "Innovación",
+          "La gran novedad son los poderes de hipnosis de Susan. La retrocognición te permite escuchar recuerdos ligados a objetos, los espejos revelan secretos y caminos ocultos, y las polillas sirven para manipular partes del entorno y abrir zonas selladas. No convierten el juego en una aventura de acción, y eso me gusta: siguen siendo herramientas para investigar, esconderte y sobrevivir.",
+          "También se mantienen los metrónomos como puntos de guardado y se añaden tres dificultades, Historia, Clásica y Pesadilla, para que puedas elegir si quieres centrarte en el relato o sufrir de verdad con los acosadores. La fórmula sigue siendo conservadora, pero por fin siento que las ideas de la saga encajan mejor entre sí.",
+          "Gráficos",
+          "Aquí tengo que serte muy claro, porque no quiero venderte humo. Stormind Games no ha publicado la resolución interna ni la tasa de imágenes exacta de Nintendo Switch 2, y no hay una medición técnica fiable que confirme las cifras de 1080p en televisión, 720p en portátil, 30 fps estables o DLSS que se repiten en algunas páginas. Esas cifras no están contrastadas oficialmente, así que no te las voy a dar como hechos.",
+          "Lo que sí puedo contrastar bajo mi experiencia es que el juego se atrasó para pulir la versión de Nintendo Switch 2, y es una lástima que me deje ese sabor agridulce de trabajo a medio hacer.",
+          "El juego es estable y no hay bajones de FPS, tampoco cierres ni errores graves, pero la imagen se ve algo irregular. En exteriores no aprovecha el potencial de la máquina como debería y en interiores es donde mejor funciona. Donde más se ha recortado es en iluminación, y eso se nota (sobre todo cuando es de noche). Bajo mi punto de vista este juego podría haber usado el DLSS y dar un mejor resultado, pero han decidido no usar esta tecnología y el resultado es irregular. Texturas que tardan en cargar, texturas que cargan y otras no, cinemáticas donde una cristalera está bien definida y otra borrosa… ¿Es injugable? No, pero no hablamos de un Resident Evil o un Tomb Raider.",
+          "Hay ausencia de sombras, el pelo de la protagonista no se mueve (cuando tiene movimiento) y como digo, en algunos momentos es brillante y luce genial, y en otros parece que estamos ante generaciones atrás. Switch 2 ha demostrado ya tener músculo DE SOBRA para mover juegos en condiciones, y no deberíamos permitir que los juegos no expriman el potencial de la consola en su totalidad. Para mí, la forma de jugarlo en esta consola: en portátil, a oscuras y con auriculares, la pantalla pequeña disimula parte de los problemas y la atmósfera gana muchísimo. (Problemas que esperemos se arreglen con futuras actualizaciones en un futuro).",
+          "Sonido",
+          "Este es el apartado más fuerte del juego. Akira Yamaoka y Aram Shahbazians firman una banda sonora melancólica, sucia y preciosa, de esas que te ponen nervioso incluso cuando no está pasando nada. Cissy Jones como Susan y Maggie Robertson como la Monja Roja están a un nivel altísimo.",
+          "Tenemos textos y subtítulos en español de España, pero las voces están solo en inglés. No hay doblaje de España. Además, el audio posicional no siempre es preciso: a veces cuesta saber exactamente desde dónde viene un acosador, y en un juego donde escuchar pasos es sobrevivir, eso es un fallo importante. Aun así, con auriculares, el sonido crea una tensión que la imagen no siempre consigue.",
+          "Historia",
+          "Susan Harper busca a su hija Agata, una de las seis jóvenes desaparecidas en Sicilia trece meses antes. Una grabación la lleva a Villa Ashmann, a los pies del Etna, y desde ahí el juego conecta el drama familiar con el convento del Cristo Morente y el origen de la Monja Roja.",
+          "Es una historia dura, con temas de trauma, abuso, culpa y obsesión, y funciona mejor si has jugado a los dos anteriores. Si entras de nuevas puedes seguirla, pero las revelaciones finales pesan mucho más cuando conoces a Rosemary, Jennifer y la familia Ashmann. Dura unas seis horas, así que es una experiencia corta, intensa y muy centrada en cerrar la trilogía.",
+          "Gameplay",
+          "La base sigue siendo esconderse, huir, distraer y aguantar la respiración. Puedes lanzar objetos de cerámica, usar tijeras o destornilladores para liberarte de un agarre y aturdir a los acosadores con tubos o bastones, pero nunca llegas a sentirte poderosa. El inventario limitado te obliga a elegir bien qué llevas encima, y eso mantiene la tensión.",
+          "El problema, otra vez, es la inteligencia artificial. Los enemigos siguen rutas cortas y previsibles, se mueven despacio y a veces se atascan cerca de las puertas. Al principio dan miedo; cuando aprendes sus patrones, parte del terror se convierte en paciencia. Los poderes y los puzles ambientales dan identidad a la exploración, pero tampoco alcanzan una complejidad que te haga sentir especialmente listo al resolverlos.",
+          "Veredicto",
+          "\"Remothered: Red Nun's Legacy\" cierra la trilogía con una historia potente, una banda sonora magnífica y una atmósfera que en portátil puede ser asfixiante. Pero en Nintendo Switch 2 no todo es perfecto, la imagen no hace justicia, hay fallos en texturas, y la inteligencia artificial es previsible.",
+          "Nota editorial: el uso o ausencia de DLSS no se ha verificado técnicamente. Las capturas son promocionales de PlayStation y no representan necesariamente la calidad gráfica de Nintendo Switch 2."
+        ]
+      }
+    }
+  },
+  {
     "id": "remothered-broken-porcelain",
     "title": "Remothered: Broken Porcelain",
     "year": 2020,
