@@ -2295,7 +2295,7 @@ const GAMES = [
     ],
     "aka": "phantom blade zero",
     "image": "images/phantom-blade-zero.jpg",
-    "listImage": "https://totalcards.net/cdn/shop/files/phantom-blade-zero_grande.jpg?v=1711623390",
+    "listImage": "https://dixgamer.com/wp-content/uploads/2026/12/phantom-blade-zero-ps5.jpg",
     "photos": [
       "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/1ae965673d5c47e4ee5e6646c49eb450d328bbeb83ef6c0d.jpg",
       "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/00988865728c2c7b81b8ff11614fc8860694e089925ff3ee.jpg",
