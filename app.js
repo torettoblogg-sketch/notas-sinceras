@@ -4,6 +4,7 @@ const averageEl = document.querySelector("#average");
 const averageNoteEl = document.querySelector("#average-note");
 const histEl = document.querySelector("#hist");
 const genreEl = document.querySelector("#genre");
+const platformEl = document.querySelector("#platform");
 const bandEl = document.querySelector("#band");
 const sortEl = document.querySelector("#sort");
 const queryEl = document.querySelector("#q");
@@ -167,6 +168,7 @@ const I18N = {
     search: "Buscar",
     "search.placeholder": "Título o estudio",
     genre: "Género",
+    "filter.platform": "Sistema",
     band: "Tramo",
     sort: "Orden",
     clear: "Limpiar",
@@ -276,6 +278,7 @@ const I18N = {
     search: "Search",
     "search.placeholder": "Title or studio",
     genre: "Genre",
+    "filter.platform": "Platform",
     band: "Range",
     sort: "Order",
     clear: "Clear",
@@ -400,6 +403,7 @@ const BANDS = [
 const state = {
   q: "",
   genre: "all",
+  platform: "all",
   band: "all",
   sort: "score-desc"
 };
@@ -475,7 +479,16 @@ function compare(a, b) {
   return scoreRank(b) - scoreRank(a) || a.title.localeCompare(b.title, locale());
 }
 
+function reviewedPlatform(game) {
+  const name = normalize(String(game.playedOn || ""));
+  if (/^(pc|windows|steam)(?:\b|$)/.test(name)) return "pc";
+  if (/\b(?:ps5|playstation 5)\b/.test(name)) return "ps5";
+  if (/\bswitch\s*2\b/.test(name)) return "switch2";
+  return "";
+}
+
 function matches(game) {
+  if (state.platform !== "all" && reviewedPlatform(game) !== state.platform) return false;
   if (state.genre !== "all" && !game.genres.includes(state.genre)) return false;
   if (state.band !== "all" && bandOf(finalScore(game)) !== state.band) return false;
   if (!state.q) return true;
@@ -483,6 +496,8 @@ function matches(game) {
     game.title,
     game.developer,
     game.aka,
+    game.playedOn,
+    reviewedPlatform(game) === "ps5" ? "PS5 PlayStation 5" : reviewedPlatform(game) === "switch2" ? "Switch 2 Nintendo Switch 2" : reviewedPlatform(game) === "pc" ? "PC" : "",
     game.genres.map(genreName).join(" "),
     copyOf(game).verdict
   ].join(" "));
@@ -1559,6 +1574,7 @@ function openReview(game, opener) {
 function readControls() {
   state.q = queryEl.value.trim();
   state.genre = genreEl.value;
+  state.platform = platformEl?.value || "all";
   state.band = bandEl.value;
   state.sort = sortEl.value;
   renderList();
@@ -1569,6 +1585,7 @@ document.querySelector("#filters").addEventListener("change", readControls);
 document.querySelector("#reset").addEventListener("click", () => {
   queryEl.value = "";
   genreEl.value = "all";
+  if (platformEl) platformEl.value = "all";
   bandEl.value = "all";
   sortEl.value = "score-desc";
   readControls();
