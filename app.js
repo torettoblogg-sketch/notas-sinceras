@@ -1471,13 +1471,20 @@ function openReview(game, opener) {
   const permalink = el("a", "news-title-link", lang === "en" ? "Permanent review link" : "Enlace permanente al análisis");
   permalink.href = `${lang === "en" ? "/en" : ""}/analisis/${encodeURIComponent(game.id)}/`;
   identity.append(permalink);
-  if (game.image) {
+  if (game.listImage || game.image) {
     const cover = document.createElement("img");
     cover.className = "review-cover";
-    cover.alt = "";
+    cover.alt = game.title;
     cover.decoding = "async";
-    cover.src = game.image;
-    if (game.coverPosition) cover.style.objectPosition = game.coverPosition;
+    cover.style.objectFit = "contain";
+    cover.style.objectPosition = "center";
+    const sources = [...new Set([game.listImage, game.image].filter(Boolean))];
+    let index = 0;
+    cover.addEventListener("error", () => {
+      if (++index < sources.length) cover.src = sources[index];
+      else cover.remove();
+    });
+    cover.src = sources[0];
     head.append(cover);
   }
   head.append(identity);
