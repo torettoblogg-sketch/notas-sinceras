@@ -1020,7 +1020,7 @@ function renderList() {
     const copy = el("span", "copy");
     copy.append(
       el("h3", null, game.title),
-      el("p", "meta", `${game.developer} · ${game.genres.map(genreName).join(", ")}`)
+      el("p", "meta", [game.developer, game.playedOn ? (lang === "en" ? "Reviewed on: " : "Analizado en: ") + game.playedOn : null, game.genres.map(genreName).join(", ")].filter(Boolean).join(" · "))
     );
     const verdict = copyOf(game).verdict;
     if (verdict) copy.append(el("p", "verdict", verdict));
