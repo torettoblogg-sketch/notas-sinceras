@@ -84,7 +84,7 @@ const GAMES = [
     ],
     "aka": "remothered red nuns legacy survival horror terror susan harper",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/5582eceba79cd68b39dea18b87376e83ed798a2e/capsule_616x353.jpg?t=1797529746",
-    "listImage": "https://i5.walmartimages.com/seo/Remothered-Red-Nun-s-Legacy-Deluxe-Edition-Nintendo-Switch-2-Game_59348b59-3907-4c9e-8c0c-0466a131a453.580f3bd530de2434c7d00cfeee4dd9a5.jpeg",
+    "listImage": "https://edition-collector-production.s3.amazonaws.com/uploads/image/file/84002/Remothered-Red-Nun_s-Legacy-Edition-Deluxe-_Switch-2_.jpg",
     "coverPosition": "center",
     "photos": [
       "https://image.api.playstation.com/vulcan/ap/rnd/202602/2414/69db6995d67b52abb6c784149b4833f5404c46d6eddf6c0d.jpg",
@@ -418,7 +418,7 @@ const GAMES = [
     ],
     "aka": "lollipop chainsaw repop juliet starling hack and slash",
     "image": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/lollipopchainsawrepopnintendoswitch2edition/16x9_LOLLIPOPCHAINSAWRePOPNintendoSwitch2Edition_image1600w.jpg",
-    "listImage": "https://videogamesplus.ca/cdn/shop/files/lollipop-chainsaw-repop-nintendo-switch-2-edition-limited-run-game-standard-edition_512x569.webp?v=1783017930",
+    "listImage": "https://limitedrungames.com/cdn/shop/files/lollipop-chainsaw-repop-nintendo-switch-2-edition-limited-run-game-standard-edition.png?v=1770051863",
     "coverPosition": "center",
     "photos": [
       "https://pbs.twimg.com/media/G5s294mbgAAKy-_.jpg",
@@ -883,7 +883,7 @@ const GAMES = [
     ],
     "aka": "yoshi mario profesor leo mr e nintendo plataformas",
     "image": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/d2b11f86775f1c75383f6ac30aa63ca8b2ee2f70f5d977aed0216b7b299f1ce2",
-    "listImage": "https://www.mariowiki.com/images/thumb/3/35/Yoshi_and_the_Mysterious_Book_EU_box_art.png/370px-Yoshi_and_the_Mysterious_Book_EU_box_art.png?2a7f4=",
+    "listImage": "https://cdn.media.amplience.net/i/frasersdev/75259669_o.jpg?v=20260514123019",
     "coverPosition": "center",
     "photos": [
       "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/ftPkYsYidT5vi6V4td7XP284efFINQg2kvBXaArU8wpDGiKZV8ZkLt2dZRTPdF0T/09_chapters/chapter-wildwoods",
@@ -964,6 +964,7 @@ const GAMES = [
     ],
     "aka": "pragmata hugh diana ciencia ficción sci-fi hacking shooter capcom",
     "image": "https://i5.walmartimages.com/asr/7b6db99f-4b35-45da-9ce2-7ead45f32aae.c2cf8a18c094d00ade3e9be060c3d506.jpeg",
+    "listImage": "https://i5.walmartimages.com/asr/7b6db99f-4b35-45da-9ce2-7ead45f32aae.c2cf8a18c094d00ade3e9be060c3d506.jpeg",
     "coverPosition": "center",
     "photos": [
       "https://images.nintendolife.com/0985da57371aa/pragmata.large.jpg"
@@ -1325,6 +1326,7 @@ const GAMES = [
     ],
     "aka": "samus metroidvania prime 4 beyond",
     "image": "https://i5.walmartimages.com/asr/a12f6658-b793-471e-979a-5c3fbce2a0c8.bde49391a609b960f9e0b5c422d04b27.jpeg",
+    "listImage": "https://dam.elcorteingles.es/producto/www-001097563509450-00.jpg",
     "photos": [
       "https://www.nintendo.se/images/products_25/sw_ns2_metroid_prime_4_beyond_NS2E/screenshots/MetroidPrime4Beyond-NintendoSwitch2Edition-scrn-07.jpg"
     ],
@@ -1443,7 +1445,7 @@ const GAMES = [
     genres: ["platform"],
     aka: "dk bananza",
     image: "images/donkey-kong-bananza.jpg",
-    listImage: "https://toyorgame.com.sg/cdn/shop/files/CoverNS2_16a516ef-dea7-4588-8dee-4a2aefd4d9fe.png?v=1749532873&width=1024",
+    listImage: "https://image.smythstoys.com/zoom/249706.webp",
     "photos": [
       "https://www.nintendo.dk/images/products_25/sw_ns2_donkey_kong_bananza/screenshots/DonkeyKongBananza-scrn-05.jpg"
     ],
@@ -1614,6 +1616,7 @@ const GAMES = [
     genres: ["adventure"],
     aka: "20 year celebration lara croft siberia switch 2 crystal dynamics blood ties",
     image: "images/rise-of-the-tomb-raider.jpg",
+    listImage: "https://limitedrungames.com/cdn/shop/files/rise-of-the-tomb-raider-limited-run-games-standard-edition-switch-2_10652c94-06bc-4f02-ac73-e643b63b0b27.png?v=1793116096",
     "photos": [
       "https://images.cgames.de/images/gamestar/287/rise-of-the-tomb-raider-pc_2734162.jpg"
     ],
@@ -1666,6 +1669,7 @@ const GAMES = [
     genres: ["adventure"],
     aka: "definitive edition lara croft paititi switch 2 eidos montreal",
     image: "images/shadow-of-the-tomb-raider.png",
+    listImage: "https://limitedrungames.com/cdn/shop/files/shadow-of-the-tomb-raider-definitive-edition-limited-run-games-standard-edition_79aca0c6-0375-4024-b78d-67647454155d.png?v=1795618849",
     "photos": [
       "https://www.tombraider.com/_next/image?q=75&url=https%3A%2F%2Fimages.ctfassets.net%2Fx77ixfmkpoiv%2F6j9NuwH7GMKiU5MoV47D4c%2F4d5369dfc1978dd10d715f1efa93d032%2FSotTR_2018_06_10_scr02.jpg&w=1080"
     ],
@@ -1995,7 +1999,7 @@ const GAMES = [
     genres: ["horror"],
     aka: "biohazard requiem grace ashcroft leon kennedy switch 2 re9",
     image: "images/resident-evil-requiem.jpg",
-    listImage: "https://cstech.store/cdn/shop/files/resident-evil-requiem-nintendo-switch-2.jpg?v=1760188455",
+    listImage: "https://i5.walmartimages.com/asr/d0f764f0-d3d0-4c5f-90ae-a59fe916879a.49756a75c61e307225974d7886b16555.png?odnBg=FFFFFF&odnHeight=2000&odnWidth=2000",
     photos: [
       "images/resident-evil-requiem/01.jpg",
       "images/resident-evil-requiem/02.jpg",
@@ -2222,7 +2226,7 @@ const GAMES = [
     genres: ["racing"],
     aka: "mario kart",
     image: "images/mario-kart-world.png",
-    listImage: "https://alloswitch.ma/cdn/shop/files/Mario_Kart_World_Switch_2.webp?v=1758560068&width=3840",
+    listImage: "https://electrocity.b-cdn.net/acd-cgi/img/v1/2025/05/nintendo-mario-kart-world-nintendo-switch-2-game-10016197_electrocity.ie_3_converted.jpg?quality=100&width=1024",
     photos: [
       "images/mario-kart-world/01.webp",
       "images/mario-kart-world/02.webp",
