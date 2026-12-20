@@ -1724,6 +1724,7 @@ const GAMES = [
     genres: ["adventure"],
     aka: "zelda hyrule remake ocarina switch 2 1998",
     image: "images/ocarina-of-time.jpg",
+    listImage: "https://www.gamingreplay.com/241014-tm_thickbox_default/the-legend-of-zelda-ocarina-of-time-switch-2.jpg",
     photos: [
       "images/ocarina-of-time/01.jpg",
       "images/ocarina-of-time/02.jpg",
