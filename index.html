@@ -109,6 +109,7 @@
     .cg-score-range{display:inline-block;white-space:nowrap;border-left:4px solid var(--score-color);padding-left:.5rem;font-weight:700;}
     @media(max-width:480px){.cg-score-table{font-size:.84rem}.cg-score-table th,.cg-score-table td{padding:.55rem .25rem}.cg-score-table tbody th{width:5.7rem}}
   </style>
+<style>@media(min-width:1000px){#filters{grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr)) auto}}</style>
 </head>
 <body>
   <a class="skip" href="#lista" data-i18n="skip">Saltar al listado</a>
@@ -218,6 +219,15 @@
         <label>
           <span data-i18n="genre">Género</span>
           <select id="genre" name="genre"></select>
+        </label>
+        <label>
+          <span data-i18n="filter.platform">Sistema</span>
+          <select id="platform" name="platform">
+            <option value="all" data-i18n="filter.all">Todos</option>
+            <option value="pc">PC</option>
+            <option value="ps5">PS5</option>
+            <option value="switch2">Nintendo Switch 2</option>
+          </select>
         </label>
         <label>
           <span data-i18n="band">Tramo</span>
@@ -398,7 +408,7 @@
   </noscript>
   <script src="games.js?v=131"></script>
   <script src="news.js?v=50"></script>
-  <script src="app.js?v=82"></script>
+  <script src="app.js?v=83"></script>
   <script>
     document.querySelectorAll("[data-latest-review]").forEach(link => link.addEventListener("click", event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || typeof GAMES === "undefined" || typeof openReview !== "function") return;
