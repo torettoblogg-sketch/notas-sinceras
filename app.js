@@ -1032,12 +1032,21 @@ function renderList() {
       cover.alt = "";
       cover.loading = "lazy";
       cover.decoding = "async";
-      if (game.listImage) {
-        cover.style.objectFit = "contain";
-        cover.addEventListener("error", () => { cover.src = game.image; }, {once: true});
-      }
-      cover.src = game.listImage || game.image;
-      if (game.coverPosition) cover.style.objectPosition = game.coverPosition;
+      cover.style.objectFit = "contain";
+      cover.style.objectPosition = "center";
+      const coverSources = [...new Set([game.listImage, game.image].filter(Boolean))];
+      let coverIndex = 0;
+      cover.addEventListener("error", () => {
+        coverIndex += 1;
+        if (coverIndex < coverSources.length) {
+          cover.src = coverSources[coverIndex];
+        } else {
+          const placeholder = el("span", "cover", game.title);
+          placeholder.style.cssText = "display:flex;align-items:center;justify-content:center;text-align:center;padding:.3rem;box-sizing:border-box;font-size:.62rem;line-height:1.15;overflow-wrap:anywhere";
+          cover.replaceWith(placeholder);
+        }
+      });
+      cover.src = coverSources[0];
       button.append(cover);
     }
     button.append(
