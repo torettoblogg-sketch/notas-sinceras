@@ -1,5 +1,66 @@
 const GAMES = [
   {
+    "id": "remothered-tormented-fathers",
+    "title": "Remothered: Tormented Fathers",
+    "year": 2018,
+    "developer": "Stormind Games",
+    "platforms": "PC, PlayStation 4, Xbox One, Nintendo Switch",
+    "playedOn": "PC",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "remothered tormented fathers survival horror terror rosemary reed",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/633360/header.jpg",
+    "coverPosition": "center",
+    "photos": [
+      "https://ultimaficha.com.br/wp-content/uploads/2017/03/Game-Screenshot-23-e1488418927632.jpg",
+      "https://img.tamindir.com/2017/10/148337/remothered-tormented-fathers-1.jpg",
+      "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531baec8008c8409cfd44a_Remothered_Screenshot_11.png",
+      "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531bb264a6ad25a6ee1de8_Remothered_Screenshot_3.png",
+      "https://cdn.cloudflare.steamstatic.com/steam/apps/633360/ss_579abcb7d0ce4dac4cf33ecae6a74ec3c2747e67.1920x1080.jpg?t=1656317073"
+    ],
+    "metacritic": {
+      "platform": "PC",
+      "critic": 77,
+      "user": 8,
+      "url": "https://www.metacritic.com/game/remothered-tormented-fathers/user-reviews/?platform=pc"
+    },
+    "scores": {
+      "innovation": 7.5,
+      "graphics": 7,
+      "sound": 9,
+      "story": 8,
+      "gameplay": 6
+    },
+    "text": {
+      "es": {
+        "review": [
+          "Si te gusta el survival horror de la vieja escuela, de esos en los que no llevas una escopeta para resolverlo todo y cada puerta puede esconder a alguien esperándote, tienes que darle una oportunidad a \"Remothered: Tormented Fathers\". Salió en PC el 30 de enero de 2018 y, casi nueve años después, sigue siendo una experiencia pequeña, incómoda y muy personal. No ha envejecido igual de bien en todo, pero su atmósfera continúa funcionando de una manera que muchos juegos de terror actuales, con mucho más presupuesto, no consiguen igualar.",
+          "En PC es un juego digital. La edición estándar cuesta 19,99 euros en Steam y la Deluxe Edition digital sube a 26,32 euros porque añade el libro de arte y la banda sonora. No tuvo edición física ni coleccionista para PC. Sí recibió edición en caja para PlayStation 4, Xbox One y Nintendo Switch en 2019, pero era una edición estándar de consola, no una coleccionista.",
+          "Y ojo con el momento en el que estamos, porque en el primer trimestre de 2027 llegará \"Remothered: Tormented Fathers Remastered\", reconstruido en Unreal Engine 5. Si compras ahora la versión digital original, podrás reclamar la remasterizada gratis durante los siete primeros días tras su lanzamiento, siempre que no la hubieras conseguido gratis. También habrá un \"Remothered Remastered Double Pack\" físico para PlayStation 5 y Nintendo Switch 2, y en Switch 2 los dos juegos vendrán completos en el mismo cartucho, sin tarjeta llave.",
+          "Innovación",
+          "No inventa el género, pero recupera muy bien el espíritu de \"Clock Tower\" y \"Haunting Ground\". Aquí no eres la cazadora: eres Rosemary Reed, una mujer atrapada en una mansión, sin barra de vida, sin munición y sin una forma real de enfrentarte a quien te persigue. Puedes distraer, esconderte, bloquear puertas y usar un objeto defensivo cuando ya te han agarrado, pero la sensación principal es de vulnerabilidad.",
+          "En 2026 esa propuesta sigue teniendo personalidad porque no intenta copiar a \"Resident Evil\" ni convertirse en un juego de acción disfrazado. Su problema es que algunas ideas se quedan a medio camino: el perseguidor impresiona mucho al principio, pero cuando aprendes sus rutinas y los límites de la inteligencia artificial, parte del miedo se convierte en simple gestión de pasillos.",
+          "Gráficos",
+          "Jugado hoy en PC, con los ajustes al máximo, puede funcionar a 4K y superar los 120 fps en un equipo actual, porque sus requisitos recomendados ya eran modestos en su época: una GeForce GTX 1060 y 8 GB de RAM. No tiene trazado de rayos, HDR nativo ni reescalado moderno, y en ultrawide la imagen pierde campo de visión vertical, así que no es una versión pensada para presumir de tecnología.",
+          "Donde sí aguanta es en la dirección artística. La mansión Felton tiene ese aire italiano, decadente y enfermizo que se te queda grabado. La iluminación, los espejos, los pasillos estrechos y los objetos cotidianos crean una incomodidad constante. Lo que peor ha envejecido son las caras, algunas animaciones y ciertas texturas que, a 4K, dejan ver demasiado claramente el presupuesto indie. Aun así, prefiero esta identidad visual a muchos juegos técnicamente superiores pero sin alma.",
+          "Sonido",
+          "Para mí es el apartado que mejor ha envejecido. La banda sonora de Nobuko Toda y Luca Balboni es preciosa y terrible al mismo tiempo, y el sonido 3D no está de adorno: te sirve para saber por dónde viene el peligro antes de verlo. Los pasos, las puertas, la respiración y los cambios musicales hacen que juegues con los auriculares y con el cuerpo en tensión.",
+          "Eso sí, las voces están en inglés. Tenemos interfaz y subtítulos en español de España, pero no doblaje español. Algunas interpretaciones suenan teatrales o irregulares, aunque también forman parte de ese tono de película italiana de terror que busca el juego.",
+          "Historia",
+          "Rosemary llega a la mansión de Richard Felton investigando la desaparición de Celeste, y lo que empieza como una visita incómoda se convierte en una pesadilla de obsesiones, enfermedad, identidad y secretos familiares. Es una historia corta, de unas seis horas, pero con suficientes giros para mantenerte pegado hasta el final.",
+          "No todo está contado con la misma claridad. Hay momentos en los que el juego quiere ser tan misterioso que puede perderte, y el último tramo acelera demasiado. Pero en 2026, sabiendo que la trilogía ya se ha cerrado con \"Remothered: Red Nun's Legacy\", esta primera parte gana valor como origen de todo. Es el capítulo más redondo y el que mejor entiende qué quiere contar.",
+          "Gameplay",
+          "Aquí es donde más se nota el paso del tiempo. Explorar la mansión, resolver puzles sencillos y huir del perseguidor sigue siendo tenso, pero el control de Rosemary es rígido, la cámara a veces te deja vendido y algunas interacciones no responden con la precisión que hoy esperamos.",
+          "También puede hacerse repetitivo: buscar un objeto, llevarlo a otro punto, esconderte, esperar a que pase el peligro y volver a empezar. Cuando funciona, es terror puro. Cuando la inteligencia artificial se atasca o te detecta de una forma injusta, la inmersión se rompe. No es injugable, ni mucho menos, pero hay que entrar sabiendo que es un survival horror clásico, con sus virtudes y sus torpezas.",
+          "Veredicto",
+          "\"Remothered: Tormented Fathers\" no es el juego de terror más pulido que puedes jugar hoy en PC, pero sí uno de los que mejor entienden el miedo a estar indefenso. Su mansión, su música y su historia siguen funcionando, aunque el control y la inteligencia artificial delaten los años. Si te gusta el survival horror clásico y entras con paciencia, te va a dejar huella. Para mí, en 2026, es un 7,5 sobre 10."
+        ]
+      }
+    }
+  },
+  {
     "id": "kena-bridge-of-spirits-switch-2",
     "title": "Kena: Bridge of Spirits",
     "year": 2026,
