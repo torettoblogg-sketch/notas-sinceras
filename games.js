@@ -277,7 +277,7 @@ const GAMES = [
     ],
     "aka": "kena bridge of spirits rot aventura ember lab",
     "image": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/kenabridgeofspirits/16x9KenaBridgeOfSpirits.jpg",
-    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1954200/library_600x900.jpg",
+    "listImage": "https://images.nintendolife.com/9e2957d1efb5b/kena-bridge-of-spirits-cover.cover_large.jpg",
     "coverPosition": "center",
     "photos": [
       "https://multiplayer.net-cdn.it/thumbs/images/2026/03/28/kena_bridges_of_spirits_screenshot_switch_2_2_jpg_800x0_crop_upscale_q85.jpg",
