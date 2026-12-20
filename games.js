@@ -1,5 +1,76 @@
 const GAMES = [
   {
+    "id": "marvels-wolverine",
+    "title": "Marvel’s Wolverine",
+    "year": 2026,
+    "developer": "Insomniac Games",
+    "platforms": "PlayStation 5",
+    "playedOn": "PlayStation 5",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "marvel wolverine lobezno logan insomniac ps5",
+    "image": "https://blog.playstation.com/tachyon/2028/08/c1368b16d3af613cff77ea37134315a4e0d834e4-scaled.jpg?crop_strategy=smart&resize=1088%2C612",
+    "coverPosition": "center",
+    "photos": [
+      "https://blog.playstation.com/uploads/2026/06/33a8cfe4a24c7628df80a290ed4b0209e76ba7af.jpg",
+      "https://blog.playstation.com/uploads/2026/06/0af32ae10fffe147640d8cd7948a67ee52ba23bc.jpg",
+      "https://blog.playstation.com/uploads/2026/06/aab0d926dc6cfaa665e275d77416f97ae8e048d7.jpg",
+      "https://blog.playstation.com/uploads/2026/06/6c85da501995f74ffd094868238418a7b2326ee3.jpg",
+      "https://blog.playstation.com/tachyon/2026/06/81a9c783e964f2a74ec46253e6d81a4f6bd84a3a-scaled.jpg?crop_strategy=smart&resize=1088%2C612"
+    ],
+    "metacritic": {
+      "platform": "PlayStation 5",
+      "critic": 75,
+      "user": 6.7,
+      "url": "https://www.metacritic.com/game/marvels-wolverine/"
+    },
+    "scores": {
+      "innovation": 4.5,
+      "graphics": 8,
+      "sound": 7,
+      "story": 2,
+      "gameplay": 6
+    },
+    "text": {
+      "es": {
+        "review": [
+          "Marvel’s Wolverine es un juego desarrollado por Insomniac Games, veteranos en la industria, sobre todo conocidos por Ratchet & Clank. Tanto así que incluso Sony llegó a comprar el estudio en 2019, cinco años después de lanzar Sunset Overdrive y empezar los primeros prototipos de Marvel’s Spider-Man, juego por el que se les conoce recientemente, además de su secuela.",
+          "En este caso, Marvel’s Wolverine comenzó su desarrollo, según Jess Reiner, en otoño de 2020, y fue anunciado posteriormente en el Showcase de 2021. Más adelante, en 2023, hubo un ataque con ransomware al estudio que reveló gran parte de la jugabilidad del juego en formato de gameplay. Esto probablemente afectó al desarrollo, como comentaré más adelante. Para terminar, el juego fue lanzado el 15 de septiembre de este mismo año.",
+          "Innovación",
+          "Poco bueno que decir en este apartado, dado que el juego sigue la plantilla triple A que todos conocemos de: sección de acción, cinemática, sección de sigilo, boss y repetir. No hay ningún momento en el título en el que haya visto algo que no haya hecho ningún otro juego. Lo único rescatable y/o diferenciable son las habilidades de regeneración de Logan, y ni siquiera es algo 100 % original, ya que en cientos de otros videojuegos ya hemos visto usar esta mecánica y de muchas formas distintas.",
+          "Gráficos",
+          "Este es uno de los apartados en los que Insomniac no decepciona, ya que llevan demostrándolo desde Ratchet & Clank: Rift Apart, y en este juego han conseguido un nivel de detalle y nitidez en las texturas bastante impresionante. Por no mencionar que la dirección de arte, aunque no es que sea brillante ni mucho menos, sí que tiene un mínimo de cariño en cuanto a que notes cuándo estás en Tokio, ciudad futurista con mucha tecnología, o en una zona mucho más cálida y veraniega como puede ser Madripur. A donde quiero llegar es que no es simplemente un juego realista con una capa de pintura por encima, sino que cuenta con una dirección artística detrás. Comentar también que las expresiones faciales son de muy alto nivel, así como las animaciones en general en todos los ámbitos: finishers, habilidades, cinemáticas, etc. Nada que objetar en este apartado.",
+          "Sonido",
+          "Poco que comentar en este apartado, más allá de que los efectos de feedback del jugador, es decir, explosiones, golpes y movimientos en general, se sienten bien y son satisfactorios al ejecutarlos, pero lo que vienen siendo las piezas musicales y banda sonora en general es a lo que Marvel nos tiene acostumbrados, es decir, música épica con muchos violines que, si bien no es algo malo, ya que acompaña bien, sobre todo en las cinemáticas, no es un tipo de banda sonora de la que yo sea muy fan, pero como músicas ambientales están correctamente ejecutadas en la experiencia.",
+          "Historia",
+          "Marvel’s Wolverine nos presenta una historia original protagonizada por Logan, también conocido como Lobezno, que emprende una búsqueda para descubrir la verdad sobre su pasado. Tres años después de abandonar los X-Men, Logan vuelve a reunirse con esta fuerza especial de mutantes cuando descubre que una organización de mercenarios cibernéticos, los Cosechadores, está secuestrando mutantes por orden de Bolívar Trask, un multimillonario convencido de la superioridad humana. Durante el transcurso de la historia, Logan contará con la ayuda de Jean Grey y viajará por diferentes lugares del mundo, desde los bosques de Canadá hasta las calles de Tokio y la isla de Madripur.",
+          "La narrativa es, sin duda alguna, el peor punto para mí del título, a pesar de que estoy acostumbrado a la fórmula de Marvel y venía predispuesto a disfrutar del modelo argumentativo que presentan en sus historias. Pero, sinceramente, en esta he sentido que los personajes son todos absolutamente estúpidos, mucho más que en cualquier otra película de superhéroes que haya visto, además de ser muy bidimensionales, con cero desarrollo y profundidad, ni siquiera el mínimo indispensable para que te interesen lo más mínimo los conflictos que sufren.",
+          "Para rematar, la sucesión de eventos que ocurren se siente extremadamente fuera de lugar muchas veces, y con un intento bastante cutre de querer darle más profundidad a personajes que no la necesitan, consiguiendo, en definitiva, que se sienta confuso y aburrido en el mal sentido.",
+          "Gameplay",
+          "Sistema de combate",
+          "El combate de este juego es bastante sencillo y simple, lo cual, en un principio, no es algo malo. El problema es que esa simpleza luego debe verse envuelta en una espectacularidad, diseño de niveles y de enemigos que creo que el juego es insuficiente a la hora de intentar hacer que brille a pesar de su poca profundidad:",
+          "Habilidades: No contamos con combos como tal, como en un hack and slash, pero sí con diferentes habilidades que podemos combinar entre ellas, ya sea para esquivar ataques de los enemigos, usarlas como finishers y/o infligir daño en muy poco tiempo. El problema es que la variedad de habilidades no es lo suficientemente amplia como para asociarlas a un estilo de juego u otro, pudiendo tener ahí algo de rejugabilidad, incluso a la hora de hacer un New Game+, por ejemplo.",
+          "Defensa: Contamos con un parry con el cual podremos ejecutar una sucesión de ataques rápidos con las garras que causan bastante daño al enemigo, muchas veces matándolo en el proceso; una esquiva que nos sirve para los ataques imbloqueables; la regeneración característica de Wolverine, la cual nos va a permitir revivir si contamos con la barra de concentración cargada lo suficiente como para hacerlo; y que, además, podemos aumentar la defensa con las anteriormente mencionadas habilidades.",
+          "Diseño de enemigos: Aquí es donde se nota que el sistema de combate no recibió la atención necesaria, ya que durante toda la duración del título vamos a estar luchando contra los tres tipos de enemigos iguales:",
+          "Cosechadores: Que vendrían a ser los masillas/minions, siendo los más débiles y que con unos pocos golpes los matas fácilmente, y cuyos únicos ataques se pueden parar con un parry o esquivar.",
+          "Brutos: Son enemigos de gran tamaño que normalmente vienen acompañados de un escudo que puede romperse manteniendo pulsado el botón cuadrado y pasan a ser como los Cosechadores, solo que más grandes.",
+          "Y, por último, los enemigos a distancia: Que basan su comportamiento en dispararte desde lejos, teniendo que esquivar sus proyectiles o acercarte con habilidades de embestida, que es lo que normalmente yo he hecho durante mi partida para quitármelos de encima rápidamente.",
+          "Esta poca variedad de enemigos, más allá de algún cambio en su diseño visual, hace que el combate se vuelva extremadamente repetitivo en las primeras horas y que deje en evidencia la nula o muy vaga progresión con la que cuenta el juego, como comentaré más adelante. Aunque tengo que mencionar brevemente que los bosses no están nada mal, ya que esos sí que cuentan con la variedad, tanto en movimiento como en diseño, que los enemigos normales no tienen.",
+          "Diseño de niveles: Junto con el diseño de enemigos, es lo que hace que el juego se sienta tan poco interactivo en su combate, por el simple hecho de que los niveles cuentan con muy poca o prácticamente cero verticalidad, ya que apenas puedes interactuar, por ejemplo, con el entorno. Siendo este personaje muy ágil, creo que se podría haber aprovechado mucho más las estructuras para emboscar a los enemigos, porque el sistema de sigilo, si a eso se le puede llamar sigilo, que tiene el juego tiene lo mínimo indispensable, pero apenas versatilidad a la hora de manejar al personaje, más allá de moverte por algún que otro árbol o saliente de alguna pared.",
+          "Para finalizar, no es un combate estrictamente malo, pero tampoco creo que destaque en nada bueno. Tiene los ingredientes mínimos y esenciales para que se sienta entretenido, pero no llega a hacer que te enganche.",
+          "Ritmo",
+          "En este caso, la verdad es que no está del todo mal, ya que el juego cuenta con mucha variedad de escenarios, cosa que disminuye la monotonía del sistema de combate y la poca variedad de enemigos. Además, Insomniac, si por algo se caracteriza, es por el manejo que tiene de hacer cinemáticas y set pieces impresionantes, muy al estilo de Marvel. En este juego no decepcionan en este apartado, ya que es de las cosas que más he disfrutado jugando al mismo. Sin embargo, a pesar de esto, no es un juego que vaya a sorprenderte ni narrativa ni jugablemente en ningún escenario ni situación, aunque es un juego que no se siente aburrido.",
+          "Progresión",
+          "Sin duda, en segundo lugar después de la narrativa, un punto en el que para mí el juego falla completamente y no se siente nada satisfactorio. El porqué es muy simple: empiezas sin ningún tipo de movimientos de combate y habilidades, lo cual esperarías que cambiara más avanzado el juego. El problema viene cuando las habilidades que tienes en el tramo final del juego apenas se diferencian de las de cuando empiezas a jugar. Esto hace que el árbol de habilidades del juego tenga que ponerte habilidades inútiles y regalarte puntos de habilidad por respirar, por consiguiente teniendo que desbloquear habilidades prácticamente inútiles que en otros juegos ya formarían parte del kit del personaje desde el inicio. Creo sinceramente que no hacía ninguna falta un árbol de habilidades y ese tiempo podría haberse empleado en añadir más variedad de habilidades, cosa que habría enriquecido un poco más el juego.",
+          "Veredicto",
+          "Marvel’s Wolverine es un cascarón bien decorado, pero que por dentro es un huevo como otro cualquiera. Esa es la mejor forma que tengo para describirlo. No es un mal juego ni por asomo, pero, al nivel al que nos tiene acostumbrados Insomniac Games y, sobre todo, Sony con sus exclusivos, es un bajón bastante gordo, probablemente de los que más, junto a Horizon Zero Dawn en su momento. A unos 80 dólares, siendo precio completo de un triple A, sinceramente solo puedo recomendarlo en el caso de que seas extremadamente fanático de Wolverine, e incluso en ese caso no sé si estarás completamente satisfecho."
+        ]
+      }
+    }
+  },
+  {
     "id": "remothered-red-nuns-legacy",
     "title": "Remothered: Red Nun's Legacy",
     "year": 2026,
