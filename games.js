@@ -418,6 +418,7 @@ const GAMES = [
     ],
     "aka": "lollipop chainsaw repop juliet starling hack and slash",
     "image": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/lollipopchainsawrepopnintendoswitch2edition/16x9_LOLLIPOPCHAINSAWRePOPNintendoSwitch2Edition_image1600w.jpg",
+    "listImage": "https://limitedrungames.com/cdn/shop/files/lollipop-chainsaw-repop-nintendo-switch-2-edition-limited-run-game-standard-edition.png?v=1770051863",
     "coverPosition": "center",
     "photos": [
       "https://pbs.twimg.com/media/G5s294mbgAAKy-_.jpg",
