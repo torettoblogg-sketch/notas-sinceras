@@ -1032,7 +1032,11 @@ function renderList() {
       cover.alt = "";
       cover.loading = "lazy";
       cover.decoding = "async";
-      cover.src = game.image;
+      if (game.listImage) {
+        cover.style.objectFit = "contain";
+        cover.addEventListener("error", () => { cover.src = game.image; }, {once: true});
+      }
+      cover.src = game.listImage || game.image;
       if (game.coverPosition) cover.style.objectPosition = game.coverPosition;
       button.append(cover);
     }
