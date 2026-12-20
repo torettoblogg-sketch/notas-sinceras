@@ -29,28 +29,80 @@ const NEWS = [
     }
   },
   {
-    "id": "epic-1000xresist-december-19",
-    "date": "2026-12-19",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675830/header.jpg",
+    "id": "gta-vi-whiplash-reported-legal-notices",
+    "date": "2026-12-20",
+    "editionSize": 3,
+    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
     "source": {
-      "name": "Epic Games Store / seguimiento de ofertas",
-      "url": "https://ugetfix.com/free/"
+      "name": "Notebookcheck — información no confirmada oficialmente",
+      "url": "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html"
     },
     "text": {
       "es": {
-        "title": "1000xRESIST, regalo navideño de Epic Games Store",
+        "title": "Take-Two habría enviado requerimientos legales a desarrolladores de un port no oficial de GTA VI",
         "body": [
-          "La aventura narrativa de ciencia ficción figura como el regalo del 19 de diciembre. La promoción está prevista hasta el 20 de diciembre; comprueba el precio de la ficha de Epic antes de añadirlo a tu biblioteca."
+          "Según informaciones publicadas el 19 de diciembre, dos colaboradores de Project Whiplash habrían abandonado el proyecto tras recibir requerimientos legales atribuidos a Take-Two. La noticia se basa en comunicaciones del equipo recogidas por medios especializados.",
+          "Por el momento, no consta una confirmación pública de Rockstar o Take-Two sobre estos requerimientos. Project Whiplash no es una versión oficial de GTA VI para PC."
         ]
       },
       "en": {
-        "title": "1000xRESIST is Epic Games Store’s holiday giveaway",
+        "title": "Take-Two reportedly sends legal notices to unofficial GTA VI port developers",
         "body": [
-          "The narrative sci-fi adventure is listed as the December 19 giveaway. The promotion is scheduled to run until December 20; check the Epic listing price before claiming it."
+          "According to reports published on December 19, two Project Whiplash contributors reportedly left the project after receiving legal notices attributed to Take-Two. The reports are based on communications from the team.",
+          "There is no public confirmation of the notices from Rockstar or Take-Two at this time. Project Whiplash is not an official PC version of GTA VI."
         ]
       }
+    }
+  },
+  {
+    "id": "vampire-party-free-last-day",
+    "date": "2026-12-20",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+    "source": {
+      "name": "Steam / poncle",
+      "url": "https://store.steampowered.com/app/5711280/"
     },
-    "editionSize": 10
+    "text": {
+      "es": {
+        "title": "Último día para conseguir Vampire Party gratis en Steam",
+        "body": [
+          "Poncle, el estudio responsable de Vampire Survivors, lanzó el 18 de diciembre Vampire Party, un juego de acción de estética retro con partidas de hasta cuatro jugadores, tanto locales como en línea.",
+          "La promoción de lanzamiento termina hoy, 20 de diciembre, a las 17:00 (hora peninsular española). Comprueba que el precio sea cero antes de añadirlo a tu cuenta."
+        ]
+      },
+      "en": {
+        "title": "Last day to claim Vampire Party for free on Steam",
+        "body": [
+          "Poncle, the studio behind Vampire Survivors, released Vampire Party on December 18. The retro-style action game supports up to four players in local or online matches.",
+          "The launch giveaway ends today, December 20, at 16:00 UTC. Check that the price is zero before adding it to your account."
+        ]
+      }
+    }
+  },
+  {
+    "id": "epic-1000xresist-december-19",
+    "date": "2026-12-20",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1675830/header.jpg",
+    "source": {
+      "name": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/1000xresist-fd0537?lang=pt"
+    },
+    "text": {
+      "es": {
+        "title": "Últimas horas para conseguir 1000xRESIST gratis en Epic Games Store",
+        "body": [
+          "La aventura narrativa de ciencia ficción es el regalo navideño de Epic Games Store desde el 19 de diciembre. La promoción finaliza hoy, 20 de diciembre, a las 17:00 (hora peninsular española).",
+          "A esa hora se dará paso al siguiente juego misterioso. Comprueba el precio de la ficha antes de añadir el título a tu biblioteca."
+        ]
+      },
+      "en": {
+        "title": "Last chance to claim 1000xRESIST for free on Epic Games Store",
+        "body": [
+          "The narrative sci-fi adventure has been Epic Games Store's holiday giveaway since December 19. The promotion ends today, December 20, at 16:00 UTC.",
+          "The next mystery game will be revealed at that time. Check the listing price before claiming the title."
+        ]
+      }
+    }
   },
   {
     "id": "kotor-remake-story-faithful",
