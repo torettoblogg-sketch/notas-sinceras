@@ -363,7 +363,9 @@ const GAMES = [
       "platform": "Nintendo Switch 2",
       "critic": 43,
       "user": 5.6,
-      "url": "https://www.metacritic.com/game/tokyo-scramble/?platform=nintendo-switch-2"
+      "url": "https://www.metacritic.com/game/tokyo-scramble/?platform=nintendo-switch-2",
+      "source": "https://www.dekudeals.com/items/tokyo-scramble",
+      "sourceName": "Deku Deals"
     },
     "scores": {
       "innovation": 6,
