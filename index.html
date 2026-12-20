@@ -102,6 +102,12 @@
     .cg-video-frame{width:100%;max-width:760px;aspect-ratio:16/9;border:0;display:block;margin:1rem 0;background:#171717;}
     .cg-video-link{display:inline-flex;align-items:center;gap:.45rem;background:#9c2b1a;color:white!important;border-radius:4px;padding:.65rem 1rem;font-weight:700;text-decoration:none;}
     html:lang(es) .cg-en,html:lang(en) .cg-es{display:none!important;}
+    .cg-score-table{width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.45;margin:1rem 0 1.5rem;}
+    .cg-score-table th,.cg-score-table td{text-align:left;vertical-align:middle;border-bottom:1px solid var(--line);padding:.65rem .45rem;}
+    .cg-score-table thead th{font-weight:700;color:var(--ink);}
+    .cg-score-table tbody th{width:6.4rem;font-variant-numeric:tabular-nums;}
+    .cg-score-range{display:inline-block;white-space:nowrap;border-left:4px solid var(--score-color);padding-left:.5rem;font-weight:700;}
+    @media(max-width:480px){.cg-score-table{font-size:.84rem}.cg-score-table th,.cg-score-table td{padding:.55rem .25rem}.cg-score-table tbody th{width:5.7rem}}
   </style>
 </head>
 <body>
@@ -262,13 +268,22 @@
 
       <section class="scale" id="criterio" aria-labelledby="criterio-titulo">
         <h2 id="criterio-titulo" data-i18n="scale.title">Qué significa la nota</h2>
-        <ol class="scale-list">
-          <li><strong>9–10</strong> <span data-i18n="scale.9">Juego excelente</span></li>
-          <li><strong>7–8,9</strong> <span data-i18n="scale.7">Juego notable. Sin ser perfecto, es un juegazo.</span></li>
-          <li><strong>5,5–6,9</strong> <span data-i18n="scale.55">Se puede pasar. No lo recomendaríamos a ciegas.</span></li>
-          <li><strong>4–5,4</strong> <span data-i18n="scale.4">Los fallos pesan más que los aciertos.</span></li>
-          <li><strong>0–3,9</strong> <span data-i18n="scale.0">No merece las horas.</span></li>
-        </ol>
+        <table class="cg-score-table" aria-labelledby="criterio-titulo">
+          <thead><tr><th scope="col"><span class="cg-es">Puntuación</span><span class="cg-en">Score</span></th><th scope="col"><span class="cg-es">Valoración</span><span class="cg-en">Verdict</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#166534"><span class="cg-es">9,5 – 10</span><span class="cg-en">9.5 – 10</span></span></th><td><span class="cg-es">Top de obras maestras de todos los tiempos.</span><span class="cg-en">Among the greatest masterpieces of all time.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#16803c"><span class="cg-es">9 – 9,4</span><span class="cg-en">9 – 9.4</span></span></th><td><span class="cg-es">Obra maestra.</span><span class="cg-en">Masterpiece.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#36842d"><span class="cg-es">8 – 8,9</span><span class="cg-en">8 – 8.9</span></span></th><td><span class="cg-es">Te gustará independientemente del género.</span><span class="cg-en">You will enjoy it regardless of genre.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#648022"><span class="cg-es">7 – 7,9</span><span class="cg-en">7 – 7.9</span></span></th><td><span class="cg-es">Te gustará si te gusta el género.</span><span class="cg-en">You will enjoy it if you like the genre.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#8a6c12"><span class="cg-es">6 – 6,9</span><span class="cg-en">6 – 6.9</span></span></th><td><span class="cg-es">Buen juego, pero con matices.</span><span class="cg-en">A good game, but with caveats.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#a36413"><span class="cg-es">5 – 5,9</span><span class="cg-en">5 – 5.9</span></span></th><td><span class="cg-es">Juego mediocre.</span><span class="cg-en">A mediocre game.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#b45309"><span class="cg-es">4 – 4,9</span><span class="cg-en">4 – 4.9</span></span></th><td><span class="cg-es">Juego decepcionante. Difícil de recomendar.</span><span class="cg-en">A disappointing game. Difficult to recommend.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#c2410c"><span class="cg-es">3 – 3,9</span><span class="cg-en">3 – 3.9</span></span></th><td><span class="cg-es">Mal juego. Sus defectos superan ampliamente sus virtudes.</span><span class="cg-en">A bad game. Its flaws far outweigh its strengths.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#b91c1c"><span class="cg-es">2 – 2,9</span><span class="cg-en">2 – 2.9</span></span></th><td><span class="cg-es">Muy mal juego. No merece tu tiempo ni tu dinero.</span><span class="cg-en">A very bad game. Not worth your time or money.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#991b1b"><span class="cg-es">1 – 1,9</span><span class="cg-en">1 – 1.9</span></span></th><td><span class="cg-es">Desastre absoluto.</span><span class="cg-en">An absolute disaster.</span></td></tr>
+            <tr><th scope="row"><span class="cg-score-range" style="--score-color:#7f1d1d"><span class="cg-es">0 – 0,9</span><span class="cg-en">0 – 0.9</span></span></th><td><span class="cg-es">Injugable.</span><span class="cg-en">Unplayable.</span></td></tr>
+          </tbody>
+        </table>
         <p class="hist-caption" data-i18n="hist.caption">Dónde caen las notas</p>
         <div class="hist" id="hist"></div>
       </section>
