@@ -350,6 +350,7 @@ const GAMES = [
     ],
     "aka": "tokyo scramble sigilo supervivencia puzles anne zino",
     "image": "https://assets.nintendo.com/image/upload/q_auto%3Abest/f_auto/dpr_2.0/ncom/en_US/articles/2026/outwit-a-prehistoric-threat-to-survive-in-tokyo-scramble-only-on-nintendo-switch-2/2250x1266_hero",
+    "listImage": "https://tokyoscramble.com/images/movie-thumb01.png",
     "coverPosition": "center",
     "photos": [
       "https://images.nintendolife.com/c6aa326d023cd/tokyo-scramble.large.jpg",
