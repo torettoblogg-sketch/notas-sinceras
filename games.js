@@ -83,6 +83,7 @@ const GAMES = [
     ],
     "aka": "remothered red nuns legacy survival horror terror susan harper",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/header.jpg",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/library_600x900.jpg",
     "coverPosition": "center",
     "photos": [
       "https://image.api.playstation.com/vulcan/ap/rnd/202602/2414/69db6995d67b52abb6c784149b4833f5404c46d6eddf6c0d.jpg",
@@ -106,6 +107,7 @@ const GAMES = [
     },
     "text": {
       "es": {
+        "verdict": "Cierra la trilogía con una historia potente y una banda sonora magnífica, aunque la imagen y la inteligencia artificial no están a la altura.",
         "review": [
           "Si has seguido esta saga desde \"Remothered: Tormented Fathers\", te digo desde ya que \"Remothered: Red Nun's Legacy\" es el cierre que necesitábamos, aunque no sea el juego perfecto que muchos esperábamos. Llegó a Nintendo Switch 2 el 3 de diciembre de 2026, algo más de un mes después que a PC, PlayStation 5 y Xbox Series X|S, y mantiene esa mezcla de sigilo, terror psicológico, giallo italiano y secretos familiares que ha definido a la trilogía.",
           "En España, la edición estándar digital cuesta 29,99 euros y la Deluxe digital 39,99 euros. La Deluxe añade un libro de arte digital de casi 100 páginas y la banda sonora completa, con 25 temas y más de una hora de música de Akira Yamaoka y Aram Shahbazians. No hay edición coleccionista para Nintendo Switch 2.",
@@ -146,6 +148,7 @@ const GAMES = [
     ],
     "aka": "remothered broken porcelain survival horror terror jennifer",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142390/header.jpg",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142390/library_600x900.jpg",
     "coverPosition": "center",
     "photos": [
       "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000022839/c8716fefc56025266142cc33c7fdde63aced7e931eb2a17dbb741164a36bf446",
@@ -169,6 +172,7 @@ const GAMES = [
     },
     "text": {
       "es": {
+        "verdict": "Una atmósfera magnífica y una propuesta ambiciosa, lastradas por el control, la inteligencia artificial y la narración.",
         "review": [
           "Si \"Tormented Fathers\" era una pesadilla contenida dentro de una mansión, \"Remothered: Broken Porcelain\" quiso ser más grande, más cinematográfico y más ambicioso. Salió en PC el 13 de octubre de 2020 y su lanzamiento fue un desastre técnico, con errores graves, bloqueos y una inteligencia artificial muy irregular. La pregunta importante hoy es otra: ¿los parches y el paso del tiempo lo han convertido en el juego que debía ser? Mi respuesta es que ha mejorado mucho, pero no del todo.",
           "En PC también es digital. La edición estándar cuesta 19,99 euros y el lote con la banda sonora sube a 24,64 euros. No tiene una Deluxe Edition propia para PC ni edición coleccionista de ordenador. En consola sí tuvo edición física estándar para PlayStation 4, Xbox One y Nintendo Switch; en España, la de Switch llegó a figurar en GAME por 34,95 euros, aunque hoy está agotada en esa tienda.",
@@ -208,6 +212,7 @@ const GAMES = [
     ],
     "aka": "remothered tormented fathers survival horror terror rosemary reed",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/633360/header.jpg",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/633360/library_600x900.jpg",
     "coverPosition": "center",
     "photos": [
       "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531b96b44648562fcf50a0_Remothered_Screenshot_2.jpg",
@@ -231,6 +236,7 @@ const GAMES = [
     },
     "text": {
       "es": {
+        "verdict": "Un survival horror clásico cuya mansión, música e historia siguen funcionando, pese a sus controles y su inteligencia artificial.",
         "review": [
           "Si te gusta el survival horror de la vieja escuela, de esos en los que no llevas una escopeta para resolverlo todo y cada puerta puede esconder a alguien esperándote, tienes que darle una oportunidad a \"Remothered: Tormented Fathers\". Salió en PC el 30 de enero de 2018 y, casi nueve años después, sigue siendo una experiencia pequeña, incómoda y muy personal. No ha envejecido igual de bien en todo, pero su atmósfera continúa funcionando de una manera que muchos juegos de terror actuales, con mucho más presupuesto, no consiguen igualar.",
           "En PC es un juego digital. La edición estándar cuesta 19,99 euros en Steam y la Deluxe Edition digital sube a 26,32 euros porque añade el libro de arte y la banda sonora. No tuvo edición física ni coleccionista para PC. Sí recibió edición en caja para PlayStation 4, Xbox One y Nintendo Switch en 2019, pero era una edición estándar de consola, no una coleccionista.",
