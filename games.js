@@ -21,6 +21,7 @@ const GAMES = [
       "https://blog.playstation.com/uploads/2026/06/6c85da501995f74ffd094868238418a7b2326ee3.jpg",
       "https://blog.playstation.com/tachyon/2026/06/81a9c783e964f2a74ec46253e6d81a4f6bd84a3a-scaled.jpg?crop_strategy=smart&resize=1088%2C612"
     ],
+    "trailer": "https://www.youtube.com/watch?v=G62QQ42Ewwg",
     "metacritic": {
       "platform": "PlayStation 5",
       "critic": 75,
