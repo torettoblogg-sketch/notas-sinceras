@@ -84,7 +84,7 @@ const GAMES = [
     ],
     "aka": "remothered red nuns legacy survival horror terror susan harper",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/5582eceba79cd68b39dea18b87376e83ed798a2e/capsule_616x353.jpg?t=1797529746",
-    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/c8f7ec7b35eb9ab64c396f7de42e3918e49515a6/library_capsule.jpg",
+    "listImage": "https://i5.walmartimages.com/seo/Remothered-Red-Nun-s-Legacy-Deluxe-Edition-Nintendo-Switch-2-Game_59348b59-3907-4c9e-8c0c-0466a131a453.580f3bd530de2434c7d00cfeee4dd9a5.jpeg",
     "coverPosition": "center",
     "photos": [
       "https://image.api.playstation.com/vulcan/ap/rnd/202602/2414/69db6995d67b52abb6c784149b4833f5404c46d6eddf6c0d.jpg",
@@ -418,7 +418,7 @@ const GAMES = [
     ],
     "aka": "lollipop chainsaw repop juliet starling hack and slash",
     "image": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/lollipopchainsawrepopnintendoswitch2edition/16x9_LOLLIPOPCHAINSAWRePOPNintendoSwitch2Edition_image1600w.jpg",
-    "listImage": "https://limitedrungames.com/cdn/shop/files/lollipop-chainsaw-repop-nintendo-switch-2-edition-limited-run-game-standard-edition.png?v=1770051863",
+    "listImage": "https://videogamesplus.ca/cdn/shop/files/lollipop-chainsaw-repop-nintendo-switch-2-edition-limited-run-game-standard-edition_512x569.webp?v=1783017930",
     "coverPosition": "center",
     "photos": [
       "https://pbs.twimg.com/media/G5s294mbgAAKy-_.jpg",
@@ -548,6 +548,7 @@ const GAMES = [
     ],
     "aka": "lara croft guardian of light temple of osiris tomb raider",
     "image": "https://i.ytimg.com/vi/Wlq-VxMgza0/hqdefault.jpg",
+    "listImage": "https://gameline.ph/cdn/shop/files/w_6f643a08-4534-4a17-ad15-dcb8610c7973_700x700.png?v=1768030890",
     "coverPosition": "center",
     "photos": [
       "https://images.ctfassets.net/x77ixfmkpoiv/4W4w1AimpuuRsSFVHcBU4j/b8511d6d4902eb197a3659b8a265b15c/TheLaraCroft_Collection_1_.jpg",
@@ -625,6 +626,7 @@ const GAMES = [
     ],
     "aka": "tomb raider 4 5 6 lara croft darkness trilogy",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2525380/library_600x900.jpg?t=1782771604",
+    "listImage": "https://res.plaisio.gr/image/upload/d_Shared%3ANotFound%3Aproduct-notfound.jpg/Shared/Product/Images/4821394",
     "coverPosition": "center",
     "photos": [],
     "trailer": "https://www.youtube.com/watch?v=vF9-JeSRRaI",
@@ -713,7 +715,7 @@ const GAMES = [
     ],
     "aka": "lara croft tomb raider 1 2 3 remastered trilogia",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/header.jpg",
-    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2478970/library_600x900.jpg?t=1788752575",
+    "listImage": "https://shop.usapawn.com/files/inventory/ebay/1783082/1758050345-lg.jpg",
     "coverPosition": "center",
     "photos": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478970/ss_473d64db7b83d6eaf8d47cadec83dd55bc1e9b5e.1920x1080.jpg?t=1782771572",
@@ -806,6 +808,7 @@ const GAMES = [
     ],
     "aka": "princess peach showtime princesa peach teatro esplendor mario nintendo",
     "image": "https://www.abc.cl/dw/image/v2/BCPP_PRD/on/demandware.static/-/Sites-master-catalog/default/dwb291dbb7/images/large/3CC27507298.jpg?sh=1200&sm=fit&sw=1200",
+    "listImage": "https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/2239/PMP20000205823/full_image-1.jpeg",
     "coverPosition": "center",
     "photos": [
       "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/Marketing/pmp-princess-peach-showtime-23x89jas979/characters/preorder/pps-group-s-2x",
@@ -1123,6 +1126,7 @@ const GAMES = [
     ],
     "aka": "rayman legends retold origins plataformas platformer",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084710/442a7a88ce56547b328c32a66b24f511f166f01e/library_capsule.jpg",
+    "listImage": "https://dam.elcorteingles.es/producto/www-001097563510623-00.jpg",
     "coverPosition": "center",
     "photos": [
       "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000111542/67252d712ed6cda9dd7b4471e13b0a17c11a78bb676609d19968ee3292c11ad6",
@@ -1258,6 +1262,7 @@ const GAMES = [
     ],
     "aka": "harry potter wizarding world hogwarts",
     "image": "https://myshopville.com/cdn/shop/files/hogwarts-legacy-nintendo-switch-2-box-cover_7.jpg",
+    "listImage": "https://hobby-genki.com/326354-thickbox_default/nintendo-switch-2-game-hogwarts-legacy-multi-language.jpg",
     "photos": [
       "https://contentful.harrypotter.com/usf1vwtuqyxm/2JIOEAfvJSLIVKivvpYZmh/3c156f3aec192df652226517ce38ab42/Screenshot_2023-01-24_at_16.02.01.png?fm=jpg&q=75&w=914"
     ],
@@ -1438,6 +1443,7 @@ const GAMES = [
     genres: ["platform"],
     aka: "dk bananza",
     image: "images/donkey-kong-bananza.jpg",
+    listImage: "https://toyorgame.com.sg/cdn/shop/files/CoverNS2_16a516ef-dea7-4588-8dee-4a2aefd4d9fe.png?v=1749532873&width=1024",
     "photos": [
       "https://www.nintendo.dk/images/products_25/sw_ns2_donkey_kong_bananza/screenshots/DonkeyKongBananza-scrn-05.jpg"
     ],
@@ -1552,6 +1558,7 @@ const GAMES = [
     genres: ["adventure"],
     aka: "definitive edition lara croft reboot switch 2 crystal dynamics",
     image: "images/tomb-raider.webp",
+    listImage: "https://limitedrungames.com/cdn/shop/files/tomb-raider-definitive-edition-limited-run-games-switch-2-standard-edition.png?v=1782317222&width=650",
     "photos": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_65861a8ea2efcb01fca8aa4b1233663bb053ab54.1920x1080.jpg?t=1765220424",
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/ss_cd920308517efb19c11b44e251af89e40fb412d5.1920x1080.jpg?t=1765220424",
@@ -1988,6 +1995,7 @@ const GAMES = [
     genres: ["horror"],
     aka: "biohazard requiem grace ashcroft leon kennedy switch 2 re9",
     image: "images/resident-evil-requiem.jpg",
+    listImage: "https://cstech.store/cdn/shop/files/resident-evil-requiem-nintendo-switch-2.jpg?v=1760188455",
     photos: [
       "images/resident-evil-requiem/01.jpg",
       "images/resident-evil-requiem/02.jpg",
@@ -2100,6 +2108,7 @@ const GAMES = [
     genres: ["action"],
     aka: "complete edition shift up eve naytiba sony hack slash switch 2",
     image: "images/stellar-blade.jpg",
+    listImage: "https://dam.elcorteingles.es/producto/www-001097563511704-00.jpg",
     "photos": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/extras/6eb438ae996a475a048ab832123f7a8c.poster.avif?t=1776466244"
     ],
@@ -2213,6 +2222,7 @@ const GAMES = [
     genres: ["racing"],
     aka: "mario kart",
     image: "images/mario-kart-world.png",
+    listImage: "https://alloswitch.ma/cdn/shop/files/Mario_Kart_World_Switch_2.webp?v=1758560068&width=3840",
     photos: [
       "images/mario-kart-world/01.webp",
       "images/mario-kart-world/02.webp",
@@ -2275,6 +2285,7 @@ const GAMES = [
     ],
     "aka": "phantom blade zero",
     "image": "images/phantom-blade-zero.jpg",
+    "listImage": "https://totalcards.net/cdn/shop/files/phantom-blade-zero_grande.jpg?v=1711623390",
     "photos": [
       "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/1ae965673d5c47e4ee5e6646c49eb450d328bbeb83ef6c0d.jpg",
       "https://image.api.playstation.com/vulcan/ap/rnd/202608/1021/00988865728c2c7b81b8ff11614fc8860694e089925ff3ee.jpg",
