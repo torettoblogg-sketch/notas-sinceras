@@ -1,5 +1,67 @@
 const GAMES = [
   {
+    "id": "remothered-broken-porcelain",
+    "title": "Remothered: Broken Porcelain",
+    "year": 2020,
+    "developer": "Stormind Games",
+    "platforms": "PC, PlayStation 4, Xbox One, Nintendo Switch",
+    "playedOn": "PC",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "remothered broken porcelain survival horror terror jennifer",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142390/header.jpg",
+    "coverPosition": "center",
+    "photos": [
+      "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000022839/c8716fefc56025266142cc33c7fdde63aced7e931eb2a17dbb741164a36bf446",
+      "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000022839/a3ddd45029d64d10bfbc87a6dd9ca7547e5a78af4e0537e3fbd413be73d029c3",
+      "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000022839/005b89caffc1c87812fb37480baf8efa0a153f14fbf9f64afb55cf349b17de7f",
+      "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000022839/178e00956c3dfcd8a5a9c8cd521ee3e963d4a0d1777f8f62b5e5e37ccb2ebaad",
+      "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000022839/8c2613f86dc99724b2da88f5cfcfdfe7f21f5accd4b2d5cd9c7a0c452618715a"
+    ],
+    "metacritic": {
+      "platform": "PC",
+      "critic": 39,
+      "user": null,
+      "url": "https://www.metacritic.com/game/remothered-broken-porcelain/"
+    },
+    "scores": {
+      "innovation": 7,
+      "graphics": 8,
+      "sound": 9,
+      "story": 6,
+      "gameplay": 5
+    },
+    "text": {
+      "es": {
+        "review": [
+          "Si \"Tormented Fathers\" era una pesadilla contenida dentro de una mansión, \"Remothered: Broken Porcelain\" quiso ser más grande, más cinematográfico y más ambicioso. Salió en PC el 13 de octubre de 2020 y su lanzamiento fue un desastre técnico, con errores graves, bloqueos y una inteligencia artificial muy irregular. La pregunta importante hoy es otra: ¿los parches y el paso del tiempo lo han convertido en el juego que debía ser? Mi respuesta es que ha mejorado mucho, pero no del todo.",
+          "En PC también es digital. La edición estándar cuesta 19,99 euros y el lote con la banda sonora sube a 24,64 euros. No tiene una Deluxe Edition propia para PC ni edición coleccionista de ordenador. En consola sí tuvo edición física estándar para PlayStation 4, Xbox One y Nintendo Switch; en España, la de Switch llegó a figurar en GAME por 34,95 euros, aunque hoy está agotada en esa tienda.",
+          "Como ocurre con la primera parte, en el primer trimestre de 2027 llegará \"Remothered: Broken Porcelain Remastered\" en Unreal Engine 5. Si tienes comprada la versión digital original, podrás reclamar la remasterizada gratis durante los siete primeros días. Y si prefieres tenerlo en la estantería, el Double Pack físico de PlayStation 5 y Nintendo Switch 2 reunirá las dos remasterizaciones, con ambos juegos completos en el cartucho de Switch 2.",
+          "Nota editorial: la ficha de Steam consultada muestra 29,99 € para el juego y 33,64 € para el lote con la banda sonora; los precios pueden variar. Los importes del texto original se conservan como referencia.",
+          "Innovación",
+          "La idea era buena: cambiar la mansión Felton por la posada Ashmann, ponerte en la piel de Jennifer, mezclar pasado y presente, añadir varios perseguidores, fabricación de objetos y el poder de las polillas para manipular el entorno. Sobre el papel, es una secuela más variada y con más sistemas que la primera parte.",
+          "El problema es que no todas esas novedades mejoran la experiencia. Algunas aportan tensión, pero otras cortan el ritmo o se sienten metidas porque había que hacer el juego más grande. En 2026 se nota que Stormind tenía ambición, pero también que quiso abarcar más de lo que podía pulir.",
+          "Gráficos",
+          "Visualmente es superior a \"Tormented Fathers\". La posada Ashmann tiene más detalle, las cinemáticas en tiempo real ayudan a contar la historia y la iluminación crea escenas realmente inquietantes. En PC puede funcionar a 4K y superar los 120 fps, con ajustes de campo de visión y antialiasing FXAA o TAA.",
+          "Pero tampoco es un juego moderno en opciones: no tiene HDR nativo, trazado de rayos ni reescalado de alta fidelidad, y el ultrawide sigue recortando campo de visión vertical. Además, aunque la actualización 2.0 añadió soporte 4K y corrigió errores importantes, todavía puedes ver texturas irregulares, animaciones rígidas y momentos en los que la presentación se rompe. Ha envejecido mejor que el primero en lo visual, pero peor en estabilidad.",
+          "Sonido",
+          "Luca Balboni vuelve a salvar gran parte de la experiencia. La música, las voces etéreas y el diseño sonoro de la posada hacen que incluso los pasillos vacíos den mal rollo. Cuando un perseguidor se acerca, el sonido sigue siendo tu mejor herramienta para sobrevivir.",
+          "Las voces están en inglés, con subtítulos en español, y no hay doblaje de España. Además, no todas las interpretaciones tienen el mismo nivel: Jennifer suena convincente, pero otros personajes parecen grabados o mezclados con menos cuidado. Aun así, con auriculares, el apartado sonoro sigue siendo de lo mejor del juego.",
+          "Historia",
+          "Aquí la saga se vuelve más complicada. Jennifer, la posada Ashmann, las polillas, los saltos temporales y la conexión con Rosemary y Celeste forman una historia con ideas muy potentes sobre memoria, identidad y trauma. Si vienes del primer juego, hay revelaciones que merecen la pena.",
+          "El problema es la forma de contarla. A veces parece que el juego esconde información solo para parecer profundo, y otras te suelta demasiadas piezas sin darte tiempo a ordenarlas. En 2026, con la trilogía completa, se entiende mejor su papel dentro del conjunto, pero como historia independiente sigue siendo más confusa y menos elegante que la de \"Tormented Fathers\".",
+          "Gameplay",
+          "Este sigue siendo su punto débil. Hay más variedad que en la primera parte, pero también más fricción: controles imprecisos, enemigos que a veces te ven donde no deberían, otros que pasan a tu lado sin reaccionar, persecuciones frustrantes y puzles que no siempre comunican bien lo que te piden.",
+          "Los parches han hecho que hoy sea mucho más jugable que en su lanzamiento. Ya no hablamos de aquel juego roto que obligaba a reiniciar por bloqueos constantes. Pero todavía se nota que la base no quedó tan pulida como debía. Cuando todo funciona, la tensión es enorme; cuando falla, el miedo se convierte en enfado, y eso en un juego de terror es un problema serio.",
+          "Veredicto",
+          "\"Remothered: Broken Porcelain\" ha envejecido como un juego herido: los parches lo han dejado jugable y su atmósfera sigue siendo magnífica, pero el control, la inteligencia artificial y la narración continúan lastrándolo. No supera a \"Tormented Fathers\", aunque intenta cosas más ambiciosas y, si te gusta esta saga, merece que lo juegues antes de la remasterización. Para mí, en pleno 2026, es un 7 sobre 10."
+        ]
+      }
+    }
+  },
+  {
     "id": "remothered-tormented-fathers",
     "title": "Remothered: Tormented Fathers",
     "year": 2018,
