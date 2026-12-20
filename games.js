@@ -82,8 +82,8 @@ const GAMES = [
       "adventure"
     ],
     "aka": "remothered red nuns legacy survival horror terror susan harper",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/header.jpg",
-    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/library_600x900.jpg",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/5582eceba79cd68b39dea18b87376e83ed798a2e/capsule_616x353.jpg?t=1797529746",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/5582eceba79cd68b39dea18b87376e83ed798a2e/capsule_616x353.jpg?t=1797529746",
     "coverPosition": "center",
     "photos": [
       "https://image.api.playstation.com/vulcan/ap/rnd/202602/2414/69db6995d67b52abb6c784149b4833f5404c46d6eddf6c0d.jpg",
