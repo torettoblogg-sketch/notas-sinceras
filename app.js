@@ -449,7 +449,7 @@ function normalize(value) {
 
 const cgScoreLabels = {es:["Injugable.","Desastre absoluto.","Muy mal juego. No merece tu tiempo ni tu dinero.","Mal juego. Sus defectos superan ampliamente sus virtudes.","Juego decepcionante. Difícil de recomendar.","Juego mediocre.","Buen juego, pero con matices.","Te gustará si te gusta el género.","Te gustará independientemente del género.","Obra maestra.","Top de obras maestras de todos los tiempos."],en:["Unplayable.","An absolute disaster.","A very bad game. Not worth your time or money.","A bad game. Its flaws far outweigh its strengths.","A disappointing game. Difficult to recommend.","A mediocre game.","A good game, but with caveats.","You will enjoy it if you like the genre.","You will enjoy it regardless of genre.","Masterpiece.","Among the greatest masterpieces of all time."]};
 function cgScoreTier(score) { const shown=Number(score.toFixed(2)); return shown >= 9.5 ? 10 : Math.max(0, Math.min(9, Math.floor(shown))); }
-function cgMedal(tier, language) { return tier===10 ? ["platinum",language==="en"?"Platinum":"Platino"] : tier===9 ? ["gold",language==="en"?"Gold":"Oro"] : tier===8 ? ["silver",language==="en"?"Silver":"Plata"] : null; }
+function cgMedal(tier, language) { return tier===10 ? ["platinum",language==="en"?"Platinum":"Platino"] : tier===9 ? ["gold",language==="en"?"Gold":"Oro"] : tier===8 ? ["silver",language==="en"?"Silver":"Plata"] : tier===7 ? ["bronze",language==="en"?"Bronze":"Bronce"] : null; }
 function judgement(score) { return hasScore(score) ? cgScoreLabels[lang][cgScoreTier(score)] : t("judge.pending"); }
 
 function bandOf(score) {

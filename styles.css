@@ -1087,3 +1087,5 @@ main:not(#inicio) .news li a {font-weight: 600; text-underline-offset: .18em;}
 .cg-award--silver{color:#414950;background:linear-gradient(120deg,#f8f8f9,#d4d7da,#f2f3f5);border-color:#9ca3aa;}
 .cg-score-verdict{font-size:.94rem;font-weight:600;line-height:1.45;margin:.35rem 0 .7rem;max-width:42ch;}
 .cg-editorial-policy{line-height:1.6;margin:.75rem 0 1.2rem;}
+
+.cg-award--bronze{color:#75431e;background:linear-gradient(120deg,#fff1df,#e5b28a,#f8dfc7);border-color:#b77946;}
