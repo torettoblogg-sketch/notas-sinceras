@@ -2143,10 +2143,12 @@ const GAMES = [
     title: "Demeo",
     year: 2021,
     developer: "Resolution Games",
-    platforms: "",
+    platforms: "PC",
+    playedOn: "PC",
     genres: ["rpg"],
     aka: "demeo vr tabletop dungeon crawler resolution games",
     image: "images/demeo.jpg",
+    listImage: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1484280/8251ad18c266cc128d1c021985d55c88660496df/library_capsule.jpg",
     photos: [
       "images/demeo/01.jpg",
       "images/demeo/02.jpg",
