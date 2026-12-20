@@ -1842,6 +1842,7 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake deluxe biohazard raccoon city leon claire switch 2 re2",
     image: "images/resident-evil-2.jpg",
+    listImage: "https://s.pacn.ws/1/p/1h4/resident-evil-2-deluxe-edition-multilanguage-cover-english-956051.10.jpg?v=tnwtuu&width=120",
     "photos": [
       "https://www.techspot.com/images/products/2019/pc-games/org/2019-01-22-product-12.jpg"
     ],
@@ -1895,6 +1896,7 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake nemesis jill valentine carlos oliveira biohazard switch 2 re3",
     image: "images/resident-evil-3.jpg",
+    listImage: "https://s.pacn.ws/1/p/1h4/resident-evil-3-multilanguage-cover-english-956057.10.jpg?v=tnwtuz&width=120",
     "photos": [
       "https://www.consollection.com/image/visuel/resident-evil-3-9340-6636.jpg"
     ],
@@ -1948,6 +1950,7 @@ const GAMES = [
     genres: ["horror"],
     aka: "remake leon ashley graham separate ways village switch 2 biohazard re4",
     image: "images/resident-evil-4.jpg",
+    listImage: "https://s.pacn.ws/1/p/1h4/resident-evil-4-gold-edition-multilanguage-cover-english-956065.9.jpg?v=tnwtv4&width=120",
     photos: [
       "images/resident-evil-4/01.jpg",
       "images/resident-evil-4/02.jpg",
@@ -2001,7 +2004,7 @@ const GAMES = [
     genres: ["horror"],
     aka: "biohazard requiem grace ashcroft leon kennedy switch 2 re9",
     image: "images/resident-evil-requiem.jpg",
-    listImage: "https://i5.walmartimages.com/asr/d0f764f0-d3d0-4c5f-90ae-a59fe916879a.49756a75c61e307225974d7886b16555.png?odnBg=FFFFFF&odnHeight=2000&odnWidth=2000",
+    listImage: "https://rihappy.vtexassets.com/arquivos/ids/9786634-800-auto?aspect=true&height=auto&v=639087685456770000&width=800",
     photos: [
       "images/resident-evil-requiem/01.jpg",
       "images/resident-evil-requiem/02.jpg",
