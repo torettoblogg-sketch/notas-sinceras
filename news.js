@@ -29,6 +29,232 @@ const NEWS = [
     }
   },
   {
+    "id": "epic-graveyard-keeper-december-20",
+    "date": "2026-12-20",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/599140/header.jpg",
+    "source": {
+      "name": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/graveyard-keeper-fa5116"
+    },
+    "text": {
+      "es": {
+        "title": "Epic Games regala Graveyard Keeper hasta el lunes",
+        "body": [
+          "La tienda de Epic ha activado a las 17:00 de este domingo su siguiente regalo navideño: Graveyard Keeper, el simulador de gestión de cementerios de Lazy Bear Games publicado por tinyBuild.",
+          "La ficha oficial confirma que se puede conseguir gratis para PC hasta el 21 de diciembre a las 17:00 en España peninsular (16:00 UTC). La promoción corresponde al juego base."
+        ]
+      },
+      "en": {
+        "title": "Epic Games offers Graveyard Keeper for free until Monday",
+        "body": [
+          "Epic activated its next holiday giveaway at 16:00 UTC on Sunday: Graveyard Keeper, the cemetery management simulation from Lazy Bear Games, published by tinyBuild.",
+          "The official listing confirms that the base game is free to claim on PC until December 21 at 16:00 UTC."
+        ]
+      }
+    },
+    "editionSize": 9
+  },
+  {
+    "id": "gta-vi-iran-distribution-ban",
+    "date": "2026-12-20",
+    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
+    "source": {
+      "name": "MeriStation / Times of India",
+      "url": "https://as.com/meristation/noticias/este-pais-prohibe-gta-6-por-incluir-drogas-desnudos-y-relaciones-no-convencionales-f202612-n/"
+    },
+    "text": {
+      "es": {
+        "title": "Irán prohíbe la distribución de GTA VI",
+        "body": [
+          "Medios internacionales informan este 20 de diciembre de que las autoridades iraníes han prohibido la venta y distribución del juego de Rockstar por su contenido adulto.",
+          "La medida afecta al mercado iraní. No modifica la disponibilidad del juego en España ni supone un anuncio sobre su versión de PC."
+        ]
+      },
+      "en": {
+        "title": "Iran bans distribution of GTA VI",
+        "body": [
+          "International outlets report on December 20 that Iranian authorities have prohibited the sale and distribution of Rockstar's game over its adult content.",
+          "The measure concerns the Iranian market. It does not change availability in Spain or announce a PC version."
+        ]
+      }
+    }
+  },
+  {
+    "id": "helldivers-2-stratagem-hellpod-rework",
+    "date": "2026-12-20",
+    "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi.jpg",
+    "source": {
+      "name": "Arrowhead — blog de desarrollo en Steam",
+      "url": "https://store.steampowered.com/news/app/553850/view/435323919973482938?l=english"
+    },
+    "text": {
+      "es": {
+        "title": "Helldivers 2 prepara cambios en las estratagemas y cápsulas de descenso",
+        "body": [
+          "Arrowhead ha explicado que los sistemas destinados a evitar aterrizajes problemáticos terminaron creando restricciones excesivas a medida que crecían los escenarios. PC Gamer recoge hoy los detalles de su blog de desarrollo.",
+          "El estudio trabaja en mejorar la precisión de las estratagemas y el control de las cápsulas. Si una estratagema falla, el jugador recibirá una explicación y podrá volver a intentarlo sin esperar su recarga. Los cambios se esperan para febrero de 2027, no están disponibles todavía."
+        ]
+      },
+      "en": {
+        "title": "Helldivers 2 prepares stratagem and hellpod improvements",
+        "body": [
+          "Arrowhead explained that safeguards against problematic landings became excessively restrictive as maps grew. PC Gamer covered the developer blog today.",
+          "The studio is improving stratagem accuracy and hellpod steering. Failed stratagems will explain the reason and reset their cooldown. The changes are expected in February 2027 and are not live yet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bioshock-remake-ken-levine-role",
+    "date": "2026-12-20",
+    "image": "https://img.youtube.com/vi/pu-ofqVOFwU/maxresdefault.jpg",
+    "source": {
+      "name": "PC Gamer — entrevista de IGN",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+    },
+    "text": {
+      "es": {
+        "title": "Ken Levine aclara su participación en el remake de BioShock",
+        "body": [
+          "En declaraciones recogidas hoy por PC Gamer, el creador del BioShock original explica que su participación se limitó a una breve conversación con representantes de 2K acerca de posibles mejoras.",
+          "Levine no forma parte activa del desarrollo del remake, aunque ha expresado su interés en probarlo. El proyecto está a cargo de Lightkeeper y Certain Affinity."
+        ]
+      },
+      "en": {
+        "title": "Ken Levine clarifies his involvement in the BioShock remake",
+        "body": [
+          "In comments covered today by PC Gamer, the original BioShock creator explains that his involvement was limited to a brief conversation with 2K representatives about possible improvements.",
+          "Levine is not actively developing the remake, although he is interested in playing it. Lightkeeper and Certain Affinity are developing the project."
+        ]
+      }
+    }
+  },
+  {
+    "id": "nxnative-switch2-mac-december-20",
+    "date": "2026-12-20",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3159330/header.jpg",
+    "source": {
+      "name": "NxNative — seguimiento no oficial",
+      "url": "https://nxnative.net/news/eight-games-assassins-creed-shadows-and-mario-galaxy-2"
+    },
+    "text": {
+      "es": {
+        "title": "NxNative amplía sus pruebas de Switch 2 en Mac con Assassin’s Creed Shadows y Super Mario Galaxy 2",
+        "body": [
+          "El seguimiento comunitario del proyecto informa hoy de ocho nuevas pruebas de juegos, dos de Switch 2. Super Mario Galaxy 2 alcanza 60 FPS a 1080p en las secuencias iniciales probadas.",
+          "Assassin’s Creed Shadows consigue iniciar su secuencia de Kioto, pero se sitúa aproximadamente entre 8 y 16 FPS en esa sección en un Mac con M6. Se trata de resultados parciales de un proyecto no oficial, no de versiones comerciales de Mac ni de una garantía de compatibilidad completa."
+        ]
+      },
+      "en": {
+        "title": "NxNative expands Switch 2 testing on Mac with Assassin’s Creed Shadows and Super Mario Galaxy 2",
+        "body": [
+          "The community project tracker reports eight additional game tests today, including two Switch 2 titles. Super Mario Galaxy 2 reaches 60 FPS at 1080p in the opening sections tested.",
+          "Assassin’s Creed Shadows reaches its Kyoto opening sequence, but runs at around 8–16 FPS there on an M6 Mac. These are partial results from an unofficial project, not commercial Mac releases or a guarantee of full compatibility."
+        ]
+      }
+    }
+  },
+  {
+    "id": "firestorm-totem-arts-launch",
+    "date": "2026-12-20",
+    "image": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR.png",
+    "source": {
+      "name": "PC Gamer / Totem Arts",
+      "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/"
+    },
+    "text": {
+      "es": {
+        "title": "Firestorm, el sucesor gratuito de Renegade X, combina estrategia y acción",
+        "body": [
+          "Totem Arts lanzó el viernes 18 Firestorm, un proyecto de aficionados inspirado en Command & Conquer: Tiberian Sun, del que PC Gamer informa hoy.",
+          "El juego combina combates en primera persona para 48 jugadores con construcción de bases, gestión de recursos y vehículos. Es gratuito y no cuenta con el respaldo oficial de Electronic Arts."
+        ]
+      },
+      "en": {
+        "title": "Firestorm, the free Renegade X follow-up, blends strategy and action",
+        "body": [
+          "Totem Arts released Firestorm on Friday, December 18, a fan project inspired by Command & Conquer: Tiberian Sun, covered by PC Gamer today.",
+          "It combines 48-player first-person combat with base building, resource management and vehicles. It is free and is not officially endorsed by Electronic Arts."
+        ]
+      }
+    }
+  },
+  {
+    "id": "league-of-legends-aram-mayhem-stats",
+    "date": "2026-12-20",
+    "image": "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6.jpg",
+    "source": {
+      "name": "PC Gamer / YearIn.LoL (estadísticas de terceros)",
+      "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/"
+    },
+    "text": {
+      "es": {
+        "title": "ARAM Mayhem supera los 496 millones de partidas según datos de terceros",
+        "body": [
+          "El recopilatorio anual de YearIn.LoL, recogido hoy por PC Gamer, contabiliza más de 496 millones de partidas de ARAM Mayhem en League of Legends, frente a unos 48,5 millones de ARAM convencional.",
+          "Son cifras de una plataforma independiente y no estadísticas oficiales de Riot Games. El dato refleja la popularidad del modo dentro del conjunto analizado."
+        ]
+      },
+      "en": {
+        "title": "ARAM Mayhem surpasses 496 million matches according to third-party data",
+        "body": [
+          "The YearIn.LoL annual roundup, covered by PC Gamer today, counts more than 496 million ARAM Mayhem matches in League of Legends versus around 48.5 million regular ARAM matches.",
+          "These are figures from an independent platform, not official Riot Games statistics. They reflect the mode's popularity within the dataset."
+        ]
+      }
+    }
+  },
+  {
+    "id": "megabonk-danidev-reveal",
+    "date": "2026-12-20",
+    "image": "https://cdn.mos.cms.futurecdn.net/48BpkAiiiMwcokqnQauHvN.jpg",
+    "source": {
+      "name": "Dani — vídeo original del 18 de diciembre",
+      "url": "https://www.youtube.com/watch?v=-sGBeJfB8MU"
+    },
+    "text": {
+      "es": {
+        "title": "DaniDev confirma que es el creador de Megabonk",
+        "body": [
+          "El desarrollador ha revelado en un vídeo publicado el 18 de diciembre que estaba detrás del alias Vedinad, con el que lanzó Megabonk. PC Gamer y otros medios recogen hoy la historia.",
+          "Su objetivo era comprobar si podía lograr un éxito sin aprovechar la audiencia que había acumulado como creador de contenido. Megabonk combina el formato de los roguelites de acción con escenarios tridimensionales."
+        ]
+      },
+      "en": {
+        "title": "DaniDev confirms he created Megabonk",
+        "body": [
+          "The developer revealed in a December 18 video that he was behind the Vedinad alias used to release Megabonk. PC Gamer and other outlets covered the story today.",
+          "His goal was to see whether he could make a successful game without relying on his established audience. Megabonk combines action roguelite gameplay with three-dimensional environments."
+        ]
+      }
+    }
+  },
+  {
+    "id": "humble-handheld-verified-december-20",
+    "date": "2026-12-20",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Steam-Deck-OLED-sitting-on-a-table.jpg",
+    "source": {
+      "name": "Notebookcheck / Humble Bundle",
+      "url": "https://www.notebookcheck.net/Humble-Bundle-offers-145-worth-of-Steam-Deck-friendly-games-for-15.1483875.0.html"
+    },
+    "text": {
+      "es": {
+        "title": "Humble Bundle ofrece siete juegos verificados para Steam Deck",
+        "body": [
+          "La nueva Handheld Verified Collection reúne siete títulos compatibles con Steam Deck, según la información publicada hoy. Incluye Legacy of Kain: Soul Reaver 1 & 2 Remastered, Little Rocket Lab y Shardpunk, entre otros.",
+          "El paquete completo se anuncia por 14,99 dólares hasta el 9 de enero de 2027; el precio final puede variar según la región. Imagen ilustrativa de Steam Deck: Georgiy Lyamin (Unsplash)."
+        ]
+      },
+      "en": {
+        "title": "Humble Bundle offers seven Steam Deck Verified games",
+        "body": [
+          "The new Handheld Verified Collection includes seven Steam Deck-compatible titles, according to today's report. It includes Legacy of Kain: Soul Reaver 1 & 2 Remastered, Little Rocket Lab and Shardpunk, among others.",
+          "The complete bundle is advertised at US$14.99 until January 9, 2027; regional pricing may vary. Illustrative Steam Deck image: Georgiy Lyamin (Unsplash)."
+        ]
+      }
+    }
+  },
+  {
     "id": "gta-vi-whiplash-reported-legal-notices",
     "date": "2026-12-20",
     "editionSize": 3,
