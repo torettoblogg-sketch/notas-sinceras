@@ -14,11 +14,11 @@ const GAMES = [
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/633360/header.jpg",
     "coverPosition": "center",
     "photos": [
-      "https://ultimaficha.com.br/wp-content/uploads/2017/03/Game-Screenshot-23-e1488418927632.jpg",
-      "https://img.tamindir.com/2017/10/148337/remothered-tormented-fathers-1.jpg",
-      "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531baec8008c8409cfd44a_Remothered_Screenshot_11.png",
+      "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531b96b44648562fcf50a0_Remothered_Screenshot_2.jpg",
       "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531bb264a6ad25a6ee1de8_Remothered_Screenshot_3.png",
-      "https://cdn.cloudflare.steamstatic.com/steam/apps/633360/ss_579abcb7d0ce4dac4cf33ecae6a74ec3c2747e67.1920x1080.jpg?t=1656317073"
+      "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531baaf8242a67bb3e115e_Remothered_Screenshot_8.png",
+      "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531ba5a5e095d8b36fc96c_Remothered_Screenshot_10.png",
+      "https://cdn.prod.website-files.com/60239e16ee9f278f57dd3ce5/60531bb08e46005d134e7445_Remothered_Screenshot_12.png"
     ],
     "metacritic": {
       "platform": "PC",
