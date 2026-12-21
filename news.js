@@ -29,8 +29,149 @@ const NEWS = [
     }
   },
   {
+    "id": "gta-vi-online-crossplay-rumor",
+    "date": "2026-12-21",
+    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
+    "source": {
+      "name": "VICE — rumor no confirmado",
+      "url": "https://www.vice.com/en/article/gta-6-online-crossplay-ps5-xbox-datamine/"
+    },
+    "text": {
+      "es": {
+        "title": "GTA VI Online: surgen rumores sobre el juego cruzado",
+        "body": [
+          "Una supuesta extracción de datos de Xbox difundida el 20 de diciembre apunta a posibles funciones de juego cruzado entre PS5 y Xbox Series. Rockstar no ha confirmado esta información ni anunciado una fecha para el multijugador. Las referencias en archivos no garantizan que la función llegue al producto final."
+        ]
+      },
+      "en": {
+        "title": "GTA VI Online: crossplay rumors surface",
+        "body": [
+          "An alleged Xbox datamine shared on December 20 points to possible crossplay between PS5 and Xbox Series consoles. Rockstar has not confirmed the claim or announced a multiplayer release date. References in game files do not guarantee a feature will ship."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "armatus-launch-trailer-january-2027",
+    "date": "2026-12-21",
+    "image": "https://i.ytimg.com/vi/harPcXOrScc/hqdefault.jpg",
+    "source": {
+      "name": "Counterplay Games / Fictions — comunicado",
+      "url": "https://www.gamespress.com/uk-UA/Fight-Perish-and-Prevail-in-Armatus-Launch-Trailer"
+    },
+    "text": {
+      "es": {
+        "title": "Armatus muestra su tráiler de lanzamiento antes de llegar en enero",
+        "body": [
+          "Counterplay Games y Fictions presentaron el 16 de diciembre el tráiler de su shooter roguelite en tercera persona. Llegará el 7 de enero de 2027 a PC, PS5, Xbox Series y Nintendo Switch 2, también disponible desde el primer día en Xbox Game Pass."
+        ]
+      },
+      "en": {
+        "title": "Armatus unveils its launch trailer ahead of January release",
+        "body": [
+          "Counterplay Games and Fictions released the launch trailer for their third-person roguelite shooter on December 16. It launches January 7, 2027 for PC, PS5, Xbox Series and Nintendo Switch 2, with day-one Xbox Game Pass availability."
+        ]
+      }
+    }
+  },
+  {
+    "id": "modern-warfare-4-free-trial-final-day",
+    "date": "2026-12-21",
+    "image": "https://i.ytimg.com/vi/HvL6mwhTRGY/hqdefault.jpg",
+    "source": {
+      "name": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/"
+    },
+    "text": {
+      "es": {
+        "title": "Último día para probar gratis Call of Duty: Modern Warfare 4",
+        "body": [
+          "La prueba gratuita iniciada el 18 de diciembre termina hoy. Ofrece una selección de modos multijugador, DMZ y las primeras misiones de campaña. Xbox sitúa el final a las 19:00 en España peninsular."
+        ]
+      },
+      "en": {
+        "title": "Last day to try Call of Duty: Modern Warfare 4 for free",
+        "body": [
+          "The free trial that began December 18 ends today. It includes a selection of multiplayer modes, DMZ and the opening campaign missions. Xbox lists the end time as 10 am PT (18:00 UTC)."
+        ]
+      }
+    }
+  },
+  {
+    "id": "dragon-ball-xenoverse-3-late-2027",
+    "date": "2026-12-21",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1857810/header.jpg",
+    "source": {
+      "name": "Bandai Namco — web oficial",
+      "url": "https://www.bandainamcoent.com/games/dragon-ball-xenoverse-3"
+    },
+    "text": {
+      "es": {
+        "title": "Dragon Ball Xenoverse 3 llegará a finales de 2027",
+        "body": [
+          "Bandai Namco concreta la ventana de lanzamiento de la nueva entrega de Xenoverse para finales de 2027. El título está anunciado para PS5, Xbox Series X|S y PC. Todavía no dispone de un día de lanzamiento concreto."
+        ]
+      },
+      "en": {
+        "title": "Dragon Ball Xenoverse 3 is coming in late 2027",
+        "body": [
+          "Bandai Namco has narrowed the next Xenoverse game's release window to late 2027. It is announced for PS5, Xbox Series X|S and PC, with no specific launch day yet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bioshock-remake-ken-levine-role",
+    "date": "2026-12-21",
+    "image": "https://img.youtube.com/vi/pu-ofqVOFwU/maxresdefault.jpg",
+    "source": {
+      "name": "PC Gamer — entrevista de IGN",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+    },
+    "text": {
+      "es": {
+        "title": "Ken Levine aclara su participación en el remake de BioShock",
+        "body": [
+          "En declaraciones recogidas hoy por PC Gamer, el creador del BioShock original explica que su participación se limitó a una breve conversación con representantes de 2K acerca de posibles mejoras.",
+          "Levine no forma parte activa del desarrollo del remake, aunque ha expresado su interés en probarlo. El proyecto está a cargo de Lightkeeper y Certain Affinity."
+        ]
+      },
+      "en": {
+        "title": "Ken Levine clarifies his involvement in the BioShock remake",
+        "body": [
+          "In comments covered today by PC Gamer, the original BioShock creator explains that his involvement was limited to a brief conversation with 2K representatives about possible improvements.",
+          "Levine is not actively developing the remake, although he is interested in playing it. Lightkeeper and Certain Affinity are developing the project."
+        ]
+      }
+    }
+  },
+  {
+    "id": "raft-the-deep-expansion",
+    "date": "2026-12-21",
+    "image": "https://i.ytimg.com/vi/v_J1i9PC65k/hqdefault.jpg",
+    "source": {
+      "name": "Redbeet Interactive — anuncio oficial",
+      "url": "https://store.steampowered.com/news/app/648800/view/618845604788830830"
+    },
+    "text": {
+      "es": {
+        "title": "Raft anuncia The Deep, su primera expansión",
+        "body": [
+          "Redbeet Interactive anunció el 18 de diciembre la primera expansión de Raft. The Deep llevará la supervivencia oceánica a las profundidades marinas y tiene previsto estrenarse a principios de 2027."
+        ]
+      },
+      "en": {
+        "title": "Raft announces The Deep, its first expansion",
+        "body": [
+          "Redbeet Interactive announced Raft's first expansion on December 18. The Deep takes the ocean survival experience beneath the waves and is scheduled for early 2027."
+        ]
+      }
+    }
+  },
+  {
     "id": "epic-graveyard-keeper-december-20",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/599140/header.jpg",
     "source": {
       "name": "Epic Games Store",
@@ -51,8 +192,78 @@ const NEWS = [
           "The official listing confirms that the base game is free to claim on PC until December 21 at 16:00 UTC."
         ]
       }
+    }
+  },
+  {
+    "id": "clutch-series-s-performance",
+    "date": "2026-12-21",
+    "image": "https://media.vandal.net/i/240x135/12-2026/16/202612161205674_1.jpg",
+    "source": {
+      "name": "Vandal — entrevista con Mike Brown",
+      "url": "https://vandal.elespanol.com/noticia/2026353011/clutch-del-director-de-forza-horizon-5-no-funcionara-a-60-fps-en-xbox-series-s/"
     },
-    "editionSize": 9
+    "text": {
+      "es": {
+        "title": "Clutch apostará por los 30 FPS en Xbox Series S",
+        "body": [
+          "Maverick Games prioriza la calidad visual en Series S, mientras que PS5 y Xbox Series X tienen como objetivo 60 FPS. El juego de conducción está previsto para el 8 de marzo de 2027."
+        ]
+      },
+      "en": {
+        "title": "Clutch targets 30 FPS on Xbox Series S",
+        "body": [
+          "Maverick Games prioritises visual quality on Series S, while PS5 and Xbox Series X target 60 FPS. The driving game is scheduled for March 8, 2027."
+        ]
+      }
+    }
+  },
+  {
+    "id": "palworld-epic-fortnite-collaboration-cancelled",
+    "date": "2026-12-21",
+    "image": "https://cdn.getshifter.co/4cf51f4bd2c52300046e22057221adc8e88f21a9/uploads/2026/12/Palworld1.1_KV-1024x576.png",
+    "source": {
+      "name": "PC Gamer — comunicado de Epic Games Store",
+      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/"
+    },
+    "text": {
+      "es": {
+        "title": "Epic retira temporalmente Palworld y cancela su colaboración con Fortnite",
+        "body": [
+          "Epic comunicó el 18 de diciembre que no podía entregar los objetos cosméticos prometidos para Fortnite. Los compradores afectados recibirán el reembolso y conservarán Palworld sin coste. Epic afirma que el título regresará a su tienda, pero no ha explicado el motivo concreto del problema."
+        ]
+      },
+      "en": {
+        "title": "Epic temporarily pulls Palworld and cancels its Fortnite crossover",
+        "body": [
+          "Epic said on December 18 that it could not deliver the promised Fortnite cosmetics. Affected buyers will receive a refund and keep Palworld at no cost. Epic says the game will return to its store but has not explained the specific cause."
+        ]
+      }
+    }
+  },
+  {
+    "id": "gta-vi-whiplash-reported-legal-notices",
+    "date": "2026-12-21",
+    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
+    "source": {
+      "name": "Notebookcheck — información no confirmada oficialmente",
+      "url": "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html"
+    },
+    "text": {
+      "es": {
+        "title": "Take-Two habría enviado requerimientos legales a desarrolladores de un port no oficial de GTA VI",
+        "body": [
+          "Según informaciones publicadas el 19 de diciembre, dos colaboradores de Project Whiplash habrían abandonado el proyecto tras recibir requerimientos legales atribuidos a Take-Two. La noticia se basa en comunicaciones del equipo recogidas por medios especializados.",
+          "Por el momento, no consta una confirmación pública de Rockstar o Take-Two sobre estos requerimientos. Project Whiplash no es una versión oficial de GTA VI para PC."
+        ]
+      },
+      "en": {
+        "title": "Take-Two reportedly sends legal notices to unofficial GTA VI port developers",
+        "body": [
+          "According to reports published on December 19, two Project Whiplash contributors reportedly left the project after receiving legal notices attributed to Take-Two. The reports are based on communications from the team.",
+          "There is no public confirmation of the notices from Rockstar or Take-Two at this time. Project Whiplash is not an official PC version of GTA VI."
+        ]
+      }
+    }
   },
   {
     "id": "gta-vi-iran-distribution-ban",
@@ -100,31 +311,6 @@ const NEWS = [
         "body": [
           "Arrowhead explained that safeguards against problematic landings became excessively restrictive as maps grew. PC Gamer covered the developer blog today.",
           "The studio is improving stratagem accuracy and hellpod steering. Failed stratagems will explain the reason and reset their cooldown. The changes are expected in February 2027 and are not live yet."
-        ]
-      }
-    }
-  },
-  {
-    "id": "bioshock-remake-ken-levine-role",
-    "date": "2026-12-20",
-    "image": "https://img.youtube.com/vi/pu-ofqVOFwU/maxresdefault.jpg",
-    "source": {
-      "name": "PC Gamer — entrevista de IGN",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
-    },
-    "text": {
-      "es": {
-        "title": "Ken Levine aclara su participación en el remake de BioShock",
-        "body": [
-          "En declaraciones recogidas hoy por PC Gamer, el creador del BioShock original explica que su participación se limitó a una breve conversación con representantes de 2K acerca de posibles mejoras.",
-          "Levine no forma parte activa del desarrollo del remake, aunque ha expresado su interés en probarlo. El proyecto está a cargo de Lightkeeper y Certain Affinity."
-        ]
-      },
-      "en": {
-        "title": "Ken Levine clarifies his involvement in the BioShock remake",
-        "body": [
-          "In comments covered today by PC Gamer, the original BioShock creator explains that his involvement was limited to a brief conversation with 2K representatives about possible improvements.",
-          "Levine is not actively developing the remake, although he is interested in playing it. Lightkeeper and Certain Affinity are developing the project."
         ]
       }
     }
@@ -255,32 +441,6 @@ const NEWS = [
     }
   },
   {
-    "id": "gta-vi-whiplash-reported-legal-notices",
-    "date": "2026-12-20",
-    "editionSize": 3,
-    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
-    "source": {
-      "name": "Notebookcheck — información no confirmada oficialmente",
-      "url": "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html"
-    },
-    "text": {
-      "es": {
-        "title": "Take-Two habría enviado requerimientos legales a desarrolladores de un port no oficial de GTA VI",
-        "body": [
-          "Según informaciones publicadas el 19 de diciembre, dos colaboradores de Project Whiplash habrían abandonado el proyecto tras recibir requerimientos legales atribuidos a Take-Two. La noticia se basa en comunicaciones del equipo recogidas por medios especializados.",
-          "Por el momento, no consta una confirmación pública de Rockstar o Take-Two sobre estos requerimientos. Project Whiplash no es una versión oficial de GTA VI para PC."
-        ]
-      },
-      "en": {
-        "title": "Take-Two reportedly sends legal notices to unofficial GTA VI port developers",
-        "body": [
-          "According to reports published on December 19, two Project Whiplash contributors reportedly left the project after receiving legal notices attributed to Take-Two. The reports are based on communications from the team.",
-          "There is no public confirmation of the notices from Rockstar or Take-Two at this time. Project Whiplash is not an official PC version of GTA VI."
-        ]
-      }
-    }
-  },
-  {
     "id": "vampire-party-free-last-day",
     "date": "2026-12-20",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
@@ -349,29 +509,6 @@ const NEWS = [
         "title": "KOTOR Remake will retain the original story’s essence",
         "body": [
           "Ivan Zorkic says the new Star Wars game will retain the classic RPG’s narrative foundations. Combat will change, and there is no confirmed release date yet."
-        ]
-      }
-    }
-  },
-  {
-    "id": "clutch-series-s-performance",
-    "date": "2026-12-19",
-    "image": "https://media.vandal.net/i/240x135/12-2026/16/202612161205674_1.jpg",
-    "source": {
-      "name": "Vandal — entrevista con Mike Brown",
-      "url": "https://vandal.elespanol.com/noticia/2026353011/clutch-del-director-de-forza-horizon-5-no-funcionara-a-60-fps-en-xbox-series-s/"
-    },
-    "text": {
-      "es": {
-        "title": "Clutch apostará por los 30 FPS en Xbox Series S",
-        "body": [
-          "Maverick Games prioriza la calidad visual en Series S, mientras que PS5 y Xbox Series X tienen como objetivo 60 FPS. El juego de conducción está previsto para el 8 de marzo de 2027."
-        ]
-      },
-      "en": {
-        "title": "Clutch targets 30 FPS on Xbox Series S",
-        "body": [
-          "Maverick Games prioritises visual quality on Series S, while PS5 and Xbox Series X target 60 FPS. The driving game is scheduled for March 8, 2027."
         ]
       }
     }
