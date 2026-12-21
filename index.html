@@ -26,13 +26,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,560;0,6..72,650;1,6..72,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=43">
   <style>
-    #news-archive-toggle > summary {cursor:pointer; padding:1rem 1.15rem; background:var(--paper-deep); border:1px solid var(--line); border-left:4px solid var(--stamp); border-radius:8px; font-size:1.15rem; font-weight:700; color:var(--ink)}
-    #news-archive-toggle > summary:hover {border-color:var(--stamp)}
-    #news-archive-toggle > summary:focus-visible, .cg-archive-item > summary:focus-visible {outline:2px solid var(--stamp);outline-offset:3px}
-    #noticias-archivo-lista {padding:.25rem .25rem 0}
-    .cg-archive-date {font-size:1.05rem;font-weight:700;color:var(--stamp);margin:1.3rem 0 .35rem}
-    .cg-archive-item {border-bottom:1px solid var(--line);padding:.7rem 0}
-    .cg-archive-item > summary {cursor:pointer;font-size:1.05rem;line-height:1.45;overflow-wrap:anywhere}
     html[lang="es"] .cg-en, html[lang="en"] .cg-es{display:none}
     .cg-latest{margin:0 0 1.6rem}
     .cg-latest ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem;margin:0 0 .75rem;padding:0;list-style:none}
@@ -215,7 +208,6 @@
       <div id="noticias-lista">
         <p class="empty" data-i18n="news.empty">Todavía no hay noticias.</p>
       </div>
-      <p class="news-source"><a href="#archivo-noticias" data-i18n="news.archive">Archivo de noticias</a></p>
       <p class="news-source"><a id="all-news-link" href="/noticias/" data-i18n="news.all">Todas las noticias (páginas individuales)</a></p>
     </section>
 
@@ -284,15 +276,6 @@
       </form>
       <p class="news-source"><a id="all-reviews-link" href="/analisis/">Todos los análisis</a></p>
       <div id="lista"></div>
-    </section>
-
-    <section class="news" id="archivo-noticias" aria-labelledby="archivo-noticias-titulo">
-      <details id="news-archive-toggle">
-        <summary id="archivo-noticias-titulo" data-i18n="news.archive.open">Ver archivo de noticias</summary>
-        <div id="noticias-archivo-lista">
-          <p class="empty" data-i18n="news.archive.empty">Todavía no hay noticias archivadas.</p>
-        </div>
-      </details>
     </section>
 
     <div class="essay">
