@@ -899,8 +899,7 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
     const trailerId = youtubeId(item.trailer);
     const inlineImage = typeof item.imageInline === "string" && /^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(item.imageInline) ? item.imageInline : "";
     const imageSrc = inlineImage || (typeof item.image === "string" && item.image.trim() ? item.image.trim() : (cardMode && trailerId ? "https://i.ytimg.com/vi/" + trailerId + "/hqdefault.jpg" : ""));
-    const hideDuplicate = previewMode && item.id === "nightholme-first-impressions" && trailerId;
-    if (!hideDuplicate && imageSrc && (cardMode || !trailerId || previewMode)) {
+    if (imageSrc && (cardMode || !trailerId || previewMode)) {
       const photo = document.createElement("img");
       photo.className = "news-photo";
       photo.alt = copy.title;
@@ -914,14 +913,19 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
         } else photo.remove();
       });
       photo.src = imageSrc;
-      if (cardMode) article.prepend(photo);
+      if (previewMode) {
+        const coverLink = document.createElement("a");
+        coverLink.href = `${lang === "en" ? "/en" : ""}/previews/${encodeURIComponent(item.id)}/`;
+        coverLink.append(photo);
+        article.prepend(coverLink);
+      } else if (cardMode) article.prepend(photo);
       else article.append(photo);
-    } else if (cardMode && !hideDuplicate) {
+    } else if (cardMode) {
       const placeholder = el("div", "cg-news-placeholder", item.source?.name || "CriticGaming");
       placeholder.setAttribute("aria-hidden", "true");
       article.prepend(placeholder);
     }
-    if (trailerId) {
+    if (trailerId && !previewMode) {
       const trailerTitle = item.trailerTitle?.[lang] || item.trailerTitle?.es || t("review.trailer");
       const trailer = el("div", "review-trailer");
       const frame = document.createElement("iframe");
@@ -937,8 +941,13 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
     const paragraphs = newsParagraphs(copy);
     if (paragraphs.length) {
       const body = el("div", "news-body");
-      paragraphs.forEach((paragraph) => body.append(el("p", null, paragraph)));
+      (previewMode ? paragraphs.slice(0, 1) : paragraphs).forEach((paragraph) => body.append(el("p", null, paragraph)));
       article.append(body);
+    }
+    if (previewMode) {
+      const readMore = el("a", "news-title-link", lang === "en" ? "Read full preview" : "Leer preview completa");
+      readMore.href = `${lang === "en" ? "/en" : ""}/previews/${encodeURIComponent(item.id)}/`;
+      article.append(readMore);
     }
     if (Array.isArray(item.notes)) {
       item.notes.forEach((note) => {
