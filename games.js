@@ -16,9 +16,11 @@ const GAMES = [
     "listImage": "https://images.pushsquare.com/20340f5dce2b6/saros-cover.cover_300x.jpg",
     "coverPosition": "center",
     "photos": [
-      "https://blog.playstation.com/tachyon/2028/03/25a27869956bc9cf41719732ffb285c4c69786d9-scaled.jpg?crop_strategy=smart&resize=1088%2C612",
-      "https://blog.playstation.com/tachyon/2048/10/a72625381e38fc3fd0fa0a8932dcf40f98acbc99-scaled.jpg?crop_strategy=smart&resize=1088%2C612",
-      "https://blog.playstation.com/tachyon/2006/12/7dcf1baa8ffe83e102637153cd69999cba38b2c1-scaled.jpg?crop_strategy=smart&resize=1088%2C612"
+      "https://d15k2d11r6t6rl.cloudfront.net/pub/yu4e/p0bjfzud/rty/1vg/35h/Saros%20PS5%20-%20Hands-on.png",
+      "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Saros-Launch.webp",
+      "https://hnau.imgix.net/media/catalog/product/1/7/172507-saros-ps5-4.jpg",
+      "https://dmau.imgix.net/media/catalog/product/1/7/172507-saros-ps5-7_y3o3l69cahiuo9hb.jpg",
+      "https://cdn-s-www.dna.fr/images/f6dc497b-5865-4ddf-8f6f-ed541355836a/NW_raw/dans-saros-vous-etes-toujours-assez-cosmiquement-insignifiant-detaille-gregory-louden-effectivement-l-architecture-notamment-nous-renvoie-en-permanence-a-notre-petitesse-capture-saros-1776934150.jpg"
     ],
     "trailer": "https://www.youtube.com/watch?v=XtCS5tuvCKs",
     "metacritic": {
