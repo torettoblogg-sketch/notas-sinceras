@@ -1640,7 +1640,8 @@ function applyLanguage() {
   renderList();
   const news = splitNews();
   renderNews("#noticias-lista", news.recent);
-  renderNews("#noticias-archivo-lista", news.archive, "news.archive.empty", true);
+  // Remove legacy home-page archive markup, including cached HTML.
+  document.querySelectorAll("#archivo-noticias, #news-archive-toggle, #noticias-archivo-lista").forEach(node => node.remove());
   const allNews = document.querySelector("#all-news-link");
   if (allNews) allNews.href = lang === "en" ? "/en/noticias/" : "/noticias/";
   const allReviews = document.querySelector("#all-reviews-link");
@@ -1662,21 +1663,14 @@ document.querySelectorAll(".lang-button").forEach((button) => {
 
 function openFromHash() {
   const id = location.hash.replace(/^#/, "");
-  if (id === "archivo-noticias" || id === "noticias-archivo-lista") {
-    const archive = document.querySelector("#news-archive-toggle");
-    if (archive) archive.open = true;
-    return;
-  }
+  if (id === "archivo-noticias" || id === "noticias-archivo-lista") return;
   if (!id || typeof GAMES === "undefined") return;
   const game = GAMES.find((entry) => entry.id === id);
   if (game) openReview(game);
 }
 
 applyLanguage();
-document.querySelectorAll('a[href="#archivo-noticias"]').forEach(link => link.addEventListener("click", () => {
-  const archive = document.querySelector("#news-archive-toggle");
-  if (archive) archive.open = true;
-}));
+document.querySelectorAll('a[href="#archivo-noticias"], a[href="#noticias-archivo-lista"]').forEach(link => link.remove());
 openFromHash();
 window.addEventListener("hashchange", openFromHash);
 loadReaderReviews();
