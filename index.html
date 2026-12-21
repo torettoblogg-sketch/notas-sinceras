@@ -422,7 +422,7 @@
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const games = GAMES.filter(entry => entry && entry.id === "remothered-red-nuns-legacy" && entry.title && entry.text).slice(0, 1);
+        const games = GAMES.filter(entry => entry && entry.id === "marvels-wolverine" && entry.title && entry.text).slice(0, 1);
         if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
         const title = el("h2", "cg-feature-section-title", english ? "Featured review" : "Análisis destacado");
