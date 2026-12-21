@@ -159,6 +159,7 @@ const I18N = {
     entries: "Ranking",
     "news.title": "Noticias",
     "news.archive": "Archivo de noticias",
+    "news.archive.open": "Ver archivo de noticias",
     "news.all": "Todas las noticias (páginas individuales)",
     "news.archive.empty": "Todavía no hay noticias archivadas.",
     "news.empty": "Todavía no hay noticias.",
@@ -269,6 +270,7 @@ const I18N = {
     entries: "Ranking",
     "news.title": "News",
     "news.archive": "News archive",
+    "news.archive.open": "View news archive",
     "news.all": "All news (individual pages)",
     "news.archive.empty": "No archived news yet.",
     "news.empty": "No news yet.",
@@ -844,6 +846,8 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
   const viewport = el("div", "news-viewport");
   const track = el("div", cardMode ? "cg-news-grid" : "news-track");
   let index = 0;
+  let archiveGroup = null;
+  let archiveDate = null;
 
   function show(next) {
     index = (next + items.length) % items.length;
@@ -964,14 +968,20 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
       article.append(source);
     }
     if (archiveMode) {
+      const day = newsStamp(item.date);
+      if (!archiveGroup || archiveDate !== day) {
+        archiveDate = day;
+        archiveGroup = el("div", "cg-archive-day");
+        archiveGroup.append(el("h3", "cg-archive-date", when || (lang === "en" ? "Undated" : "Sin fecha")));
+        host.append(archiveGroup);
+      }
       const details = document.createElement("details");
       details.id = `noticia-${item.id}`;
-      details.style.cssText = "border-bottom:1px solid var(--line);padding:.75rem 0";
+      details.className = "cg-archive-item";
       const summary = document.createElement("summary");
-      summary.style.cursor = "pointer";
-      summary.textContent = `${when ? when + " · " : ""}${copy.title}`;
+      summary.textContent = copy.title;
       details.append(summary, article);
-      host.append(details);
+      archiveGroup.append(details);
     } else {
       track.append(article);
     }
@@ -1652,12 +1662,21 @@ document.querySelectorAll(".lang-button").forEach((button) => {
 
 function openFromHash() {
   const id = location.hash.replace(/^#/, "");
+  if (id === "archivo-noticias" || id === "noticias-archivo-lista") {
+    const archive = document.querySelector("#news-archive-toggle");
+    if (archive) archive.open = true;
+    return;
+  }
   if (!id || typeof GAMES === "undefined") return;
   const game = GAMES.find((entry) => entry.id === id);
   if (game) openReview(game);
 }
 
 applyLanguage();
+document.querySelectorAll('a[href="#archivo-noticias"]').forEach(link => link.addEventListener("click", () => {
+  const archive = document.querySelector("#news-archive-toggle");
+  if (archive) archive.open = true;
+}));
 openFromHash();
 window.addEventListener("hashchange", openFromHash);
 loadReaderReviews();
