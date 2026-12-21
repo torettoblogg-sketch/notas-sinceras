@@ -29,6 +29,237 @@ const NEWS = [
     }
   },
   {
+    "id": "gta-vi-ken-levine-immersion",
+    "date": "2026-12-21",
+    "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
+    "source": {
+      "name": "Destructoid — entrevista de IGN",
+      "url": "https://www.destructoid.com/ken-levine-says-gta-6-is-innovative-but-says-most-studios-lack-money-to-innovate/"
+    },
+    "text": {
+      "es": {
+        "title": "Ken Levine elogia la inmersión de GTA VI",
+        "body": [
+          "En una entrevista con IGN recogida el 20 de diciembre, el creador de BioShock y Judas destaca la inmersión de GTA VI y considera que transmite un auténtico salto generacional. También subraya la importancia de asumir riesgos creativos. No es un anuncio de Rockstar sobre nuevos contenidos."
+        ]
+      },
+      "en": {
+        "title": "Ken Levine praises GTA VI's immersion",
+        "body": [
+          "In an IGN interview covered on December 20, the creator of BioShock and Judas praised GTA VI's immersion and said it feels like a genuine generational leap. He also stressed the importance of creative risks. This is not a Rockstar announcement about new content."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "007-first-light-sequel-film-independence",
+    "date": "2026-12-21",
+    "image": "https://i.ytimg.com/vi/jfRZRwu4aEc/hqdefault.jpg",
+    "source": {
+      "name": "Variety — entrevista con IO Interactive",
+      "url": "https://tech.yahoo.com/gaming/articles/007-first-light-sequel-announced-150215821.html"
+    },
+    "text": {
+      "es": {
+        "title": "La secuela de 007 First Light mantendrá su propio universo",
+        "body": [
+          "En una entrevista publicada el 18 de diciembre, Hakan Abrak explica que la nueva aventura de IO Interactive tendrá una historia independiente de la próxima película de James Bond. La secuela está confirmada, pero todavía no tiene fecha de lanzamiento anunciada."
+        ]
+      },
+      "en": {
+        "title": "007 First Light sequel will retain its own universe",
+        "body": [
+          "In an interview published on December 18, Hakan Abrak explained that IO Interactive's new adventure will feature a storyline separate from the next James Bond film. The sequel is confirmed, but no release date has been announced."
+        ]
+      }
+    }
+  },
+  {
+    "id": "xbox-elite-series-3-faceplates",
+    "date": "2026-12-21",
+    "image": "https://static.tweaktown.com/news/1/1/113926_1_xbox-elite-controller-series-3-specs-leak-via-the-official-design-lab_full.jpg",
+    "source": {
+      "name": "The Verge — filtración",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate"
+    },
+    "text": {
+      "es": {
+        "title": "Nuevas filtraciones del Xbox Elite Controller Series 3",
+        "body": [
+          "Las imágenes difundidas el 21 de diciembre apuntan a placas frontales intercambiables y distintas opciones de personalización. Microsoft no ha presentado oficialmente el mando; las imágenes y características filtradas pueden cambiar."
+        ]
+      },
+      "en": {
+        "title": "New Xbox Elite Controller Series 3 leaks",
+        "body": [
+          "Images reported on December 21 suggest interchangeable faceplates and multiple customization options. Microsoft has not officially unveiled the controller, and the leaked designs and features may change."
+        ]
+      }
+    }
+  },
+  {
+    "id": "epic-games-ai-training-terms",
+    "date": "2026-12-21",
+    "image": "https://cdn1.epicgames.com/offer/fn/FNBR_40-40_C7S2_Venison_EGS_Launcher_Blade_1200x1600_1200x1600-858fcbb83fb34b6ea6cb558a07fa4b7c",
+    "source": {
+      "name": "AOF.gg — información sobre las nuevas condiciones",
+      "url": "https://www.aof.gg/news/119913"
+    },
+    "text": {
+      "es": {
+        "title": "Epic Games restringirá el uso de sus juegos para entrenar IA",
+        "body": [
+          "Según la información publicada el 20 de diciembre sobre las nuevas condiciones de servicio, Epic restringirá el uso de código y contenido extraído de sus productos para entrenar IA generativa. La actualización está prevista para el 21 de enero de 2027."
+        ]
+      },
+      "en": {
+        "title": "Epic Games to restrict use of its games for AI training",
+        "body": [
+          "According to reporting on December 20 about the updated terms of service, Epic will restrict using code and content extracted from its products to train generative AI. The update is scheduled for January 21, 2027."
+        ]
+      }
+    }
+  },
+  {
+    "id": "destiny-rising-end-of-service",
+    "date": "2026-12-21",
+    "image": "https://r.res.easebar.com/pic/20250828/77f70085-5af7-40ed-8337-440c04c713b9.jpeg",
+    "source": {
+      "name": "Forbes — información de NetEase",
+      "url": "https://tech.yahoo.com/gaming/articles/destiny-rising-dead-don-t-135312576.html"
+    },
+    "text": {
+      "es": {
+        "title": "Destiny: Rising anuncia el cierre de sus servidores",
+        "body": [
+          "NetEase ha anunciado el fin del servicio del shooter para móviles. Los servidores cerrarán el 21 de febrero de 2027 a las 23:00 hora del Pacífico (22 de febrero a las 08:00 en España peninsular). Los nuevos registros y las compras internas se han desactivado."
+        ]
+      },
+      "en": {
+        "title": "Destiny: Rising announces server shutdown",
+        "body": [
+          "NetEase has announced the end of service for its mobile shooter. Servers will close on February 21, 2027 at 11 pm Pacific time (February 22 at 07:00 UTC). New registrations and in-game purchases have been disabled."
+        ]
+      }
+    }
+  },
+  {
+    "id": "hooded-horse-strategy-collaboration",
+    "date": "2026-12-21",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1363080/header.jpg",
+    "source": {
+      "name": "AUTOMATON WEST — entrevista",
+      "url": "https://automaton-media.com/en/interviews/how-has-hooded-horse-found-success-on-steam-we-talk-to-the-publisher-of-million-sellers-like-against-the-storm-and-manor-lords/"
+    },
+    "text": {
+      "es": {
+        "title": "Hooded Horse defiende la colaboración entre estudios de estrategia",
+        "body": [
+          "En una entrevista publicada el 19 de diciembre, los responsables de la editora de Manor Lords explican que el éxito de otros juegos de estrategia puede atraer a nuevos jugadores al género y beneficiar al conjunto de estudios. La entrevista se realizó durante el Tokyo Game Show."
+        ]
+      },
+      "en": {
+        "title": "Hooded Horse champions collaboration across strategy games",
+        "body": [
+          "In an interview published on December 19, the Manor Lords publisher's executives explained that successful strategy games can bring new players into the genre and benefit other studios. The interview took place during Tokyo Game Show."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cliff-bleszinski-ai-debate",
+    "date": "2026-12-21",
+    "image": "https://xboxwire.thesourcemediaassets.com/sites/5/GearsofWarEDay_KeyArt_Horizontal_1920x1080-a758ce2e49f25afea60b-1900x1080.jpg",
+    "source": {
+      "name": "Vandal — declaraciones en X",
+      "url": "https://vandal.elespanol.com/noticia/2026352006/el-creador-de-gears-of-war-cree-que-a-los-jugadores-les-dara-igual-que-se-use-ia-si-el-juego-es-bueno/"
+    },
+    "text": {
+      "es": {
+        "title": "El creador de Gears of War reabre el debate sobre la IA",
+        "body": [
+          "Cliff Bleszinski considera que el éxito de Defilade podría reflejar un cambio de actitud de los jugadores hacia la IA. Sus declaraciones del 16 de diciembre fueron recogidas por Vandal el día 18. Se trata de una valoración personal, no de un consenso de la industria."
+        ]
+      },
+      "en": {
+        "title": "Gears of War creator reignites the AI debate",
+        "body": [
+          "Cliff Bleszinski suggests Defilade's success may reflect changing attitudes toward AI among players. His December 16 comments were covered by Vandal on December 18. This is his personal assessment, not an industry consensus."
+        ]
+      }
+    }
+  },
+  {
+    "id": "europa-universalis-history-edition",
+    "date": "2026-12-21",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3450310/header.jpg",
+    "source": {
+      "name": "Relic Runners / Paradox — comunicado",
+      "url": "https://www.gamespress.com/de/Relic-Runners-and-Paradox-Interactive-announce-Europa-Universalis-Hist"
+    },
+    "text": {
+      "es": {
+        "title": "Europa Universalis presenta una colección de 249 euros sin el juego",
+        "body": [
+          "Relic Runners y Paradox anunciaron el 17 de diciembre la History Edition para celebrar los 25 años de la franquicia. El conjunto de artículos de coleccionismo está disponible en reserva por 249 euros y no incluye el videojuego. Imagen ilustrativa de Europa Universalis V."
+        ]
+      },
+      "en": {
+        "title": "Europa Universalis unveils a €249 collector's set without the game",
+        "body": [
+          "Relic Runners and Paradox announced the History Edition on December 17 to celebrate the franchise's 25th anniversary. The merchandise set is available to preorder for €249 and does not include the game. Illustrative image from Europa Universalis V."
+        ]
+      }
+    }
+  },
+  {
+    "id": "spgp-rozz-games-ai-clone",
+    "date": "2026-12-21",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2459860/header.jpg",
+    "source": {
+      "name": "Unboxholics — declaraciones de Rozz Games",
+      "url": "https://unboxholics.com/en/news/gaming/141079-game-dev-quits-after-chatgpt-clones-5-year-project-in-20-mins"
+    },
+    "text": {
+      "es": {
+        "title": "Rincón Indie: un desarrollador anuncia su retirada tras un presunto clon con IA",
+        "body": [
+          "Rozz Games anunció el 18 de diciembre que planea abandonar el desarrollo de videojuegos en febrero de 2027, tras completar SPGP Super Polygon Grand Prix. El creador vincula su decisión a la aparición de un supuesto clon generado con IA. Prevé mantener el soporte del juego."
+        ]
+      },
+      "en": {
+        "title": "Indie Corner: developer announces departure after alleged AI clone",
+        "body": [
+          "Rozz Games announced on December 18 that he plans to leave game development in February 2027 after finishing SPGP Super Polygon Grand Prix. The developer links his decision to an alleged AI-generated clone and expects to continue supporting the game."
+        ]
+      }
+    }
+  },
+  {
+    "id": "epic-demonic-mahjong-december-21",
+    "date": "2026-12-21",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3444020/header.jpg",
+    "source": {
+      "name": "GameDeals — promoción comunicada por usuarios",
+      "url": "https://www.reddit.com/r/GameDeals/comments/1yqacub/epic_games_demonic_mahjong_100_off_free/"
+    },
+    "text": {
+      "es": {
+        "title": "Rincón Indie: Epic Games ofrece Demonic Mahjong gratis",
+        "body": [
+          "Usuarios de la Epic Games Store informan de que el roguelike de estrategia inspirado en el mahjong es el regalo navideño del 21 de diciembre, disponible durante 24 horas. Consulta la tienda oficial antes de reclamarlo: https://store.epicgames.com/free-games. La disponibilidad puede variar según la región."
+        ]
+      },
+      "en": {
+        "title": "Indie Corner: Epic Games offers Demonic Mahjong for free",
+        "body": [
+          "Epic Games Store users report that the mahjong-inspired strategy roguelike is the December 21 holiday giveaway, available for 24 hours. Check the official store before claiming: https://store.epicgames.com/free-games. Availability may vary by region."
+        ]
+      }
+    }
+  },
+  {
     "id": "gta-vi-online-crossplay-rumor",
     "date": "2026-12-21",
     "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
@@ -49,8 +280,7 @@ const NEWS = [
           "An alleged Xbox datamine shared on December 20 points to possible crossplay between PS5 and Xbox Series consoles. Rockstar has not confirmed the claim or announced a multiplayer release date. References in game files do not guarantee a feature will ship."
         ]
       }
-    },
-    "editionSize": 10
+    }
   },
   {
     "id": "armatus-launch-trailer-january-2027",
@@ -695,8 +925,7 @@ const NEWS = [
           "Director Satoru Nihei and producer Akihito Kadowaki expressed interest in more regular releases after Way of the Sword surpassed two million copies. No sequel has been announced."
         ]
       }
-    },
-    "editionSize": 10
+    }
   },
   {
     "id": "playstation-2027-upcoming-games",
@@ -926,8 +1155,7 @@ const NEWS = [
           "IO Interactive and Amazon MGM Studios confirm that a new James Bond adventure is in development. Patrick Gibson will return as 007; no title or release date has been announced."
         ]
       }
-    },
-    "editionSize": 10
+    }
   },
   {
     "id": "zelda-movie-direct-december-22",
@@ -1156,8 +1384,7 @@ const NEWS = [
           "Valve's sale began December 17 and runs until January 4, 2027 at 10 a.m. Pacific. Players can browse the discounts directly on Steam."
         ]
       }
-    },
-    "editionSize": 10
+    }
   },
   {
     "id": "epic-sandrock-december-18",
