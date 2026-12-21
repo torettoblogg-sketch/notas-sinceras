@@ -85,7 +85,7 @@
     .cg-feature-cards.single .cg-feature-visual{min-height:17rem;aspect-ratio:auto}
     @media(max-width:640px){.cg-feature-cards{grid-template-columns:1fr;gap:.85rem}.cg-feature-cards.single .cg-feature-grid:not(.no-image){grid-template-columns:1fr}.cg-feature-cards.single .cg-feature-visual{min-height:0;aspect-ratio:16/9}}
 
-    /* News cards, independent of previews and archive */
+    /* Editorial cards for news and previews; archive remains separate */
     .cg-news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
     .cg-news-grid .news-item{display:flex;flex-direction:column;min-width:0;background:var(--paper-deep);border:1px solid var(--line);border-radius:12px;padding:1rem;box-shadow:0 3px 14px #1117220d;overflow:hidden}
     .cg-news-grid .news-photo,.cg-news-grid .cg-news-placeholder{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;max-height:none;object-position:center;background:#111722;border-radius:8px;margin:0 0 .85rem}
@@ -419,7 +419,7 @@
 })();
 </script>
 
-  <script src="app.js?v=88"></script>
+  <script src="app.js?v=89"></script>
   <script>
     document.querySelectorAll("[data-latest-review]").forEach(link => link.addEventListener("click", event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || typeof GAMES === "undefined" || typeof openReview !== "function") return;
