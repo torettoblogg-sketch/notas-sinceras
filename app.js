@@ -841,7 +841,8 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
     return;
   }
 
-  const cardMode = selector === "#noticias-lista" && !archiveMode;
+  const previewMode = selector === "#previews-lista";
+  const cardMode = (selector === "#noticias-lista" || previewMode) && !archiveMode;
   const carousel = el("div", "news-carousel");
   const viewport = el("div", "news-viewport");
   const track = el("div", cardMode ? "cg-news-grid" : "news-track");
@@ -861,7 +862,7 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
   items.forEach((item) => {
     const copy = newsCopy(item);
     const article = el("article", "news-item");
-    if (cardMode) article.id = `noticia-${item.id}`;
+    if (cardMode) article.id = `${previewMode ? "preview" : "noticia"}-${item.id}`;
     const when = newsDate(item.date);
     if (when) {
       const time = el("time", "news-date", when);
@@ -898,7 +899,8 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
     const trailerId = youtubeId(item.trailer);
     const inlineImage = typeof item.imageInline === "string" && /^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(item.imageInline) ? item.imageInline : "";
     const imageSrc = inlineImage || (typeof item.image === "string" && item.image.trim() ? item.image.trim() : (cardMode && trailerId ? "https://i.ytimg.com/vi/" + trailerId + "/hqdefault.jpg" : ""));
-    if (imageSrc && (cardMode || !trailerId || selector === "#previews-lista")) {
+    const hideDuplicate = previewMode && item.id === "nightholme-first-impressions" && trailerId;
+    if (!hideDuplicate && imageSrc && (cardMode || !trailerId || previewMode)) {
       const photo = document.createElement("img");
       photo.className = "news-photo";
       photo.alt = copy.title;
@@ -914,7 +916,7 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
       photo.src = imageSrc;
       if (cardMode) article.prepend(photo);
       else article.append(photo);
-    } else if (cardMode) {
+    } else if (cardMode && !hideDuplicate) {
       const placeholder = el("div", "cg-news-placeholder", item.source?.name || "CriticGaming");
       placeholder.setAttribute("aria-hidden", "true");
       article.prepend(placeholder);
