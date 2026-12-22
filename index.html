@@ -101,6 +101,7 @@
     .cg-youtube-icon:focus-visible,.cg-tiktok-icon:focus-visible,.cg-video-link:focus-visible{outline:2px solid currentColor;outline-offset:3px;}
     #videoanalisis{scroll-margin-top:5rem;}
     .cg-video-frame{width:100%;max-width:760px;aspect-ratio:16/9;border:0;display:block;margin:1rem 0;background:#171717;}
+    .cg-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;align-items:start;margin:1rem 0}.cg-video-card{min-width:0}.cg-video-card h3{margin:0 0 .55rem;font-size:1.1rem;line-height:1.35}.cg-video-grid .cg-video-frame{max-width:none;margin:0}.cg-video-card .news-source{margin:.5rem 0 0}@media(max-width:640px){.cg-video-grid{grid-template-columns:1fr}}
     .cg-video-link{display:inline-flex;align-items:center;gap:.45rem;background:#9c2b1a;color:white!important;border-radius:4px;padding:.65rem 1rem;font-weight:700;text-decoration:none;}
     html:lang(es) .cg-en,html:lang(en) .cg-es{display:none!important;}
     .cg-score-table{width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.45;margin:1rem 0 1.5rem;}
@@ -228,7 +229,17 @@
     <section class="news" id="videoanalisis" aria-labelledby="videoanalisis-titulo">
       <div class="browser-head"><h2 id="videoanalisis-titulo"><span class="cg-es">Videoanálisis</span><span class="cg-en">Video reviews</span></h2></div>
       <p class="news-body"><span class="cg-es">Nuestros análisis y primeras impresiones en vídeo. Visita nuestro canal de YouTube.</span><span class="cg-en">Our video reviews and first impressions. Visit our YouTube channel.</span></p>
-      <iframe class="cg-video-frame" src="https://www.youtube-nocookie.com/embed/inCJ2mfuR1Y" title="CriticGaming · YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <div class="cg-video-grid">
+        <div class="cg-video-card">
+          <h3>Preview Nightholme</h3>
+          <iframe class="cg-video-frame" src="https://www.youtube-nocookie.com/embed/inCJ2mfuR1Y" title="CriticGaming · YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="cg-video-card">
+          <h3><span class="cg-es">Concurso de Navidad · 30 € en Eneba</span><span class="cg-en">Christmas giveaway · €30 on Eneba</span></h3>
+          <iframe class="cg-video-frame" src="https://www.youtube-nocookie.com/embed/UuZUFOLzDj4" title="CriticGaming · Concurso de Navidad / Christmas giveaway" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <p class="news-source"><a href="https://youtu.be/UuZUFOLzDj4" target="_blank" rel="noopener noreferrer"><span class="cg-es">Ver en YouTube</span><span class="cg-en">Watch on YouTube</span></a></p>
+        </div>
+      </div>
       <p class="news-source"><a class="cg-video-link" href="https://www.youtube.com/@criticgaming-p2i" target="_blank" rel="noopener noreferrer"><span class="cg-es">Ver canal de YouTube</span><span class="cg-en">Visit YouTube channel</span></a> <a class="cg-video-link" href="https://www.youtube.com/@criticgaming-p2i?sub_confirmation=1" target="_blank" rel="noopener noreferrer"><span class="cg-es">Suscríbete en YouTube</span><span class="cg-en">Subscribe on YouTube</span></a></p>
     </section>
 
