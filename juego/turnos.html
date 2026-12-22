@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Juramento Nocturno — RPG por turnos</title>
+  <meta name="description" content="RPG por turnos estilo Final Fantasy con estética gótica Castlevania: Valdrak, XP y un juramento que cambia el final.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="turnos.css">
+</head>
+<body>
+  <div id="shell">
+    <header class="top">
+      <div>
+        <p class="eyebrow">Prototipo · CriticGaming Lab · Por turnos</p>
+        <h1>Juramento Nocturno</h1>
+      </div>
+      <p class="tagline">Valdrak · RPG tipo Final Fantasy + estética Castlevania</p>
+      <button type="button" id="mute-btn" class="mute-btn" aria-pressed="false" title="Silenciar (M)">Sonido: on</button>
+    </header>
+
+    <div id="stage-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Campo de batalla"></canvas>
+      <div class="crt" aria-hidden="true"></div>
+
+      <div id="party-hud" class="party-hud" hidden></div>
+
+      <div id="battle-ui" class="battle-ui" hidden>
+        <div id="battle-log" class="battle-log"></div>
+        <div id="cmd-panel" class="cmd-panel">
+          <div id="cmd-title" class="cmd-title">Comando</div>
+          <div id="cmd-list" class="cmd-list" role="menu"></div>
+        </div>
+      </div>
+
+      <div id="overlay" class="panel">
+        <div id="panel-title" class="panel-title">Juramento Nocturno</div>
+        <div id="panel-body" class="panel-body"></div>
+        <div id="panel-actions" class="panel-actions"></div>
+      </div>
+    </div>
+
+    <section class="help">
+      <p><a href="lucha.html">Lucha 2D</a> · <a href="index.html">Acción lateral</a> · <a href="showcase.html">Muestra visual</a></p>
+      <h2>Cómo se juega</h2>
+      <ul>
+        <li>Mapa del castillo: elige nodos (Atrio → Capilla → Patio)</li>
+        <li>Combate por turnos: Atacar · Técnicas · Objetos · Defender</li>
+        <li>↑↓ / clic — menú · Enter / Espacio — confirmar · Esc — atrás</li>
+        <li><kbd>M</kbd> — sonido</li>
+      </ul>
+    </section>
+  </div>
+  <script src="turnos.js"></script>
+</body>
+</html>

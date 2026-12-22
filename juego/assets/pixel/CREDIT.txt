@@ -1,0 +1,3 @@
+Valdrak pixel environment assets
+Generated for Juramento Nocturno prototype (CriticGaming Lab).
+Palette aligned to Superpowers RPG character packs (CC0) used in-game.
