@@ -29,6 +29,246 @@ const NEWS = [
     }
   },
   {
+    "id": "tomb-raider-atlantis-catalyst-narrative",
+    "date": "2026-12-22",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1797006732",
+    "source": {
+      "name": "Amazon Game Studios · 10/12/2026",
+      "url": "https://www.playtombraider.com/es-es/news/articles/narrative-layer"
+    },
+    "text": {
+      "es": {
+        "title": "Tomb Raider: Legacy of Atlantis conectará con Catalyst",
+        "body": [
+          "Amazon Game Studios explicó el 10 de diciembre que la aventura incorporará una trama en el presente protagonizada por Lara y Shivani Dhanraj, que enlazará con Catalyst. Xbox Wire sitúa su lanzamiento el 12 de febrero de 2027."
+        ]
+      },
+      "en": {
+        "title": "Tomb Raider: Legacy of Atlantis will connect to Catalyst",
+        "body": [
+          "On December 10, Amazon Game Studios explained that a present-day storyline featuring Lara and Shivani Dhanraj will connect the adventure to Catalyst. Xbox Wire lists February 12, 2027 as its release date."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "kotor-remake-expanded-lore-december",
+    "date": "2026-12-22",
+    "image": "https://lumiere-a.akamaihd.net/v1/images/star-wars-knights-of-the-old-republic-remake-announceme_8a09ce07.jpeg?region=0%2C0%2C1600%2C900",
+    "source": {
+      "name": "3DJuegos · 21/12/2026",
+      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/fans-star-wars-kotor-llevan-20-anos-imaginando-cosas-que-nunca-existieron-juego-remake-hara-realidad-algunas-ellas"
+    },
+    "text": {
+      "es": {
+        "title": "Star Wars KOTOR Remake ampliará la historia original",
+        "body": [
+          "Según 3DJuegos el 21 de diciembre, Saber Interactive incorporará detalles inspirados en la tradición de la saga y en su comunidad. El protagonista tendrá voz, pero el equipo pretende respetar la historia y los personajes originales. No hay fecha de lanzamiento confirmada."
+        ]
+      },
+      "en": {
+        "title": "Star Wars KOTOR Remake will expand the original story",
+        "body": [
+          "As reported by 3DJuegos on December 21, Saber Interactive will add details inspired by the series and its community. The protagonist will be voiced, while the team intends to preserve the original story and characters. No release date is confirmed."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "mass-effect-universe-prototype-december",
+    "date": "2026-12-22",
+    "image": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A261%2Ccw%3A1352%2Cch%3A1014%2Cq%3A80%2Cw%3A1352/fVKCs8Gqn6oaN5Y3WLoLgn.jpg",
+    "source": {
+      "name": "PC Gamer · 21/12/2026",
+      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/"
+    },
+    "text": {
+      "es": {
+        "title": "Aparecen vídeos del Mass Effect cancelado",
+        "body": [
+          "PC Gamer informó el 21 de diciembre de que un antiguo animador compartió dos vídeos de un prototipo con una habilidad biótica que combinaba teletransporte, daño de área y aturdimiento. El material es experimental y no implica que se haya reanudado el desarrollo."
+        ]
+      },
+      "en": {
+        "title": "Canceled Mass Effect prototype footage surfaces",
+        "body": [
+          "On December 21, PC Gamer reported that a former animator shared two prototype clips featuring a biotic ability combining teleportation, area damage and stunning. The footage is experimental and does not indicate that development has resumed."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "bungie-destiny-future-2027-december",
+    "date": "2026-12-22",
+    "image": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi.jpg",
+    "source": {
+      "name": "TweakTown · 21/12/2026",
+      "url": "https://www.tweaktown.com/news/115403/bungie-hints-at-destinys-future-beyond-destiny-2-says-work-begins-in-2027/index.html"
+    },
+    "text": {
+      "es": {
+        "title": "Bungie prepara el futuro de Destiny",
+        "body": [
+          "Bungie plantea recuperar contenidos de Destiny 2 en 2027 mientras trabaja en el futuro de la franquicia, según informó TweakTown el 21 de diciembre. El estudio prevé una comunicación importante en febrero; por ahora no ha anunciado una secuela."
+        ]
+      },
+      "en": {
+        "title": "Bungie prepares Destiny's future",
+        "body": [
+          "Bungie plans to restore Destiny 2 content in 2027 while working on the franchise's future, according to TweakTown's December 21 report. The studio expects a major communication in February; no sequel has been announced."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "alundra-steam-matrix-statement",
+    "date": "2026-12-22",
+    "image": "https://bdjogos.com.br/capas/08102017013406-alundra-playstation-cover.jpg",
+    "source": {
+      "name": "Matrix Corporation · 21/12/2026",
+      "url": "https://www.matrixsoft.co.jp/"
+    },
+    "text": {
+      "es": {
+        "title": "Matrix se desvincula de la versión de Alundra para Steam",
+        "body": [
+          "El 21 de diciembre Matrix Corporation comunicó que no ha participado en la versión para Steam del clásico de PlayStation de 1997 y que ha trasladado el asunto a Sony. La autorización del lanzamiento no está acreditada; no se ha confirmado una demanda."
+        ]
+      },
+      "en": {
+        "title": "Matrix distances itself from Alundra's Steam version",
+        "body": [
+          "On December 21, Matrix Corporation said it was not involved in the Steam version of the 1997 PlayStation classic and had referred the matter to Sony. Authorization for the release has not been established; no lawsuit has been confirmed."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "playstation-physical-christmas-post",
+    "date": "2026-12-22",
+    "image": "https://ocdn.eu/pulscms/MDA_/bd43b18f322b47c030d7342dfc3fe8d5.jpg",
+    "source": {
+      "name": "Tom's Hardware · 21/12/2026",
+      "url": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively"
+    },
+    "text": {
+      "es": {
+        "title": "PlayStation retira un mensaje navideño sobre juegos físicos",
+        "body": [
+          "PlayStation Alemania eliminó una publicación que recordaba los regalos de videojuegos físicos tras recibir críticas, según Tom's Hardware el 21 de diciembre. Sony anunció en julio que dejará de fabricar discos de nuevos juegos a partir de enero de 2028."
+        ]
+      },
+      "en": {
+        "title": "PlayStation removes Christmas post about physical games",
+        "body": [
+          "PlayStation Germany removed a post celebrating physical video game gifts following criticism, Tom's Hardware reported on December 21. Sony announced in July that production of discs for new games will end from January 2028."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "pragmata-cup-noodles-free-dlc",
+    "date": "2026-12-22",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3357650/header.jpg",
+    "source": {
+      "name": "AUTOMATON West · 22/12/2026",
+      "url": "https://automaton-media.com/en/news/pragmata-gets-free-cup-noodles-costume-dlc-nissin-apologizes-to-fans-for-turning-dianas-head-into-mystery-meat/"
+    },
+    "text": {
+      "es": {
+        "title": "Pragmata recibe un DLC gratuito de Cup Noodles",
+        "body": [
+          "Capcom ha lanzado el 22 de diciembre una colaboración con Nissin que incorpora dos variantes de atuendo para Hugh y dos para Diana. El contenido cosmético está disponible gratuitamente en todas las plataformas."
+        ]
+      },
+      "en": {
+        "title": "Pragmata receives free Cup Noodles DLC",
+        "body": [
+          "On December 22, Capcom launched a collaboration with Nissin featuring two outfit variants each for Hugh and Diana. The cosmetic content is available free on all platforms."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "sony-tariff-lawsuit-december",
+    "date": "2026-12-22",
+    "image": "https://media.cdn.kaufland.de/product-images/original/ff0d9862e4204af0c99dba944544f599.jpg",
+    "source": {
+      "name": "3DJuegos · 21/12/2026",
+      "url": "https://www.3djuegos.com/ps5/noticias/playstation-se-anota-victoria-tribunales-batalla-jugadores-juez-se-pone-lado-sony"
+    },
+    "text": {
+      "es": {
+        "title": "Sony obtiene una resolución favorable en el litigio por los precios",
+        "body": [
+          "3DJuegos informó el 21 de diciembre de que un juez estadounidense cuestionó los argumentos de los demandantes sobre el perjuicio económico derivado de precios más altos. El procedimiento no ha terminado: los demandantes disponen de 45 días para reformular sus argumentos."
+        ]
+      },
+      "en": {
+        "title": "Sony receives favorable ruling in pricing dispute",
+        "body": [
+          "On December 21, 3DJuegos reported that a US judge questioned the plaintiffs' arguments about financial harm from higher prices. The proceedings are not over: the plaintiffs have 45 days to revise their arguments."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "metacritic-worst-games-2026",
+    "date": "2026-12-22",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0221/7062b1d83aca95c8d1d3f3fc0e663d36517864e2ac2ddbac.png",
+    "source": {
+      "name": "Nintendo Life · 22/12/2026",
+      "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026"
+    },
+    "text": {
+      "es": {
+        "title": "Metacritic revela los juegos peor valorados de 2026",
+        "body": [
+          "Nintendo Life recoge el 22 de diciembre la clasificación anual de Metacritic. Code Violet y Agefield High: Rock the School comparten la puntuación más baja, 29 sobre 100. La lista exige al menos cuatro críticas profesionales."
+        ]
+      },
+      "en": {
+        "title": "Metacritic reveals 2026's lowest-rated games",
+        "body": [
+          "On December 22, Nintendo Life covered Metacritic's annual ranking. Code Violet and Agefield High: Rock the School share the lowest score of 29 out of 100. The list requires at least four professional reviews."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "rgg-yokoyama-apology-december",
+    "date": "2026-12-22",
+    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202007/0917/fid2e7IysrUvFqmppIxi48GT.png",
+    "source": {
+      "name": "Game Informer · 21/12/2026",
+      "url": "https://gameinformer.com/2026/12/21/update-im-truly-sorry-says-rgg-studio-head-in-response-to-backlash-at-recent-comments"
+    },
+    "text": {
+      "es": {
+        "title": "El responsable de Yakuza se disculpa por sus declaraciones",
+        "body": [
+          "Game Informer recogió el 21 de diciembre la disculpa de Masayoshi Yokoyama, responsable de RGG Studio, después de que sus comentarios sobre las jugadoras de Yakuza y Like a Dragon recibieran críticas."
+        ]
+      },
+      "en": {
+        "title": "Yakuza studio head apologizes for his remarks",
+        "body": [
+          "On December 21, Game Informer reported RGG Studio head Masayoshi Yokoyama's apology following criticism of his comments about female Yakuza and Like a Dragon players."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
     "id": "gta-vi-ken-levine-immersion",
     "date": "2026-12-21",
     "image": "https://media.vandal.net/i/240x135/12-2026/17/2026121717144422_1.jpg",
