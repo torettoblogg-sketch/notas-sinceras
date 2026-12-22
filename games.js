@@ -38,8 +38,8 @@ const GAMES = [
     },
     "text": {
       "es": {
+        "verdict": "El shooter en tercera persona más frenético de los últimos 10 años.",
         "review": [
-          "El shooter en tercera persona más frenético de los últimos 10 años",
           "Saros es la secuela de Returnal desarrollada por el estudio finlandés Housemarque en Unreal Engine 5, empresa que lleva desarrollando videojuegos desde 1996 con Alien Incident, que en años posteriores pasó a ser comprada por Sony después de estar apoyando el desarrollo de Returnal como publisher, poco después de su salida.",
           "Cosa que hizo que ya Sony incorporara a Housemarque a PlayStation Studios e incrementara sus recursos económicos, además de agregar nueva mano de obra como Nixxes para la secuela, en este caso Saros. Housemarque siempre ha tenido muy presente el género shooter en sus juegos, lo que pasa es que iban alternando la fórmula entre vista cenital desde arriba o side scroller platformer hasta que llegaron a Returnal, que quisieron adaptar su jugabilidad clásica y frenética a un doble A en tercera persona y adentrándose también en un nuevo género, siendo el roguelike.",
           "Ahora, con Saros, además de ya contar con un presupuesto de un triple A, han evolucionado y refinado el excelente gameplay de Returnal a algo mucho más dinámico y más frenético, si cabe, como mencionaremos más adelante.",
