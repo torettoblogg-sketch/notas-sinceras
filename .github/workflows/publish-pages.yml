@@ -31,7 +31,7 @@ jobs:
       - name: Preparar archivos públicos
         run: |
           mkdir -p _site
-          cp index.html app.js news.js games.js styles.css CNAME robots.txt sitemap.xml favicon.webp concurso-navidad.webp review-gallery-report.json _site/
+          cp index.html app.js article-comments.js news.js games.js styles.css CNAME robots.txt sitemap.xml favicon.webp concurso-navidad.webp review-gallery-report.json _site/
           cp -R images noticias analisis previews en _site/
           test -s _site/sitemap.xml
           test -s _site/favicon.webp

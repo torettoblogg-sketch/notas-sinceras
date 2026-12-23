@@ -547,6 +547,20 @@ const cgClient = import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.10
   })
   .catch(() => null);
 const cgText = (es, en) => lang === "en" ? en : es;
+function cgFounderLabel(n) { return n ? " · " + cgText("Fundador","Founding member") + " #" + String(n).padStart(3,"0") : ""; }
+async function cgFounderBanner(host) {
+  const box=el("div","cg-founder-box");
+  box.style.cssText="margin:.85rem 0;padding:1rem;border:1px solid #b18b3b;border-radius:8px;background:var(--paper);";
+  box.append(el("strong",null,cgText("Los 100 miembros fundadores de CriticGaming","CriticGaming's 100 founding members")),el("p",null,cgText("Forma parte de nuestra historia. Regístrate gratis y consigue un distintivo permanente si eres uno de los primeros 100 usuarios.","Be part of our history. Sign up free and earn a permanent badge if you are one of the first 100 users.")));
+  const count=el("p","review-kicker",""); box.append(count);host.append(box);
+  try {
+    const client=await cgClient; if(!client)return;
+    const {data}=await client.from("cg_founder_stats").select("claimed").eq("id",true).maybeSingle();
+    if(data){const remaining=100-data.claimed;count.textContent=remaining>0?cgText(remaining+" plazas disponibles",remaining+" places available"):cgText("Las 100 plazas están asignadas.","All 100 places are assigned.");}
+    const {data:s}=await client.auth.getSession();
+    if(s?.session?.user){const {data:f}=await client.from("cg_founders").select("founder_number").eq("user_id",s.session.user.id).maybeSingle();if(f)box.append(el("p",null,cgText("Tu distintivo:","Your badge:")+cgFounderLabel(f.founder_number)));}
+  }catch{}
+}
 
 // English translations of published community reviews, keyed by the exact original.
 // Edited or new reviews retain their original text until a translation is available.
@@ -700,8 +714,11 @@ async function loadReaderReviews() {
       .select("game_id,user_id,score,body,created_at,cg_profiles(alias)")
       .order("created_at", {ascending:false});
     if (error) throw error;
+    const founderIds = [...new Set(data.map(r => r.user_id))];
+    const founders = founderIds.length ? await client.from("cg_founders").select("user_id,founder_number").in("user_id",founderIds) : {data:[]};
+    const founderNumbers = new Map((founders.data || []).map(r => [r.user_id,r.founder_number]));
     data.forEach(r => add({id:r.user_id,gameId:r.game_id,score:Number(r.score),
-      name:r.cg_profiles?.alias || "",text:r.body,at:r.created_at}));
+      name:r.cg_profiles?.alias || "",text:r.body,at:r.created_at,founder:founderNumbers.get(r.user_id)}));
   } catch { failed = true; }
   // Preserve previously published GitHub reader reviews, read-only.
   try {
@@ -896,6 +913,7 @@ function renderNews(selector = "#noticias-lista", source = NEWS, emptyKey = "new
       heading.append(stamp);
     }
     article.append(heading);
+    if (!game && selector !== "#previews-lista") { const discuss=el("a","news-title-link",lang === "en" ? "Comment on this news" : "Comentar esta noticia"); discuss.href=(lang === "en" ? "/en" : "")+"/noticias/"+encodeURIComponent(item.id)+"/#cg-article-comments"; article.append(discuss); }
     const trailerId = youtubeId(item.trailer);
     const inlineImage = typeof item.imageInline === "string" && /^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(item.imageInline) ? item.imageInline : "";
     const imageSrc = inlineImage || (typeof item.image === "string" && item.image.trim() ? item.image.trim() : (cardMode && trailerId ? "https://i.ytimg.com/vi/" + trailerId + "/hqdefault.jpg" : ""));
@@ -1208,8 +1226,9 @@ function renderCommunity() {
   const join = communityButton(cgText("Crear cuenta gratis", "Create free account"), () => openCommunityAccount(join), true);
   const login = communityButton(cgText("Ya tengo cuenta", "I already have an account"), () => openCommunityAccount(login, false));
   actions.append(join, login);
-  host.append(heading, el("p", null, cgText("Puntúa videojuegos, publica tus propios análisis y forma parte de la comunidad de CriticGaming.", "Rate games, publish your own reviews and join the CriticGaming community.")), actions,
+  host.append(heading, el("p", null, cgText("Comenta las noticias, puntúa videojuegos y publica tus propios análisis en CriticGaming.", "Comment on news, rate games and publish your own reviews on CriticGaming.")), actions,
     el("p", "review-kicker", cgText("Sin suscripciones ni costes.", "No subscriptions or fees.")));
+  cgFounderBanner(host);
   const contest = (typeof NEWS !== "undefined" ? NEWS : []).find(item => item.id === "criticgaming-sorteo-eneba-2026");
   if (contest && Date.now() < Date.parse("2026-12-30T23:00:00+01:00")) {
     const promo = el("div", "cg-contest");
@@ -1230,7 +1249,7 @@ function renderCommunity() {
     const label = game.title + (hasScore(r.score) ? " · " + formatScore(r.score) : "");
     const link = communityButton(label, () => openReview(game, link));
     const translated = communityReviewText(r.text);
-    item.append(link, el("p", "review-kicker", r.name || t("anonymous")), el("p", null, translated.length > 180 ? translated.slice(0,180) + "…" : translated));
+    item.append(link, el("p", "review-kicker", (r.name || t("anonymous")) + cgFounderLabel(r.founder)), el("p", null, translated.length > 180 ? translated.slice(0,180) + "…" : translated));
     const translationNote = communityReviewTranslationNote(r.text);
     if (translationNote) item.append(el("p", "review-kicker", translationNote));
     section.append(item);
@@ -1251,7 +1270,7 @@ function mountComments(game, host) {
       const article = el("article", "comment");
       const head = el("div", "comment-head");
       if (hasScore(comment.score)) head.append(el("p", "reader-score", formatScore(comment.score)));
-      const meta = `${comment.name || t("anonymous")} · ${formatWhen(comment.at)}`;
+      const meta = `${comment.name || t("anonymous")}${cgFounderLabel(comment.founder)} · ${formatWhen(comment.at)}`;
       head.append(el("p", "comment-meta", meta));
       article.append(head);
       if (comment.text) {

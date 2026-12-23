@@ -79,7 +79,7 @@ function cgScoreTier(score) { const shown=Number(score.toFixed(2)); return shown
     const {"@context":context,...entity}=ld;
     if(isReview&&rInvalid(entity))throw Error("Invalid review rating "+x.id);
     if(isReview){const tags=new Set(x.genres||[]);const related=games.filter(g=>g.id!==x.id).map(g=>({g,score:(g.genres||[]).filter(t=>tags.has(t)).length*3+(x.playedOn&&g.playedOn===x.playedOn?1:0)})).filter(v=>v.score>0).sort((a,b)=>b.score-a.score).slice(0,4);if(related.length)body+=`<section aria-label="${en?"Related reviews":"Análisis relacionados"}"><h2>${en?"Related reviews":"Análisis relacionados"}</h2><ul>${related.map(({g})=>`<li><a href="${route(l,"analisis",g.id)}">${esc(g.title)}${g.playedOn?` — ${esc(g.playedOn)}`:""}</a></li>`).join("")}</ul></section>`;}
-    put(l,kind,x.id,title,description(desc),body+"</article>",{"@context":context,"@graph":[entity,breadcrumb]},x.image,isReview?null:x.date);
+    put(l,kind,x.id,title,description(desc),body+"</article>"+`<section id="cg-article-comments" data-article-key="${kind}/${esc(x.id)}" aria-label="${en?"Comments":"Comentarios"}"></section><script defer src="/article-comments.js?v=1"></script>`,{"@context":context,"@graph":[entity,breadcrumb]},x.image,isReview?null:x.date);
    }
   }
  }
