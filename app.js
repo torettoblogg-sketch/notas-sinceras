@@ -360,6 +360,7 @@ const I18N = {
 const PARAMS = ["innovation", "graphics", "sound", "story", "gameplay"];
 
 const GENRES = {
+  strategy: { es: "Estrategia", en: "Strategy" },
   rpg: { es: "RPG", en: "RPG" },
   platform: { es: "Plataformas", en: "Platformer" },
   fps: { es: "FPS", en: "FPS" },
@@ -435,7 +436,8 @@ function youtubeId(value) {
 function finalScore(game) {
   const values = PARAMS.map((id) => game.scores?.[id]).filter(hasScore);
   if (!values.length) return null;
-  return values.reduce((sum, score) => sum + score, 0) / values.length;
+  const average = values.reduce((sum, score) => sum + score, 0) / values.length;
+  return game.id === "civilization-vii" ? Math.round(average * 10) / 10 : average;
 }
 
 function formatScore(score) {
