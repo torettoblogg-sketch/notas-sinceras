@@ -472,14 +472,15 @@
     })();
   </script>
   <script>
-    document.querySelectorAll("[data-latest-review]").forEach(link => link.addEventListener("click", event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || typeof GAMES === "undefined" || typeof openReview !== "function") return;
-      if (["saros","marvels-wolverine"].includes(link.dataset.latestReview) || (document.documentElement.lang === "es" && link.getAttribute("href").startsWith("/analisis/"))) return;
-      const game = GAMES.find(entry => entry.id === link.dataset.latestReview);
-      if (!game) return;
-      event.preventDefault();
-      openReview(game, link);
-    }));
+    (() => {
+      const links=document.querySelectorAll("[data-latest-review]");
+      function syncReviewLinks(){
+        const prefix=document.documentElement.lang==="en"?"/en/analisis/":"/analisis/";
+        links.forEach(link=>{link.href=prefix+encodeURIComponent(link.dataset.latestReview)+"/";});
+      }
+      new MutationObserver(syncReviewLinks).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+      syncReviewLinks();
+    })();
   </script>
   <script>
     (() => {
@@ -521,8 +522,8 @@
         if (meta) content.append(el("p", "cg-feature-meta", meta));
         if (copy.verdict) content.append(el("p", "cg-feature-verdict", copy.verdict));
         const actions = el("div", "cg-feature-actions");
-        const button = el("a", "cg-feature-button", english ? "Read original Spanish review" : "Leer análisis completo");
-        button.href = "/analisis/" + game.id + "/";
+        const button = el("a", "cg-feature-button", english ? "Read full review" : "Leer análisis completo");
+        button.href = (english ? "/en/analisis/" : "/analisis/") + game.id + "/";
         button.style.textDecoration = "none";
         actions.append(button);
         const score = finalScore(game);
