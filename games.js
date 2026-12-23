@@ -600,6 +600,40 @@ const GAMES = [
           "Sus principales pegas están en la conversión: solo está en digital, no hay edición física para tu estantería, funciona a 30 fps sin modo rendimiento, parte de resoluciones internas bajas con reescalado y no aprovecha ni el giroscopio ni el modo ratón de los Joy-Con 2. Aun así, llega completo, con el DLC Anniversary y la Nueva Partida Plus incluidos, y se juega muy bien tanto en televisor como en portátil.",
           "Para mí se queda en un 8 sobre 10. No es la versión técnicamente perfecta, pero sí es una aventura con alma que encaja de maravilla en Nintendo Switch 2 y que te recomiendo si te gustan los juegos de acción y exploración con encanto, puzles y jefes que te obligan a esforzarte."
         ]
+      },
+      "en": {
+        "review": [
+          "If you enjoy action adventures with exploration, puzzles, challenging combat and art that looks like it came straight out of an animated film, you have to give \"Kena: Bridge of Spirits\" a chance. I played its Nintendo Switch 2 version, released on March 26, 2026, and found it to be a beautiful, moving adventure that is far more challenging than it appears.",
+          "In Spain it launched on the Nintendo eShop for €39.99, although it was discounted to €31.99 until April 2, 2026. It takes up 13.3 GB and includes all post-launch content: the Anniversary DLC, with charmstones, Spirit Guide Trials, outfits for Kena and accessibility improvements, as well as New Game Plus.",
+          "Innovation",
+          "\"Kena: Bridge of Spirits\" does not invent a new genre, and if you have played adventures like \"The Legend of Zelda\" or other third-person action games, you will recognise many of its ideas. You explore interconnected areas, solve environmental puzzles, unlock abilities, upgrade your character and face bosses that force you to learn their patterns.",
+          "Where it does have its own personality is in the Rot, those little black spirits that accompany you throughout the adventure. They are not just there for you to call them adorable, although they are; they are part of exploration and combat. They help you move objects, activate mechanisms, clear paths, stun enemies, attack as a group and heal yourself in difficult moments.",
+          "The Nintendo Switch 2 version does not add new mechanics designed for the console. It does not use gyro aiming for the bow or the Joy-Con 2 mouse mode, which I consider a missed opportunity. On the other hand, it arrives complete, with the Anniversary DLC and New Game Plus included from the start. It is not a revolutionary version, but it is the most complete way to play it on a Nintendo console.",
+          "Graphics",
+          "Visually, \"Kena: Bridge of Spirits\" is still a marvel. Ember Lab came from the world of animation, and it shows in every scene: the characters look like they came from a film, their expressions are carefully crafted, the environments are full of vegetation and colour, and the cutscenes are still impressively high-quality.",
+          "On Nintendo Switch 2, the game runs at 30 fps in both docked and handheld modes. There is no performance mode or 60 fps option. Docked, it starts from an internal resolution of 864p and uses DLSS upscaling to construct the final image, while handheld mode starts from native 540p before upscaling. Digital Foundry also noted reductions in vegetation density compared with PlayStation 4 and some image instability when the camera moves or many fine details appear.",
+          "To be clear: it is not the most powerful or cleanest-looking version. Compared with PlayStation 5, you will notice lower resolution, less fluidity and some cutbacks. But I can also tell you that, when playing, the art direction more than holds up. The forests, abandoned villages, corruption and Rot still look beautiful, particularly in handheld mode, where the smaller screen disguises the reductions better.",
+          "For me, the problem is not that it looks bad, because it does not. The problem is that Nintendo Switch 2 could have been better utilised. A 40 fps or 60 fps mode, even with further cutbacks, would have helped a great deal in a game where dodging, blocking and counterattacking at precisely the right moment matter so much.",
+          "Sound",
+          "The audio is one of the game's strongest aspects. Jason Gallaty's soundtrack blends calm ambient themes with Balinese-inspired sounds and instruments, fitting the spiritual tone of the adventure perfectly. During exploration, the music envelops you without overwhelming you. When an important battle arrives, it gains strength and accompanies the tension without drowning out what is happening on screen.",
+          "The game has Spanish text, but voices are in English, so there is no Castilian Spanish dub. It is a shame, because the cutscenes carry a great deal of emotional weight and hearing them in our language would have helped us connect even more with Kena and the spirits she helps.",
+          "Even so, the English performances are good and the sound effects more than do their job: the Rot, corruption, staff, bow and enemies have presence without becoming irritating. The audio does not try to impress through noise, but to create atmosphere, and it succeeds.",
+          "Story",
+          "The story puts you in the shoes of Kena, a young spirit guide who arrives in an abandoned village in search of the Mountain Shrine. Along the way she discovers that many spirits are trapped by corruption and that she needs to help them find peace in order to advance.",
+          "It is not a story full of impossible twists or complicated explanations. It is simple, moving and very easy to follow. Each important area revolves around a spirit or a conflict from the past, and little by little you understand what happened in the village and why everything was covered by corruption.",
+          "It worked for me because it does not try to be bigger than it is. It deals with grief, guilt, learning to let go and helping others rest, with a sensitivity that fits its animated-film appearance very well. The Rot add a tender, amusing touch that stops the adventure from becoming too sad.",
+          "The main campaign lasts about ten hours. If you look for all 100 Rot, complete challenges, find collectibles and unlock outfits and hats, you can extend it considerably. New Game Plus also lets you start again while retaining abilities and facing tougher combat, so you have reasons to return if you want more.",
+          "Gameplay",
+          "In gameplay terms, \"Kena: Bridge of Spirits\" combines exploration, platforming, puzzles and third-person combat. Kena can attack with her staff, block, parry, dodge, use a spirit bow and rely on the Rot to solve situations or get out of trouble.",
+          "Do not be fooled by its adorable appearance: the battles can be quite tough. Enemies are aggressive, bosses demand patience and learning patterns, and healing depends on using the Rot properly at the right moment. If you enter a fight mashing buttons without thinking, you will have a hard time.",
+          "The level design is very well thought out. Early areas are more guided, but little by little they open up and hide secrets, Rot, collectibles and side paths. Fast travel helps you return when you gain a new ability, and puzzles are generally well integrated into the environment without interrupting the pacing.",
+          "It also has flaws. The lock-on system is automatic and does not always choose the enemy you want, which can be frustrating when several opponents surround you. The camera does not always help in tight spaces either. And as I said, the absence of gyro aiming for the bow is a missed opportunity on Nintendo Switch 2.",
+          "The skill tree is simple, with 14 upgrades for Kena and only four direct upgrades for the Rot. It is not a game about building complex characters or spending hours in menus. Its appeal lies in exploring, finding Rot, gradually improving and mastering combat that is more demanding than it seems.",
+          "Verdict",
+          "\"Kena: Bridge of Spirits\" on Nintendo Switch 2 is a beautiful, moving and highly enjoyable adventure. It has animated-film art direction, an enveloping soundtrack, a simple story with heart, adorable Rot that genuinely serve a gameplay purpose, and combat much more demanding than its appearance suggests.",
+          "Its main drawbacks are in the port: it is digital-only, there is no physical edition for your shelf, it runs at 30 fps without a performance mode, starts from low internal resolutions with upscaling and does not use either gyro controls or Joy-Con 2 mouse mode. Even so, it arrives complete, with the Anniversary DLC and New Game Plus included, and plays very well both docked and handheld.",
+          "For me, it earns an 8 out of 10. It is not the technically perfect version, but it is an adventure with soul that fits Nintendo Switch 2 wonderfully, and I recommend it if you enjoy charming action and exploration games with puzzles and bosses that make you work for victory."
+        ]
       }
     }
   },
@@ -673,6 +707,38 @@ const GAMES = [
           "Que sea exclusivo de Nintendo Switch 2 no lo hace especial; al contrario, hace que sus fallos duelan más, porque no aprovecha la consola ni como escaparate técnico ni como juego. Y encima solo está en digital, sin edición física que puedas guardar en tu colección.",
           "Para mí se queda en un 4 pelado sobre 10. No es injugable de principio a fin, pero sí es uno de esos lanzamientos que te hacen preguntarte cómo nadie frenó esto antes de sacarlo a la venta."
         ]
+      },
+      "en": {
+        "review": [
+          "I will be honest from the outset: \"Tokyo Scramble\" struck me as one of those games it is embarrassing for a developer to have released on Nintendo Switch 2. Not because the idea is bad, as it can even sound interesting on paper, but because its execution is so unpolished that it is hard to believe this was presented as a console exclusive.",
+          "The game was released on February 11, 2026, developed by Adglobe and published by Binary Haze Interactive. In Spain it costs €29.99 and is only available digitally on the Nintendo eShop, with a download size of 15.2 GB. There is no physical, Deluxe or collector's edition.",
+          "Innovation",
+          "The premise has some appeal. You control Anne, an 18-year-old student who falls into an underground world beneath Tokyo after a subway accident and must escape prehistoric creatures called Zino. You have no weapons, so you must use stealth, the environment and your smartwatch apps to distract or stun them or find a way through.",
+          "It also tries to take advantage of Nintendo Switch 2's GameShare and GameChat with co-op for up to four players, where each person controls a part of Anne: one handles movement, another the camera, another the apps and another actions such as crouching or running. As a novelty, it may provoke some laughter for a while, but as a serious way to play it is chaotic and quickly wears thin.",
+          "The problem is that innovating is not simply mixing strange ideas. Here stealth, puzzles, survival, teenage drama and co-op sharing a single character are combined, but almost nothing fits together well. I was left with the feeling of an experiment that nobody finished organising before putting it on sale.",
+          "Graphics",
+          "Graphically, \"Tokyo Scramble\" does not look like a game designed to showcase Nintendo Switch 2. The Zino have striking designs and some lighting in the tunnels manages to create a certain atmosphere, but as soon as you look a little closer, the cracks start showing everywhere.",
+          "Textures are poor, many environments look flat and repetitive, objects clip through one another and Anne's animations can be downright ridiculous. When running and stopping, she sometimes seems to slide as though she were on wheels. When crossing beams, she can float into the correct position. And when a Zino attacks, its claws can pass through Anne's body before she falls to the floor in a very unnatural way.",
+          "Performance is also inconsistent. There are stutters, drops in fluidity and distant enemies that move jerkily, as if their animations ran at very few frames per second. Update 1.0.3 improved some bugs and gameplay and technical aspects, but even with those fixes it fails to look like an exclusive worthy of the console. Visually, to me it is closer to a badly polished game from two generations ago than a demonstration of what Nintendo Switch 2 can do.",
+          "Sound",
+          "The game has Castilian Spanish text and English or Japanese voices, but no Castilian Spanish dub. Anne talks quite a lot throughout the adventure, so if you do not understand English you will have to watch the subtitles while trying not to be detected by a Zino.",
+          "The audio atmosphere tries to create tension with footsteps, growls, underground noises and musical themes for each type of enemy. That is a good idea, because in a stealth game hearing the creatures should help you know where they are and what danger you are in.",
+          "The problem is that some effects repeat until they become unbearable, especially in difficult levels where you die again and again. The voice acting does not help either, because many lines sound forced or downright absurd. I do not blame only the actors: the material they have to perform is flawed from the outset. The result is audio that sometimes creates tension, but at other times completely takes you out of the experience.",
+          "Story",
+          "The story tries to mix underground horror with a teenage drama told through text messages between Anne and her friends. On paper it could have worked: a girl trapped beneath Tokyo, prehistoric creatures stalking her, and her friends trying to help from the surface while discussing their dreams and future.",
+          "In practice, it almost never works. The friends appear mainly as coloured message bubbles, so it is hard to care about them or believe in their relationship with Anne. The tone jumps from mortal danger to teenage conversations that feel wildly out of place, and many script decisions seem to be there just because.",
+          "Anne cannot carry the adventure either. She is trapped in an impossible place, surrounded by monsters that can kill her in one hit, but much of what she says or does does not convey the seriousness it should. The story is neither mysterious nor exciting: it is confusing, strange in the wrong way and very difficult to take seriously. When you reach the end, rather than satisfaction at having escaped, you feel relief at having finished.",
+          "Gameplay",
+          "This is the biggest problem. \"Tokyo Scramble\" is a weaponless stealth game in which almost any Zino can kill you with a single hit. You must observe their patterns, crouch, control noise, monitor Anne's heart rate and use the watch apps to distract or stun the creatures. You can also activate environmental objects, such as machines or fans, to create opportunities.",
+          "The idea could have led to tense and clever puzzles, but the design relies too heavily on trial and error. Often you die not because you played badly, but because the game springs a surprise you could not have predicted. At other times, Zino artificial intelligence behaves unpredictably: sometimes it seems to detect you for no reason and sometimes it just stares as though nothing happened.",
+          "Difficulty is very poorly balanced. There are boring, overly easy levels, then suddenly frustrating difficulty spikes where you repeat the same area again and again. Checkpoints are generous and prevent you from losing too much progress, but that does not fix the underlying problem: much of the game feels like a chore.",
+          "The watch's flash is so useful that it often makes sense to spend the battery on it and forget about the other apps. Moreover, each level's secondary objectives sometimes spoil the solutions before you can discover them yourself. If the objective tells you to use a specific machine to distract the monsters, there is no discovery or ingenuity left: you just follow the instruction.",
+          "The adventure has 22 levels and lasts about five and a half hours, with a higher difficulty and co-op as attempts to add replayability. But frankly, when the main stealth gameplay already becomes repetitive on the first playthrough, you do not feel like repeating it. Co-op sharing control of Anne may be funny once, but it does not save the whole.",
+          "Verdict",
+          "\"Tokyo Scramble\" had an intriguing premise and some worthwhile ideas, particularly the watch, the Zino's different senses and co-op sharing control of Anne. But everything is so unpolished that the experience falls apart: poor graphics, embarrassing animations, uneven performance, a story that fails to make you care about its characters, and stealth based on repeating until you memorise it.",
+          "Being a Nintendo Switch 2 exclusive does not make it special; on the contrary, it makes its flaws hurt more, because it makes poor use of the console both as a technical showcase and as a game. On top of that, it is digital-only, without a physical edition you can keep in your collection.",
+          "For me it earns a bare 4 out of 10. It is not unplayable from start to finish, but it is one of those releases that makes you wonder how nobody stopped this before putting it on sale."
+        ]
       }
     }
   },
@@ -742,6 +808,37 @@ const GAMES = [
           "Pero también es una remasterización conservadora de un juego corto y repetitivo, con una cámara mejorable, problemas de precisión en algunos momentos y una banda sonora que ha perdido gran parte de las canciones que hacían especial al original. Si eres fan de Juliet o te gustan los hack and slash gamberros, te lo vas a pasar bien. Si buscas una aventura larga, innovadora y pulida al nivel de los grandes del género, probablemente te sepa a poco.",
           "Para mí se queda en un 6 sobre 10: un juego de culto con mucho encanto, pero también con demasiadas costuras visibles para darle una nota más alta."
         ]
+      },
+      "en": {
+        "review": [
+          "If you enjoy strange, irreverent games with personality, you have probably noticed \"Lollipop Chainsaw\" at some point. I played its Nintendo Switch 2 edition, released on May 28, 2026, and I can tell you that Juliet Starling is still as entertaining as ever, although the passage of time is too apparent in some areas.",
+          "In Spain, the digital edition launched at €49.99. If you already owned the Nintendo Switch version, you can upgrade with the €4.99 upgrade pack. Physically, we did not have a regular Spanish edition as such: the version found in shops such as GAME is the imported Limited Run Games edition, currently listed at €89.99, although its original price was $59.99. It includes an art book of more than 48 pages inside the box and, very importantly to me, comes on a complete cartridge. The cartridge contains the Nintendo Switch game and Nintendo Switch 2 upgrade, so you do not depend on a mandatory download to keep it on your shelf.",
+          "Innovation",
+          "I have to be clear with you here: \"Lollipop Chainsaw RePOP - Nintendo Switch 2 Edition\" innovates practically nothing. It is a remaster of the 2012 game created by Grasshopper Manufacture, with Goichi Suda, Suda51, and James Gunn behind that original madness. Its concept remains unique, because not many games involve a cheerleader decapitating zombies with a chainsaw while carrying her boyfriend's living head on her belt, but that originality was already in the original game.",
+          "RePOP's additions are RePOP mode, with colourful effects, hearts and rainbows instead of so much blood; Chain Hit Hunting, which speeds up attacks as you chain hits; automatic firing of the Chainsaw Blaster; more outfits; and some quality-of-life improvements. The Nintendo Switch 2 edition adds Gun Shooting Mode, a kind of wave-based arcade shooting minigame unlocked after completing Original or RePOP mode, playable with the Joy-Con 2 mouse-style controls.",
+          "It is a nice extra, but it does not change the main experience. If you already played the original or the Nintendo Switch version, you will not find a new adventure, but the same game with better performance and an additional mode. That is why it falls short in innovation.",
+          "Graphics",
+          "On Nintendo Switch 2, the game finally runs as it should on a Nintendo console. Resolution has been increased to Full HD, graphical quality has improved, and it runs at 60 fps both docked and handheld. Compared with the Nintendo Switch version, which ran at 30 fps and suffered drops, texture problems and fairly poor fluidity, the leap is obvious.",
+          "Its colourfulness remains one of its greatest strengths. Everything is pink, exaggerated, shiny, and has that pop style that makes each fight look like an over-the-top comic panel. Juliet, the zombies, bosses and environments have plenty of personality, and RePOP mode reinforces that aesthetic even more with hearts, stars and colourful effects.",
+          "But I will not mislead you: it is still a 2012 game with a fresh coat of paint. Some models, textures and animations look dated, and there are moments when the image is not as clean as it should be. The camera can also let you down and leave you exposed when enemies surround you. Even so, for me this is the best way to play it on Nintendo, because 60 fps suits it wonderfully and makes the action feel much more agile.",
+          "Sound",
+          "Audio is where what has been lost along the way is most noticeable. The game has Spanish text but no Castilian Spanish dub, so you will have to play with English voices. The performances retain the absurd, over-the-top tone that suits the story so well, and the chainsaw effects, screams and hits remain very satisfying.",
+          "The problem is the music. Many of the original licensed songs disappeared because of rights issues and were replaced by new tracks. Songs such as \"Hey Mickey\", \"You Spin Me Round\" and \"Cherry Bomb\" are sorely missed, as they formed part of the game's identity and made some moments unforgettable. The new soundtrack tries to retain the carefree rock spirit, but for me it lacks the same impact and does not stick in your memory in the same way.",
+          "This particularly affects the bosses, because each represents a different musical style, and in the original the music did a great deal to define them. They still have charisma here, but have lost some of their personality. It is a shame, because in a game as musical as this, changing the soundtrack is almost like changing its soul.",
+          "Story",
+          "The story is simple, absurd and very entertaining if you buy into it. Juliet Starling turns 18, goes to meet her boyfriend Nick and discovers that her high school, San Romero, has been overrun by zombies. Juliet belongs to a family of zombie hunters, so she takes out her chainsaw and starts dispensing justice. When Nick is bitten, she cuts off his head and performs a ritual to keep him alive, carrying him on her belt from then on as she progresses through the school and surrounding areas.",
+          "Do not expect a deep story or twists that leave you thinking for days. What it offers is dark humour, irreverent dialogue, exaggerated characters and increasingly crazy situations. Juliet has plenty of charisma and Nick works very well as a foil, because he is experiencing the worst day of his life while she treats it almost like a normal day at work.",
+          "The campaign lasts about five or six hours, so it feels short, particularly compared with the price of the imported physical edition. There is replayability if you want to improve scores, unlock outfits, complete challenges or try higher difficulties, but the main story ends too soon. Even so, if you like Suda51 and James Gunn's humour, you will laugh more than once.",
+          "Gameplay",
+          "In gameplay terms, \"Lollipop Chainsaw RePOP - Nintendo Switch 2 Edition\" is a straightforward and highly entertaining hack and slash. You progress through linear environments, face hordes of zombies, chain chainsaw combos, use cheerleader kicks to stun enemies and finish off several zombies at once for better rewards. Chain Hit Hunting makes Juliet faster the more hits you chain, giving combat a very pleasant rhythm.",
+          "You also have the Chainsaw Blaster for ranged shooting, upgrades to buy in shops, new combos, outfits, music, art and up to 30 outfits with 750 possible combinations of clothing, hair colours and chainsaws. The game also mixes action with minigames and absurd situations, such as mowing down zombies with a combine harvester, playing basketball with heads or taking part in baseball sequences. That variety helps prevent everything from becoming mindless button-mashing.",
+          "But it has clear problems too. Combat can become repetitive, the camera sometimes puts you in a bad position, some hitboxes are not as precise as they should be, and checkpoints could be better spaced. Quick-time events and some special stages have not aged particularly well either. It is not difficult to master, but it does not have the depth of the great hack and slash games.",
+          "Gun Shooting Mode is an interesting addition, and the Joy-Con 2 mouse-style controls work well for aiming, but it is a minor extra. It does not justify the purchase on its own if you already owned another version. What does justify this edition is finally playing at 60 fps on Nintendo and having it on a complete cartridge if you are a collector.",
+          "Verdict",
+          "\"Lollipop Chainsaw RePOP - Nintendo Switch 2 Edition\" is the best version to play on Nintendo, with Full HD, 60 fps docked and handheld, better performance than on Nintendo Switch and a complete-cartridge physical edition that, as a collector, I value enormously. Juliet remains charismatic, the story is entertaining madness and the combat, while not deep, is great fun.",
+          "But it is also a conservative remaster of a short and repetitive game, with a camera that could be improved, occasional precision problems and a soundtrack that has lost many of the songs that made the original special. If you are a Juliet fan or enjoy irreverent hack and slash games, you will have a good time. If you want a long, innovative and polished adventure on the level of the genre's greats, you will probably find it lacking.",
+          "For me it earns a 6 out of 10: a cult game with a great deal of charm, but also too many visible rough edges to award it a higher score."
+        ]
       }
     }
   },
@@ -801,6 +898,31 @@ const GAMES = [
           "Veredicto",
           "Helldivers 2 es uno de los mejores juegos multijugador PvE que hay en el mercado. Te lo recomendamos tanto para jugarlo con colegas como para unirte a otros tres locos mediante el matchmaking.",
           "¡Por la democracia!"
+        ]
+      },
+      "en": {
+        "review": [
+          "Do you remember Starship Troopers?",
+          "Helldivers 2 is a fun multiplayer shooter for up to four players in co-op, in which we take on the role of a soldier of the future to face humanity's enemies. In this case, there are three factions: robots, aliens and bugs.",
+          "The game has us descend from our capital ship, which serves as our base, onto a map where we can extract resources and complete various missions.",
+          "The fun part is doing them in co-op with our teammates. Good luck! Friendly fire is enabled and there are some very high-powered explosives.",
+          "Depending on the difficulty, this task can go from a walk in the park to a genuinely complicated battle.",
+          "There are several types of missions and tactics we can unlock, but the game does not have a story as such.",
+          "Innovation",
+          "There is no other game like this. Its mix of mechanics is unique. It might resemble an extraction shooter like The Division, but that is not quite right either. It is more fun as PvE.",
+          "Graphics",
+          "Without having the most cutting-edge graphics ever, the game delivers, especially in terms of the crowds and chaos it sometimes depicts.",
+          "One detail worth mentioning is the excellent art direction, inspired by films such as the aforementioned Starship Troopers.",
+          "Story",
+          "It is a multiplayer PvE game and, as such, presents a series of missions for us to complete, but there is little beyond a story that explains some of the game's background.",
+          "The good thing is that we will actually make the story ourselves as we head out on patrol alongside the other Helldivers.",
+          "Sound",
+          "Both the audio and sound effects are excellent, and the soundtrack is very epic but a little short. More music tracks would have been welcome.",
+          "Gameplay",
+          "Very fun to play. We will use a great many weapons and stratagems, including explosives, drones and much more.",
+          "Verdict",
+          "Helldivers 2 is one of the best multiplayer PvE games on the market. We recommend it both for playing with friends and for joining three other crazy people through matchmaking.",
+          "For democracy!"
         ]
       }
     }
@@ -879,6 +1001,45 @@ const GAMES = [
           "Si te gusta Lara, los puzles y jugar en compañía en el mismo sofá, te recomiendo \"The Lara Croft Collection\" sin dudarlo. \"Guardian of Light\" es el más redondo y \"Temple of Osiris\" te aporta más jugadores y escenarios.",
           "Y si eres coleccionista, tienes la edición física estándar con folleto a todo color y la edición de coleccionista de Limited Run Games con caja trapezoidal, caja metálica tipo diario, banda sonora en CD, ilustraciones y figura acrílica. No sustituye a los \"Tomb Raider\" principales, pero como spin-off cooperativo es de lo mejor que ha hecho la saga. Pruébalo con alguien y luego me cuentas quién se quedó con más tesoros.",
           "Mi nota final es un 8/10."
+        ]
+      },
+      "en": {
+        "review": [
+          "If you like Lara but want something more direct, fast-paced and designed to play with others, \"The Lara Croft Collection\" may be just what you need. Here you will find \"Lara Croft and the Guardian of Light\" and \"Lara Croft and the Temple of Osiris\" on Nintendo Switch.",
+          "The collection was released digitally on June 29, 2023, for €24.99 and offers two isometric adventures with arcade combat and local co-op for two to four players, depending on the game. It takes up 6.7 GB, so it will not fill your console.",
+          "Do not expect the mainline third-person exploration \"Tomb Raider\" games. This is something else: action, puzzles and cooperation. And I assure you that if you embrace what it offers, you will have a great deal of fun.",
+          "It also comes packed with content. It includes seven downloadable packs: \"Things That Go Boom\", \"All the Trappings\" and \"Hazardous Reunion\" for \"Guardian of Light\", and \"The Twisted Gears Pack\", \"The Deus Ex Pack\", \"The Legend Pack\" and \"The Icy Death Pack\" for \"Temple of Osiris\". However, the Kane and Lynch, Raziel and Kain, and \"Hitman\" character packs were not included in the Nintendo Switch version, and it is only fair that you know this before buying.",
+          "It also received a proper physical release through Limited Run Games. The standard edition cost $39.99 and included the game on a region-free cartridge and a full-colour booklet. The collector's edition cost $89.99 and included the game and booklet, a retro trapezoidal box, a journal-style metal case, a soundtrack CD, printed artwork and an acrylic Lara figure.",
+          "Pre-orders were only open from May 10 to June 9, 2024, so today that collector's edition is a second-hand and import item. If you see it at a good price and are a Lara fan, do not hesitate: the trapezoidal box is a beautiful tribute to late-1990s PC editions.",
+          "Innovation: 8/10",
+          "The big idea you will encounter is the switch to an isometric camera and the transformation of the adventure into a cooperative twin-stick shooter. You move Lara with one stick, shoot with the other, jump, use the grappling hook, place bombs and solve puzzles with your partner.",
+          "\"Guardian of Light\" was very bold in 2010 and still works wonderfully. \"Temple of Osiris\" expands the formula to four players and adds the Staff of Osiris, with powers such as raising platforms or slowing mechanisms, as well as a hub world from which you access temples and chests containing gems.",
+          "Graphics: 7/10",
+          "In \"Guardian of Light\" you will find a beautiful and stable game, both docked and handheld. Its jungles, Aztec ruins and temples have a great deal of detail for a game originally released as a download.",
+          "With \"Temple of Osiris\" I have to warn you: it is more visually ambitious, but it struggles more on Switch. Dynamic resolution can make the image blurry and you will notice FPS drops in large battles or sequences with destruction. It is not unplayable, but the port is noticeably less polished than the first game's.",
+          "(If you play on a Switch 2, you will not notice these problems.)",
+          "Sound: 8/10",
+          "The soundtrack accompanies you very well, with ambient tracks, percussion and epic moments for bosses and chases. Both games also arrived dubbed into Castilian Spanish, something that is always appreciated and was not so common in downloadable games at the time.",
+          "Gunshots, traps, mechanisms and creatures sound as they should. It is not Lara's most memorable soundtrack, but while you play it does its job perfectly.",
+          "Story: 7/10",
+          "In \"Guardian of Light\" you accompany Lara and Totec to stop Xolotl from using the Mirror of Smoke to plunge the world into darkness. In \"Temple of Osiris\" you join Lara, Carter, Isis and Horus to seek the fragments of Osiris and prevent Set from enslaving humanity.",
+          "They are simple stories, very much like adventure films. Do not come looking for the drama of the modern trilogy; come looking for a good time, and that is what you will get.",
+          "Gameplay: 10/10",
+          "This is where you will have a fantastic time. Twin-stick combat is fast and addictive, the cooperative puzzles are very well designed, and each tomb hides challenges, artefacts, relics and side objectives that encourage you to replay it. You can also unlock weapons, artefacts that improve your stats and amulets that increase your strength.",
+          "You can play solo and it works, but if you have someone beside you on the sofa, that is where it really shines. Solving a puzzle together, covering each other in combat or competing to get more points and treasure makes every session different. Remember, though, that you will need a compatible controller for each player.",
+          "The major drawback you should know about is that the Switch version removed online co-op. That is a significant loss, particularly in \"Temple of Osiris\", which is designed for four players. Even so, local co-op remains a joy.",
+          "Between the two games you have about 10 or 12 hours of adventure, and more if you want to complete all the challenges and included downloadable packs.",
+          "Scores",
+          "Innovation: 8/10",
+          "Graphics: 7/10",
+          "Sound: 8/10",
+          "Story: 7/10",
+          "Gameplay: 10/10",
+          "Final score: 8/10",
+          "Verdict",
+          "If you like Lara, puzzles and playing with someone on the same sofa, I recommend \"The Lara Croft Collection\" without hesitation. \"Guardian of Light\" is the more well-rounded game, and \"Temple of Osiris\" gives you more players and environments.",
+          "And if you are a collector, there is the standard physical edition with a full-colour booklet and Limited Run Games' collector's edition with a trapezoidal box, journal-style metal case, soundtrack CD, artwork and acrylic figure. It does not replace the mainline \"Tomb Raider\" games, but as a cooperative spin-off it is among the best things the series has done. Try it with someone and then tell me who ended up with more treasure.",
+          "My final score is 8/10."
         ]
       }
     }
