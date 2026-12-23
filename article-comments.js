@@ -5,7 +5,7 @@ if(!host || !/^(noticias|analisis|previews)\/[a-z0-9-]+$/.test(host.dataset.arti
 const en=document.documentElement.lang==="en",t=(es,enText)=>en?enText:es;
 const make=(tag,text)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;return e};
 const btn=(text,action)=>{const b=make("button",text);b.type="button";b.className="text-button";b.addEventListener("click",action);return b};
-const founder=n=>n?t(" · Fundador #"," · Founding member #")+String(n).padStart(3,"0"):"";
+const founder=n=>{if(!n)return document.createTextNode("");const b=make("span","★ "+t("Fundador #","Founding member #")+String(n).padStart(3,"0"));b.className="cg-founder-badge";b.style.cssText="display:inline-block;margin-left:.4em;padding:.16em .5em;border:1px solid #a87b24;border-radius:4px;background:linear-gradient(135deg,#fff1bc,#e4bd65);color:#4b320c;font-size:.78em;font-weight:700;line-height:1.35;white-space:nowrap;vertical-align:baseline;";return b};
 const notice=make("p",t("Cargando comentarios…","Loading comments…"));notice.setAttribute("role","status");
 host.style.cssText="border-top:2px solid var(--line,#bbb);margin-top:2rem;padding:1rem 0;overflow-wrap:anywhere";
 host.append(make("h2",t("Comentarios de la comunidad","Community comments")),notice);
@@ -24,7 +24,7 @@ async function load(){
  list.replaceChildren();status(rows.length?t(rows.length+" comentarios",rows.length+" comments"):t("Sé el primero en comentar.","Be the first to comment."));
  for(const r of rows){
   const card=make("article");card.style.cssText="border-top:1px solid var(--line,#bbb);padding:1rem 0";
-  const name=make("strong",(r.cg_profiles?.alias||t("Jugador","Player"))+founder(numbers.get(r.user_id)));card.append(name);
+  const name=make("strong",r.cg_profiles?.alias||t("Jugador","Player"));name.append(founder(numbers.get(r.user_id)));card.append(name);
   const time=make("small"," · "+new Date(r.created_at).toLocaleString(en?"en-GB":"es-ES"));card.append(time);
   if(r.parent_id){const parent=byId.get(r.parent_id);card.append(make("p",t("En respuesta a ","In reply to ")+(parent?.cg_profiles?.alias||t("otro comentario","another comment"))))}
   const body=make("p",r.body);body.style.whiteSpace="pre-wrap";card.append(body);
