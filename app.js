@@ -547,7 +547,7 @@ const cgClient = import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.10
   })
   .catch(() => null);
 const cgText = (es, en) => lang === "en" ? en : es;
-function cgFounderLabel(n) { return n ? " · " + cgText("Fundador","Founding member") + " #" + String(n).padStart(3,"0") : ""; }
+function cgFounderBadge(n) { const badge = el("span","cg-founder-badge"); if (!n) return document.createTextNode(""); badge.textContent = "★ " + cgText("Fundador","Founding member") + " #" + String(n).padStart(3,"0"); badge.style.cssText = "display:inline-block;margin-left:.4em;padding:.16em .5em;border:1px solid #a87b24;border-radius:4px;background:linear-gradient(135deg,#fff1bc,#e4bd65);color:#4b320c;font-size:.78em;font-weight:700;line-height:1.35;white-space:nowrap;vertical-align:baseline;"; return badge; }
 async function cgFounderBanner(host) {
   const box=el("div","cg-founder-box");
   box.style.cssText="margin:.85rem 0;padding:1rem;border:1px solid #b18b3b;border-radius:8px;background:var(--paper);";
@@ -558,7 +558,7 @@ async function cgFounderBanner(host) {
     const {data}=await client.from("cg_founder_stats").select("claimed").eq("id",true).maybeSingle();
     if(data){const remaining=100-data.claimed;count.textContent=remaining>0?cgText(remaining+" plazas disponibles",remaining+" places available"):cgText("Las 100 plazas están asignadas.","All 100 places are assigned.");}
     const {data:s}=await client.auth.getSession();
-    if(s?.session?.user){const {data:f}=await client.from("cg_founders").select("founder_number").eq("user_id",s.session.user.id).maybeSingle();if(f)box.append(el("p",null,cgText("Tu distintivo:","Your badge:")+cgFounderLabel(f.founder_number)));}
+    if(s?.session?.user){const {data:f}=await client.from("cg_founders").select("founder_number").eq("user_id",s.session.user.id).maybeSingle();if(f){const badgeLine=el("p",null,cgText("Tu distintivo:","Your badge:"));badgeLine.append(cgFounderBadge(f.founder_number));box.append(badgeLine);}}
   }catch{}
 }
 
@@ -1249,7 +1249,8 @@ function renderCommunity() {
     const label = game.title + (hasScore(r.score) ? " · " + formatScore(r.score) : "");
     const link = communityButton(label, () => openReview(game, link));
     const translated = communityReviewText(r.text);
-    item.append(link, el("p", "review-kicker", (r.name || t("anonymous")) + cgFounderLabel(r.founder)), el("p", null, translated.length > 180 ? translated.slice(0,180) + "…" : translated));
+    const author = el("p", "review-kicker", r.name || t("anonymous")); author.append(cgFounderBadge(r.founder));
+    item.append(link, author, el("p", null, translated.length > 180 ? translated.slice(0,180) + "…" : translated));
     const translationNote = communityReviewTranslationNote(r.text);
     if (translationNote) item.append(el("p", "review-kicker", translationNote));
     section.append(item);
@@ -1270,8 +1271,9 @@ function mountComments(game, host) {
       const article = el("article", "comment");
       const head = el("div", "comment-head");
       if (hasScore(comment.score)) head.append(el("p", "reader-score", formatScore(comment.score)));
-      const meta = `${comment.name || t("anonymous")}${cgFounderLabel(comment.founder)} · ${formatWhen(comment.at)}`;
-      head.append(el("p", "comment-meta", meta));
+      const meta = el("p", "comment-meta", comment.name || t("anonymous"));
+      meta.append(cgFounderBadge(comment.founder), ` · ${formatWhen(comment.at)}`);
+      head.append(meta);
       article.append(head);
       if (comment.text) {
         article.append(el("p", "comment-text", communityReviewText(comment.text)));
