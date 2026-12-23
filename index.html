@@ -193,7 +193,7 @@
       <h2 id="cg-latest-title"><span class="cg-es">Últimos análisis</span><span class="cg-en">Latest reviews</span></h2>
       <ul>
         <li><img src="https://blog.playstation.com/tachyon/2028/03/25a27869956bc9cf41719732ffb285c4c69786d9-scaled.jpg?crop_strategy=smart&amp;resize=1088%2C612" alt="Saros" loading="lazy" decoding="async"><h3><a href="/analisis/saros/" data-latest-review="saros">Saros</a></h3></li>
-        <li><img src="https://blog.playstation.com/tachyon/2026/06/81a9c783e964f2a74ec46253e6d81a4f6bd84a3a-scaled.jpg?crop_strategy=smart&amp;resize=1088%2C612" alt="Marvel’s Wolverine" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://blog.playstation.com/uploads/2026/06/33a8cfe4a24c7628df80a290ed4b0209e76ba7af.jpg'"><h3><a href="/#marvels-wolverine" data-latest-review="marvels-wolverine">Marvel’s Wolverine</a></h3></li>
+        <li><img src="https://blog.playstation.com/tachyon/2026/06/81a9c783e964f2a74ec46253e6d81a4f6bd84a3a-scaled.jpg?crop_strategy=smart&amp;resize=1088%2C612" alt="Marvel’s Wolverine" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://blog.playstation.com/uploads/2026/06/33a8cfe4a24c7628df80a290ed4b0209e76ba7af.jpg'"><h3><a href="/analisis/marvels-wolverine/" data-latest-review="marvels-wolverine">Marvel’s Wolverine</a></h3></li>
         <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/5582eceba79cd68b39dea18b87376e83ed798a2e/capsule_616x353.jpg?t=1797529746" alt="Remothered: Red Nun’s Legacy" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3335310/36b0a83ca1f760fae7b0d063b89b2f5ad2e7115a/header_2x.jpg?t=1797529746'"><h3><a href="/analisis/remothered-red-nuns-legacy/" data-latest-review="remothered-red-nuns-legacy">Remothered: Red Nun's Legacy</a></h3></li>
         <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142390/header.jpg" alt="" loading="lazy" decoding="async"><h3><a href="/analisis/remothered-broken-porcelain/" data-latest-review="remothered-broken-porcelain">Remothered: Broken Porcelain</a></h3></li>
         <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/633360/header.jpg" alt="" loading="lazy" decoding="async"><h3><a href="/analisis/remothered-tormented-fathers/" data-latest-review="remothered-tormented-fathers">Remothered: Tormented Fathers</a></h3></li>
@@ -437,7 +437,7 @@
   <script>
     document.querySelectorAll("[data-latest-review]").forEach(link => link.addEventListener("click", event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || typeof GAMES === "undefined" || typeof openReview !== "function") return;
-      if (link.dataset.latestReview === "saros" || (document.documentElement.lang === "es" && link.getAttribute("href").startsWith("/analisis/"))) return;
+      if (["saros","marvels-wolverine"].includes(link.dataset.latestReview) || (document.documentElement.lang === "es" && link.getAttribute("href").startsWith("/analisis/"))) return;
       const game = GAMES.find(entry => entry.id === link.dataset.latestReview);
       if (!game) return;
       event.preventDefault();
