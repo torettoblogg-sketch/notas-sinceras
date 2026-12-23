@@ -1,5 +1,100 @@
 const GAMES = [
   {
+    "id": "mixtape",
+    "title": "Mixtape",
+    "year": 2026,
+    "developer": "Beethoven & Dinosaur",
+    "platforms": "PC · PlayStation 5 · Xbox Series X|S · Nintendo Switch 2",
+    "genres": [
+      "adventure",
+      "indie"
+    ],
+    "aka": "mixtape beethoven dinosaur annapurna aventura narrativa music indie",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/95bbf1097b6f66f39b56f6388250c97a2f43b59e/header.jpg?t=1795123278",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/95bbf1097b6f66f39b56f6388250c97a2f43b59e/header.jpg?t=1795123278",
+    "coverPosition": "center",
+    "photos": [
+      "https://cdn.sanity.io/images/ahd04aec/production/24acc55682b75be77cb5f4bfef6502fbafd66f10-3840x2160.png?auto=format&fit=max&w=1600",
+      "https://cdn.sanity.io/images/ahd04aec/production/a86ec3a65b9697f6011bcc576066bd5d6e5642f2-3840x2160.png?auto=format&fit=max&w=1600",
+      "https://cdn.sanity.io/images/ahd04aec/production/08f1c5e644a5dcd172a892e2bd41bae6e47d1fe1-3840x2160.png?auto=format&fit=max&w=1600",
+      "https://cdn.sanity.io/images/ahd04aec/production/ad1ca02ddc791e937ca6ad03b02bef893dd2da20-3840x2160.png?auto=format&fit=max&w=1600",
+      "https://cdn.sanity.io/images/ahd04aec/production/5abf2e239e21a59fa59dd2520a166b13f358d1d2-3840x2160.png?auto=format&fit=max&w=1600"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=04eC927QbhQ",
+    "metacritic": {
+      "platform": "PC",
+      "critic": 87,
+      "url": "https://www.metacritic.com/game/mixtape/critic-reviews/?platform=pc"
+    },
+    "scores": {
+      "innovation": 10,
+      "graphics": 9,
+      "sound": 10,
+      "story": 7.5,
+      "gameplay": 6
+    },
+    "text": {
+      "es": {
+        "verdict": "El juego que mejor aprovecha el medio del videojuego para transmitir la música.",
+        "review": [
+          "Introducción / Contexto",
+          "Mixtape es un juego desarrollado por Beethoven & Dinosaur, un estudio que ha apostado desde sus inicios por experiencias donde la música y la dirección artística tienen tanto peso como la propia jugabilidad.",
+          "Ha sido publicado por Annapurna Interactive, editora referente en el nicho indie con lanzamientos reconocidos como Outer Wilds, What Remains of Edith Finch o Stray.",
+          "Beethoven & Dinosaur, después de lanzar el juego llamado The Artful Escape, vuelve con una propuesta que sigue la misma tónica: utilizar el medio del videojuego para ofrecer una experiencia interactiva centrada, sobre todo, en el apartado artístico y en las sensaciones que transmite.",
+          "Historia",
+          "La historia nos sitúa durante la última noche de tres amigos: Stacey Rockford, Van Slater y Cassandra Morino, antes de que sus caminos se separen. Mediante una cinta con canciones meticulosamente seleccionadas por Stacey para cada momento de aquella última noche, reviviremos algunos de los recuerdos más importantes de su adolescencia juntos.",
+          "Con esta premisa en mente, el juego aprovecha todas las herramientas que el mundo del videojuego tiene para ofrecer para que te sientas lo más inmerso posible en cómo se sienten sus personajes y vivas cada momento que están experimentando los protagonistas, tanto los buenos como los malos. Como cabría esperar de esta premisa, el juego abarca también muchas situaciones frustrantes y dramáticas que suele tener que afrontar un adolescente.",
+          "Innovación",
+          "Decir que este juego ha innovado, yo creo que es quedarse corto. Es casi una fusión del medio del videojuego con la cinematografía y la música en su totalidad, en la que las tres artes convergen en una sola, quedando una experiencia superdiferencial e inolvidable si te apasiona el medio de los videojuegos y cómo este puede ir más allá. Todos los recursos de diseño y mecánicas están centrados al máximo en expresar las emociones de los protagonistas, cosa que no había visto en ningún otro juego antes.",
+          "Gameplay",
+          "La jugabilidad de Mixtape es su punto más flojo, pero porque no busca destacar en ese apartado. Es muy similar a títulos como Life is Strange o Heavy Rain, permitiéndonos interactuar con ciertos puntos del escenario para visualizar o leer notas, hablar con los personajes y entablar cortas conversaciones que aportan contexto a la situación de ese momento concreto, además de examinar determinados objetos del entorno.",
+          "Dicho esto, tiene varias secciones jugables que, acompañadas de la música y el apartado visual, aportan muchísimo a la experiencia. Por ejemplo, ir en un coche y tener que pulsar un botón al ritmo de la canción, haciendo que, como respuesta, los personajes agachen y levanten la cabeza, apaguen la luz del coche, saquen la mano por la puerta o golpeen esta última, todo al compás de la música.",
+          "También hay momentos en los que el personaje está borracho y se dificulta el movimiento y la visibilidad del entorno, haciendo que una tarea tan simple como agarrar una película se convierta en toda una odisea.",
+          "A esto me refiero cuando digo que la jugabilidad, más que el foco principal, es un complemento para sumergirte en la trama y en lo que están viviendo sus personajes. Y lo consigue de maravilla.",
+          "Gráficos",
+          "Como he comentado anteriormente, el juego utiliza la jugabilidad para potenciar el apartado visual, y vaya que sí lo consigue. El título ya de por sí presenta un estilo visual inspirado en la animación stop motion, algo que no es habitual de ver en este tipo de juegos. Además, va variando constantemente la puesta en escena y el entorno en beneficio de la inmersión.",
+          "Un ejemplo práctico: después de que una de las protagonistas recibe una noticia devastadora, el juego cambia a un tono en blanco y negro. La cámara se sitúa frente al personaje y este empieza a avanzar flotando hacia atrás, chocándose con todos los elementos del escenario como si estuviera en gravedad cero, mientras suena una balada melancólica de fondo.",
+          "De esta manera, consigue transmitir visualmente lo que está sintiendo la protagonista en ese momento. Ejemplos como este los hay por doquier durante todo el juego.",
+          "Sonido/Música",
+          "En este juego, concretamente, la música es su núcleo y lo que mueve la historia, ya que cada capítulo es una canción real que describe la situación que se está viviendo en ese momento desde la perspectiva de Stacey. Esto consigue que destaque más que en cualquier otro juego, siendo una parte central tanto de la trama como de la experiencia. Además, toca las fibras sensibles de quienes crecieron a finales de los años 90.",
+          "Conclusión",
+          "Mixtape no es solo un juego; es un ejemplo de cómo el medio puede potenciar otras artes y ofrecer una experiencia única que ningún otro formato puede replicar de la misma manera.",
+          "Demuestra que un videojuego no necesita grandes mecánicas para dejar huella. A veces basta con utilizar cada uno de sus recursos para hacerte sentir exactamente lo mismo que sienten sus protagonistas.",
+          "Consigue que, aunque tenga una narrativa simple, te llegue y te marque mucho más precisamente por este motivo. Uno de los mejores juegos del género."
+        ]
+      },
+      "en": {
+        "verdict": "The game that makes the best use of video games as a medium to convey music.",
+        "review": [
+          "Introduction / Context",
+          "Mixtape is a game developed by Beethoven & Dinosaur, a studio that has championed experiences in which music and art direction carry as much weight as gameplay itself since its beginnings.",
+          "It is published by Annapurna Interactive, a leading publisher in the indie space with acclaimed releases such as Outer Wilds, What Remains of Edith Finch and Stray.",
+          "After releasing The Artful Escape, Beethoven & Dinosaur returns with a proposal along the same lines: using video games to offer an interactive experience focused above all on its artistic qualities and the feelings it conveys.",
+          "Story",
+          "The story takes place during the last night three friends, Stacey Rockford, Van Slater and Cassandra Morino, spend together before their paths diverge. Through a mixtape of songs meticulously selected by Stacey for each moment of that last night, we relive some of the most important memories of their adolescence together.",
+          "With this premise in mind, the game takes advantage of all the tools that video games have to offer to immerse you as much as possible in how its characters feel and let you experience every moment the protagonists are going through, both good and bad. As you would expect from this premise, the game also covers many frustrating and dramatic situations that teenagers often have to face.",
+          "Innovation",
+          "I think saying that this game has innovated is an understatement. It is almost a complete fusion of video games, cinema and music, in which the three arts converge into one, resulting in a truly distinctive and unforgettable experience if you are passionate about video games and how they can go further. Every design resource and mechanic is focused as much as possible on expressing the protagonists’ emotions, something I had never seen in another game before.",
+          "Gameplay",
+          "Mixtape’s gameplay is its weakest point, but that is because it does not aim to stand out in that area. It is very similar to titles such as Life is Strange or Heavy Rain, allowing us to interact with certain points in the environment to view or read notes, talk to characters and have short conversations that provide context for that particular situation, as well as examine certain objects in the surroundings.",
+          "That said, it has several playable sections which, accompanied by the music and visuals, contribute enormously to the experience. For example, riding in a car and having to press a button to the rhythm of the song, prompting the characters to bob their heads, turn off the car’s light, stick their hand out of the door or hit it, all in time with the music.",
+          "There are also moments when the character is drunk and movement and visibility become difficult, turning a task as simple as grabbing a movie into quite an ordeal.",
+          "This is what I mean when I say that gameplay, rather than being the main focus, is a complement that immerses you in the plot and what the characters are experiencing. And it does that wonderfully.",
+          "Graphics",
+          "As I mentioned earlier, the game uses gameplay to enhance the visuals, and it certainly succeeds. The title already features a visual style inspired by stop-motion animation, something that is not usually seen in this type of game. It also constantly varies its staging and environment to enhance immersion.",
+          "A practical example: after one of the protagonists receives devastating news, the game switches to black and white. The camera moves in front of the character, who starts floating backwards, bumping into everything in the environment as if in zero gravity, while a melancholy ballad plays in the background.",
+          "In this way, it visually conveys what the protagonist is feeling at that moment. Examples like this are everywhere throughout the game.",
+          "Sound/Music",
+          "In this particular game, music is its core and what drives the story, as each chapter is a real song that describes the situation unfolding at that moment from Stacey’s perspective. This makes music stand out more than in any other game, becoming a central part of both the plot and the experience. It also strikes a chord with those who grew up in the late 1990s.",
+          "Conclusion",
+          "Mixtape is not just a game; it is an example of how the medium can enhance other arts and offer a unique experience that no other format can replicate in the same way.",
+          "It demonstrates that a video game does not need grand mechanics to leave a mark. Sometimes it is enough to use every one of its resources to make you feel exactly what its protagonists feel.",
+          "Even though its narrative is simple, it manages to reach you and leave a much stronger impression for precisely this reason. One of the best games in the genre."
+        ]
+      }
+    }
+  },
+  {
     "id": "saros",
     "title": "Saros",
     "year": 2026,
