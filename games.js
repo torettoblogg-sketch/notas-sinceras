@@ -95,6 +95,7 @@ const GAMES = [
     "title": "Mixtape",
     "year": 2026,
     "developer": "Beethoven & Dinosaur",
+    "playedOn": "PS5",
     "platforms": "PC · PlayStation 5 · Xbox Series X|S · Nintendo Switch 2",
     "genres": [
       "adventure",
@@ -113,9 +114,9 @@ const GAMES = [
     ],
     "trailer": "https://www.youtube.com/watch?v=04eC927QbhQ",
     "metacritic": {
-      "platform": "PC",
-      "critic": 87,
-      "url": "https://www.metacritic.com/game/mixtape/critic-reviews/?platform=pc"
+      "platform": "PS5",
+      "critic": 86,
+      "url": "https://www.metacritic.com/game/mixtape/critic-reviews/?platform=playstation-5"
     },
     "scores": {
       "innovation": 10,
