@@ -38,7 +38,7 @@ const GAMES = [
         "verdict": "¿Es uno de los mejores en su género? Hoy lo sabremos.",
         "review": [
           "Introducción / Contexto",
-          "Civ VII es el último juego de la saga Civilization, desarrollado por Firaxis Games. Es ya un viejo conocido del género 4X de estrategia, en el que tendremos que gestionar una civilización pasando por tres eras diferentes.",
+          "Civ VII es el último juego de la saga Civilization, desarrollado por Firaxis Games. Es ya un viejo conocido del género 4X de estrategia, en el que tendremos que escoger un líder y una civilización y gestionarla a lo largo de tres eras diferentes.",
           "La saga Civ es conocida desde el Jurásico del mundo del PC y nos ha acompañado con entregas durante toda la vida. Por lo tanto, hoy veremos en qué se diferencia y en qué destaca esta séptima entrega.",
           "Innovación",
           "Aunque no lo parezca, al tratarse del séptimo título de la saga, el juego introduce diferentes novedades, como las transiciones entre eras o el hecho de poder cambiar de civilización.",
@@ -65,7 +65,7 @@ const GAMES = [
         "verdict": "Is it one of the best in its genre? Today we'll find out.",
         "review": [
           "Introduction / Context",
-          "Civ VII is the latest game in the Civilization series, developed by Firaxis Games. The series is a familiar face in the 4X strategy genre, in which we manage a civilization across three different ages.",
+          "Civ VII is the latest game in the Civilization series, developed by Firaxis Games. The series is a familiar face in the 4X strategy genre, in which we choose a leader and a civilization and manage that civilization across three different ages.",
           "The Civ series has been around since the Jurassic era of PC gaming and its installments have accompanied us throughout our lives. Today, we'll see what makes this seventh entry different and where it excels.",
           "Innovation",
           "Although it might not seem likely for the seventh game in the series, it introduces several new features, such as transitions between ages and the ability to change civilizations.",
