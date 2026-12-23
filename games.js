@@ -1,5 +1,96 @@
 const GAMES = [
   {
+    "id": "civilization-vii",
+    "title": "Sid Meier’s Civilization VII",
+    "year": 2025,
+    "developer": "Firaxis Games",
+    "publisher": "2K",
+    "playedOn": "PC",
+    "platforms": "PC · PlayStation 5 · PlayStation 4 · Xbox Series X|S · Xbox One · Nintendo Switch · Nintendo Switch 2",
+    "genres": [
+      "strategy"
+    ],
+    "aka": "civ 7 civ vii civilization estrategia 4x turn based strategy",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295660/header.jpg?t=1792718077",
+    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295660/header.jpg?t=1792718077",
+    "coverPosition": "center",
+    "photos": [
+      "https://cdn.prgloo.com/media/9bee6e86a6f0451c9b37a68946486772.png?width=1600",
+      "https://cdn.prgloo.com/media/665a299504a742c48337d081070cc4be.png?width=1600",
+      "https://cdn.prgloo.com/media/29b9dbaeea2e470b934b821bdea2c2d7.png?width=1600",
+      "https://cdn.prgloo.com/media/4bf8daa6277f439db114f4d0334a4dec.png?width=1600",
+      "https://cdn.prgloo.com/media/59a9e14076244d3bb971d7b8b6a9d1b7.png?width=1600"
+    ],
+    "metacritic": {
+      "platform": "PC",
+      "critic": 79,
+      "url": "https://www.metacritic.com/game/sid-meiers-civilization-vii/critic-reviews/?platform=pc"
+    },
+    "scores": {
+      "innovation": 7,
+      "graphics": 8.5,
+      "sound": 8.5,
+      "story": null,
+      "gameplay": 8.5
+    },
+    "text": {
+      "es": {
+        "verdict": "¿Es uno de los mejores en su género? Hoy lo sabremos.",
+        "review": [
+          "Introducción / Contexto",
+          "Civ VII es el último juego de la saga Civilization, desarrollado por Firaxis Games. Es ya un viejo conocido del género 4X de estrategia, en el que tendremos que gestionar una civilización pasando por tres eras diferentes.",
+          "La saga Civ es conocida desde el Jurásico del mundo del PC y nos ha acompañado con entregas durante toda la vida. Por lo tanto, hoy veremos en qué se diferencia y en qué destaca esta séptima entrega.",
+          "Innovación",
+          "Aunque no lo parezca, al tratarse del séptimo título de la saga, el juego introduce diferentes novedades, como las transiciones entre eras o el hecho de poder cambiar de civilización.",
+          "También se centra menos en la gestión de los barrios y añade a los generales, lo cual le da una divertida vuelta al juego, haciéndolo más directo y apostando un poco más por el combate.",
+          "No hay una grandísima innovación respecto al seis, pero sí la suficiente como para que el juego se sienta distinto a su entrega anterior.",
+          "Gráficos",
+          "Hay un avance importante con respecto a su anterior versión, la cual tenía un estilo más cercano a los dibujos animados. Si no te convence ese estilo gráfico, aquí se apuesta más por uno realista y la verdad es que le sienta bien.",
+          "Los modelos de las miniaturas son excelentes, así como el arte del juego.",
+          "Sonido",
+          "Los efectos sonoros cumplen. Cuenta con una banda sonora propia de gran calidad que, la verdad, le sienta muy bien, pero, al ser tan largas las partidas, se echa en falta un poco más de variedad.",
+          "Historia",
+          "Este juego no dispone de una historia como tal. Si conocéis la saga, ya sabréis que se trata de una experiencia de juego de mesa trasladada al PC y, como tal, lo que haremos será jugar una partida contra otros líderes mundiales.",
+          "Jugabilidad",
+          "A día de hoy, excelente. Tuvo problemas al inicio, pero ya están solucionados. Siempre vamos a querer jugar un turno más.",
+          "Es una fórmula de juego súper trabajada y se nota la experiencia de Firaxis a la hora de hacer este tipo de juegos. Es súper entretenido.",
+          "Conclusión",
+          "Te guste o no el género 4X, es un juego que, si no has probado anteriormente, deberías probar.",
+          "De hecho, esta saga sería lo primero que probaría dentro de su género, porque hay muchos juegos parecidos, pero este es mejor en todo.",
+          "Se te pasarán las horas volando y siempre, como se suele decir, querrás hacer un turno más.",
+          "Especialmente, os recomiendo jugarlo online."
+        ]
+      },
+      "en": {
+        "verdict": "Is it one of the best in its genre? Today we'll find out.",
+        "review": [
+          "Introduction / Context",
+          "Civ VII is the latest game in the Civilization series, developed by Firaxis Games. The series is a familiar face in the 4X strategy genre, in which we manage a civilization across three different ages.",
+          "The Civ series has been around since the Jurassic era of PC gaming and its installments have accompanied us throughout our lives. Today, we'll see what makes this seventh entry different and where it excels.",
+          "Innovation",
+          "Although it might not seem likely for the seventh game in the series, it introduces several new features, such as transitions between ages and the ability to change civilizations.",
+          "It also focuses less on district management and introduces generals, giving the game a fun twist, making it more direct and placing a little more emphasis on combat.",
+          "It is not a huge innovation over the sixth game, but it does enough to feel different from its predecessor.",
+          "Graphics",
+          "There is a significant improvement over the previous version, which had a more cartoon-like style. If that visual style did not appeal to you, this one opts for a more realistic approach, and it suits the game very well.",
+          "The miniature models are excellent, as is the game's artwork.",
+          "Sound",
+          "The sound effects do their job. The game has a high-quality original soundtrack that suits it very well, although given how long matches can be, a little more variety would be welcome.",
+          "Story",
+          "This game has no story as such. If you know the series, you'll already know that it is a board-game experience brought to PC, in which we play a match against other world leaders.",
+          "Gameplay",
+          "As it stands today, excellent. It had problems at launch, but those have been fixed. We will always want to play one more turn.",
+          "It is an exceptionally well-developed formula, and Firaxis's experience in making this kind of game shows. It is very entertaining.",
+          "Conclusion",
+          "Whether or not you enjoy the 4X genre, this is a game you should try if you haven't before.",
+          "In fact, this series would be the first I would try in its genre, because there are many similar games, but this one does everything better.",
+          "The hours will fly by, and, as the saying goes, you'll always want to play one more turn.",
+          "I especially recommend playing online."
+        ]
+      }
+    }
+  },
+  {
     "id": "mixtape",
     "title": "Mixtape",
     "year": 2026,
