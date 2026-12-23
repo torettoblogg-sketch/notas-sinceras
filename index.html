@@ -488,7 +488,7 @@
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const games = GAMES.filter(entry => entry && entry.id === "saros" && entry.title && entry.text).slice(0, 1);
+        const games = GAMES.filter(entry => entry && entry.id === "mixtape" && entry.title && entry.text).slice(0, 1);
         if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
         const title = el("h2", "cg-feature-section-title", english ? "Featured review" : "Análisis destacado");
@@ -498,7 +498,7 @@
         games.forEach((game, index) => {
         const copy = copyOf(game);
         const grid = el("article", "cg-feature-grid");
-        const images = [game.id === "saros" ? "https://blog.de.playstation.com/uploads/sites/13/2025/12/f7cfee26aa838081d2204da7d93c0789513a80c6.png" : game.image, game.image, ...(Array.isArray(game.photos) ? game.photos : [])]
+        const images = [game.image, ...(Array.isArray(game.photos) ? game.photos : [])]
           .filter(src => typeof src === "string" && src.trim()).filter((src, i, all) => all.indexOf(src) === i);
         if (images.length) {
           const visual = el("div", "cg-feature-visual");
