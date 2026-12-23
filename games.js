@@ -12,7 +12,7 @@ const GAMES = [
     ],
     "aka": "civ 7 civ vii civilization estrategia 4x turn based strategy",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295660/header.jpg?t=1792718077",
-    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295660/header.jpg?t=1792718077",
+    "listImage": "https://images.ctfassets.net/wn7ipiv9ue5v/GTjbVQ7P80hn7y54B50bJ/acb0002d73dcbbeb1e1295de44c3f244/D2C-600x850.jpg",
     "coverPosition": "center",
     "photos": [
       "https://cdn.prgloo.com/media/9bee6e86a6f0451c9b37a68946486772.png?width=1600",
