@@ -103,8 +103,8 @@ const GAMES = [
       "indie"
     ],
     "aka": "mixtape beethoven dinosaur annapurna aventura narrativa music indie",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/95bbf1097b6f66f39b56f6388250c97a2f43b59e/header.jpg?t=1795123278",
-    "listImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/95bbf1097b6f66f39b56f6388250c97a2f43b59e/header.jpg?t=1795123278",
+    "image": "https://cdn.sanity.io/images/ahd04aec/production/23e4c41aee703af605311944caa33d9e270cfdc4-1000x1500.jpg?w=1200",
+    "listImage": "https://cdn.sanity.io/images/ahd04aec/production/23e4c41aee703af605311944caa33d9e270cfdc4-1000x1500.jpg?w=1200",
     "coverPosition": "center",
     "photos": [
       "https://cdn.sanity.io/images/ahd04aec/production/24acc55682b75be77cb5f4bfef6502fbafd66f10-3840x2160.png?auto=format&fit=max&w=1600",
