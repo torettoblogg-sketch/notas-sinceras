@@ -21,6 +21,7 @@ const GAMES = [
       "https://cdn.prgloo.com/media/4bf8daa6277f439db114f4d0334a4dec.png?width=1600",
       "https://cdn.prgloo.com/media/59a9e14076244d3bb971d7b8b6a9d1b7.png?width=1600"
     ],
+    "trailer": "https://www.youtube.com/watch?v=MGOdJMNN2b0",
     "metacritic": {
       "platform": "PC",
       "critic": 79,
