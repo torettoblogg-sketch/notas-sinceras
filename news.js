@@ -3,7 +3,10 @@ const NEWS = [
   {
     "id": "criticgaming-sorteo-eneba-2026",
     "trailer": "UuZUFOLzDj4",
-    "trailerTitle": {"es":"Vídeo del concurso","en":"Giveaway video"},
+    "trailerTitle": {
+      "es": "Vídeo del concurso",
+      "en": "Giveaway video"
+    },
     "date": "2026-12-14",
     "image": "https://criticgaming.com/concurso-navidad.webp",
     "imageInline": "data:image/webp;base64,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",
@@ -31,244 +34,196 @@ const NEWS = [
     }
   },
   {
-    "id": "tomb-raider-atlantis-catalyst-narrative",
-    "date": "2026-12-22",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1797006732",
+    "id": "silksong-steelslayer",
+    "date": "2026-12-23",
+    "image": "https://i.ytimg.com/vi/CEJm5_Rj8VY/hqdefault.jpg",
     "source": {
-      "name": "Amazon Game Studios · 10/12/2026",
-      "url": "https://www.playtombraider.com/es-es/news/articles/narrative-layer"
+      "name": "Team Cherry · 22/12",
+      "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
     },
     "text": {
       "es": {
-        "title": "Tomb Raider: Legacy of Atlantis conectará con Catalyst",
+        "title": "Silksong anuncia su segunda expansión gratuita",
         "body": [
-          "Amazon Game Studios explicó el 10 de diciembre que la aventura incorporará una trama en el presente protagonizada por Lara y Shivani Dhanraj, que enlazará con Catalyst. Xbox Wire sitúa su lanzamiento el 12 de febrero de 2027."
+          "Team Cherry prepara Steelslayer para 2027, con nuevos jefes, herramientas y música. Será gratuita para todos los jugadores."
         ]
       },
       "en": {
-        "title": "Tomb Raider: Legacy of Atlantis will connect to Catalyst",
+        "title": "Silksong announces its second free expansion",
         "body": [
-          "On December 10, Amazon Game Studios explained that a present-day storyline featuring Lara and Shivani Dhanraj will connect the adventure to Catalyst. Xbox Wire lists February 12, 2027 as its release date."
+          "Team Cherry is preparing Steelslayer for 2027, with new bosses, tools and music. It will be free for all players."
         ]
       }
     },
-    "editionSize": 10
+    "editionSize": 8
   },
   {
-    "id": "kotor-remake-expanded-lore-december",
-    "date": "2026-12-22",
-    "image": "https://lumiere-a.akamaihd.net/v1/images/star-wars-knights-of-the-old-republic-remake-announceme_8a09ce07.jpeg?region=0%2C0%2C1600%2C900",
+    "id": "lords-three-million",
+    "date": "2026-12-23",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1501750/header.jpg",
     "source": {
-      "name": "3DJuegos · 21/12/2026",
-      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/fans-star-wars-kotor-llevan-20-anos-imaginando-cosas-que-nunca-existieron-juego-remake-hara-realidad-algunas-ellas"
+      "name": "Noisy Pixel · 22/12",
+      "url": "https://noisypixel.net/lords-of-the-fallen-three-million-sales-nine-million-players/"
     },
     "text": {
       "es": {
-        "title": "Star Wars KOTOR Remake ampliará la historia original",
+        "title": "Lords of the Fallen supera los tres millones de copias",
         "body": [
-          "Según 3DJuegos el 21 de diciembre, Saber Interactive incorporará detalles inspirados en la tradición de la saga y en su comunidad. El protagonista tendrá voz, pero el equipo pretende respetar la historia y los personajes originales. No hay fecha de lanzamiento confirmada."
+          "CI Games anunció el 22 de diciembre más de tres millones de ventas y nueve millones de jugadores. La secuela está prevista para el 29 de abril de 2027."
         ]
       },
       "en": {
-        "title": "Star Wars KOTOR Remake will expand the original story",
+        "title": "Lords of the Fallen surpasses three million sales",
         "body": [
-          "As reported by 3DJuegos on December 21, Saber Interactive will add details inspired by the series and its community. The protagonist will be voiced, while the team intends to preserve the original story and characters. No release date is confirmed."
+          "CI Games announced over three million sales and nine million players on December 22. The sequel is scheduled for April 29, 2027."
         ]
       }
     },
-    "editionSize": 10
+    "editionSize": 8
   },
   {
-    "id": "mass-effect-universe-prototype-december",
-    "date": "2026-12-22",
-    "image": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A261%2Ccw%3A1352%2Cch%3A1014%2Cq%3A80%2Cw%3A1352/fVKCs8Gqn6oaN5Y3WLoLgn.jpg",
+    "id": "requiem-echoes-steam",
+    "date": "2026-12-23",
+    "image": "https://i.ytimg.com/vi/vaRgPK7ZuRs/hqdefault.jpg",
     "source": {
-      "name": "PC Gamer · 21/12/2026",
-      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/"
+      "name": "Steam / Capcom",
+      "url": "https://store.steampowered.com/app/5857750/Resident_Evil_Requiem_Echoes_of_Spencer/"
     },
     "text": {
       "es": {
-        "title": "Aparecen vídeos del Mass Effect cancelado",
+        "title": "Resident Evil Requiem: Echoes of Spencer abre reservas en Steam",
         "body": [
-          "PC Gamer informó el 21 de diciembre de que un antiguo animador compartió dos vídeos de un prototipo con una habilidad biótica que combinaba teletransporte, daño de área y aturdimiento. El material es experimental y no implica que se haya reanudado el desarrollo."
+          "La ficha estadounidense muestra un precio de 9,99 dólares. Capcom anuncia el 19 de marzo de 2027 en su tráiler, mientras Steam muestra el día 18. El precio español no se ha comprobado."
         ]
       },
       "en": {
-        "title": "Canceled Mass Effect prototype footage surfaces",
+        "title": "Resident Evil Requiem: Echoes of Spencer preorders on Steam",
         "body": [
-          "On December 21, PC Gamer reported that a former animator shared two prototype clips featuring a biotic ability combining teleportation, area damage and stunning. The footage is experimental and does not indicate that development has resumed."
+          "The US listing shows a $9.99 price. Capcom announces March 19, 2027 in its trailer, while Steam displays March 18. Spanish pricing has not been verified."
         ]
       }
     },
-    "editionSize": 10
+    "editionSize": 8
   },
   {
-    "id": "bungie-destiny-future-2027-december",
-    "date": "2026-12-22",
-    "image": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi.jpg",
+    "id": "nintendo-playstation-files",
+    "date": "2026-12-23",
+    "image": "",
     "source": {
-      "name": "TweakTown · 21/12/2026",
-      "url": "https://www.tweaktown.com/news/115403/bungie-hints-at-destinys-future-beyond-destiny-2-says-work-begins-in-2027/index.html"
+      "name": "Notebookcheck · 23/12",
+      "url": "https://www.notebookcheck.net/The-Nintendo-PlayStation-s-SDK-and-BIOS-may-finally-be-preserved-after-a-surprise-hard-drive-discovery.1486888.0.html"
     },
     "text": {
       "es": {
-        "title": "Bungie prepara el futuro de Destiny",
+        "title": "Posible hallazgo histórico de archivos de Nintendo PlayStation",
         "body": [
-          "Bungie plantea recuperar contenidos de Destiny 2 en 2027 mientras trabaja en el futuro de la franquicia, según informó TweakTown el 21 de diciembre. El estudio prevé una comunicación importante en febrero; por ahora no ha anunciado una secuela."
+          "Josh Fairhurst afirma que unas copias de seguridad contienen una BIOS, un SDK y código de juegos del prototipo. Notebookcheck advierte que todavía falta autenticar los archivos de forma independiente."
         ]
       },
       "en": {
-        "title": "Bungie prepares Destiny's future",
+        "title": "Potential historic Nintendo PlayStation files discovery",
         "body": [
-          "Bungie plans to restore Destiny 2 content in 2027 while working on the franchise's future, according to TweakTown's December 21 report. The studio expects a major communication in February; no sequel has been announced."
+          "Josh Fairhurst claims backups contain a BIOS, SDK and game code for the prototype. Notebookcheck notes that independent authentication is still pending."
         ]
       }
     },
-    "editionSize": 10
+    "editionSize": 8
   },
   {
-    "id": "alundra-steam-matrix-statement",
-    "date": "2026-12-22",
-    "image": "https://bdjogos.com.br/capas/08102017013406-alundra-playstation-cover.jpg",
+    "id": "13z-january-release",
+    "date": "2026-12-23",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2348250/header.jpg",
     "source": {
-      "name": "Matrix Corporation · 21/12/2026",
-      "url": "https://www.matrixsoft.co.jp/"
+      "name": "JF Games PR / Steam",
+      "url": "https://store.steampowered.com/app/2348250/13Z_The_Zodiac_Trials/"
     },
     "text": {
       "es": {
-        "title": "Matrix se desvincula de la versión de Alundra para Steam",
+        "title": "13Z: The Zodiac Trials llegará el 14 de enero",
         "body": [
-          "El 21 de diciembre Matrix Corporation comunicó que no ha participado en la versión para Steam del clásico de PlayStation de 1997 y que ha trasladado el asunto a Sony. La autorización del lanzamiento no está acreditada; no se ha confirmado una demanda."
+          "El comunicado recibido por CriticGaming confirma el lanzamiento del roguelike de acción el 14 de enero de 2027. Ofrece cooperativo en línea para cuatro jugadores y demo en Steam y PS5."
         ]
       },
       "en": {
-        "title": "Matrix distances itself from Alundra's Steam version",
+        "title": "13Z: The Zodiac Trials launches January 14",
         "body": [
-          "On December 21, Matrix Corporation said it was not involved in the Steam version of the 1997 PlayStation classic and had referred the matter to Sony. Authorization for the release has not been established; no lawsuit has been confirmed."
+          "A press release received by CriticGaming confirms the action roguelike launches January 14, 2027. It offers four-player online co-op and demos on Steam and PS5."
         ]
       }
     },
-    "editionSize": 10
+    "editionSize": 8
   },
   {
-    "id": "playstation-physical-christmas-post",
-    "date": "2026-12-22",
-    "image": "https://ocdn.eu/pulscms/MDA_/bd43b18f322b47c030d7342dfc3fe8d5.jpg",
+    "id": "warhounds-xbox",
+    "date": "2026-12-23",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3929470/header.jpg",
     "source": {
-      "name": "Tom's Hardware · 21/12/2026",
-      "url": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively"
+      "name": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
     },
     "text": {
       "es": {
-        "title": "PlayStation retira un mensaje navideño sobre juegos físicos",
+        "title": "Warhounds llega a Xbox Series y Microsoft Store",
         "body": [
-          "PlayStation Alemania eliminó una publicación que recordaba los regalos de videojuegos físicos tras recibir críticas, según Tom's Hardware el 21 de diciembre. Sony anunció en julio que dejará de fabricar discos de nuevos juegos a partir de enero de 2028."
+          "Xbox Wire fecha el estreno para el 23 de diciembre. El título táctico por turnos ya estaba disponible en Steam desde agosto de 2026."
         ]
       },
       "en": {
-        "title": "PlayStation removes Christmas post about physical games",
+        "title": "Warhounds arrives on Xbox Series and Microsoft Store",
         "body": [
-          "PlayStation Germany removed a post celebrating physical video game gifts following criticism, Tom's Hardware reported on December 21. Sony announced in July that production of discs for new games will end from January 2028."
+          "Xbox Wire lists December 23 as the release date. The turn-based tactics game has been available on Steam since August 2026."
         ]
       }
     },
-    "editionSize": 10
+    "editionSize": 8
   },
   {
-    "id": "pragmata-cup-noodles-free-dlc",
-    "date": "2026-12-22",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3357650/header.jpg",
+    "id": "infernal-reaper-xbox",
+    "date": "2026-12-23",
+    "image": "",
     "source": {
-      "name": "AUTOMATON West · 22/12/2026",
-      "url": "https://automaton-media.com/en/news/pragmata-gets-free-cup-noodles-costume-dlc-nissin-apologizes-to-fans-for-turning-dianas-head-into-mystery-meat/"
+      "name": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
     },
     "text": {
       "es": {
-        "title": "Pragmata recibe un DLC gratuito de Cup Noodles",
+        "title": "Infernal Reaper se estrena en Xbox y Windows",
         "body": [
-          "Capcom ha lanzado el 22 de diciembre una colaboración con Nissin que incorpora dos variantes de atuendo para Hugh y dos para Diana. El contenido cosmético está disponible gratuitamente en todas las plataformas."
+          "El calendario oficial de Xbox sitúa hoy el lanzamiento de este plataformas de acción pixel art con combates de guadaña y mazmorras."
         ]
       },
       "en": {
-        "title": "Pragmata receives free Cup Noodles DLC",
+        "title": "Infernal Reaper launches on Xbox and Windows",
         "body": [
-          "On December 22, Capcom launched a collaboration with Nissin featuring two outfit variants each for Hugh and Diana. The cosmetic content is available free on all platforms."
+          "The official Xbox schedule lists today's launch of this pixel-art action platformer featuring scythe combat and dungeons."
         ]
       }
     },
-    "editionSize": 10
+    "editionSize": 8
   },
   {
-    "id": "sony-tariff-lawsuit-december",
-    "date": "2026-12-22",
-    "image": "https://media.cdn.kaufland.de/product-images/original/ff0d9862e4204af0c99dba944544f599.jpg",
+    "id": "merge-match-march-xbox",
+    "date": "2026-12-23",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3764410/header.jpg",
     "source": {
-      "name": "3DJuegos · 21/12/2026",
-      "url": "https://www.3djuegos.com/ps5/noticias/playstation-se-anota-victoria-tribunales-batalla-jugadores-juez-se-pone-lado-sony"
+      "name": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
     },
     "text": {
       "es": {
-        "title": "Sony obtiene una resolución favorable en el litigio por los precios",
+        "title": "Merge Match March amplía su disponibilidad a Xbox",
         "body": [
-          "3DJuegos informó el 21 de diciembre de que un juez estadounidense cuestionó los argumentos de los demandantes sobre el perjuicio económico derivado de precios más altos. El procedimiento no ha terminado: los demandantes disponen de 45 días para reformular sus argumentos."
+          "El RPG de puzles y estrategia llega hoy a Xbox y Windows mediante Xbox Play Anywhere. Ya estaba disponible en Steam y Switch desde octubre de 2025."
         ]
       },
       "en": {
-        "title": "Sony receives favorable ruling in pricing dispute",
+        "title": "Merge Match March expands to Xbox",
         "body": [
-          "On December 21, 3DJuegos reported that a US judge questioned the plaintiffs' arguments about financial harm from higher prices. The proceedings are not over: the plaintiffs have 45 days to revise their arguments."
+          "The puzzle strategy RPG arrives today on Xbox and Windows via Xbox Play Anywhere. It was already available on Steam and Switch since October 2025."
         ]
       }
     },
-    "editionSize": 10
-  },
-  {
-    "id": "metacritic-worst-games-2026",
-    "date": "2026-12-22",
-    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0221/7062b1d83aca95c8d1d3f3fc0e663d36517864e2ac2ddbac.png",
-    "source": {
-      "name": "Nintendo Life · 22/12/2026",
-      "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026"
-    },
-    "text": {
-      "es": {
-        "title": "Metacritic revela los juegos peor valorados de 2026",
-        "body": [
-          "Nintendo Life recoge el 22 de diciembre la clasificación anual de Metacritic. Code Violet y Agefield High: Rock the School comparten la puntuación más baja, 29 sobre 100. La lista exige al menos cuatro críticas profesionales."
-        ]
-      },
-      "en": {
-        "title": "Metacritic reveals 2026's lowest-rated games",
-        "body": [
-          "On December 22, Nintendo Life covered Metacritic's annual ranking. Code Violet and Agefield High: Rock the School share the lowest score of 29 out of 100. The list requires at least four professional reviews."
-        ]
-      }
-    },
-    "editionSize": 10
-  },
-  {
-    "id": "rgg-yokoyama-apology-december",
-    "date": "2026-12-22",
-    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202007/0917/fid2e7IysrUvFqmppIxi48GT.png",
-    "source": {
-      "name": "Game Informer · 21/12/2026",
-      "url": "https://gameinformer.com/2026/12/21/update-im-truly-sorry-says-rgg-studio-head-in-response-to-backlash-at-recent-comments"
-    },
-    "text": {
-      "es": {
-        "title": "El responsable de Yakuza se disculpa por sus declaraciones",
-        "body": [
-          "Game Informer recogió el 21 de diciembre la disculpa de Masayoshi Yokoyama, responsable de RGG Studio, después de que sus comentarios sobre las jugadoras de Yakuza y Like a Dragon recibieran críticas."
-        ]
-      },
-      "en": {
-        "title": "Yakuza studio head apologizes for his remarks",
-        "body": [
-          "On December 21, Game Informer reported RGG Studio head Masayoshi Yokoyama's apology following criticism of his comments about female Yakuza and Like a Dragon players."
-        ]
-      }
-    },
-    "editionSize": 10
+    "editionSize": 8
   },
   {
     "id": "gta-vi-ken-levine-immersion",
