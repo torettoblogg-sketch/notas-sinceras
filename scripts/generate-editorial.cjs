@@ -61,12 +61,33 @@ function cgScoreTier(score) { const shown=Number(score.toFixed(2)); return shown
   return css+'<div class="review-directory"><h1>'+esc(title)+'</h1><p class="directory-intro">'+words.intro+'</p>'+controls+'<p class="directory-count" id="directory-count" aria-live="polite">'+data.length+' '+words.count+'</p><p id="directory-empty" hidden>'+words.empty+'</p><ul class="directory-list" id="directory-list">'+rows+'</ul></div>'+script;
  }
 
+
+ // Rankings use only the platform actually reviewed and the existing editorial score.
+ const platformKey=g=>{const p=String(g.playedOn||"").toLowerCase().trim();if(/^(pc|windows|steam)(?:\b|$)/.test(p))return "pc";if(/\b(?:ps5|playstation 5)\b/.test(p))return "ps5";if(/\bswitch\s*2\b/.test(p))return "switch-2";return "";};
+ const rankSpecs=[
+  {id:"mejores-juegos-pc",es:"Mejores juegos de PC",en:"Best PC games",filter:g=>platformKey(g)==="pc"},
+  {id:"mejores-juegos-ps5",es:"Mejores juegos de PS5",en:"Best PS5 games",filter:g=>platformKey(g)==="ps5"},
+  {id:"mejores-juegos-switch-2",es:"Mejores juegos de Nintendo Switch 2",en:"Best Nintendo Switch 2 games",filter:g=>platformKey(g)==="switch-2"},
+  {id:"mejores-juegos-2026",es:"Mejores videojuegos de 2026",en:"Best video games of 2026",filter:g=>Number(g.year)===2026}
+ ];
+ const ranked=spec=>games.filter(g=>spec.filter(g)&&rating(g)!==null&&Array.isArray(g.text?.es?.review)&&g.text.es.review.length).sort((a,b)=>rating(b)-rating(a)||a.title.localeCompare(b.title));
+ const rankNav=l=>'<section aria-label="'+(l==="en"?"Game rankings":"Rankings de videojuegos")+'"><h2>'+(l==="en"?"Our game rankings":"Nuestros rankings de videojuegos")+'</h2><ul>'+rankSpecs.filter(s=>ranked(s).length>=3).map(s=>'<li><a href="'+route(l,"analisis",s.id)+'">'+esc(s[l])+'</a></li>').join("")+'</ul></section>';
+ function rankingPage(l,spec){
+  const en=l==="en",data=ranked(spec),title=spec[l],desc=en?"Explore our independent ranking of reviewed games, ordered by CriticGaming’s editorial scores. Read the full reviews and compare scores.":"Consulta nuestro ranking independiente de videojuegos analizados, ordenados por las notas de CriticGaming. Lee los análisis completos y compara puntuaciones.";
+  const intro=en?"Only games reviewed by CriticGaming are included. Platform rankings use the system actually reviewed; the 2026 ranking uses the year recorded in our catalogue for the reviewed edition. The list is updated as new reviews are published.":"Solo incluimos videojuegos analizados por CriticGaming. Los rankings por plataforma utilizan el sistema realmente analizado; el ranking de 2026 utiliza el año de la edición analizada que consta en nuestro catálogo. La lista se actualiza al publicar nuevos análisis.";
+  const methodology=en?"The final score is the arithmetic mean of the scored review categories. Unscored categories are excluded; equal scores are listed alphabetically.":"La nota final es la media aritmética de los apartados puntuados. Los apartados sin nota no se incluyen; los empates se ordenan alfabéticamente.";
+  const body='<article><h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p><p>'+esc(methodology)+'</p><p>'+data.length+' '+(en?"reviewed games":"juegos analizados")+'</p><ol>'+data.map(g=>'<li style="margin:1rem 0"><h2 style="font-size:1.25rem"><a href="'+route(l,"analisis",g.id)+'">'+esc(g.title)+'</a> · '+num(rating(g),l)+'/10</h2><p>'+esc([g.playedOn,g.year].filter(Boolean).join(" · "))+'</p>'+((g.text[l]||g.text.es).verdict?'<p>'+esc((g.text[l]||g.text.es).verdict)+'</p>':'')+'<p><a href="'+route(l,"analisis",g.id)+'">'+(en?"Read the full review":"Leer análisis completo")+'</a></p></li>').join("")+'</ol></article>'+rankNav(l);
+  const ld={"@context":"https://schema.org","@type":"ItemList",name:title,numberOfItems:data.length,itemListOrder:"https://schema.org/ItemListOrderDescending",itemListElement:data.map((g,i)=>({"@type":"ListItem",position:i+1,url:origin+route(l,"analisis",g.id),name:g.title}))};
+  put(l,"analisis",spec.id,title,desc,body,ld);
+ }
+
  for(const data of [games,previews]){if(new Set(data.map(x=>x.id)).size!==data.length||data.some(x=>!/^[a-z0-9-]+$/.test(x.id)))throw Error("Invalid or duplicate editorial ID")}
  for(const l of langs){const en=l==="en";
+  for(const spec of rankSpecs){if(games.some(g=>g.id===spec.id))throw Error("Ranking ID collision");if(ranked(spec).length>=3)rankingPage(l,spec); }
   for(const [kind,data] of [["analisis",games],["previews",previews]]){
    const listTitle=kind==="analisis"?(en?"Video game reviews":"Análisis de videojuegos"):(en?"Video game previews":"Previews de videojuegos");
    const links=data.map(x=>`<li style="margin:.85rem 0"><a href="${route(l,kind,x.id)}">${esc(kind==="analisis"?x.title:(x.text[l]||x.text.es).title)}</a>${kind==="analisis"&&rating(x)!==null?` · ${num(rating(x),l)}/10`:""}</li>`).join("");
-   put(l,kind,"",listTitle,listTitle+" · CriticGaming",kind==="analisis"?reviewDirectory(l,data,listTitle):previewDirectory(l,data,listTitle));
+   put(l,kind,"",listTitle,listTitle+" · CriticGaming",kind==="analisis"?reviewDirectory(l,data,listTitle)+rankNav(l):previewDirectory(l,data,listTitle));
    for(const x of data){const copy=x.text[l]||x.text.es;if(!copy)throw Error("Missing editorial text "+x.id);const isReview=kind==="analisis",title=isReview?`${x.title} — ${en?"Review":"Análisis"}${x.playedOn?` ${en?"on":"en"} ${x.playedOn}`:""}`:copy.title, p=route(l,kind,x.id), head=`<nav aria-label="${en?"Breadcrumb":"Ruta de navegación"}"><p><a href="${prefix(l,kind)}">${esc(listTitle)}</a> › <span aria-current="page">${esc(title)}</span></p></nav><article><h1 style="font-size:clamp(2rem,5vw,3rem);line-height:1.12">${esc(title)}</h1>`, desc=isReview?`${title}. ${copy.verdict||copy.review?.[0]||""}`:(copy.body?.[0]||title);
     let body=head, ld;
     if(isReview){const r=rating(x);body+=`<p class="review-kicker">${esc(x.developer)} · ${esc(x.year)} · ${esc(x.platforms)}</p>${x.playedOn?`<p class="review-kicker">${en?"Reviewed on":"Analizado en"} ${esc(x.playedOn)}</p>`:""}${reviewCover(x)}${copy.verdict?`<p class="review-verdict">${esc(copy.verdict)}</p>`:""}${r!==null?`<p class="review-score">${num(r,l)}/10</p><p class="cg-score-verdict">${esc(cgScoreLabels[l][cgScoreTier(r)])}</p>`:""}<ul class="breakdown">${params.map((k,i)=>Number.isFinite(x.scores?.[k])||x.unscored?.includes(k)?`<li class="breakdown-row"><span>${labels[l][i]}</span><span>${Number.isFinite(x.scores?.[k])?num(x.scores[k],l):"—"}</span></li>`:"").join("")}</ul>`;
@@ -79,7 +100,9 @@ function cgScoreTier(score) { const shown=Number(score.toFixed(2)); return shown
     const {"@context":context,...entity}=ld;
     if(isReview&&rInvalid(entity))throw Error("Invalid review rating "+x.id);
     if(isReview){const tags=new Set(x.genres||[]);const related=games.filter(g=>g.id!==x.id).map(g=>({g,score:(g.genres||[]).filter(t=>tags.has(t)).length*3+(x.playedOn&&g.playedOn===x.playedOn?1:0)})).filter(v=>v.score>0).sort((a,b)=>b.score-a.score).slice(0,4);if(related.length)body+=`<section aria-label="${en?"Related reviews":"Análisis relacionados"}"><h2>${en?"Related reviews":"Análisis relacionados"}</h2><ul>${related.map(({g})=>`<li><a href="${route(l,"analisis",g.id)}">${esc(g.title)}${g.playedOn?` — ${esc(g.playedOn)}`:""}</a></li>`).join("")}</ul></section>`;}
-    put(l,kind,x.id,title,description(desc),body+"</article>"+`<section id="cg-article-comments" data-article-key="${kind}/${esc(x.id)}" aria-label="${en?"Comments":"Comentarios"}"></section><script defer src="/article-comments.js?v=1"></script>`,{"@context":context,"@graph":[entity,breadcrumb]},x.image,isReview?null:x.date);
+    const seoTitle=isReview?`${x.title}${x.playedOn?` (${x.playedOn})`:""}: ${en?"review and score":"análisis y nota"}`:title;
+     const seoDesc=isReview?description(`${en?"Independent review":"Análisis independiente"}: ${x.title}${x.playedOn?` (${x.playedOn})`:""}${rating(x)!==null?` · ${en?"Score":"Nota"} ${num(rating(x),l)}/10`:""}. ${copy.verdict||copy.review?.[0]||""}`):description(desc);
+     put(l,kind,x.id,seoTitle,seoDesc,body+"</article>"+(isReview?rankNav(l):"")+`<section id="cg-article-comments" data-article-key="${kind}/${esc(x.id)}" aria-label="${en?"Comments":"Comentarios"}"></section><script defer src="/article-comments.js?v=1"></script>`,{"@context":context,"@graph":[entity,breadcrumb]},x.image,isReview?null:x.date);
    }
   }
  }
