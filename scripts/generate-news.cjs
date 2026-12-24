@@ -57,7 +57,23 @@ function generate(data) {
       const body=`<article><p class="news-date"><time datetime="${esc(x.date)}">${esc(x.date)}</time></p><h1 style="font-size:clamp(2rem,5vw,3rem);line-height:1.12">${esc(copy.title)}</h1><p class="news-date">${lang==="es"?"Por":"By"} <a rel="author" href="${about(lang)}">${lang==="es"?"Redacción de CriticGaming":"CriticGaming editorial team"}</a></p>${photo}${contestVideo}<div class="news-body">${copy.body.map(t=>`<p>${esc(t)}</p>`).join("")}</div>${x.source?.name?`<p class="news-source">${lang==="es"?"Fuente":"Source"}: ${source?`<a href="${esc(source)}" rel="noopener noreferrer">${esc(x.source.name)}</a>`:esc(x.source.name)}</p>`:""}</article>${`<section id="cg-article-comments" data-article-key="noticias/${esc(x.id)}" aria-label="${lang==="es"?"Comentarios":"Comments"}"></section><script defer src="/article-comments.js?v=1"></script>`}`;
       const ld={"@context":"https://schema.org","@type":"NewsArticle",headline:copy.title,datePublished:x.date,inLanguage:lang,mainEntityOfPage:origin+p,author:{"@type":"Organization",name:lang==="es"?"Redacción de CriticGaming":"CriticGaming editorial team",url:origin+about(lang)},publisher:{"@type":"Organization",name:"CriticGaming",url:origin,logo:{"@type":"ImageObject",url:origin+"/favicon.webp"}},...(img?{image:[img]}:{})};
       const meta=`<meta property="og:type" content="article">${img?`<meta property="og:image" content="${esc(img)}">`:""}<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,"\\u003c")}</script>`;
-      files[p.slice(1)+"index.html"]=shell(lang,copy.title,desc,p,alt,body,meta);
+      // Search metadata clarifies actual article facts; editorial headlines remain unchanged.
+      const searchMetadata={
+        "steam-winter-sale-2026":{
+          es:{title:"Rebajas de invierno de Steam 2026: fechas y hora de finalización",desc:"Las rebajas de invierno de Steam comenzaron el 17 de diciembre y terminan el 4 de enero de 2027 a las 19:00 en España peninsular."},
+          en:{title:"Steam Winter Sale 2026: dates and end time",desc:"The Steam Winter Sale began on December 17 and ends January 4, 2027 at 10 a.m. Pacific. Browse Valve’s discounts directly on Steam."}
+        },
+        "hooded-horse-strategy-collaboration":{
+          es:{title:"Hooded Horse, editora de Manor Lords, defiende la colaboración en estrategia",desc:"La editora de Manor Lords explica por qué el éxito de otros juegos de estrategia puede beneficiar a todo el género."},
+          en:{title:"Hooded Horse: Manor Lords publisher on strategy game collaboration",desc:"The Manor Lords publisher explains how successful strategy games can attract new players and benefit other studios."}
+        },
+        "epic-1000xresist-december-19":{
+          es:{title:"1000xRESIST en Epic Games Store: regalo del 19 al 20 de diciembre de 2026",desc:"La promoción navideña de 1000xRESIST finalizaba el 20 de diciembre de 2026 a las 17:00 en España peninsular."},
+          en:{title:"1000xRESIST Epic Games Store giveaway: December 19–20, 2026",desc:"The 1000xRESIST holiday giveaway ended on December 20, 2026 at 16:00 UTC. See the original announcement."}
+        }
+      };
+      const seo=searchMetadata[x.id]?.[lang];
+      files[p.slice(1)+"index.html"]=shell(lang,seo?.title||copy.title,seo?.desc||desc,p,alt,body,meta);
       urls.push({url:origin+p,lastmod:x.date});
       if(x.date>=yesterday&&x.date<=today&&!/sorteo|giveaway|concurso/i.test(x.id))newsEntries.push(`  <url><loc>${esc(origin+p)}</loc><news:news><news:publication><news:name>CriticGaming</news:name><news:language>${lang}</news:language></news:publication><news:publication_date>${esc(x.date)}</news:publication_date><news:title>${esc(copy.title)}</news:title></news:news></url>`);
     }
