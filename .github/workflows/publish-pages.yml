@@ -42,6 +42,86 @@ jobs:
           test -s _site/en/analisis/index.html
           test -s _site/previews/index.html
           test -s _site/en/previews/index.html
+      - name: Auditar indexación técnica y versiones de idioma
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from html.parser import HTMLParser
+          import xml.etree.ElementTree as ET
+          from collections import Counter
+
+          class Head(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.canonicals, self.alternates, self.robots = [], {}, []
+                  self.lang, self.redirect = "", False
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "html":
+                      self.lang = a.get("lang", "")
+                  if tag == "link":
+                      rel = a.get("rel", "").lower().split()
+                      if "canonical" in rel:
+                          self.canonicals.append(a.get("href", ""))
+                      if "alternate" in rel and a.get("hreflang"):
+                          self.alternates[a["hreflang"].lower()] = a.get("href", "")
+                  if tag == "meta":
+                      if a.get("name", "").lower() == "robots":
+                          self.robots.append(a.get("content", "").lower())
+                      if a.get("http-equiv", "").lower() == "refresh":
+                          self.redirect = True
+              handle_startendtag = handle_starttag
+
+          base = Path("_site")
+          origin = "https://criticgaming.com"
+          urls = [e.text.strip() for e in ET.parse(base / "sitemap.xml").getroot().findall("{*}url/{*}loc") if e.text]
+          issues, pages = [], {}
+          if not urls:
+              issues.append("Sitemap vacío")
+          for u, count in Counter(urls).items():
+              if count > 1:
+                  issues.append(f"URL repetida: {u}")
+          for u in dict.fromkeys(urls):
+              p = urlsplit(u)
+              if p.scheme != "https" or p.netloc != "criticgaming.com" or p.query or p.fragment or not p.path.endswith("/") or ".." in p.path.split("/"):
+                  issues.append(f"URL no canónica en sitemap: {u}")
+                  continue
+              f = base / p.path.lstrip("/") / "index.html"
+              if not f.is_file():
+                  issues.append(f"Archivo no encontrado: {u}")
+                  continue
+              h = Head()
+              h.feed(f.read_text(encoding="utf-8"))
+              pages[u] = h
+              if h.canonicals != [u]:
+                  issues.append(f"Canónica incorrecta: {u}: {h.canonicals}")
+              if h.redirect or any("noindex" in r or "none" in r.split(",") for r in h.robots):
+                  issues.append(f"Redirección o noindex en sitemap: {u}")
+          for u, h in pages.items():
+              if u == origin + "/":
+                  continue
+              p = urlsplit(u).path
+              is_en = p.startswith("/en/")
+              expected = "en" if is_en else "es"
+              if h.lang != expected:
+                  issues.append(f"Idioma HTML incorrecto: {u}: {h.lang}")
+              other = origin + (p[3:] if is_en else "/en" + p)
+              if other in pages:
+                  wanted = {expected: u, "es" if is_en else "en": other}
+                  for lang, target in wanted.items():
+                      if h.alternates.get(lang) != target:
+                          issues.append(f"hreflang {lang} incorrecto: {u}")
+              for lang, target in h.alternates.items():
+                  if lang in ("es", "en") and target not in pages:
+                      issues.append(f"hreflang fuera del sitemap: {u} -> {target}")
+          for issue in issues:
+              print("::warning::" + issue.replace("\n", " "))
+          print(f"SEO audit: {len(urls)} URLs; {len(pages)} HTML; {len(issues)} incidencias")
+          if issues:
+              raise SystemExit(1)
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
