@@ -34,6 +34,246 @@ const NEWS = [
     }
   },
   {
+    "id": "persona-4-revival-wishlists",
+    "date": "2026-12-24",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2963950/header.jpg",
+    "source": {
+      "name": "Final Weapon · 23/12",
+      "url": "https://finalweapon.net/2026/12/23/persona-4-revival-surpasses-2-million-wishlists-and-reveals-new-costumes/"
+    },
+    "text": {
+      "es": {
+        "title": "Persona 4 Revival supera los dos millones de listas de deseos",
+        "body": [
+          "Atlus celebra la cifra con una ilustración de Margaret y un nuevo tráiler de vestimentas. No se trata de ventas, sino de registros de interés."
+        ]
+      },
+      "en": {
+        "title": "Persona 4 Revival surpasses two million wishlists",
+        "body": [
+          "Atlus celebrates the milestone with a Margaret illustration and a new costume trailer. The figure represents wishlists, not sales."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "jurassic-park-survival-development",
+    "date": "2026-12-24",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2208810/header.jpg",
+    "source": {
+      "name": "GamerBraves · 24/12",
+      "url": "https://www.gamerbraves.com/saber-interactive-says-jurassic-park-survival-is-taking-so-long-because-it-has-to-blow-people-away/"
+    },
+    "text": {
+      "es": {
+        "title": "Jurassic Park: Survival sigue en desarrollo",
+        "body": [
+          "El responsable de Saber Interactive explica que el proyecto ha necesitado tiempo de experimentación y prototipos. La aventura sigue sin fecha de lanzamiento anunciada."
+        ]
+      },
+      "en": {
+        "title": "Jurassic Park: Survival remains in development",
+        "body": [
+          "Saber Interactive's CEO explains that the project has required considerable experimentation and prototyping. A release date has not been announced."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "spongebob-switch2-rumor",
+    "date": "2026-12-24",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1282150/header.jpg",
+    "source": {
+      "name": "Vandal / billbil-kun · 23/12",
+      "url": "https://vandal.elespanol.com/noticia/2026357014/se-filtran-dos-juegos-de-bob-esponja-para-switch-2-llegaran-pronto-pero-el-formato-fisico-es-de-tarjetas-llave/"
+    },
+    "text": {
+      "es": {
+        "title": "Rumor: dos juegos de Bob Esponja llegarían a Switch 2",
+        "body": [
+          "Una filtración apunta a versiones nativas de Battle for Bikini Bottom – Rehydrated y The Cosmic Shake para 2027, posiblemente en tarjetas llave. THQ Nordic no lo ha confirmado."
+        ]
+      },
+      "en": {
+        "title": "Rumor: two SpongeBob games may come to Switch 2",
+        "body": [
+          "A leak suggests native versions of Battle for Bikini Bottom – Rehydrated and The Cosmic Shake in 2027, potentially on Game-Key Cards. THQ Nordic has not confirmed the report."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "raiden-dx-console-archives",
+    "date": "2026-12-24",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Console-Archives-Raiden-DX_12-23-26-320x180.jpg",
+    "source": {
+      "name": "Gematsu / Hamster",
+      "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24"
+    },
+    "text": {
+      "es": {
+        "title": "Raiden DX regresa en PS5 y Switch 2",
+        "body": [
+          "Hamster fecha para hoy la recuperación del matamarcianos de 1997 mediante Console Archives. Incluye ajustes de pantalla y opciones de guardado."
+        ]
+      },
+      "en": {
+        "title": "Raiden DX returns on PS5 and Switch 2",
+        "body": [
+          "Hamster schedules the 1997 shooter for release today through Console Archives, with screen settings and save options."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "raiden-fighters-remix-pc",
+    "date": "2026-12-24",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4942400/header.jpg",
+    "source": {
+      "name": "Steam / H2 Interactive",
+      "url": "https://store.steampowered.com/app/4942400/RAIDEN_FIGHTERS_REMIX_COLLECTION/"
+    },
+    "text": {
+      "es": {
+        "title": "Raiden Fighters Remix Collection llega a PC",
+        "body": [
+          "La recopilación de tres clásicos arcade tiene previsto su estreno hoy en Steam, con música remezclada y opciones modernas de visualización."
+        ]
+      },
+      "en": {
+        "title": "Raiden Fighters Remix Collection comes to PC",
+        "body": [
+          "The collection of three arcade classics is scheduled to arrive on Steam today, with remixed music and modern display options."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "gaiapolis-arcade-archives",
+    "date": "2026-12-24",
+    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arcade-Archives-Gaiapolis_12-23-6-320x180.jpg",
+    "source": {
+      "name": "Gematsu / Hamster",
+      "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24"
+    },
+    "text": {
+      "es": {
+        "title": "Gaiapolis vuelve a las consolas",
+        "body": [
+          "El clásico de acción de Konami de 1993 tiene previsto regresar hoy a PS5, Xbox Series, Switch 2, PS4 y Switch mediante Arcade Archives."
+        ]
+      },
+      "en": {
+        "title": "Gaiapolis returns to consoles",
+        "body": [
+          "Konami's 1993 action classic is scheduled to return today on PS5, Xbox Series, Switch 2, PS4 and Switch through Arcade Archives."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "die-in-the-dungeon-xbox",
+    "date": "2026-12-24",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2026820/header.jpg",
+    "source": {
+      "name": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
+    },
+    "text": {
+      "es": {
+        "title": "Die in the Dungeon se estrena en Xbox",
+        "body": [
+          "El calendario de Xbox sitúa hoy el lanzamiento del roguelite de estrategia por turnos que sustituye las cartas por dados, con Xbox Play Anywhere."
+        ]
+      },
+      "en": {
+        "title": "Die in the Dungeon launches on Xbox",
+        "body": [
+          "Xbox's schedule lists today's release of the turn-based strategy roguelite that replaces cards with dice, with Xbox Play Anywhere."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "sword-flinger-switch",
+    "date": "2026-12-24",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4474400/header.jpg",
+    "source": {
+      "name": "Games Press / TOM CREATE",
+      "url": "https://www.gamespress.com/A-Weapon-Throwing-Roguelite-with-Chain-Attacks"
+    },
+    "text": {
+      "es": {
+        "title": "Sword Flinger llega a Nintendo Switch",
+        "body": [
+          "El roguelite de acción basado en lanzar armas y encadenar rebotes tiene previsto su estreno europeo hoy, acompañado de una demo gratuita."
+        ]
+      },
+      "en": {
+        "title": "Sword Flinger comes to Nintendo Switch",
+        "body": [
+          "The weapon-throwing action roguelite built around chained ricochets is scheduled to launch in Europe today alongside a free demo."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "little-recollector-pc",
+    "date": "2026-12-24",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3888480/header.jpg",
+    "source": {
+      "name": "Gematsu / Steam",
+      "url": "https://www.gematsu.com/2026/11/little-re-collector-launches-december-24-for-pc-later-for-switch"
+    },
+    "text": {
+      "es": {
+        "title": "Little Re-collector prepara su estreno en PC",
+        "body": [
+          "La aventura de plataformas y búsqueda de tesoros tiene previsto llegar hoy a Steam. Hay una demo y una versión para Switch anunciada sin fecha."
+        ]
+      },
+      "en": {
+        "title": "Little Re-collector prepares for its PC debut",
+        "body": [
+          "The treasure-hunting platform adventure is scheduled to reach Steam today. A demo is available and a Switch version is planned without a release date."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "blood-axe-early-access",
+    "date": "2026-12-24",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5526900/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5526900/Blood_Axe/"
+    },
+    "text": {
+      "es": {
+        "title": "Blood Axe prepara su acceso anticipado",
+        "body": [
+          "Steam fecha para hoy el acceso anticipado de este RPG de acción en tercera persona inspirado en la mitología nórdica. El anuncio japonés indica el 25 de diciembre por diferencia horaria."
+        ]
+      },
+      "en": {
+        "title": "Blood Axe prepares for early access",
+        "body": [
+          "Steam lists today's early access release of this third-person action RPG inspired by Norse mythology. The Japanese announcement lists December 25 due to the time difference."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
     "id": "silksong-steelslayer",
     "date": "2026-12-23",
     "image": "https://i.ytimg.com/vi/CEJm5_Rj8VY/hqdefault.jpg",
