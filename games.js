@@ -14,7 +14,7 @@ const GAMES = [
     ],
     "aka": "bye sweet carole switch switch 2 boost terror aventura",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2428980/header.jpg",
-    "listImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/2428980/library_600x900.jpg",
+    "listImage": "https://media.ldlc.com/r1600/mktp/product/productImage/241113/105/d4f94c8a0fcc4cada6932ce6555b1ad4.webp",
     "coverPosition": "center",
     "photos": [],
     "trailer": "https://www.youtube.com/watch?v=FBCNR4ZVuH8",
