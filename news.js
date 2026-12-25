@@ -34,6 +34,150 @@ const NEWS = [
     }
   },
   {
+    "id": "where-winds-meet-jiangnan-navidad",
+    "date": "2026-12-25",
+    "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-0-Key-Art%EF%BC%88%E5%89%AF%E6%9C%AC%EF%BC%89-57503a234340de1b24fc-1600x900.jpg",
+    "source": {
+      "name": "Everstone Studio / Xbox Wire · 04/12",
+      "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
+    },
+    "text": {
+      "es": {
+        "title": "Where Winds Meet estrena Jiangnan, su mayor expansión gratuita",
+        "body": [
+          "La expansión llega el 25 de diciembre y comienza en Hangzhou, una ciudad de canales. Incorpora el capítulo Memories of Jiangnan, la campaña Blood and Silk y nuevas actividades. El 14 de enero de 2027 está prevista otra fase con un arma y una campaña adicionales."
+        ]
+      },
+      "en": {
+        "title": "Where Winds Meet launches Jiangnan, its biggest free expansion",
+        "body": [
+          "The expansion arrives December 25, starting in Hangzhou, a city of canals. It adds the Memories of Jiangnan chapter, the Blood and Silk campaign and new activities. A further phase featuring a new weapon and campaign is scheduled for January 14, 2027."
+        ]
+      }
+    },
+    "editionSize": 6
+  },
+  {
+    "id": "sea-of-stars-epic-navidad",
+    "date": "2026-12-25",
+    "image": "https://i.ytimg.com/vi/71PUTJ7hKS4/hqdefault.jpg",
+    "source": {
+      "name": "Epic Games Store · 24–25/12",
+      "url": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97"
+    },
+    "text": {
+      "es": {
+        "title": "Sea of Stars: Sunset Edition, gratis para PC hasta las 17:00",
+        "body": [
+          "Epic Games Store ofrece gratuitamente el RPG de Sabotage Studio hasta las 17:00 del 25 de diciembre (hora peninsular española). Si lo reclamas durante la promoción, podrás conservarlo. La edición incluye Throes of the Watchmaker y admite cooperativo local para hasta tres jugadores."
+        ]
+      },
+      "en": {
+        "title": "Sea of Stars: Sunset Edition is free on PC until 16:00 UTC",
+        "body": [
+          "Epic Games Store is giving away Sabotage Studio's RPG until 16:00 UTC on December 25. Claim it during the promotion to keep it. The edition includes Throes of the Watchmaker and supports local co-op for up to three players."
+        ]
+      }
+    },
+    "editionSize": 6
+  },
+  {
+    "id": "red-dead-redemption-2-dlss5-demo",
+    "date": "2026-12-25",
+    "image": "https://i.ytimg.com/vi/s9ELZo_ISOc/hqdefault.jpg",
+    "source": {
+      "name": "GameGPU / Phoenix Ascent Gaming · 23/12",
+      "url": "https://en.gamegpu.com/news/igry/red-dead-redemption-2-vyglyadit-kak-fotorealistichnyj-film-s-nvidia-dlss-5"
+    },
+    "text": {
+      "es": {
+        "title": "Red Dead Redemption 2: una demostración no oficial muestra DLSS 5 en 4K",
+        "body": [
+          "El vídeo publicado el 23 de diciembre por Phoenix Ascent Gaming muestra una prueba de renderizado neuronal durante una misión en Rhodes. GameGPU señala mejoras visuales en iluminación y texturas, pero también posibles costes de rendimiento. No es una actualización oficial de Rockstar ni de NVIDIA; la compatibilidad y el rendimiento no están confirmados de forma independiente."
+        ]
+      },
+      "en": {
+        "title": "Red Dead Redemption 2: unofficial showcase demonstrates DLSS 5 in 4K",
+        "body": [
+          "A video posted on December 23 by Phoenix Ascent Gaming shows a neural rendering experiment during a mission in Rhodes. GameGPU reports changes to lighting and textures, alongside potential performance costs. This is not an official Rockstar or NVIDIA update; compatibility and performance have not been independently confirmed."
+        ]
+      }
+    },
+    "editionSize": 6
+  },
+  {
+    "id": "god-of-war-ascension-ps5-demo",
+    "date": "2026-12-25",
+    "image": "https://images.pushsquare.com/screenshots/40377/large.jpg",
+    "source": {
+      "name": "GameGPU / Michele Media · 25/12",
+      "url": "https://en.gamegpu.com/news/zhelezo/god-of-war-ascension-poluchila-rozhdestvenskij-bild-dlya-vzlomannoj-ps5-s-fsr-i-60-fps"
+    },
+    "text": {
+      "es": {
+        "title": "God of War: Ascension muestra una prueba no oficial en PS5 con FSR",
+        "body": [
+          "GameGPU recoge una demostración de Michele Media en una PS5 modificada, con resolución de 1080p y reescalado mediante FSR. Aunque el proyecto apunta a 60 FPS, varias escenas de la prueba registran alrededor de 42 FPS. No se trata de una remasterización oficial ni de un lanzamiento comercial. Imagen ilustrativa del juego original de PS3."
+        ]
+      },
+      "en": {
+        "title": "God of War: Ascension showcased in an unofficial PS5 test with FSR",
+        "body": [
+          "GameGPU reports a demonstration by Michele Media on a modified PS5, running at 1080p with FSR upscaling. Although the project targets 60 FPS, several scenes in the test show around 42 FPS. This is neither an official remaster nor a commercial release. Illustrative image from the original PS3 game."
+        ]
+      }
+    },
+    "editionSize": 6
+  },
+  {
+    "id": "aion-2-rmt-enforcement-navidad",
+    "date": "2026-12-25",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3393110/header.jpg",
+    "source": {
+      "name": "NCSoft / Steam · 25/12",
+      "url": "https://store.steampowered.com/news/app/3393110/view/478108116433504768"
+    },
+    "text": {
+      "es": {
+        "title": "AION 2 intensifica las sanciones contra el comercio ilegal",
+        "body": [
+          "NCSoft ha publicado una actualización sobre sus medidas contra la compraventa de bienes del juego por dinero real. El equipo quiere acelerar la detección de infracciones y contempla nuevas sanciones según la gravedad y el historial de cada cuenta. También desarrolla restricciones de acceso a Abyss y Arena para cuentas con saldo negativo de Kina."
+        ]
+      },
+      "en": {
+        "title": "AION 2 steps up enforcement against real-money trading",
+        "body": [
+          "NCSoft has issued an update on its measures against real-money trading. The team aims to identify violations faster and may apply further sanctions based on severity and account history. It is also developing restrictions on Abyss and Arena access for accounts with negative Kina balances."
+        ]
+      }
+    },
+    "editionSize": 6
+  },
+  {
+    "id": "path-of-exile-2-mystery-box-navidad",
+    "date": "2026-12-25",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2694490/header.jpg",
+    "source": {
+      "name": "Grinding Gear Games / Titanquisitor · 24/12",
+      "url": "https://titanquisitor.com/2026/12/24/path-of-exile-2-free-christmas-mystery-box-2026/"
+    },
+    "text": {
+      "es": {
+        "title": "Path of Exile 2 regala una caja de cosméticos por Navidad",
+        "body": [
+          "Grinding Gear Games anunció el 24 de diciembre una caja gratuita Conquerors of Wraeclast para cuentas creadas antes de ese día. Para reclamarla hay que abrir la tienda de microtransacciones dentro del juego. La promoción termina el 8 de enero de 2027."
+        ]
+      },
+      "en": {
+        "title": "Path of Exile 2 gives away a Christmas cosmetics box",
+        "body": [
+          "Grinding Gear Games announced a free Conquerors of Wraeclast Mystery Box on December 24 for accounts created before that date. Open the in-game microtransaction shop to claim it. The promotion ends January 8, 2027."
+        ]
+      }
+    },
+    "editionSize": 6
+  },
+  {
     "id": "persona-4-revival-wishlists",
     "date": "2026-12-24",
     "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2963950/header.jpg",
