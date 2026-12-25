@@ -1,5 +1,85 @@
 const GAMES = [
   {
+    "id": "bye-sweet-carole",
+    "title": "Bye Sweet Carole",
+    "year": 2025,
+    "developer": "Little Sewing Machine",
+    "publisher": "Maximum Entertainment",
+    "playedOn": "Nintendo Switch 2",
+    "platforms": "Nintendo Switch · PC · PlayStation 5 · Xbox Series X|S",
+    "genres": [
+      "adventure",
+      "horror",
+      "indie"
+    ],
+    "aka": "bye sweet carole switch switch 2 boost terror aventura",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2428980/header.jpg",
+    "listImage": "https://cdn.cloudflare.steamstatic.com/steam/apps/2428980/library_600x900.jpg",
+    "coverPosition": "center",
+    "photos": [],
+    "trailer": "https://www.youtube.com/watch?v=FBCNR4ZVuH8",
+    "metacritic": {
+      "platform": "Nintendo Switch",
+      "critic": null,
+      "url": "https://www.metacritic.com/game/bye-sweet-carole/critic-reviews/?platform=nintendo-switch"
+    },
+    "scores": {
+      "innovation": 8,
+      "graphics": 8,
+      "sound": 9,
+      "story": 8,
+      "gameplay": 6
+    },
+    "text": {
+      "es": {
+        "verdict": "Si te gustan las películas clásicas de animación y el terror con alma de cuento, te lo digo desde ya: \"Bye Sweet Carole\" es una de esas aventuras que entran por los ojos y se quedan por su historia.",
+        "review": [
+          "Introducción / Contexto",
+          "Análisis de \"Bye Sweet Carole\" para Nintendo Switch, jugado en Nintendo Switch 2 con el modo boost en portátil.",
+          "Salió el 9 de octubre de 2025 para Nintendo Switch. En España, la edición digital tiene un precio habitual de 24,99 euros y ocupa 5,3 GB según Nintendo. La edición física de Meridiem salió a 39,99 euros con el juego en cartucho, carátula reversible, banda sonora digital de 27 temas y libro de arte digital. No hay una edición Deluxe ni una edición coleccionista específica de Nintendo Switch con ese nombre; la Digital Deluxe localizada es de PC, mientras que en Switch esos extras vienen incluidos en la edición física especial.",
+          "Innovación",
+          "Lo que más me ha sorprendido es cómo mezcla una película animada tradicional con una aventura de terror y supervivencia. Todo está dibujado a mano, fotograma a fotograma, y no parece un juego que imite la animación clásica: parece directamente una película que de repente te deja controlar a su protagonista. La transformación de Lana en conejo, el cambio entre personajes y la forma de integrar puzles, sigilo y persecuciones le dan una identidad muy clara. No reinventa el género, porque muchas mecánicas vienen de la aventura gráfica clásica y de juegos como \"Little Nightmares\", pero la combinación tiene personalidad de sobra.",
+          "Gráficos",
+          "Visualmente es precioso. Los fondos, las expresiones, los colores y las animaciones recuerdan a la animación clásica de Disney, pero con una oscuridad que va creciendo capítulo a capítulo. En Nintendo Switch se mantiene esa belleza, aunque hay que ser sincero contigo: la compresión de imagen se nota, sobre todo en los fondos cuando la cámara se acerca, y aparecen artefactos que restan nitidez al trabajo original.",
+          "En rendimiento, la versión de Switch se defiende bien, con animaciones fluidas y ralentizaciones puntuales en momentos concretos. También hay cargas frecuentes entre zonas, algo que rompe un poco el ritmo cuando estás huyendo o resolviendo un puzle. Funciona de maravilla en Switch y en Switch 2 sin conectar a la base el rendimiento es parecido, aunque la pantalla más grande hace lucir más el apartado visual.",
+          "Aquí entra el modo boost de Nintendo Switch 2. Al activarlo, el juego se ejecuta en portátil como si estuviera en modo televisor, por lo que gana nitidez y aprovecha mejor la pantalla de 1080p de Switch 2.  En \"Bye Sweet Carole\" el boost ayuda a que la imagen se vea más limpia en portátil, pero no hace milagros: no elimina la compresión de los fondos, no convierte el juego en una versión nativa de Switch 2 y no arregla los fallos de programación. Tampoco consta una medición fiable que confirme una resolución o una tasa de imágenes concreta para esta versión, ni compatibilidad HDR o VRR específica, así que no te voy a vender cifras inventadas.",
+          "Sonido",
+          "El sonido es de lo mejor del juego. La banda sonora de Luca Balboni acompaña la historia con melodías melancólicas y momentos de tensión que elevan escenas que, sin música, serían mucho más simples. Las voces están en inglés e italiano, con subtítulos en español; no hay doblaje de España. Aun así, las interpretaciones encajan muy bien con el tono de cuento oscuro y los efectos ambientales ayudan a que Bunny Hall y Corolla resulten inquietantes sin necesidad de sustos constantes.",
+          "Historia",
+          "Controlas a Lana Benton, una joven del orfanato Bunny Hall que investiga la desaparición de su amiga Carole Simmons. La búsqueda la lleva entre la Inglaterra de principios del siglo XX y Corolla, un reino fantástico y decadente dominado por Mr. Kyn, la lechuza Velenia y unos conejos corrompidos.",
+          "La historia dura unas ocho o diez horas repartidas en diez capítulos. Es emotiva, melancólica y más adulta de lo que parece al principio, con temas como la amistad, el abuso de autoridad, la pérdida y la necesidad de enfrentarse a una verdad dolorosa. No te voy a destripar el final, pero sí te digo que el viaje merece la pena y que la relación entre Lana y Carole sostiene todo el juego.",
+          "Gameplay",
+          "Aquí también brilla sin problemas. La aventura combina exploración lateral, puzles, objetos, plataformas ligeras, eventos de reacción rápida, sigilo y persecuciones. Transformarte en conejo para correr, saltar entre paredes y pasar por huecos estrechos funciona bien, y controlar a Mr. Baesie aporta variedad a los puzles.",
+          "Veredicto",
+          "\"Bye Sweet Carole\" es una aventura preciosa, emotiva y con una banda sonora magnífica, ideal si te atrae la animación clásica mezclada con terror. En Switch 2, el modo boost hace más agradable jugarlo en portátil. Te lo recomiendo por su arte, su historia, y por que ya no se hacen juegos así. 7,8/10."
+        ]
+      },
+      "en": {
+        "verdict": "If you like classic animated films and horror with the soul of a fairy tale, let me tell you right away: \"Bye Sweet Carole\" is one of those adventures that catches your eye and stays with you because of its story.",
+        "review": [
+          "Introduction / Context",
+          "Review of \"Bye Sweet Carole\" for Nintendo Switch, played on Nintendo Switch 2 with boost mode in handheld play.",
+          "It was released on October 9, 2025 for Nintendo Switch. In Spain, the digital edition normally costs €24.99 and takes up 5.3 GB according to Nintendo. Meridiem’s physical edition launched at €39.99 with the game on a cartridge, a reversible cover, a 27-track digital soundtrack and a digital art book. There is no specific Nintendo Switch Deluxe or collector’s edition under that name; the Digital Deluxe edition I found is for PC, while on Switch those extras are included in the special physical edition.",
+          "Innovation",
+          "What surprised me most is how it blends a traditional animated film with a horror and survival adventure. Everything is drawn by hand, frame by frame, and it does not feel like a game imitating classic animation: it feels like a film that suddenly lets you control its protagonist. Lana’s transformation into a rabbit, switching between characters and the way puzzles, stealth and chases are integrated give it a very clear identity. It does not reinvent the genre, as many mechanics come from classic adventure games and titles like \"Little Nightmares\", but the combination has plenty of personality.",
+          "Graphics",
+          "Visually, it is beautiful. The backgrounds, expressions, colours and animations evoke classic Disney animation, but with a darkness that grows chapter by chapter. Nintendo Switch retains that beauty, although I have to be honest with you: image compression is noticeable, especially in the backgrounds when the camera zooms in, and artefacts detract from the clarity of the original work.",
+          "In terms of performance, the Switch version holds up well, with smooth animations and occasional slowdowns at specific moments. There are also frequent loading screens between areas, which interrupt the pace a little when you are fleeing or solving a puzzle. It works wonderfully on Switch and performance on Switch 2 in handheld mode is similar, although the larger screen makes the visuals stand out more.",
+          "This is where Nintendo Switch 2 boost mode comes in. When enabled, the game runs in handheld mode as if it were in TV mode, making the picture sharper and better using the Switch 2’s 1080p screen. In \"Bye Sweet Carole\", boost helps make the handheld image cleaner, but it does not work miracles: it does not remove background compression, turn the game into a native Switch 2 version or fix programming errors. There is also no reliable measurement confirming a specific resolution or frame rate for this version, or specific HDR or VRR compatibility, so I am not going to sell you made-up numbers.",
+          "Sound",
+          "Sound is one of the game’s strongest aspects. Luca Balboni’s soundtrack accompanies the story with melancholic melodies and tense moments that elevate scenes that would be much simpler without music. Voices are in English and Italian, with Spanish subtitles; there is no Castilian Spanish dub. Even so, the performances fit the dark fairy-tale tone very well, and environmental effects help make Bunny Hall and Corolla unsettling without constant scares.",
+          "Story",
+          "You control Lana Benton, a young girl from Bunny Hall orphanage who investigates the disappearance of her friend Carole Simmons. Her search takes her between early twentieth-century England and Corolla, a fantastical, decadent kingdom ruled by Mr. Kyn, the owl Velenia and corrupted rabbits.",
+          "The story lasts around eight to ten hours across ten chapters. It is moving, melancholic and more mature than it initially appears, dealing with themes such as friendship, abuse of authority, loss and the need to face a painful truth. I will not spoil the ending, but I will say that the journey is worthwhile and that the relationship between Lana and Carole carries the entire game.",
+          "Gameplay",
+          "It shines here too without any problems. The adventure combines side-scrolling exploration, puzzles, objects, light platforming, quick-time events, stealth and chases. Turning into a rabbit to run, wall-jump and squeeze through narrow gaps works well, and controlling Mr. Baesie adds variety to the puzzles.",
+          "Verdict",
+          "\"Bye Sweet Carole\" is a beautiful, moving adventure with a magnificent soundtrack, ideal if you are drawn to classic animation mixed with horror. On Switch 2, boost mode makes handheld play more enjoyable. I recommend it for its art, its story and because games like this are no longer made. 7.8/10."
+        ]
+      }
+    }
+  },
+  {
     "id": "civilization-vii",
     "title": "Sid Meier’s Civilization VII",
     "year": 2025,

@@ -1,7 +1,7 @@
 // Build-time review screenshot completion. Never fabricate or duplicate images.
 const fs=require("node:fs"), vm=require("node:vm"), path=require("node:path"), crypto=require("node:crypto");
 const games=vm.runInNewContext(fs.readFileSync("games.js","utf8")+"\nGAMES",Object.create(null),{timeout:1000});
-const steam={"tomb-raider-iv-vi-remastered":2525380,"tomb-raider-i-iii-remastered":2478970,"pragmata":3357650,"007-first-light":3768760,"red-dead-redemption-2":1174180,"hogwarts-legacy":990080,"robocop-rogue-city":1681430,"tomb-raider":203160,"rise-of-the-tomb-raider":391220,"shadow-of-the-tomb-raider":750920,"resident-evil-2":883710,"resident-evil-3":952060,"marathon":3065800,"stellar-blade":3489700};
+const steam={"bye-sweet-carole":2428980,"tomb-raider-iv-vi-remastered":2525380,"tomb-raider-i-iii-remastered":2478970,"pragmata":3357650,"007-first-light":3768760,"red-dead-redemption-2":1174180,"hogwarts-legacy":990080,"robocop-rogue-city":1681430,"tomb-raider":203160,"rise-of-the-tomb-raider":391220,"shadow-of-the-tomb-raider":750920,"resident-evil-2":883710,"resident-evil-3":952060,"marathon":3065800,"stellar-blade":3489700};
 const nintendo={
  "princess-peach-showtime":["https://www.nintendo.se/nintendo-switch-familjen/spel/princess-peach-showtime","https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch/Princess-Peach-Showtime--2444445.html","https://www.nintendo.com/sg/news/article/5iG84aupUgQRGQrYV5Knj9"],
  "yoshi-and-the-mysterious-book":["https://www.nintendo.se/nintendo-switch-2-family/spel/yoshi-and-the-mysterious-book"],
