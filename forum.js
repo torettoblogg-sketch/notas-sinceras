@@ -15,7 +15,7 @@
   const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
   const btn=(text,action,primary=false)=>{const b=node("button",text,primary?"cg-join-button":"cg-forum-button");b.type="button";b.addEventListener("click",action);return b;};
   const date=d=>new Date(d).toLocaleString(tr("es-ES","en-GB"),{dateStyle:"medium",timeStyle:"short"});
-  let client,user=null,category="general",selected=null,page=0,replyPage=0,revision=0;
+  let client,user=null,category=null,selected=null,page=0,replyPage=0,revision=0,composing=false;
   const limit=20;
   const failure=()=>tr("No se pudo completar la operación. Inténtalo de nuevo.","The operation could not be completed. Please try again.");
   function field(form,label,tag,maximum,min=1){
@@ -31,9 +31,9 @@
     return m;
   }
   function meta(r,map){
-    const a=map.get(r.user_id)||{},m=node("p",a.alias||tr("Miembro","Member"),"cg-forum-meta");
+    const a=map.get(r.user_id)||{},name=a.alias||tr("Miembro","Member"),m=node("div",null,"cg-forum-meta cg-forum-author"); const avatar=node("span",Array.from(name.trim())[0]?.toUpperCase()||"?","cg-forum-avatar");avatar.setAttribute("aria-hidden","true");m.append(avatar,node("strong",name));
     if(a.founder)m.append(typeof cgFounderBadge==="function"?cgFounderBadge(a.founder):node("span"," ★ "+tr("Fundador","Founding member")+" #"+String(a.founder).padStart(3,"0")));
-    m.append(document.createTextNode(" · "+date(r.created_at)));return m;
+    m.append(node("time",date(r.created_at)));return m;
   }
   function removeButton(r,table,topic=false){
     if(!user||(user.id!==r.user_id&&String(user.email).toLowerCase()!=="press@criticgaming.com"))return null;
@@ -78,7 +78,7 @@
       submit.disabled=true;
       try{await ensureProfile(form);const result=topic?await client.from("cg_forum_replies").insert({topic_id:topic.id,body:body.value.trim()}):await client.from("cg_forum_topics").insert({category:c.value,title:t.value.trim(),body:body.value.trim()}).select("id").single();
         if(result.error)throw result.error;
-        if(!topic){category=c.value;selected=result.data.id;replyPage=0;}else{const count=await client.from("cg_forum_replies").select("id",{count:"exact",head:true}).eq("topic_id",topic.id);if(!count.error)replyPage=Math.max(0,Math.ceil(count.count/limit)-1);}
+        if(!topic){category=c.value;selected=result.data.id;replyPage=0;composing=false;}else{const count=await client.from("cg_forum_replies").select("id",{count:"exact",head:true}).eq("topic_id",topic.id);if(!count.error)replyPage=Math.max(0,Math.ceil(count.count/limit)-1);}
         await draw();
       }catch{status.textContent=failure();submit.disabled=false;}
     });
@@ -92,7 +92,7 @@
   }
   async function draw(){
     const rev=++revision;host.replaceChildren();
-    const heading=node("h2",tr("Comunidad CriticGaming · Foro","CriticGaming Community · Forum"));heading.id="cg-forum-title";host.append(heading,node("p",tr("Habla de videojuegos, comparte tus experiencias y conoce a otros jugadores. Respeta a los demás y evita el spam.","Talk about games, share your experiences and meet other players. Respect others and avoid spam.")));
+    const hero=node("header",null,"cg-community-hero"),copy=node("div"),heading=node("h2",tr("Comunidad","Community"));heading.id="cg-forum-title";copy.append(node("span","CRITICGAMING","cg-community-kicker"),heading,node("p",tr("Tu espacio para hablar de videojuegos sin filtros.","Your space to talk about games without filters.")));hero.append(copy);if(!selected)hero.append(btn(composing?tr("Cancelar","Cancel"):tr("+ Nuevo tema","+ New topic"),()=>{composing=!composing;draw();},true));host.append(hero);
     const account=node("div",null,"cg-forum-actions");
     if(user)account.append(node("span",tr("Sesión iniciada","Signed in")),btn(tr("Cerrar sesión","Sign out"),async()=>{const r=await client.auth.signOut();if(r.error)alert(failure());}));
     account.append(btn(tr("Actualizar","Refresh"),()=>draw()));host.append(account);
@@ -100,7 +100,7 @@
     try{
       if(!client)throw Error();
       if(selected){
-        main.append(btn(tr("← Todos los temas","← All topics"),()=>{selected=null;replyPage=0;draw();}));
+        main.append(btn(tr("← Conversaciones","← Conversations"),()=>{selected=null;replyPage=0;composing=false;draw();}));
         const [q,r]=await Promise.all([client.from("cg_forum_topics").select("*").eq("id",selected).maybeSingle(),client.from("cg_forum_replies").select("*",{count:"exact"}).eq("topic_id",selected).order("created_at",{ascending:true}).order("id").range(replyPage*limit,(replyPage+1)*limit-1)]);
         if(rev!==revision)return;if(q.error||r.error)throw Error();if(!q.data){selected=null;draw();return;}
         const topic=q.data,map=await authors([topic,...r.data]);if(rev!==revision)return;
@@ -110,13 +110,13 @@
         pagination(main,r.count,replyPage,n=>replyPage=n);await composer(main,topic,rev);
       }else{
         const filters=node("div",null,"cg-forum-categories");
-        cats.map(x=>[x[0],catName(x[0])]).forEach(([id,label])=>{const b=btn(label,()=>{category=id;page=0;draw();});b.setAttribute("aria-pressed",String(category===id));filters.append(b);});main.append(filters);
-        let q=client.from("cg_forum_topics").select("*",{count:"exact"}).order("created_at",{ascending:false}).order("id").range(page*limit,(page+1)*limit-1);if(category==="general")q=q.in("category",debateCategories);else q=q.eq("category",category);
+        const details={general:["🔥",tr("Actualidad, opiniones y videojuegos.","News, opinions and games.")],reviews:["🏆",tr("Los mejores juegos de la comunidad.","The community’s favourite games.")],suggestions:["💡",tr("Ayúdanos a mejorar CriticGaming.","Help us improve CriticGaming.")]};cats.forEach(([id])=>{const b=btn("",()=>{category=category===id?null:id;page=0;draw();});b.classList.add("cg-category-card");b.setAttribute("aria-pressed",String(category===id));const icon=node("span",details[id][0],"cg-category-icon");icon.setAttribute("aria-hidden","true");const words=node("span",null,"cg-category-copy");words.append(node("strong",catName(id)),node("small",details[id][1]));b.append(icon,words,node("span","›","cg-category-arrow"));filters.append(b);});main.append(filters);if(composing){const panel=node("div",null,"cg-community-compose");main.append(panel);await composer(panel,null,rev);if(rev!==revision)return;}const listhead=node("div",null,"cg-community-listhead");listhead.append(node("h3",category?catName(category):tr("Últimas conversaciones","Latest conversations")));if(category)listhead.append(btn(tr("Ver todas","View all"),()=>{category=null;page=0;draw();}));main.append(listhead);
+        let q=client.from("cg_forum_topics").select("*",{count:"exact"}).order("created_at",{ascending:false}).order("id").range(page*limit,(page+1)*limit-1);if(category==="general")q=q.in("category",debateCategories);else if(category)q=q.eq("category",category);
         const r=await q;if(rev!==revision)return;if(r.error)throw r.error;
-        const map=await authors(r.data);if(rev!==revision)return;status.remove();
-        if(!r.data.length)main.append(node("p",tr("Todavía no hay temas en esta sección. ¡Abre el primero!","No topics in this section yet. Start the first one!")));
-        r.data.forEach(x=>{const a=node("article",null,"cg-forum-post"),b=btn(x.title,()=>{selected=x.id;replyPage=0;draw();});b.classList.add("cg-forum-title");a.append(node("p",catName(x.category),"cg-forum-meta"),b,meta(x,map),node("p",x.body.slice(0,180)+(x.body.length>180?"…":""),"cg-forum-body"));main.append(a);});
-        pagination(main,r.count,page,n=>page=n);await composer(main,null,rev);
+        const [map,counts]=await Promise.all([authors(r.data),Promise.all(r.data.map(async x=>{try{const c=await client.from("cg_forum_replies").select("id",{count:"exact",head:true}).eq("topic_id",x.id);return [x.id,c.error?null:c.count];}catch{return [x.id,null];}}))]);if(rev!==revision)return;const replyCounts=new Map(counts);status.remove();
+        if(!r.data.length){const empty=node("div",null,"cg-community-empty");empty.append(node("strong",tr("Sé el primero en participar","Be the first to join")),node("p",tr("Todavía no hay conversaciones aquí. ¡Abre un tema!","No conversations here yet. Start a topic!")));if(!composing)empty.append(btn(tr("+ Nuevo tema","+ New topic"),()=>{composing=true;draw();},true));main.append(empty);}
+        r.data.forEach(x=>{const a=node("article",null,"cg-forum-post"),b=btn(x.title,()=>{selected=x.id;replyPage=0;draw();});b.classList.add("cg-forum-title");a.append(node("span",catName(x.category),"cg-community-tag"),b,meta(x,map),node("p",x.body.slice(0,180)+(x.body.length>180?"…":""),"cg-forum-body"));const footer=node("div",null,"cg-community-footer"),count=replyCounts.get(x.id);footer.append(btn("💬 "+(count==null?tr("Ver respuestas","View replies"):count+" "+tr(count===1?"respuesta":"respuestas",count===1?"reply":"replies")),()=>{selected=x.id;replyPage=0;draw();}));a.append(footer);main.append(a);});
+        pagination(main,r.count,page,n=>page=n);
       }
     }catch(error){console.warn("CriticGaming forum query:",error);if(rev===revision){if(!status.isConnected)host.append(status);status.textContent=failure();}}
   }
@@ -141,7 +141,7 @@
       draw();
     }catch(error){
       console.warn("CriticGaming forum initialization:",error);
-      host.replaceChildren(node("h2",tr("Comunidad CriticGaming · Foro","CriticGaming Community · Forum")),node("p",tr("No se pudo conectar con el foro. Pulsa Reintentar.","Unable to connect to the forum. Press Retry.")),btn(tr("Reintentar","Retry"),start,true));
+      host.replaceChildren(node("h2",tr("Comunidad","Community")),node("p",tr("No se pudo conectar con la comunidad. Pulsa Reintentar.","Unable to connect to the community. Press Retry.")),btn(tr("Reintentar","Retry"),start,true));
     }finally{starting=false;}
   }
   new MutationObserver(()=>{if(client)draw();else if(!starting)start();}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
