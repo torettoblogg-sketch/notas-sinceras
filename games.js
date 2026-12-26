@@ -13,7 +13,7 @@ const GAMES = [
     ],
     "aka": "gta 6 gta vi grand theft auto 6 mundo abierto open world ps5",
     "image": "https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_With_Logos_landscape.04l3xybfa4~6m.jpg?akim=1&imdensity=1&imwidth=3840",
-    "listImage": "https://boulanger.scene7.com/is/content/Boulanger/5026555439824_f_0",
+    "listImage": "https://assets.cld.eu/cdn-cgi/image/format=webp,width=600,height=900,quality=80/5/5/3/6/55366bddd3ebd47d3fe478257b4861a402971a98_GTAVI_STD_PS5_FOB_2D.jpg",
     "coverPosition": "center",
     "photos": [
       "https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_14.10e7v.06pcm_t.jpg?akim=1&imdensity=1&imwidth=3840",
