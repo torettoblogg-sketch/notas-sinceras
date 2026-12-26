@@ -5,16 +5,17 @@
   if (!host) return;
   const tr = (es,en) => document.documentElement.lang === "en" ? en : es;
   const cats = [
-    ["general","Debate general","General discussion"],["pc","PC, hardware y rendimiento","PC, hardware and performance"],
-    ["ps5","PlayStation 5","PlayStation 5"],["switch2","Nintendo Switch 2","Nintendo Switch 2"],
-    ["xbox","Xbox","Xbox"],["reviews","Reseñas y recomendaciones","Reviews and recommendations"],
-    ["contests","Concursos y sorteos","Contests and giveaways"],["suggestions","Sugerencias para CriticGaming","CriticGaming suggestions"]
+    ["general","Debate","Discussion"],
+    ["reviews","Ranking","Ranking"],
+    ["suggestions","Sugerencias","Suggestions"]
   ];
-  const catName = id => {const c=cats.find(x=>x[0]===id);return c?tr(c[1],c[2]):id;};
+  // Keep the existing database category IDs and include any legacy discussions.
+  const debateCategories = ["general","pc","ps5","switch2","xbox","contests"];
+  const catName = id => {const c=cats.find(x=>x[0]===(debateCategories.includes(id)?"general":id));return c?tr(c[1],c[2]):id;};
   const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
   const btn=(text,action,primary=false)=>{const b=node("button",text,primary?"cg-join-button":"cg-forum-button");b.type="button";b.addEventListener("click",action);return b;};
   const date=d=>new Date(d).toLocaleString(tr("es-ES","en-GB"),{dateStyle:"medium",timeStyle:"short"});
-  let client,user=null,category="",selected=null,page=0,replyPage=0,revision=0;
+  let client,user=null,category="general",selected=null,page=0,replyPage=0,revision=0;
   const limit=20;
   const failure=()=>tr("No se pudo completar la operación. Inténtalo de nuevo.","The operation could not be completed. Please try again.");
   function field(form,label,tag,maximum,min=1){
@@ -109,8 +110,8 @@
         pagination(main,r.count,replyPage,n=>replyPage=n);await composer(main,topic,rev);
       }else{
         const filters=node("div",null,"cg-forum-categories");
-        [["",tr("Todos","All")],...cats.map(x=>[x[0],catName(x[0])])].forEach(([id,label])=>{const b=btn(label,()=>{category=id;page=0;draw();});b.setAttribute("aria-pressed",String(category===id));filters.append(b);});main.append(filters);
-        let q=client.from("cg_forum_topics").select("*",{count:"exact"}).order("created_at",{ascending:false}).order("id").range(page*limit,(page+1)*limit-1);if(category)q=q.eq("category",category);
+        cats.map(x=>[x[0],catName(x[0])]).forEach(([id,label])=>{const b=btn(label,()=>{category=id;page=0;draw();});b.setAttribute("aria-pressed",String(category===id));filters.append(b);});main.append(filters);
+        let q=client.from("cg_forum_topics").select("*",{count:"exact"}).order("created_at",{ascending:false}).order("id").range(page*limit,(page+1)*limit-1);if(category==="general")q=q.in("category",debateCategories);else q=q.eq("category",category);
         const r=await q;if(rev!==revision)return;if(r.error)throw r.error;
         const map=await authors(r.data);if(rev!==revision)return;status.remove();
         if(!r.data.length)main.append(node("p",tr("Todavía no hay temas en esta sección. ¡Abre el primero!","No topics in this section yet. Start the first one!")));
