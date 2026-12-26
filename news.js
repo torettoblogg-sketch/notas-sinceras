@@ -34,6 +34,246 @@ const NEWS = [
     }
   },
   {
+    "id": "gta-vi-cnf-90fps-december",
+    "date": "2026-12-26",
+    "image": "https://gamegpu.com/images/ggpu_thumbs/236/649e46d6ff36d5ec25428f7a2fb60da4.webp",
+    "source": {
+      "name": "GameGPU · 26/12",
+      "url": "https://en.gamegpu.com/news/igry/neofitsialnyj-port-gta-vi-ot-razrabotchika-cnf-vydajot-90-fps-na-geforce-rtx-5090-bez-generatsii-kadrov"
+    },
+    "text": {
+      "es": {
+        "title": "GTA VI en PC: una prueba no oficial alcanza 90 FPS con RTX 5090",
+        "body": [
+          "GameGPU informa de una prueba de CNF con Ryzen 9 7950X3D y RTX 5090 que alcanza 90 FPS sin generación de fotogramas. Utiliza DLSS Performance (1080p interno reescalado a 4K), en una escena poco exigente. La misma telemetría registra caídas importantes, con un 1% low de 14 FPS. No es una versión oficial de Rockstar ni una prueba independiente; no demuestra rendimiento sostenido ni 4K nativo."
+        ]
+      },
+      "en": {
+        "title": "GTA VI on PC: unofficial test reaches 90 FPS on RTX 5090",
+        "body": [
+          "GameGPU reports a CNF test on a Ryzen 9 7950X3D and RTX 5090 reaching 90 FPS without frame generation. It uses DLSS Performance (1080p internal resolution upscaled to 4K) in a relatively undemanding scene. The same telemetry shows significant dips, with a 1% low of 14 FPS. This is neither an official Rockstar release nor an independent test and does not establish sustained performance or native 4K."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "red-dead-redemption-3-rubino",
+    "date": "2026-12-26",
+    "image": "https://owp.klarna.com/product/640x640/1911909895/Red-Dead-Redemption-II-%28PC%29.jpg?ph=true",
+    "source": {
+      "name": "Meristation · 24/12",
+      "url": "https://as.com/meristation/noticias/un-ex-de-rockstar-desvela-como-podria-ser-red-dead-redemption-3-y-deja-una-polemica-prediccion-lo-llamaran-basura-f202612-n/"
+    },
+    "text": {
+      "es": {
+        "title": "Red Dead Redemption 3: un antiguo empleado de Rockstar especula sobre su futuro",
+        "body": [
+          "Joe Rubino, antiguo responsable de cinemáticas de Rockstar, plantea en una entrevista con SkyCoach que una hipotética tercera entrega podría recurrir a la IA para acelerar su desarrollo. Se trata de una opinión personal: Rockstar no ha anunciado Red Dead Redemption 3 ni ha confirmado su desarrollo. Imagen de Red Dead Redemption 2."
+        ]
+      },
+      "en": {
+        "title": "Red Dead Redemption 3: former Rockstar employee speculates about its future",
+        "body": [
+          "Former Rockstar cinematics developer Joe Rubino suggested in an interview with SkyCoach that a hypothetical third installment might use AI to speed development. This is his personal speculation: Rockstar has not announced Red Dead Redemption 3 or confirmed development. Image from Red Dead Redemption 2."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "sony-mando-patente-latencia",
+    "date": "2026-12-26",
+    "image": "https://newpatentwatch.com/fig/US-20260402569-A1.png?turned=",
+    "source": {
+      "name": "Solicitud de patente US 2026/0402569 · publicada 17/12",
+      "url": "https://patents.justia.com/patent/20260402569"
+    },
+    "text": {
+      "es": {
+        "title": "Sony explora un mando capaz de anticipar las pulsaciones",
+        "body": [
+          "Una solicitud de Sony Interactive Entertainment, presentada el 17 de junio de 2025 y publicada el 17 de diciembre de 2026, describe sensores y aprendizaje automático para detectar la intención de pulsar antes de completar la acción. El objetivo es reducir la latencia. No hay un producto anunciado ni confirmación de que llegue a PS6. Imagen: esquema de la solicitud."
+        ]
+      },
+      "en": {
+        "title": "Sony explores a controller that predicts button presses",
+        "body": [
+          "A Sony Interactive Entertainment patent application, filed June 17, 2025 and published December 17, 2026, describes sensors and machine learning that detect an intended button press before the action is complete. The aim is to reduce latency. No product has been announced and PS6 implementation is unconfirmed. Image: patent diagram."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "ps5-windows-11-pswloader",
+    "date": "2026-12-26",
+    "image": "https://gamegpu.com/images/ggpu_thumbs/236/964532bfd4ed10b011c56aaf702bd912.webp",
+    "source": {
+      "name": "Windows Central · 25/12",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-ps5-pswloader-github-pc-gaming"
+    },
+    "text": {
+      "es": {
+        "title": "Windows 11 en PS5: PSWloader demuestra un arranque no oficial",
+        "body": [
+          "El proyecto experimental PSWloader, del desarrollador mr-Native, permite iniciar Windows 11 directamente en determinadas PS5 modificadas con versiones compatibles del sistema. El soporte de controladores y funciones sigue siendo limitado; no equivale a convertir cualquier PS5 en un PC gaming listo para usar. Sony y Microsoft no ofrecen soporte oficial para este procedimiento. Imagen ilustrativa de GameGPU."
+        ]
+      },
+      "en": {
+        "title": "Windows 11 on PS5: PSWloader demonstrates unofficial booting",
+        "body": [
+          "Developer mr-Native's experimental PSWloader project allows Windows 11 to boot directly on certain modified PS5 consoles with compatible firmware. Driver and feature support remains limited; it does not turn every PS5 into a ready-to-use gaming PC. Sony and Microsoft do not officially support the procedure. Illustrative image: GameGPU."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "gpu-precios-diciembre-2026",
+    "date": "2026-12-26",
+    "image": "https://gamegpu.com/images/ggpu_thumbs/236/822de29218680af4a1bed5c852eaa042.webp",
+    "source": {
+      "name": "GameGPU · 26/12",
+      "url": "https://en.gamegpu.com/news/zhelezo/tseny-na-videokarty-geforce-rtx-50-i-radeon-rx-9000-vyrosli-v-srednem-na-41-s-iyulya-2026-goda"
+    },
+    "text": {
+      "es": {
+        "title": "Las GPU RTX 50 y RX 9000 suben un 41% de media en un seguimiento de EE. UU.",
+        "body": [
+          "GameGPU recoge un seguimiento de las ofertas mínimas de Amazon Estados Unidos del 23 de diciembre: diez modelos de NVIDIA y AMD cuestan de media un 40,5% más que a mediados de julio. El informe no representa todos los comercios ni los precios españoles. La evolución varía según modelo y disponibilidad. Imagen: GameGPU."
+        ]
+      },
+      "en": {
+        "title": "RTX 50 and RX 9000 GPU prices rise by 41% on average in US tracking",
+        "body": [
+          "GameGPU reports tracking minimum Amazon US offers on December 23: ten NVIDIA and AMD models cost an average of 40.5% more than in mid-July. The report does not represent every retailer or Spanish prices. Changes vary by model and availability. Image: GameGPU."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "poe2-evento-karui-diciembre",
+    "date": "2026-12-26",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2694490/header.jpg",
+    "source": {
+      "name": "PC Gamer · 25/12",
+      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/"
+    },
+    "text": {
+      "es": {
+        "title": "Path of Exile 2 celebra hoy un evento de la guerra de facciones",
+        "body": [
+          "Grinding Gear Games ha anunciado un giro en la liga Conquerors of Wraeclast. La facción que controle una fortaleza Karui el 26 de diciembre a las 20:00 (hora peninsular española) podrá activar un nuevo poder de corrupción. Sus efectos concretos todavía no se han detallado. Imagen oficial del juego."
+        ]
+      },
+      "en": {
+        "title": "Path of Exile 2 holds a faction-war event today",
+        "body": [
+          "Grinding Gear Games announced a twist in the Conquerors of Wraeclast league. The faction controlling a Karui fortress on December 26 at 19:00 UTC will gain access to a new corruption ability. Its exact effects have not yet been detailed. Official game artwork."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "deathloop-epic-navidad-2026",
+    "date": "2026-12-26",
+    "image": "https://i.ytimg.com/vi/g_u41swmHB8/hqdefault.jpg",
+    "source": {
+      "name": "Epic Games · 25/12",
+      "url": "https://www.youtube.com/watch?v=g_u41swmHB8"
+    },
+    "text": {
+      "es": {
+        "title": "Deathloop, gratis en Epic Games Store hasta las 17:00 del 26 de diciembre",
+        "body": [
+          "Epic Games anunció el 25 de diciembre que Deathloop se puede reclamar gratuitamente hasta las 17:00 del 26 de diciembre (hora peninsular española). El juego de Arkane permite explorar Blackreef y romper un bucle temporal. Quienes lo reclamen durante la promoción podrán conservarlo. Consulta la tienda para comprobar si sigue vigente."
+        ]
+      },
+      "en": {
+        "title": "Deathloop free on Epic Games Store until 16:00 UTC on December 26",
+        "body": [
+          "Epic Games announced on December 25 that Deathloop is free to claim until 16:00 UTC on December 26. Arkane's game lets players explore Blackreef and break a time loop. Those who claim it during the promotion can keep it. Check the store to see whether the offer is still active."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "kingdom-hearts-iv-yasue-2027",
+    "date": "2026-12-26",
+    "image": "https://i.ytimg.com/vi/FBlKkt0Vj3Y/hqdefault.jpg",
+    "source": {
+      "name": "Noisy Pixel / Famitsu · 25/12",
+      "url": "https://noisypixel.net/kingdom-hearts-iv-2027-release-plans-new-worlds-gameplay-content/"
+    },
+    "text": {
+      "es": {
+        "title": "Kingdom Hearts IV mantiene su objetivo de finales de 2027",
+        "body": [
+          "Tai Yasue, codirector del RPG, ha explicado en el especial de fin de año de Famitsu que el equipo espera concluir el desarrollo y lanzar el juego en 2027. Destaca la variedad de mundos y la cantidad de contenido. Square Enix ya había anunciado finales de 2027 para PS5, Xbox Series, PC y Switch 2; no se ha comunicado un día concreto. Imagen del tráiler oficial."
+        ]
+      },
+      "en": {
+        "title": "Kingdom Hearts IV remains on track for late 2027",
+        "body": [
+          "RPG co-director Tai Yasue told Famitsu's year-end feature that the team expects to finish development and release the game in 2027. He highlighted the variety of worlds and amount of content. Square Enix had already announced late 2027 for PS5, Xbox Series, PC and Switch 2; no exact day has been announced. Official trailer image."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "fable-dialogos-relaciones-diciembre",
+    "date": "2026-12-26",
+    "image": "https://gamegpu.com/images/ggpu_thumbs/236/7c0e3dc89973663f3bb38b21b7f10db2.webp",
+    "source": {
+      "name": "GamesRadar · 24/12 (relaciones); información anterior sobre diálogos",
+      "url": "https://www.gamesradar.com/games/rpg/fable-doesnt-restrict-how-many-npcs-you-can-romance-but-the-punishingly-expensive-divorce-and-blackmail-will-probably-stop-you-from-marrying-them-all/"
+    },
+    "text": {
+      "es": {
+        "title": "Fable: 150.000 líneas de diálogo y consecuencias para las relaciones",
+        "body": [
+          "Playground Games ha explicado que Fable no limita de forma directa el número de romances, pero que las infidelidades pueden provocar divorcios y la pérdida de la mitad del oro. En declaraciones anteriores, Ralph Fulton confirmó más de 150.000 líneas grabadas con más de cien actores. Esa cifra no es un anuncio de hoy. Imagen: GameGPU / material promocional."
+        ]
+      },
+      "en": {
+        "title": "Fable: 150,000 dialogue lines and consequences for relationships",
+        "body": [
+          "Playground Games explained that Fable does not directly limit the number of romances, but infidelity can lead to divorce and the loss of half your gold. In earlier comments, Ralph Fulton confirmed more than 150,000 recorded lines with over a hundred voice actors. That figure is not a new announcement today. Image: GameGPU / promotional material."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
+    "id": "saber-mass-effect-interes",
+    "date": "2026-12-26",
+    "image": "https://gamegpu.com/images/ggpu_thumbs/236/9b71a6b720876d2e253a94907bc37cb5.webp",
+    "source": {
+      "name": "VGC / Game File · 23/12",
+      "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/"
+    },
+    "text": {
+      "es": {
+        "title": "Saber Interactive expresa interés por recuperar Mass Effect",
+        "body": [
+          "Matt Karch, máximo responsable de Saber Interactive, dijo a Game File que la empresa estaría dispuesta a considerar un proyecto relacionado con Mass Effect por su relevancia cultural. VGC publicó la información el 23 de diciembre. No se ha anunciado una compra de derechos, un acuerdo con EA ni un nuevo juego. Imagen ilustrativa de la franquicia, vía GameGPU."
+        ]
+      },
+      "en": {
+        "title": "Saber Interactive expresses interest in reviving Mass Effect",
+        "body": [
+          "Saber Interactive CEO Matt Karch told Game File the company would consider a Mass Effect project because of the franchise's cultural significance. VGC reported the comments on December 23. No rights purchase, deal with EA or new game has been announced. Illustrative franchise image via GameGPU."
+        ]
+      }
+    },
+    "editionSize": 10
+  },
+  {
     "id": "where-winds-meet-jiangnan-navidad",
     "date": "2026-12-25",
     "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-0-Key-Art%EF%BC%88%E5%89%AF%E6%9C%AC%EF%BC%89-57503a234340de1b24fc-1600x900.jpg",
