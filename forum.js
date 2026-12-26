@@ -31,7 +31,7 @@
   }
   function meta(r,map){
     const a=map.get(r.user_id)||{},m=node("p",a.alias||tr("Miembro","Member"),"cg-forum-meta");
-    if(a.founder)m.append(cgFounderBadge(a.founder));
+    if(a.founder)m.append(typeof cgFounderBadge==="function"?cgFounderBadge(a.founder):node("span"," ★ "+tr("Fundador","Founding member")+" #"+String(a.founder).padStart(3,"0")));
     m.append(document.createTextNode(" · "+date(r.created_at)));return m;
   }
   function removeButton(r,table,topic=false){
@@ -117,7 +117,32 @@
         r.data.forEach(x=>{const a=node("article",null,"cg-forum-post"),b=btn(x.title,()=>{selected=x.id;replyPage=0;draw();});b.classList.add("cg-forum-title");a.append(node("p",catName(x.category),"cg-forum-meta"),b,meta(x,map),node("p",x.body.slice(0,180)+(x.body.length>180?"…":""),"cg-forum-body"));main.append(a);});
         pagination(main,r.count,page,n=>page=n);await composer(main,null,rev);
       }
-    }catch{if(rev===revision)status.textContent=failure();}
+    }catch(error){console.warn("CriticGaming forum query:",error);if(rev===revision){if(!status.isConnected)host.append(status);status.textContent=failure();}}
   }
-  (async()=>{client=await cgClient;if(!client){draw();return;}const r=await client.auth.getSession();user=r.data?.session?.user||null;client.auth.onAuthStateChange((_event,session)=>{const next=session?.user||null;const changed=next?.id!==user?.id||next?.email_confirmed_at!==user?.email_confirmed_at;user=next;if(changed)setTimeout(draw,0);});new MutationObserver(()=>draw()).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});draw();})();
+  // Render the forum without waiting for the authentication session.
+  let starting=false;
+  async function start(){
+    if(starting)return;
+    starting=true;
+    try{
+      let pending;
+      try{pending=cgClient;}catch{}
+      if(!pending){
+        pending=import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.102.0/+esm").then(({createClient})=>createClient("https://ubijglfhkekcileqgpcw.supabase.co","sb_publishable_MwujzScUGGI_C-LskxI_zQ_ie0Blktt"));
+      }
+      client=await Promise.race([pending,new Promise((_,reject)=>setTimeout(()=>reject(Error("Connection timeout")),12000))]);
+      if(!client)throw Error("Connection unavailable");
+      client.auth.onAuthStateChange((_event,session)=>{
+        const next=session?.user||null;
+        const changed=next?.id!==user?.id||next?.email_confirmed_at!==user?.email_confirmed_at;
+        user=next;if(changed)setTimeout(draw,0);
+      });
+      draw();
+    }catch(error){
+      console.warn("CriticGaming forum initialization:",error);
+      host.replaceChildren(node("h2",tr("Comunidad CriticGaming · Foro","CriticGaming Community · Forum")),node("p",tr("No se pudo conectar con el foro. Pulsa Reintentar.","Unable to connect to the forum. Press Retry.")),btn(tr("Reintentar","Retry"),start,true));
+    }finally{starting=false;}
+  }
+  new MutationObserver(()=>{if(client)draw();else if(!starting)start();}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+  start();
 })();
