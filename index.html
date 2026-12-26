@@ -129,6 +129,23 @@
 @media(max-width:640px){.masthead-row.cg-contest-active{grid-template-columns:1fr;gap:.7rem}.cg-contest-banner{min-height:0}}
 #noticia-criticgaming-sorteo-eneba-2026{scroll-margin-top:6rem}
 </style>
+<style>
+#cg-forum h2{margin:0 0 .45rem;font-size:clamp(1.65rem,4vw,2.4rem);line-height:1.15}
+#cg-forum .cg-forum-categories,#cg-forum .cg-forum-actions{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.8rem 0}
+#cg-forum .cg-forum-button{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:5px;font:inherit;font-weight:600;min-height:44px;padding:.45rem .8rem;cursor:pointer;overflow-wrap:anywhere;max-width:100%}
+#cg-forum .cg-forum-button[aria-pressed="true"]{background:#9c2b1a;border-color:#9c2b1a;color:white}
+#cg-forum button:focus-visible,#cg-forum input:focus-visible,#cg-forum textarea:focus-visible,#cg-forum select:focus-visible{outline:2px solid #9c2b1a;outline-offset:3px}
+#cg-forum .cg-forum-post{border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:1rem;margin:.75rem 0;overflow-wrap:anywhere}
+#cg-forum .cg-forum-meta{font-size:.85rem;margin:.35rem 0}
+#cg-forum .cg-forum-title{font-size:1.15rem;text-align:left;border:0;background:transparent;padding:.1rem 0;color:var(--stamp,#9c2b1a);text-decoration:underline}
+#cg-forum .cg-forum-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:.55rem 0}
+#cg-forum .cg-forum-form{display:grid;gap:.7rem;max-width:55rem;margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid var(--line)}
+#cg-forum .cg-forum-form h3{margin:0}
+#cg-forum .cg-forum-form label{display:grid;gap:.3rem;font-weight:600}
+#cg-forum .cg-forum-form input,#cg-forum .cg-forum-form textarea,#cg-forum .cg-forum-form select{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);font:inherit;padding:.65rem}
+#cg-forum .cg-forum-form textarea{resize:vertical}
+#cg-forum .cg-forum-form .cg-join-button{justify-self:start}
+</style>
 </head>
 <body>
   <a class="skip" href="#lista" data-i18n="skip">Saltar al listado</a>
@@ -144,6 +161,7 @@
         <a class="cg-es" href="/analisis/">Análisis</a><a class="cg-en" href="/en/analisis/">Reviews</a>
         <a href="#entradas" data-i18n="nav.entries">Ranking</a>
         <a href="#criterio" data-i18n="nav.scale">La nota</a>
+        <a href="#cg-forum" style="font-weight:700;color:var(--stamp,#9c2b1a)"><span class="cg-es">Foro</span><span class="cg-en">Forum</span></a>
       </nav>
       <div class="site-tools">
         <nav class="lang" data-i18n-aria="lang.label" aria-label="Idioma">
@@ -215,6 +233,12 @@
       <a class="cg-es" href="/analisis/">Ver todos los análisis</a><a class="cg-en" href="/en/analisis/">See all reviews</a>
       <nav aria-label="Rankings de videojuegos / Game rankings" style="margin-top:1rem"><h3><span class="cg-es">Rankings de videojuegos</span><span class="cg-en">Game rankings</span></h3><p style="display:flex;flex-wrap:wrap;gap:.6rem 1rem"><a class="cg-es" href="/analisis/mejores-juegos-pc/">Mejores juegos de PC</a><a class="cg-en" href="/en/analisis/mejores-juegos-pc/">Best PC games</a><a class="cg-es" href="/analisis/mejores-juegos-ps5/">Mejores juegos de PS5</a><a class="cg-en" href="/en/analisis/mejores-juegos-ps5/">Best PS5 games</a><a class="cg-es" href="/analisis/mejores-juegos-switch-2/">Mejores juegos de Nintendo Switch 2</a><a class="cg-en" href="/en/analisis/mejores-juegos-switch-2/">Best Nintendo Switch 2 games</a><a class="cg-es" href="/analisis/mejores-juegos-2026/">Mejores videojuegos de 2026</a><a class="cg-en" href="/en/analisis/mejores-juegos-2026/">Best video games of 2026</a></p></nav>
     </section>
+    <section id="cg-forum" aria-labelledby="cg-forum-title" style="scroll-margin-top:6rem;margin:0 0 2rem;padding:clamp(1rem,3vw,1.8rem);border:1px solid var(--line);border-top:4px solid #9c2b1a;background:var(--paper-deep)">
+      <h2 id="cg-forum-title"><span class="cg-es">Comunidad CriticGaming · Foro</span><span class="cg-en">CriticGaming Community · Forum</span></h2>
+      <p><span class="cg-es">Cargando foro…</span><span class="cg-en">Loading forum…</span></p>
+      <noscript>Activa JavaScript para participar / Enable JavaScript to participate.</noscript>
+    </section>
+
     <section id="cg-community" aria-labelledby="cg-community-title">
       <h2 id="cg-community-title">Tu opinión también cuenta</h2>
       <p>Comenta noticias, puntúa videojuegos y publica tus propios análisis.</p><p><strong>Conviértete en uno de los 100 miembros fundadores de CriticGaming.</strong></p>
@@ -454,6 +478,7 @@
 </script>
 
   <script src="app.js?v=92"></script>
+  <script src="forum.js?v=1"></script>
   <script>
     (() => {
       const join = document.getElementById("cg-founder-join");
