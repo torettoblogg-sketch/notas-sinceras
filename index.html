@@ -203,6 +203,7 @@
     <section class="cg-latest" aria-labelledby="cg-latest-title">
       <h2 id="cg-latest-title"><span class="cg-es">Últimos análisis</span><span class="cg-en">Latest reviews</span></h2>
       <ul>
+        <li><img src="https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_With_Logos_landscape.04l3xybfa4~6m.jpg?akim=1&amp;imdensity=1&amp;imwidth=3840" alt="Grand Theft Auto VI" loading="lazy" decoding="async"><h3><a href="/analisis/grand-theft-auto-vi/" data-latest-review="grand-theft-auto-vi">Grand Theft Auto VI</a></h3></li>
         <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295660/header.jpg?t=1792718077" alt="Civilization VII" loading="lazy" decoding="async"><h3><a href="/analisis/civilization-vii/" data-latest-review="civilization-vii">Civilization VII</a></h3></li>
         <li><img src="https://cdn.sanity.io/images/ahd04aec/production/23e4c41aee703af605311944caa33d9e270cfdc4-1000x1500.jpg?w=1200" alt="Mixtape" loading="lazy" decoding="async"><h3><a href="/analisis/mixtape/" data-latest-review="mixtape">Mixtape</a></h3></li>
         <li><img src="https://blog.playstation.com/tachyon/2028/03/25a27869956bc9cf41719732ffb285c4c69786d9-scaled.jpg?crop_strategy=smart&amp;resize=1088%2C612" alt="Saros" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://blog.de.playstation.com/uploads/sites/13/2025/12/f7cfee26aa838081d2204da7d93c0789513a80c6.png'"><h3><a href="/analisis/saros/" data-latest-review="saros">Saros</a></h3></li>
@@ -441,7 +442,7 @@
   <noscript>
     <p class="noscript">Esta página necesita JavaScript para mostrar el listado.</p>
   </noscript>
-  <script src="games.js?v=149"></script>
+  <script src="games.js?v=150"></script>
   <script src="news.js?v=54"></script>
 <script>
 (() => {
@@ -452,7 +453,7 @@
 })();
 </script>
 
-  <script src="app.js?v=91"></script>
+  <script src="app.js?v=92"></script>
   <script>
     (() => {
       const join = document.getElementById("cg-founder-join");
@@ -495,7 +496,7 @@
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const games = GAMES.filter(entry => entry && entry.id === "bye-sweet-carole" && entry.title && entry.text).slice(0, 1);
+        const games = GAMES.filter(entry => entry && entry.id === "grand-theft-auto-vi" && entry.title && entry.text).slice(0, 1);
         if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
         const title = el("h2", "cg-feature-section-title", english ? "Featured review" : "Análisis destacado");
