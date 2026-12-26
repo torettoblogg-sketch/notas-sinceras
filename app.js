@@ -437,7 +437,7 @@ function finalScore(game) {
   const values = PARAMS.map((id) => game.scores?.[id]).filter(hasScore);
   if (!values.length) return null;
   const average = values.reduce((sum, score) => sum + score, 0) / values.length;
-  return game.id === "civilization-vii" ? Math.round(average * 10) / 10 : average;
+  return ["civilization-vii","grand-theft-auto-vi"].includes(game.id) ? Math.round(average * 10) / 10 : average;
 }
 
 function formatScore(score) {
