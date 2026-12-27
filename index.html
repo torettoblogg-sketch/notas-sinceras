@@ -610,7 +610,7 @@
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const games = GAMES.filter(entry => entry && entry.id === "grand-theft-auto-vi" && entry.title && entry.text).slice(0, 1);
+        const games = GAMES.filter(entry => entry && entry.id === "control-resonant" && entry.title && entry.text).slice(0, 1);
         if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
         const title = el("h2", "cg-feature-section-title", english ? "Featured review" : "Análisis destacado");
@@ -646,7 +646,7 @@
         if (copy.verdict) content.append(el("p", "cg-feature-verdict", copy.verdict));
         const actions = el("div", "cg-feature-actions");
         const button = el("a", "cg-feature-button", english ? "Read full review" : "Leer análisis completo");
-        button.href = (english ? "/en/analisis/" : "/analisis/") + game.id + "/";
+        button.href = "/analisis/" + game.id + "/";
         button.style.textDecoration = "none";
         actions.append(button);
         const score = finalScore(game);
