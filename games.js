@@ -10,10 +10,11 @@ const GAMES = [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/58d0d6becc13a35d1dabf3a3b8e5e66842d758c7/ss_58d0d6becc13a35d1dabf3a3b8e5e66842d758c7.jpg"
     ],
     "title": "Control Resonant",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/1e0c76e4253d347bb1304c3f213570251d924edf/header.jpg?t=1796909401",
     "year": 2026,
     "developer": "Remedy Entertainment",
     "publisher": "Remedy Entertainment",
-    "playedOn": "PlayStation 5",
+    "playedOn": "PC",
     "platforms": "PC · PlayStation 5 · Xbox Series X|S",
     "genres": [
       "action",
