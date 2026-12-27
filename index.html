@@ -620,7 +620,8 @@
         games.forEach((game, index) => {
         const copy = copyOf(game);
         const grid = el("article", "cg-feature-grid");
-        const images = [game.image, ...(Array.isArray(game.photos) ? game.photos : [])]
+        const artwork = "https://blog.de.playstation.com/uploads/sites/13/2025/12/0ae86190e4f5c9567dedf6af3ffd07290b0fed8d.png";
+        const images = [game.image, artwork, ...(Array.isArray(game.photos) ? game.photos : [])]
           .filter(src => typeof src === "string" && src.trim()).filter((src, i, all) => all.indexOf(src) === i);
         if (images.length) {
           const visual = el("div", "cg-feature-visual");
