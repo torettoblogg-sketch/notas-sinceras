@@ -5,6 +5,7 @@ const GAMES = [
     "year": 2026,
     "developer": "Remedy Entertainment",
     "publisher": "Remedy Entertainment",
+    "playedOn": "PlayStation 5",
     "platforms": "PC · PlayStation 5 · Xbox Series X|S",
     "genres": [
       "action",
