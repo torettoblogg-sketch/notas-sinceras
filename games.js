@@ -1,5 +1,66 @@
 const GAMES = [
   {
+    "id": "control-resonant",
+    "title": "Control Resonant",
+    "year": 2026,
+    "developer": "Remedy Entertainment",
+    "publisher": "Remedy Entertainment",
+    "platforms": "PC · PlayStation 5 · Xbox Series X|S",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "control resonant",
+    "scores": {
+      "innovation": 9.5,
+      "graphics": 9,
+      "sound": 8.5,
+      "story": 8.5,
+      "gameplay": 8.5
+    },
+    "text": {
+      "es": {
+        "verdict": "El diseño de niveles más innovador de la generación",
+        "review": [
+          "Creo que no hace falta presentar a Remedy, ya que creo aquí todos sabemos que hicieron Alan Wake 2, uno de los mejores survival horror de la historia, además del primer Control. Consecuentemente pasaré directamente con la reseña.",
+          "Historia",
+          "La historia de Control Resonant nos pone esta vez en la piel de Dylan Faden, hermano de Jesse y antiguo prisionero de la Agencia Federal de Control. Tras años de cautiverio, Dylan se ve obligado a enfrentarse a una nueva crisis paranormal que está deformando Manhattan y poniendo en peligro la realidad tal y como la conocemos.",
+          "Mientras intenta controlar sus nuevos poderes y hacer frente a las diferentes amenazas sobrenaturales que han invadido la ciudad, Dylan emprende la búsqueda de su hermana Jesse, que ha desaparecido. En el proceso tendrá que enfrentarse a su propio pasado, descubrir qué está ocurriendo con esta nueva forma de resonancia y comprender cuál es realmente su lugar dentro de todo este caos.",
+          "Personalmente la historia del primer Control me pareció que estuvo medianamente interesante pero no me llegó a encajar del todo ya que profundizaba mucho en su lore y no tanto en sus personajes que es un poco también lo que la hacía tan única y diferencial del resto, sin embargo este Control Resonant plantea una historia mucho más emocional y desarrollo de personajes pero sin dejar de lado ese lore profundo y característico no solo del primer Control sino de la propia Remedy. Desembocando en que me meta mucho más de lleno en la historia ya que si bien no estoy desmeritando el lore y rico mundo que tiene el juego creo que al primer Control le faltaba esto que estoy mencionando y vaya que sí lo hace bien, los personajes son interesantes y tienen conflictos internos que te hacen tomártelos en serio para después profundizar mucho más en su pasado ligándolo con lo que acaba pasando en el presente. Un punto bastante sólido del título.",
+          "Innovación",
+          "Este título viene a diferenciarse en el entorno Triple A, ofreciendo un diseño de niveles que en varios momentos te deja con la boca abierta de la creatividad e ingenio de los desarrolladores para plantear el escenario y cómo te mueves por el mismo. Ofrece también unas opciones de accesibilidad que si bien para mucha gente pueden verse exageradas para mí es un paso adelante para el objetivo de que cualquier persona pueda disfrutar mejor de los videojuegos. Un apartado artístico sin ninguno miedo a equivocarme de los más trabajados e impecables de toda esta generación consolas.",
+          "Jugabilidad",
+          "Como siempre con Remedy que es algo en lo que ellos nunca fallan la jugabilidad es deliciosamente buena a la vez que arriesgada viniendo de un shooter en tercera persona como lo fue el primer Control.",
+          "En este caso han querido adaptar esa movilidad y habilidades únicas del primer Control al género hack and slash/beat ’em up teniendo un grandísimo éxito en el proceso.",
+          "Contamos con una gran variedad de armas y habilidades que nos permiten combinarlas para que el loop jugable siempre nos demande estar atentos a ver qué habilidad podemos usar después, además cada arma tiene propiedades únicas y características únicas que las diferencian pudiéndose adherirse a un estilo de juego propio de un jugador u otro.",
+          "Además no puedo esperar a hablar del BRILLANTE y lo digo en mayúsculas diseño de niveles de este título, haciendo uso de la gravedad y cómo el personaje la va cambiando a voluntad según la parte en la que te encuentras del escenario, Remedy ha explotado este concepto al máximo, regalándonos unas set pieces y un diseño de escenarios tan bonito y mágico a la vista como lo divertido que es de explorar y recorrer. Por supuesto sin acabar resultando repetitivo lo cual hace que ya sea el broche de oro en este apartado, es simplemente genial ver cómo todos los edificios están en diferentes posiciones pero a su vez congenian de manera estéticamente simétrica como si de un cuadro se tratara.",
+          "Por último en este apartado los bosses aunque son divertidos por sus patrones de ataque y cómo te hacen jugar con el escenario, hay una cosa importante a tener en cuenta y es que a pesar de que yo pienso que este juego tiene muchas bases y genes de hack and slash, contiene también elementos RPG para subir las zonas en las que el personaje va recorriendo a lo largo del título. Bien pues esto también afecta a los enemigos y más concretamente a los bosses que son bastante estilo esponja de daño y tardas mucho en matarlos.",
+          "Pero dejando de lado eso los bosses son muy vistosos y mecánicamente divertidos sin tampoco ser una revolución y no se hacen repetitivos.",
+          "Progresión",
+          "Este apartado también es muy interesante ya que como he dicho antes el juego cuenta con una progresión que se acerca mucho al estilo de un action-RPG en el sentido de que tienes distintas armas/remates y habilidades secundarias para desbloquear para posteriormente tú elegir cuáles quieres usar dependiendo tanto de los enemigos a los que te enfrentes. Esto es superinteresante ya que como he mencionado antes el juego cuenta con armas ligeras/pesadas y en general distintas en función a cómo las utilices y si combinas esto con un árbol de estadísticas que vas consiguiendo puntos para subirlo nos queda una progresión que te da bastante banda ancha para personalizarte la experiencia en función a tu estilo de juego.",
+          "Accesibilidad",
+          "Sí quiero abarcar esto como un punto en la reseña porque este juego tiene algo que hoy en día cada vez lo valoro más en los videojuegos en general que mucha gente piensa que es un insulto y que no debería existir pero para mí mejora mucha la experiencia según cada persona.",
+          "Lo que hablo es de los sliders de dificultad, es decir:",
+          "• Modificar el daño que le haces a los enemigos",
+          "• El daño recibido",
+          "• La cantidad de flaqueo para dejarlo stuneado al enemigo que infliges",
+          "• Poder hacer insta kill a los enemigos",
+          "• Godmode, etc.",
+          "Estas cosas ayudan muchísimo sobre todo con la parte que he mencionado antes de que los enemigos son esponjas de golpes ya que con esta función puedes personalizar el daño a tu gusto y hacer equilibrado a tu manera para que si eres una persona como yo que no quieres que los enemigos tengan tanta vida puedas hacerlo sin necesidad de utilizar mods/clientes externos. Sé que muchos considerarán esto chetos o pasar el juego de forma fraudulenta pero creo que va siendo de hora de asumir que si se hace con cabeza puede mejorar mucho la experiencia personalizada de cada uno.",
+          "Apartado artístico/técnico",
+          "Creo que no hace falta que diga nada, todo el mundo que he visto que ha hablado de este juego ha destacado este tema y no es para menos.",
+          "La diferente paleta de colores dependiendo en la zona en la que estés o si estás en una zona subterránea incluso hay una sección que absolutamente nadie se va a esperar la primera vez que la jueguen al igual que me explotó la cabeza a mí la primera vez que la vi, aún sigo sin creer que Remedy en un juego AAA como este demostrando tanta valentía como para incluir una sección así que el público mayoritario no está acostumbrado a ese tipo de ritmo de juego cambiando el estilo artístico de esa manera pero a la vez brillantemente ejecutada.",
+          "No tengo más que buenas palabras para la dirección de arte si The Game Awards fuesen unos premios serios y no la basura que son ganaría el premio a mejor dirección de arte simple y llanamente una maravilla.",
+          "Sonido/música",
+          "Aquí el juego me sorprendió a muchísimo no solamente con la calidad sonora dedicada al feedback hacia el jugador con los sonidos de los golpes de los ataques de los enemigos y efectos de sonido que es excelente. Aparte de eso quiero destacar la banda sonora ya que para mi sorpresa va cambiando entre géneros de música distintos desde rock hasta pop, pasando por música más melancólica, etc.",
+          "Incluyendo todas las piezas musicales de bosses y momentos importantes de la historia que también son altamente memorables, además de estar relacionadas con la trama con un personaje en concreto.",
+          "Conclusión",
+          "Que este juego cueste 60 € no tiene ningún sentido, es una carta de amor a los videojuegos singleplayer tanto por su estructura como por su jugabilidad y diseño de niveles. Un juego extremadamente único que no vas a encontrar en ningún otro lado, lo único con lo que se podría comparar es con Gravity Rush pero el resto pocos juegos vas a encontrar con mecánicas tan únicas como este más allá del primer Control, recomendadísimo para todos los que os guste los hack and slash y/o juegos de exploración."
+        ]
+      }
+    }
+  },
+  {
     "id": "grand-theft-auto-vi",
     "title": "Grand Theft Auto VI",
     "year": 2026,
