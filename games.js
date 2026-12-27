@@ -1,6 +1,14 @@
 const GAMES = [
   {
     "id": "control-resonant",
+    "trailer": "https://www.youtube.com/watch?v=RJTBoQhWaC0",
+    "photos": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/b50eac45ecb88c9f487f44697196c9fb8cae8195/ss_b50eac45ecb88c9f487f44697196c9fb8cae8195.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/422f3eed36d3033c4b0f4fde485c29b980e49454/ss_422f3eed36d3033c4b0f4fde485c29b980e49454.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/1366631b5a4a1c776e715453f82cf74a7a485522/ss_1366631b5a4a1c776e715453f82cf74a7a485522.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/195a46fccb4276003092c87c9d6d034a0dfbe355/ss_195a46fccb4276003092c87c9d6d034a0dfbe355.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/58d0d6becc13a35d1dabf3a3b8e5e66842d758c7/ss_58d0d6becc13a35d1dabf3a3b8e5e66842d758c7.jpg"
+    ],
     "title": "Control Resonant",
     "year": 2026,
     "developer": "Remedy Entertainment",
