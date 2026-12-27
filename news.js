@@ -1,6 +1,122 @@
 // Archivo de noticias; edición actual y concurso en portada.
 const NEWS = [
   {
+    "id": "gta-vi-influencia-final-gta-iv",
+    "date": "2026-12-27",
+    "editionSize": 5,
+    "image": "https://media.vandal.net/i/240x135/12-2026/22/2026122217371629_1.jpg",
+    "source": {
+      "name": "Vandal",
+      "url": "https://vandal.elespanol.com/noticia/2026361006/rockstar-explica-por-que-el-final-de-gta-4-le-hizo-cambiar-una-importante-decision-de-diseno-en-gta-6/"
+    },
+    "text": {
+      "es": {
+        "title": "Rockstar explica cómo el final de GTA IV influyó en GTA VI",
+        "body": [
+          "Rob Nelson, codirector de Rockstar North, explicó que volver a Liberty City tras acabar GTA IV le dejó una sensación de vacío. Esa experiencia influyó en cómo el equipo planteó el cierre de la historia de Jason y Lucía en GTA VI."
+        ]
+      },
+      "en": {
+        "title": "Rockstar explains how GTA IV’s ending influenced GTA VI",
+        "body": [
+          "Rockstar North co-head Rob Nelson said that returning to Liberty City after finishing GTA IV felt empty. That experience influenced how the team approached the ending of Jason and Lucía’s story in GTA VI."
+        ]
+      }
+    }
+  },
+  {
+    "id": "god-save-birmingham-devolver",
+    "date": "2026-12-27",
+    "image": "https://i0.wp.com/www.otakupt.com/wp-content/uploads/2024/08/God-Birmingham-Announced-gamescom-2024.jpg?fit=1920%2C1080&ssl=1",
+    "source": {
+      "name": "Vandal",
+      "url": "https://vandal.elespanol.com/noticia/2026361002/el-juego-se-supervivencia-zombi-medieval-consigue-nueva-editora-y-god-save-birmingham-estrena-nuevo-trailer/"
+    },
+    "text": {
+      "es": {
+        "title": "Devolver Digital publicará God Save Birmingham",
+        "body": [
+          "Ocean Drive Studio presentó un nuevo tráiler de su juego de supervivencia zombi medieval y confirmó a Devolver Digital como editora. El acceso anticipado en Steam está previsto para marzo de 2027."
+        ]
+      },
+      "en": {
+        "title": "Devolver Digital to publish God Save Birmingham",
+        "body": [
+          "Ocean Drive Studio released a new trailer for its medieval zombie survival game and confirmed Devolver Digital as publisher. Steam Early Access is planned for March 2027."
+        ]
+      }
+    }
+  },
+  {
+    "id": "orbitals-diseno-cooperativo-switch-2",
+    "date": "2026-12-27",
+    "image": "https://media.vandal.net/i/620x348/8-2026/7/2026871482620_2.jpg",
+    "source": {
+      "name": "Vandal",
+      "url": "https://vandal.elespanol.com/noticia/2026361001/psicologia-y-diseno-los-creadores-de-orbitals-sobre-las-dificultades-de-crear-un-juego-cooperativo/"
+    },
+    "text": {
+      "es": {
+        "title": "Orbitals explica cómo diseña sus puzles cooperativos para Switch 2",
+        "body": [
+          "Los directores de Orbitals explican cómo aplicaron principios de psicología al diseño de su aventura cooperativa. Los puzles están pensados para que los dos jugadores se comuniquen y coordinen sus acciones."
+        ]
+      },
+      "en": {
+        "title": "Orbitals developers explain how they design co-op puzzles for Switch 2",
+        "body": [
+          "The directors of Orbitals explained how they applied principles of psychology to their co-op adventure. Its puzzles are designed around two players communicating and coordinating their actions."
+        ]
+      }
+    }
+  },
+  {
+    "id": "epic-juego-gratis-27-diciembre-2026",
+    "date": "2026-12-27",
+    "image": "https://outputlag.com/wp-content/uploads/2026/12/epic-games-store-mystery-game-vault-art.jpg",
+    "source": {
+      "name": "Output Lag",
+      "url": "https://outputlag.com/guides/epic-games-store-mystery-games/"
+    },
+    "text": {
+      "es": {
+        "title": "Epic releva a UNBEATABLE en su promoción de juegos gratis",
+        "body": [
+          "La promoción de UNBEATABLE termina el 27 de diciembre a las 17:00 (hora peninsular española). El siguiente juego misterioso está previsto a esa misma hora. Consulta la tienda para ver qué título está disponible y cuándo acaba la oferta."
+        ]
+      },
+      "en": {
+        "title": "Epic rotates UNBEATABLE out of its free games promotion",
+        "body": [
+          "The UNBEATABLE giveaway ends on December 27 at 16:00 UTC. The next mystery game is scheduled to unlock at the same time. Check the store to see which title is available and when its offer ends."
+        ]
+      }
+    }
+  },
+  {
+    "id": "calendario-videojuegos-febrero-2027",
+    "date": "2026-12-27",
+    "image": "https://cdn1.epicgames.com/spt-assets/bf227e013ac745aa8307985753358de1/gozo-149zc.jpg",
+    "source": {
+      "name": "Meristation",
+      "url": "https://as.com/meristation/noticias/febrero-es-el-nuevo-mes-de-la-muerte-del-videojuego-todos-los-grandes-lanzamientos-con-los-que-arranca-2027-f202612-n/"
+    },
+    "text": {
+      "es": {
+        "title": "Metro 2039, Tomb Raider, Persona 4 y Fable se concentran en febrero",
+        "body": [
+          "El calendario de lanzamientos de febrero de 2027 sitúa Metro 2039 el día 4, Tomb Raider: Legacy of Atlantis el 12, Persona 4 Revival el 18 y Fable el 23. Persona 4 Revival y Fable están previstos en Game Pass desde su lanzamiento."
+        ]
+      },
+      "en": {
+        "title": "Metro 2039, Tomb Raider, Persona 4 and Fable headline February",
+        "body": [
+          "The February 2027 release calendar lists Metro 2039 for February 4, Tomb Raider: Legacy of Atlantis for February 12, Persona 4 Revival for February 18 and Fable for February 23. Persona 4 Revival and Fable are scheduled to join Game Pass at launch."
+        ]
+      }
+    }
+  },
+  {
     "id": "criticgaming-sorteo-eneba-2026",
     "trailer": "UuZUFOLzDj4",
     "trailerTitle": {
