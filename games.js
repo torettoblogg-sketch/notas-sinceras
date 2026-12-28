@@ -10,7 +10,7 @@ const GAMES = [
       "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/GoW_EDAY_HordeSiege_Final-comp-6a6934fdd4953-dde655650345c91133a6-1024x576.jpg"
     ],
     "title": "Gears of War: E-Day",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/f81b268dd5cb697bb6fc73e718f3a57a70657211/library_capsule.jpg",
     "year": 2026,
     "developer": "The Coalition",
     "publisher": "Xbox Game Studios",
@@ -92,7 +92,7 @@ const GAMES = [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/58d0d6becc13a35d1dabf3a3b8e5e66842d758c7/ss_58d0d6becc13a35d1dabf3a3b8e5e66842d758c7.jpg"
     ],
     "title": "Control Resonant",
-    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/1e0c76e4253d347bb1304c3f213570251d924edf/header.jpg?t=1796909401",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669870/7d4b4f430dc4d07e6562eb445456f9615cb52f77/library_capsule.jpg",
     "year": 2026,
     "developer": "Remedy Entertainment",
     "publisher": "Remedy Entertainment",

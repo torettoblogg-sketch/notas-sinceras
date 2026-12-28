@@ -111,6 +111,7 @@
     .cg-score-table tbody th{width:6.4rem;font-variant-numeric:tabular-nums;}
     .cg-score-range{display:inline-block;white-space:nowrap;border-left:4px solid var(--score-color);padding-left:.5rem;font-weight:700;}
     @media(max-width:480px){.cg-score-table{font-size:.84rem}.cg-score-table th,.cg-score-table td{padding:.55rem .25rem}.cg-score-table tbody th{width:5.7rem}}
+    .cg-feature-cards.single .cg-feature-visual.cg-feature-portrait{aspect-ratio:2/3;min-height:0;width:min(100%, 20rem);justify-self:center;align-self:center}
   </style>
 <style>@media(min-width:1000px){#filters{grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr)) auto}}</style>
 <style>
@@ -303,7 +304,7 @@
     <section class="cg-latest" aria-labelledby="cg-latest-title">
       <h2 id="cg-latest-title"><span class="cg-es">Últimos análisis</span><span class="cg-en">Latest reviews</span></h2>
       <ul>
-        <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534" alt="Gears of War: E-Day" loading="lazy" decoding="async"><h3><a href="/analisis/gears-of-war-e-day/" data-latest-review="gears-of-war-e-day">Gears of War: E-Day</a></h3></li>
+        <li><img style="aspect-ratio:2/3;max-width:15rem;margin-inline:auto" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/f81b268dd5cb697bb6fc73e718f3a57a70657211/library_capsule.jpg" alt="Gears of War: E-Day" loading="lazy" decoding="async"><h3><a href="/analisis/gears-of-war-e-day/" data-latest-review="gears-of-war-e-day">Gears of War: E-Day</a></h3></li>
         <li><img src="https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_With_Logos_landscape.04l3xybfa4~6m.jpg?akim=1&amp;imdensity=1&amp;imwidth=3840" alt="Grand Theft Auto VI" loading="lazy" decoding="async"><h3><a href="/analisis/grand-theft-auto-vi/" data-latest-review="grand-theft-auto-vi">Grand Theft Auto VI</a></h3></li>
         <li><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1295660/header.jpg?t=1792718077" alt="Civilization VII" loading="lazy" decoding="async"><h3><a href="/analisis/civilization-vii/" data-latest-review="civilization-vii">Civilization VII</a></h3></li>
         <li><img src="https://cdn.sanity.io/images/ahd04aec/production/23e4c41aee703af605311944caa33d9e270cfdc4-1000x1500.jpg?w=1200" alt="Mixtape" loading="lazy" decoding="async"><h3><a href="/analisis/mixtape/" data-latest-review="mixtape">Mixtape</a></h3></li>
@@ -556,7 +557,7 @@
   <noscript>
     <p class="noscript">Esta página necesita JavaScript para mostrar el listado.</p>
   </noscript>
-  <script src="games.js?v=154"></script>
+  <script src="games.js?v=155"></script>
   <script src="news.js?v=57"></script>
 <script>
 (() => {
@@ -625,7 +626,7 @@
         const images = [game.image, artwork, ...(Array.isArray(game.photos) ? game.photos : [])]
           .filter(src => typeof src === "string" && src.trim()).filter((src, i, all) => all.indexOf(src) === i);
         if (images.length) {
-          const visual = el("div", "cg-feature-visual");
+          const visual = el("div", "cg-feature-visual cg-feature-portrait");
           const photo = el("img");
           photo.alt = "";
           photo.decoding = "async";
