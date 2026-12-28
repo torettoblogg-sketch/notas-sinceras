@@ -1,5 +1,87 @@
 const GAMES = [
   {
+    "id": "gears-of-war-e-day",
+    "trailer": "https://www.youtube.com/watch?v=EC20gLfUHeA",
+    "photos": [
+      "https://xboxwire.thesourcemediaassets.com/sites/2/2026/06/Gears-f783604b4900f089e04e.jpg",
+      "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/GoW_EDAY_Adagio_4K_Final_09-0f31e58cf65dec22523a-1600x900.jpg",
+      "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/GoW_EDAY_Versus_Final-6a67ac11d1548-2048x1152-1-07715ca79bd19008bbfb-1024x576.jpg",
+      "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/GoW_EDAY_CoOp_Multiplayer_Final-6a6a958a8226f-2048x1152-1-26dc3ad403d0a951b058-1024x576.jpg",
+      "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/GoW_EDAY_HordeSiege_Final-comp-6a6934fdd4953-dde655650345c91133a6-1024x576.jpg"
+    ],
+    "title": "Gears of War: E-Day",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534",
+    "year": 2026,
+    "developer": "The Coalition",
+    "publisher": "Xbox Game Studios",
+    "playedOn": "PC",
+    "platforms": "PC · Xbox Series X|S",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "gears of war e-day gears of war eday",
+    "scores": {
+      "innovation": 6,
+      "graphics": 10,
+      "sound": 9,
+      "story": 9,
+      "gameplay": 9
+    },
+    "metacritic": {
+      "platform": "PC",
+      "url": "https://www.metacritic.com/game/gears-of-war-e-day/critic-reviews/?platform=pc"
+    },
+    "text": {
+      "es": {
+        "verdict": "El mejor juego de Xbox de esta generación",
+        "review": [
+          "The Coalition ha venido a poner a Xbox en el mapa de nuevo con un juego absolutamente sobresaliente y una de las mejores campañas en el género de shooter de coberturas, del cual esta franquicia fue líder en su momento.",
+          "Historia",
+          "Gears of War: E-Day es una precuela ambientada 14 años antes del primer Gears of War, que narra uno de los acontecimientos más importantes de la historia de la saga: el Día de la Emergencia. La historia sigue a Marcus Fenix y Dominic Santiago, dos soldados que deben enfrentarse a una amenaza desconocida cuando la Horda Locust emerge de las profundidades del planeta Sera y comienza una invasión devastadora. En medio del caos, ambos lucharán por sobrevivir mientras descubren la verdadera magnitud del peligro que amenaza a la humanidad.",
+          "Más allá de narrar el inicio de la guerra contra los Locust, el juego también profundiza en los orígenes de la relación entre Marcus y Dom, mostrando cómo la tragedia y la lucha por sobrevivir contribuyeron a forjar su vínculo.",
+          "La historia es extremadamente entretenida, pero, sobre todo si has jugado la trilogía original, te toca profundamente ver cómo uno de los personajes principales pasa por la etapa del duelo en base a acontecimientos que pasan en la narrativa. Por no mencionar el final, que es muy satisfactorio argumentalmente hablando.",
+          "Innovación",
+          "A decir verdad, este título no innova mucho, ya que su misión es traer una nueva entrega de la franquicia que explique lo que pasó en los primeros años de Dom y Marcus. Las pocas novedades que ofrece son a nivel gráfico, ya que no muchos juegos han sabido aprovechar a nivel técnico el Unreal Engine 5 como lo ha hecho The Coalition. Es un juego que sigue muy a rajatabla la fórmula de sus anteriores entregas, lo cual no está mal per se, pero, comparado con otros títulos no solo en el año, sino en estos últimos años, no ofrece nada significativo como para decir que es muy innovador.",
+          "Jugabilidad",
+          "Las novedades más destacables son la implementación del salto, que ofrece mucho más dinamismo en el gameplay y muchas más oportunidades de flanqueo que en anteriores entregas.",
+          "Otra de las muchas novedades que he disfrutado mucho son las nuevas zonas semiabiertas al estilo The Last of Us Parte II, en las que tienes que ir moviéndote entre las ruinas de la ciudad devastada por los Locust buscando recursos y/o haciendo misiones secundarias, las cuales no son muy largas y ofrecen mucha más inmersión en la lucha contra los Locust, ya que muchas de ellas se enfocan en rescatar personas atrapadas en edificios derrumbados o combatir oleadas de Locust protegiendo civiles en el proceso. El resto es lo que ya se conoce de la excelentísima jugabilidad de la saga: recarga activa, coberturas, exquisito gunplay y diseño de niveles muy bueno y que te incita a moverte y pensar estratégicamente cómo gestionar los enfrentamientos con los enemigos.",
+          "Progresión",
+          "En este caso han optado por la clásica experiencia de encontrarte con objetos por el escenario que más adelante puedes acoplar a las armas, parecido al sistema de accesorios de Call of Duty, pero más limitado, ya que solo podremos llevar hasta 4 accesorios como máximo en un arma. El resto no tiene sistema de niveles ni nada por el estilo, lo cual considero que es un punto a favor, ya que por su género y tipo de juego que quiere ser no le beneficia en nada.",
+          "Apartado visual/técnico",
+          "Aquí, honestamente, creo que habría que hacerle un monumento a los desarrolladores. No solo han llevado a cabo una de las mejores experiencias gráficas del año y un juego que puede competir con prácticamente todos los triple A gráficamente hablando, sino que además han conseguido que conserve ese estilo artístico rojizo oscuro y de caos que tenía la trilogía original de Gears of War. Por lo tanto, no es realista por simplemente querer serlo, sino que además acompaña con una buena dirección de arte. Pero, sin duda alguna, la guinda del pastel es el rendimiento en PC, que se corona, al menos para mí, como el mejor port de un videojuego hecho en Unreal Engine 5. Apenas he tenido bajones de FPS o stuttering durante el tiempo que lo he jugado y estamos hablando de que he podido alcanzar los 60 FPS estables en 2K con todas las opciones en ultra. Una auténtica salvajada que sí puede llevar con orgullo la etiqueta de next-gen.",
+          "Sonido/música",
+          "No es que los Gears of War se destacaran por su banda sonora, pero sí que tenían un soundtrack y efectos de sonido muy ambientales y contundentes de muy alto nivel. En este caso tampoco decepciona, sobre todo a la hora de todo lo que es disparos, desmembramientos, pisadas y explosiones. Te sumerge mucho en la experiencia y te sientes como si estuvieras viviéndolo de lo bien que se siente el sonido. Por no mencionar alguna que otra pieza musical de cara al final del juego que se te queda en la mente por el contexto de lo que está pasando en pantalla.",
+          "Conclusión",
+          "Gears of War: E-Day no es solo uno de los juegos del año para mí, sino una de las mejores campañas de un shooter que he jugado en todos los años que llevo jugando videojuegos: gameplay supersatisfactorio, apartado técnico de 10 y encima historia muy disfrutable e incluso memorable en algunos momentos. Totalmente recomendado para los que les gusten mucho los shooters."
+        ]
+      },
+      "en": {
+        "verdict": "The best Xbox game of this generation",
+        "review": [
+          "The Coalition has put Xbox back on the map with an absolutely outstanding game and one of the best campaigns in the cover shooter genre, which this franchise once led.",
+          "Story",
+          "Gears of War: E-Day is a prequel set 14 years before the first Gears of War. It tells the story of one of the most important events in the series: Emergence Day. The story follows Marcus Fenix and Dominic Santiago, two soldiers who must face an unknown threat when the Locust Horde emerges from the depths of the planet Sera and begins a devastating invasion. Amid the chaos, the two fight to survive as they discover the true scale of the danger threatening humanity.",
+          "Beyond telling the story of how the war against the Locust began, the game explores the origins of Marcus and Dom’s relationship, showing how tragedy and the struggle to survive helped forge their bond.",
+          "The story is extremely entertaining, but especially if you’ve played the original trilogy, it’s deeply moving to see one of the main characters go through grief because of what happens in the story. And that’s before mentioning how satisfying the ending is from a storytelling perspective.",
+          "Innovation",
+          "To tell the truth, this game doesn’t innovate much. Its aim is to deliver a new entry in the franchise that explains what happened in Dom and Marcus’s early years. The few new things it offers are on the graphics side, since not many games have made use of Unreal Engine 5 as well as The Coalition has. It sticks very closely to the formula of previous entries, which is fine in itself, but compared with other titles from this year and the last few years, it doesn’t offer anything significant enough to call it very innovative.",
+          "Gameplay",
+          "The standout addition is jumping, which makes the gameplay much more dynamic and offers many more flanking opportunities than previous entries.",
+          "Another new feature I really enjoyed is the semi-open areas in the style of The Last of Us Part II. You move through the ruins of the city devastated by the Locust, looking for resources and doing side missions. These missions aren’t very long and make the fight against the Locust more immersive, since many of them involve rescuing people trapped in collapsed buildings or fighting off waves of Locust while protecting civilians. The rest is the excellent gameplay the series is known for: active reloads, cover, exquisite gunplay and very good level design that encourages you to move around and think strategically about how to handle encounters.",
+          "Progression",
+          "This time they’ve gone for the classic experience of finding items around the level that you can later attach to your weapons. It’s similar to the Call of Duty attachment system, but more limited, since you can equip at most four attachments on one weapon. There’s no leveling system or anything like that, which I consider a plus, since it wouldn’t help the kind of game this is trying to be.",
+          "Visuals and performance",
+          "Honestly, I think the developers deserve a monument for this. They’ve delivered one of the best-looking games of the year, one that can compete with practically any AAA title visually, and they’ve kept the dark reddish palette and sense of chaos of the original Gears of War trilogy. It’s realistic and has strong art direction to go with it. The icing on the cake is undoubtedly the PC performance. For me, it’s the best port of a game made in Unreal Engine 5. I barely had any frame rate drops or stuttering while playing, and I was able to get a steady 60 FPS at 2K with all settings on ultra. It’s genuinely impressive and can proudly wear the next-gen label.",
+          "Sound and music",
+          "The Gears of War games weren’t exactly known for their music, but they had atmospheric, punchy soundtracks and high-quality sound effects. This one doesn’t disappoint either, especially when it comes to gunshots, dismemberment, footsteps and explosions. The sound draws you in so much that it feels like you’re living through it. There are also a couple of pieces of music near the end that stick with you because of what’s happening on screen.",
+          "Conclusion",
+          "Gears of War: E-Day is one of my games of the year and one of the best shooter campaigns I’ve played in all my years of gaming. The gameplay is hugely satisfying, the technical side is a ten, and the story is very enjoyable and even memorable in places. I thoroughly recommend it to anyone who really likes shooters."
+        ]
+      }
+    }
+  },
+  {
     "id": "control-resonant",
     "trailer": "https://www.youtube.com/watch?v=RJTBoQhWaC0",
     "photos": [
