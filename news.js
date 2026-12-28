@@ -1,6 +1,237 @@
 // Archivo de noticias; edición actual y concurso en portada.
 const NEWS = [
   {
+    "id": "vivid-world-switch-europa",
+    "date": "2026-12-28",
+    "editionSize": 10,
+    "image": "https://nfapi.noobfeed.com/storage/media/43602/Vivid-World-1.jpg",
+    "source": {
+      "name": "MeriStation",
+      "url": "https://as.com/meristation/noticias/los-lanzamientos-de-videojuegos-mas-destacados-de-la-semana-desde-el-28-de-diciembre-al-3-de-enero-de-2027-f202612-n/"
+    },
+    "text": {
+      "es": {
+        "title": "Vivid World llega a Switch y Switch 2 en Europa",
+        "body": [
+          "El roguelike de Asobism desembarca hoy en la eShop europea. Combina la creación de equipos con combates automáticos e incluye cooperativo en la versión para consolas Nintendo."
+        ]
+      },
+      "en": {
+        "title": "Vivid World arrives on Switch and Switch 2 in Europe",
+        "body": [
+          "Asobism’s roguelike arrives on the European eShop today. It combines party building with auto-battles and includes co-op on Nintendo consoles."
+        ]
+      }
+    }
+  },
+  {
+    "id": "mourning-tide-xbox",
+    "date": "2026-12-28",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2799050/header.jpg",
+    "source": {
+      "name": "MeriStation",
+      "url": "https://as.com/meristation/noticias/los-lanzamientos-de-videojuegos-mas-destacados-de-la-semana-desde-el-28-de-diciembre-al-3-de-enero-de-2027-f202612-n/"
+    },
+    "text": {
+      "es": {
+        "title": "Mourning Tide lleva su terror de pesca a Xbox Series",
+        "body": [
+          "La edición para Xbox Series X|S está prevista para el 28 de diciembre. Liquid Squid convierte la pesca en una aventura de terror psicológico en la que las capturas se vuelven cada vez más inquietantes."
+        ]
+      },
+      "en": {
+        "title": "Mourning Tide brings fishing horror to Xbox Series",
+        "body": [
+          "The Xbox Series X|S edition is scheduled for December 28. Liquid Squid turns fishing into a psychological horror adventure in which the catch grows increasingly unsettling."
+        ]
+      }
+    }
+  },
+  {
+    "id": "steam-awards-2026-votacion",
+    "date": "2026-12-28",
+    "image": "https://static.tweaktown.com/news/1/0/103629_10_steam-sets-new-40-million-concurrent-users-record-but-only-31-of-users-were-playing-games_full.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/news/app/593110/view/678517573151623428?l=english"
+    },
+    "text": {
+      "es": {
+        "title": "La votación de los Steam Awards 2026 cierra el 2 de enero",
+        "body": [
+          "Valve cerrará la votación el 2 de enero a las 19:00 en la España peninsular. Los ganadores se anunciarán justo después."
+        ]
+      },
+      "en": {
+        "title": "Voting for the 2026 Steam Awards closes January 2",
+        "body": [
+          "Voting closes January 2 at 10 a.m. Pacific, and Valve will announce the winners shortly afterward."
+        ]
+      }
+    }
+  },
+  {
+    "id": "vast-estreno-steam",
+    "date": "2026-12-28",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4900510/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4900510/"
+    },
+    "text": {
+      "es": {
+        "title": "VAST prepara su estreno en Steam con una economía espacial en manos de los jugadores",
+        "body": [
+          "Steam fecha para hoy este MMO espacial. Su propuesta combina fabricación, comercio y minería con facciones que disputan el control del territorio."
+        ]
+      },
+      "en": {
+        "title": "VAST heads to Steam with a player-driven space economy",
+        "body": [
+          "Steam lists the space MMO for today. It combines crafting, trading, and mining with factions competing for territory."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ghost-keeper-xbox",
+    "date": "2026-12-28",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2708880/header.jpg",
+    "source": {
+      "name": "MeriStation",
+      "url": "https://as.com/meristation/noticias/los-lanzamientos-de-videojuegos-mas-destacados-de-la-semana-desde-el-28-de-diciembre-al-3-de-enero-de-2027-f202612-n/"
+    },
+    "text": {
+      "es": {
+        "title": "Ghost Keeper lleva su estrategia sobrenatural a Xbox Series",
+        "body": [
+          "El lanzamiento en Xbox Series X|S está previsto para el 29 de diciembre. Los jugadores dirigen un grupo de criaturas sobrenaturales y combinan sus habilidades para asustar a los habitantes de la Inglaterra victoriana."
+        ]
+      },
+      "en": {
+        "title": "Ghost Keeper brings supernatural strategy to Xbox Series",
+        "body": [
+          "The Xbox Series X|S release is scheduled for December 29. Players lead supernatural creatures and combine their abilities to scare Victorian England’s inhabitants."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fairyland-online-steam",
+    "date": "2026-12-28",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4766400/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4766400/"
+    },
+    "text": {
+      "es": {
+        "title": "Fairyland Online prepara su estreno internacional en Steam",
+        "body": [
+          "La edición internacional del veterano MMO de Lager Network Technologies está prevista para el 29 de diciembre. Su mundo de cuento incluye captura de mascotas y profesiones artesanales."
+        ]
+      },
+      "en": {
+        "title": "Fairyland Online prepares for its international Steam release",
+        "body": [
+          "Lager Network Technologies’ long-running MMO is due to get an international edition on December 29. Its fairy-tale world features pet collecting and crafting professions."
+        ]
+      }
+    }
+  },
+  {
+    "id": "the-secret-beneath-steam",
+    "date": "2026-12-28",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5585920/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5585920/"
+    },
+    "text": {
+      "es": {
+        "title": "The Secret Beneath propone explorar una cueva en cooperativo",
+        "body": [
+          "Steam fecha para el 28 de diciembre este juego de exploración subterránea. Cada nivel de la cueva plantea sus propios desafíos y se puede jugar en solitario o en cooperativo por internet o LAN."
+        ]
+      },
+      "en": {
+        "title": "The Secret Beneath offers co-op cave exploration",
+        "body": [
+          "Steam lists this underground exploration game for December 28. Each layer of the cave poses its own challenges, with solo play and online or LAN co-op."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ultimate-hunting-steam",
+    "date": "2026-12-28",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1376880/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/1376880/"
+    },
+    "text": {
+      "es": {
+        "title": "Ultimate Hunting tiene marcado hoy su estreno en Steam",
+        "body": [
+          "La ficha de Steam marca el 28 de diciembre para este simulador de caza de Wildlands Interactive. La propuesta se centra en seguir rastros y adaptar el equipo a distintas especies."
+        ]
+      },
+      "en": {
+        "title": "Ultimate Hunting is scheduled for Steam today",
+        "body": [
+          "Steam lists December 28 for Wildlands Interactive’s hunting simulator. The game focuses on tracking animals and choosing equipment suited to different species."
+        ]
+      }
+    }
+  },
+  {
+    "id": "knallbunt-steam",
+    "date": "2026-12-28",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5733110/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5733110/"
+    },
+    "text": {
+      "es": {
+        "title": "Knallbunt combina disparos de estética cómic y carreras contrarreloj",
+        "body": [
+          "El estreno en Steam figura para el 28 de diciembre. Incluye partidas con amigos o bots y 36 recorridos en los que se puede competir contra la repetición de una marca propia."
+        ]
+      },
+      "en": {
+        "title": "Knallbunt combines comic-book shooting and time trials",
+        "body": [
+          "Steam lists its release for December 28. It features matches with friends or bots and 36 courses where players can race their own ghosts."
+        ]
+      }
+    }
+  },
+  {
+    "id": "what-the-boom-am-i-steam",
+    "date": "2026-12-28",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5283140/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5283140/"
+    },
+    "text": {
+      "es": {
+        "title": "WHAT THE BOOM AM I? lleva a Steam un juego de adivinanzas para hasta ocho personas",
+        "body": [
+          "Steam fecha para hoy el juego de Good Mood Games. En sus partidas en línea, cada participante intenta adivinar la palabra que los demás pueden ver sobre su frente."
+        ]
+      },
+      "en": {
+        "title": "WHAT THE BOOM AM I? brings an eight-player guessing game to Steam",
+        "body": [
+          "Steam lists Good Mood Games’ title for today. In online sessions, each player tries to guess the word everyone else can see on their forehead."
+        ]
+      }
+    }
+  },
+  {
     "id": "gta-vi-influencia-final-gta-iv",
     "date": "2026-12-27",
     "editionSize": 5,
