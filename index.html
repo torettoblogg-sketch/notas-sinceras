@@ -612,7 +612,7 @@
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const featuredIds = ["gears-of-war-e-day", "control-resonant"];
+        const featuredIds = ["gears-of-war-e-day"];
         const games = featuredIds.map(id => GAMES.find(entry => entry && entry.id === id && entry.title && entry.text)).filter(Boolean);
         if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
