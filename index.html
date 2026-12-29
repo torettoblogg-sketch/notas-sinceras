@@ -228,6 +228,40 @@
 #cg-forum .cg-forum-post:has(> .cg-board-cover) > .cg-forum-body{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:2px 0}
 #cg-forum .cg-forum-post:has(> .cg-board-cover) > .cg-community-footer{justify-content:flex-start;margin-top:5px}
 </style>
+  <style>
+    .site-nav a[href="#cg-forum"] { color: #ff939b; }
+    .site-nav .catalog-search {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .45rem;
+      background: #fff;
+      color: var(--cg-dark);
+      border-radius: .4rem;
+      padding: .4rem .7rem;
+    }
+    .site-nav .catalog-search:hover { background: #ffe6e8; color: var(--cg-dark); }
+    #q { scroll-margin-top: 6rem; }
+    @media (max-width: 640px) {
+      .site-nav {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(max-content, 1fr);
+        gap: .2rem;
+        align-items: stretch;
+      }
+      .site-nav a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0;
+        font-size: clamp(.8rem, 3.8vw, 1rem);
+      }
+      .site-nav .catalog-search { padding: 0; }
+      .site-tools .lang-button { min-height: 40px; }
+      .filters input, .filters select { font-size: 1rem; min-height: 44px; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#lista" data-i18n="skip">Saltar al listado</a>
@@ -236,14 +270,16 @@
     <div class="site-bar">
       <a class="wordmark" href="#inicio"><span class="cap">C</span>ritic<span class="cap">G</span>aming.com</a>
       <nav class="site-nav" data-i18n-aria="nav.label" aria-label="Secciones">
-        <a href="#inicio" data-i18n="nav.index">Índice</a>
+        <a class="catalog-search" href="#q">
+          <span class="cg-es">Buscar</span><span class="cg-en">Search</span>
+        </a>
         <a href="#noticias" data-i18n="nav.news">Noticias</a>
         <a href="#previews" data-i18n="nav.previews">Previews</a>
         <a href="#videoanalisis"><span class="cg-es">Vídeos</span><span class="cg-en">Videos</span></a>
         <a class="cg-es" href="/analisis/">Análisis</a><a class="cg-en" href="/en/analisis/">Reviews</a>
         <a href="#entradas" data-i18n="nav.entries">Ranking</a>
         <a href="#criterio" data-i18n="nav.scale">La nota</a>
-        <a href="#cg-forum" style="font-weight:700;color:var(--stamp,#9c2b1a)"><span class="cg-es">Comunidad</span><span class="cg-en">Community</span></a>
+        <a href="#cg-forum"><span class="cg-es">Comunidad</span><span class="cg-en">Community</span></a>
       </nav>
       <div class="site-tools">
         <nav class="lang" data-i18n-aria="lang.label" aria-label="Idioma">
