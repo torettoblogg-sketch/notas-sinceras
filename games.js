@@ -1,5 +1,117 @@
 const GAMES = [
   {
+    "id": "silent-hill-townfall",
+    "trailer": "https://www.youtube.com/watch?v=QgVm1D1SmqQ",
+    "photos": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636440/c6ae9fc8011c59932651baa3d45709ef0df69cb0/ss_c6ae9fc8011c59932651baa3d45709ef0df69cb0.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636440/9546770d94919d74d3867d218a66b58a0bd5cc6b/ss_9546770d94919d74d3867d218a66b58a0bd5cc6b.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636440/870894c942a3de88f35773657cee1fb0009e9a16/ss_870894c942a3de88f35773657cee1fb0009e9a16.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636440/df80a5fd1fca194c0e9350b4ca593688221944aa/ss_df80a5fd1fca194c0e9350b4ca593688221944aa.1920x1080.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636440/3f79747b702cf5bc1af778dd8963c0a17d7444f8/ss_3f79747b702cf5bc1af778dd8963c0a17d7444f8.1920x1080.jpg"
+    ],
+    "title": "Silent Hill: Townfall",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1636440/cdad5ea5a7f19f1394a6393416c83720664ecf81/library_capsule.jpg",
+    "homeImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1636440/0ed1cb4bc30631f95b92f7f13bb06c15d49b4afa/header.jpg",
+    "year": 2026,
+    "developer": "Screen Burn Interactive",
+    "publisher": "Konami · Annapurna Interactive",
+    "playedOn": "PC",
+    "platforms": "PC · PlayStation 5",
+    "genres": [
+      "horror",
+      "adventure"
+    ],
+    "aka": "silent hill townfall",
+    "scores": {
+      "innovation": 5,
+      "graphics": 8,
+      "sound": 10,
+      "story": 8.5,
+      "gameplay": 7.5
+    },
+    "metacritic": {
+      "url": "https://www.metacritic.com/game/silent-hill-townfall/critic-reviews/?platform=pc",
+      "platform": "PC",
+      "critic": 81
+    },
+    "text": {
+      "es": {
+        "verdict": "Excelente juego de terror y un gran Silent Hill",
+        "review": [
+          "Introducción y contexto",
+          "Este es uno de los juegos a los que más ganas les tenía este año porque viene de la mano de Screen Burn, un estudio formado por varios extrabajadores de Alien: Isolation, uno de mis juegos de terror favoritos. Mis expectativas eran altas, pero intenté mantener los pies en la tierra. Al tratarse de un estudio independiente, esperaba un juego de menor envergadura de lo que acostumbra la saga. Estaba muy equivocado.",
+          "Historia",
+          "El argumento se centra en Simon Ordell, a quien Richard envía a St. Amelia, donde ocurren los acontecimientos del juego. Un accidente arrasó el pueblo y Simon es una pieza clave para resolver el misterio. Su CRTV le servirá para descubrir la verdad que no recuerda sobre lo ocurrido en la ciudad.",
+          "Zoe Ellis lo aconseja durante el viaje. Está directamente relacionada con el conflicto y será clave para entender cómo se dieron los acontecimientos de la historia.",
+          "La historia de Silent Hill 2 me parece más magistral en su ejecución y la de Silent Hill 3, más icónica. Aun así, Townfall cuenta una historia muy sólida y entretenida que te deja reflexionando al acabar, atando cabos sobre el simbolismo y la cronología de los hechos hasta hacerte un mapa mental, como en las demás entregas. Eso ya indica que estamos ante un buen Silent Hill. Está a la altura de la saga.",
+          "Innovación",
+          "Este título no buscaba innovar y tampoco creo que lo necesitara. Es un spin-off de la serie principal de Silent Hill que, como Silent Hill f, apuesta por un enfoque jugable diferente. Sí valoro que vuelva a introducir el sigilo en los juegos de terror. Sobre todo en el terreno independiente, el género se estaba estancando en propuestas al estilo de P.T., de recorrer pasillos buscando notas.",
+          "Townfall toma esa idea y le da su toque con enemigos imponentes. Temes que te vean y tener que enfrentarte a ellos. Te sientes indefenso y, al mismo tiempo, el juego te da las herramientas justas para escapar, sin que la situación parezca injusta.",
+          "Jugabilidad",
+          "En un juego de terror no busco un combate profundo ni divertido, y este juego lo ha entendido a la perfección. Townfall es un juego del escondite constante. El combate rara vez es una opción viable y se recompensa pasar desapercibido y saber esconderse. En entregas anteriores podías cruzarte con un enemigo y escapar corriendo. Aquí los enemigos te siguen adonde vayas.",
+          "Ahí entran en juego los armarios y las taquillas. Puedes esconderte en ellos para despistar a los enemigos y esperar a que retomen su patrón de búsqueda antes de seguir avanzando.",
+          "También cuentas con armas de fuego, un recurso valiosísimo en secciones más avanzadas. La pistola de bengalas, por ejemplo, es clave frente a un enemigo que te mata al instante si te atrapa. La bengala lo paraliza y te da tiempo para escapar. El CRTV es tu principal herramienta para localizar enemigos. Te permite verlos incluso a través de las paredes, pero solo muestra uno cada vez, así que tienes que decidir a cuál prestar atención.",
+          "Todo esto hace que te sientas indefenso y sin control de la situación, en esa línea tan fina antes de que llegue la frustración. Además, el juego te da objetos que te permiten revivir, lo que alivia la frustración en los enfrentamientos. Es algo extremadamente complicado de conseguir en un juego como este.",
+          "Ritmo",
+          "Aquí el juego me sorprendió por completo. Esperaba la estructura clásica de Silent Hill: una zona semiabierta que exploras para avanzar a la siguiente o resolver el puzle de turno, además de conseguir recursos curativos y munición. Llegado cierto punto, una sección cambia bastante el ritmo, tanto por cómo tienes que avanzar como por el comportamiento de los enemigos. Te obliga a prestar mucha más atención que en el resto del juego.",
+          "El juego sabe cuándo darte un respiro y cuándo volver a ponerte en una situación peliaguda, manteniendo el equilibrio para que no se haga pesado. Ahí se nota la experiencia de parte del equipo con Alien: Isolation.",
+          "Puzles",
+          "El juego va de menos a más. Los primeros puzles son relativamente fáciles, pero la dificultad sube hasta el punto de que, para algunos, recomiendo tener una libreta a mano. Apuntar las pistas y los detalles que debes tener en cuenta hace que resolverlos sea menos tedioso. Como en todo buen Silent Hill, los puzles tienen un significado simbólico, ya sea por lo que estaba pasando un personaje en ese momento o por un acontecimiento de la ciudad. Eso les da todavía más valor.",
+          "También conservan la estructura clásica de la saga: reunir varias piezas escondidas en una misma zona y usarlas para resolver el gran puzle que da paso a la siguiente.",
+          "Es un apartado muy sólido, a la altura de lo que acostumbra la saga.",
+          "Apartado artístico y técnico",
+          "Aquí tengo que quitarme el sombrero. Screen Burn se ha esforzado en hacer que la ciudad parezca un lugar que existió de verdad. Se nota en el detallado diseño de las casas, llenas de objetos que muestran cómo vivía la gente, y en los carteles y las notas repartidas por la ciudad, que dejan pistas sobre la tragedia.",
+          "El apartado gráfico es excelente. El rojo oscuro que han elegido para el mundo oscuro de Silent Hill le sienta de maravilla al juego y le da una personalidad propia, como ocurría en Silent Hill f con la Lycoris radiata.",
+          "El diseño de los enemigos me parece genuinamente bueno. Destaco a Widow, con las fotos de víctimas alrededor del cuerpo y el rostro completamente tapado. Es bastante tétrico. La variedad de enemigos es correcta, aunque habría agradecido alguno más. Silent Hill f me pareció mucho más sólido y variado en ese sentido.",
+          "La ambientación y el diseño de los escenarios compensan en buena medida esa falta de variedad.",
+          "Sonido y música",
+          "Echo de menos al legendario Akira Yamaoka, pero la música del juego no decepciona. Conserva la esencia melódica de la saga con el violín y el piano, que transmiten esa melancolía tan particular.",
+          "El sonido destaca por encima de todo lo demás. Las pisadas y los ruidos de los enemigos, los efectos inquietantes, la música ambiental opresiva y los disparos están diseñados para que el juego te dé miedo de verdad. Sientes un agobio constante, en el buen sentido. Siempre hay un sonido que te pone en alerta, incluso cuando no va a pasar nada. Es una clase magistral sobre cómo trabajar el apartado más importante de un juego de terror. Sencillamente excepcional.",
+          "Conclusión",
+          "Screen Burn ha sabido llevar la fórmula de Silent Hill a otra perspectiva, tanto con la cámara como con la jugabilidad. Se diferencia de los clásicos, conserva su esencia y consigue una personalidad propia. Se nota que es algo más que otra entrega para vender aprovechando el nombre de la franquicia. Me da pena que la prensa no sepa valorar este tipo de juegos ni la importancia de la saga para el medio.",
+          "Townfall es un grandísimo juego de terror que me ha tenido en vilo y me ha hecho pasar miedo de verdad. No lo pasaba tan mal desde el remake de Silent Hill 2. Para mí está a la altura de Outlast, Alien: Isolation y Resident Evil 7."
+        ]
+      },
+      "en": {
+        "verdict": "An excellent horror game and a great Silent Hill",
+        "review": [
+          "Introduction and context",
+          "This was one of the games I was most looking forward to this year. It comes from Screen Burn, a studio formed by former developers of Alien: Isolation, one of my favourite horror games. I had high expectations but tried to keep my feet on the ground. Coming from an independent studio, I expected something smaller in scope than what the series usually delivers. I was very wrong.",
+          "Story",
+          "The story follows Simon Ordell, whom Richard sends to St. Amelia, where the game takes place. An accident devastated the town, and Simon is pivotal to solving the mystery. His CRTV helps him uncover the truth about what happened there and what he can no longer remember.",
+          "Zoe Ellis advises him along the way. She is directly connected to the conflict and is central to understanding how the events of the story unfolded.",
+          "I think Silent Hill 2 tells its story more masterfully, and Silent Hill 3 is more iconic. Even so, Townfall tells a very solid, engaging story that leaves you thinking once you finish, piecing together its symbolism and timeline and building a mental map, as in the other games. That already tells you it is a good Silent Hill. It lives up to the series.",
+          "Innovation",
+          "The game wasn't aiming to innovate, and I don't think it needed to. It is a spin-off of the main Silent Hill series and, like Silent Hill f, takes a different approach to gameplay. I do appreciate that it brings stealth back to horror. Indie horror in particular had started to feel stuck on P.T.-style games about walking down corridors looking for notes.",
+          "Townfall puts its own spin on that idea with imposing enemies. You're scared they'll see you and force a confrontation. You feel defenceless, and the game gives you just enough tools to escape without making things feel unfair.",
+          "Gameplay",
+          "I don't go into horror games looking for deep or entertaining combat, and this one understands that perfectly. Townfall is a constant game of hide-and-seek. Fighting is rarely a viable option, and the game rewards you for going unnoticed and knowing where to hide. In earlier entries you could run past an enemy and get away. Here they follow you wherever you go.",
+          "That's where cupboards and lockers come in. You can hide in them to throw enemies off your trail and wait for them to return to their search patterns before moving on.",
+          "You also have firearms, which become invaluable later on. The flare gun, for instance, is essential against an enemy that kills you instantly if it catches you. The flare stops it long enough for you to escape. The CRTV is your main tool for locating enemies. It lets you see them through walls but shows only one enemy at a time, so you have to choose which one to keep tabs on.",
+          "All of this keeps you feeling defenceless and out of control while treading the fine line before it becomes frustrating. The game also gives you items that let you come back to life, which takes some of the frustration out of encounters. That's extremely hard to pull off in a game like this.",
+          "Pacing",
+          "This is where the game completely surprised me. I expected the classic Silent Hill structure: a semi-open area that you explore to reach the next area or solve the puzzle at hand, picking up healing supplies and ammunition along the way. At a certain point, a section changes the pace considerably, both in how you have to move through it and how the enemies behave. It forces you to pay much more attention than in the rest of the game.",
+          "The game knows when to give you a breather and when to put you back in a tight spot, striking a balance so it never gets tiring. You can feel the experience some of the team gained on Alien: Isolation.",
+          "Puzzles",
+          "The puzzles start out fairly easy and build from there. Eventually the difficulty rises enough that I'd recommend keeping a notebook handy for some of them. Writing down clues and details makes solving them less tedious. As in any good Silent Hill, the puzzles have symbolic meaning, whether they reflect what a character was going through at the time or something that happened in town. That gives them even more weight.",
+          "They also keep the series' classic structure: collect several pieces hidden in one area and use them to solve the big puzzle that opens the way to the next.",
+          "It's a very strong part of the game and up to the standard the series has set.",
+          "Art and technical presentation",
+          "I have to take my hat off to Screen Burn for making the town feel like a place that really existed. You see it in the detailed houses, filled with objects that show how people lived, and in the signs and notes scattered around town that hint at what happened.",
+          "The visuals are excellent. The deep reds chosen for Silent Hill's Otherworld suit the game wonderfully and give it an identity of its own, much like the Lycoris radiata in Silent Hill f.",
+          "I genuinely like the enemy designs, especially Widow, whose body is wrapped in photographs of victims and whose face is completely covered. It's quite eerie. There's a decent range of enemies, though I would have liked a few more. Silent Hill f was much stronger and more varied in that respect.",
+          "The atmosphere and environment design do a lot to make up for that lack of variety.",
+          "Sound and music",
+          "I miss the legendary Akira Yamaoka, but the music doesn't disappoint. The violin and piano preserve the melodic character of the series and convey that distinctive melancholy.",
+          "The sound design stands above everything else. Enemy footsteps and noises, unsettling effects, oppressive ambient music and gunshots are all designed to genuinely scare you. It feels constantly suffocating, in the best sense. There's always a sound that puts you on edge, even when nothing is about to happen. It's a masterclass in how to handle the most important part of a horror game. Simply exceptional.",
+          "Conclusion",
+          "Screen Burn has successfully brought the Silent Hill formula to a new perspective, both in terms of the camera and how it plays. It sets itself apart from the classics while keeping their essence and establishing a personality of its own. It feels like more than another entry made to cash in on the franchise. It's a shame the press doesn't know how to appreciate these games or the importance of this series to the medium.",
+          "Townfall is a terrific horror game that kept me on edge and genuinely scared me. I hadn't been this frightened since the Silent Hill 2 remake. To me, it stands alongside Outlast, Alien: Isolation and Resident Evil 7."
+        ]
+      }
+    }
+  },
+  {
     "id": "gears-of-war-e-day",
     "trailer": "https://www.youtube.com/watch?v=EC20gLfUHeA",
     "photos": [
