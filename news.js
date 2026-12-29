@@ -1,6 +1,237 @@
 // Archivo de noticias; edición actual y concurso en portada.
 const NEWS = [
   {
+    "id": "discopup-switch",
+    "date": "2026-12-29",
+    "editionSize": 10,
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3380950/383169439960d1578368e08ccd20273327d22b93/ss_383169439960d1578368e08ccd20273327d22b93.1920x1080.jpg?t=1768581881",
+    "source": {
+      "name": "Nintendo",
+      "url": "https://www.nintendo.com/es-es/Juegos/Programas-descargables-Nintendo-Switch/DISCOPUP-3273214.html"
+    },
+    "text": {
+      "es": {
+        "title": "DISCOPUP lleva su búsqueda del disfraz perfecto a Switch",
+        "body": [
+          "La eShop europea fecha para hoy la aventura de Parry Mechanics, en la que exploras una ciudad en busca de un disfraz de perro."
+        ]
+      },
+      "en": {
+        "title": "DISCOPUP brings its search for the perfect costume to Switch",
+        "body": [
+          "The European eShop lists Parry Mechanics’ adventure for today. It sends players around a city in search of a dog costume."
+        ]
+      }
+    }
+  },
+  {
+    "id": "overhours-xbox",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2439500/header.jpg",
+    "source": {
+      "name": "SomosXbox",
+      "url": "https://www.somosxbox.com/lanzamientos-xbox-del-28-al-31-de-diciembre-6-juegos-precios-en-espana-y-ninguno-con-game-pass/"
+    },
+    "text": {
+      "es": {
+        "title": "Overhours lleva su defensa de torres a Xbox Series",
+        "body": [
+          "La edición para Xbox Series X|S figura para hoy. El juego de CtrlD Studio combina defensas que se colocan antes de cada oleada con combate isométrico directo."
+        ]
+      },
+      "en": {
+        "title": "Overhours brings tower defense to Xbox Series",
+        "body": [
+          "The Xbox Series X|S edition is listed for today. CtrlD Studio’s game combines defenses set up before each wave with direct isometric combat."
+        ]
+      }
+    }
+  },
+  {
+    "id": "big-brawl-pc",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630750/header.jpg",
+    "source": {
+      "name": "IndieGaming.News",
+      "url": "https://indiegaming.news/upcoming-indie-games/big-brawl/"
+    },
+    "text": {
+      "es": {
+        "title": "Big Brawl prepara combates para hasta 20 jugadores en Steam",
+        "body": [
+          "El juego de Red Key Games figura para hoy en PC. Sus enfrentamientos ofrecen partidas por equipos o todos contra todos en más de 40 mapas."
+        ]
+      },
+      "en": {
+        "title": "Big Brawl lines up 20-player battles on Steam",
+        "body": [
+          "Red Key Games’ title is listed for PC today, with team and free-for-all battles across more than 40 maps."
+        ]
+      }
+    }
+  },
+  {
+    "id": "delivery-survivors-pc",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4033640/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4033640/"
+    },
+    "text": {
+      "es": {
+        "title": "Delivery Survivors apuesta por la acción roguelite en PC",
+        "body": [
+          "Steam sitúa hoy el lanzamiento del juego de Barbarian Studios, un roguelite de acción con vista cenital y combates contra oleadas."
+        ]
+      },
+      "en": {
+        "title": "Delivery Survivors brings roguelite action to PC",
+        "body": [
+          "Steam lists Barbarian Studios’ top-down action roguelite for today, with wave-based combat."
+        ]
+      }
+    }
+  },
+  {
+    "id": "no-more-bzzz-pc",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695060/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5695060/"
+    },
+    "text": {
+      "es": {
+        "title": "No More BzZz convierte una plaga de mosquitos en un juego de PC",
+        "body": [
+          "El juego figura en el calendario de Steam para hoy. Empieza con herramientas como sartenes y permite avanzar hacia trampas automatizadas."
+        ]
+      },
+      "en": {
+        "title": "No More BzZz turns a mosquito infestation into a PC game",
+        "body": [
+          "The game is listed for today on Steam. It starts with tools such as frying pans and lets players work up to automated traps."
+        ]
+      }
+    }
+  },
+  {
+    "id": "overbooked-pc",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4482970/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4482970/"
+    },
+    "text": {
+      "es": {
+        "title": "Overbooked tiene marcado hoy su estreno en Steam",
+        "body": [
+          "La ficha de Steam fecha para hoy este juego independiente de estrategia para un jugador, con logros y estadísticas."
+        ]
+      },
+      "en": {
+        "title": "Overbooked is scheduled to launch on Steam today",
+        "body": [
+          "Steam lists this single-player indie strategy game for today, with achievements and stats."
+        ]
+      }
+    }
+  },
+  {
+    "id": "recycle-shop-eco-pc",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5110300/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5110300/"
+    },
+    "text": {
+      "es": {
+        "title": "RecycleShopECO mezcla puzles de tres en raya y terror",
+        "body": [
+          "La aventura de PC figura entre los estrenos de hoy. Combina puzles de emparejar tres piezas con una historia de terror en formato de novela visual."
+        ]
+      },
+      "en": {
+        "title": "RecycleShopECO mixes match-three puzzles with horror",
+        "body": [
+          "The PC adventure is listed among today’s releases. It combines match-three puzzles with a horror story told in visual novel form."
+        ]
+      }
+    }
+  },
+  {
+    "id": "dustbloom-pc",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5157580/header.jpg",
+    "source": {
+      "name": "GAMES.GG",
+      "url": "https://games.gg/lists/releases/2026/december/"
+    },
+    "text": {
+      "es": {
+        "title": "Dustbloom figura entre los estrenos de PC del 29",
+        "body": [
+          "El calendario de GAMES.GG sitúa hoy el estreno del juego independiente. Su ficha de Steam lo presenta como una mezcla de acción, aventura y simulación en acceso anticipado."
+        ]
+      },
+      "en": {
+        "title": "Dustbloom is listed among December 29 PC releases",
+        "body": [
+          "GAMES.GG lists the indie release for today. Its Steam page describes it as an early-access mix of action, adventure, and simulation."
+        ]
+      }
+    }
+  },
+  {
+    "id": "i-grew-a-planet-pc",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5450050/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5450050/"
+    },
+    "text": {
+      "es": {
+        "title": "I Grew a Planet propone cultivar un planeta en PC",
+        "body": [
+          "El calendario de Steam lo sitúa hoy. Durante la aventura reúnes palabras para modificar el funcionamiento de tus armas y cultivas un planeta que después puedes visitar."
+        ]
+      },
+      "en": {
+        "title": "I Grew a Planet lets players grow a planet on PC",
+        "body": [
+          "Steam lists it for today. The adventure lets players collect words to change how their weapons work and grow a planet they can later visit."
+        ]
+      }
+    }
+  },
+  {
+    "id": "moonflock-pc",
+    "date": "2026-12-29",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5822370/header.jpg",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5822370/"
+    },
+    "text": {
+      "es": {
+        "title": "Moonflock fecha su estreno en Steam para hoy",
+        "body": [
+          "La ficha de Steam marca el 29 de diciembre. La progresión permite pasar de atacar manualmente a desbloquear ataques automáticos y mejorar los poderes del grupo."
+        ]
+      },
+      "en": {
+        "title": "Moonflock is scheduled to debut on Steam today",
+        "body": [
+          "Steam lists December 29 as the release date. Progression moves from manual attacks to unlocking automated attacks and upgrading the flock’s powers."
+        ]
+      }
+    }
+  },
+  {
     "id": "vivid-world-switch-europa",
     "date": "2026-12-28",
     "editionSize": 10,
