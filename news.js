@@ -580,7 +580,7 @@ const NEWS = [
   },
   {
     "id": "criticgaming-sorteo-eneba-2026",
-    "trailer": "UuZUFOLzDj4",
+    "trailer": "16dC6q2fUSQ",
     "trailerTitle": {
       "es": "Vídeo del concurso",
       "en": "Giveaway video"
