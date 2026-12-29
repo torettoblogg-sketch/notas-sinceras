@@ -50,7 +50,7 @@ const NEWS = [
   {
     "id": "big-brawl-pc",
     "date": "2026-12-29",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5630750/header.jpg",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630750/201d299d56a26fdb7ffeb112bba82e4741c62638/capsule_616x353.jpg?t=1798065604",
     "source": {
       "name": "IndieGaming.News",
       "url": "https://indiegaming.news/upcoming-indie-games/big-brawl/"
@@ -73,7 +73,7 @@ const NEWS = [
   {
     "id": "delivery-survivors-pc",
     "date": "2026-12-29",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4033640/header.jpg",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4033640/9a624da42fd3ef3aa8298ae00a92d8ed823260a6/capsule_616x353.jpg?t=1798471767",
     "source": {
       "name": "Steam",
       "url": "https://store.steampowered.com/app/4033640/"
@@ -96,7 +96,7 @@ const NEWS = [
   {
     "id": "no-more-bzzz-pc",
     "date": "2026-12-29",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5695060/header.jpg",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5695060/2b7f15204518e2fde30a4c1cbbeb79444488822c/capsule_616x353.jpg?t=1798437336",
     "source": {
       "name": "Steam",
       "url": "https://store.steampowered.com/app/5695060/"
@@ -119,7 +119,7 @@ const NEWS = [
   {
     "id": "overbooked-pc",
     "date": "2026-12-29",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4482970/header.jpg",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4482970/1151889e1e374cc399517172d5dd63c167f4993a/capsule_616x353.jpg?t=1798023329",
     "source": {
       "name": "Steam",
       "url": "https://store.steampowered.com/app/4482970/"
@@ -142,7 +142,7 @@ const NEWS = [
   {
     "id": "recycle-shop-eco-pc",
     "date": "2026-12-29",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5110300/header.jpg",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110300/f981cf14cde6beafc22639172638e44f5133246e/capsule_616x353.jpg?t=1797382907",
     "source": {
       "name": "Steam",
       "url": "https://store.steampowered.com/app/5110300/"
@@ -165,7 +165,7 @@ const NEWS = [
   {
     "id": "dustbloom-pc",
     "date": "2026-12-29",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5157580/header.jpg",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157580/0277f7fa00a50871a06cacdf92f8c248543a7aa0/capsule_616x353.jpg?t=1798145695",
     "source": {
       "name": "GAMES.GG",
       "url": "https://games.gg/lists/releases/2026/december/"
@@ -188,7 +188,7 @@ const NEWS = [
   {
     "id": "i-grew-a-planet-pc",
     "date": "2026-12-29",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5450050/header.jpg",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5450050/84d63bc280d53d1b0b6c77c74ced09d8831598d7/capsule_616x353.jpg?t=1798442322",
     "source": {
       "name": "Steam",
       "url": "https://store.steampowered.com/app/5450050/"
@@ -211,7 +211,7 @@ const NEWS = [
   {
     "id": "moonflock-pc",
     "date": "2026-12-29",
-    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5822370/header.jpg",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822370/212d89067db6587d5fd7a865ad95d0ef0a722485/capsule_616x353.jpg?t=1797512825",
     "source": {
       "name": "Steam",
       "url": "https://store.steampowered.com/app/5822370/"
