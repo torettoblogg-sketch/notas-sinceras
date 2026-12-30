@@ -825,19 +825,19 @@ const NEWS = [
     },
     "text": {
       "es": {
-        "title": "Concurso CriticGaming: ¡gana una tarjeta Eneba de 30 €!",
+        "title": "Concurso de Navidad de CriticGaming: finalizado",
         "body": [
-          "Queremos celebrar el lanzamiento de nuestras reseñas de la comunidad con un sorteo de una tarjeta regalo de Eneba de 30 €.",
-          "Participar es gratis: regístrate en CriticGaming.com, elige uno de los videojuegos que ya hemos analizado y publica una reseña original y razonada. Puedes valorar el juego de forma positiva o negativa.",
-          "El ganador se elegirá al azar entre las participaciones válidas el 30 de diciembre de 2026. No es necesario realizar ninguna compra."
+          "Gracias a todos los participantes del concurso de Navidad de CriticGaming, cuyo premio es una tarjeta regalo de Eneba de 30 €.",
+          "El plazo de participación finaliza el 31 de diciembre de 2026 a las 00:00 (hora peninsular española). No se admitirán participaciones posteriores. Las reseñas de la comunidad seguirán abiertas.",
+          "Se comprobarán las participaciones recibidas conforme a las bases originales: registro gratuito y reseña original y razonada de un videojuego ya analizado, positiva o negativa. El ganador se elegirá al azar entre las participaciones válidas y se anunciará posteriormente. No es necesario realizar ninguna compra."
         ]
       },
       "en": {
-        "title": "CriticGaming giveaway: win a €30 Eneba gift card!",
+        "title": "CriticGaming Christmas giveaway: closed",
         "body": [
-          "We're celebrating the launch of our community reviews with a €30 Eneba gift card giveaway.",
-          "Entry is free: sign up at CriticGaming.com, choose a game we have already reviewed and publish an original, well-reasoned review. Positive and negative opinions are equally welcome.",
-          "The winner will be randomly selected from valid entries on December 30, 2026. No purchase necessary."
+          "Thank you to everyone who entered the CriticGaming Christmas giveaway for a €30 Eneba gift card.",
+          "The entry deadline is December 31, 2026, at 00:00 (mainland Spain time). Entries submitted after the deadline will not be accepted. Community reviews will remain open.",
+          "Entries will be checked against the original rules: free registration and an original, well-reasoned review of a game we have reviewed, whether positive or negative. The winner will be randomly selected from valid entries and announced later. No purchase necessary."
         ]
       }
     }
