@@ -1,6 +1,237 @@
 // Archivo de noticias; edición actual y concurso en portada.
 const NEWS = [
   {
+    "id": "monster-hunter-wilds-poogie-diciembre",
+    "date": "2026-12-30",
+    "editionSize": 10,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3697060/c1fe91337b2037e126fa1d372dfe8df39350df65/capsule_616x353.jpg?t=1785801689",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3697060/"
+    },
+    "text": {
+      "es": {
+        "title": "Monster Hunter Wilds recibe dos colgantes gratuitos de Poogie en PC",
+        "body": [
+          "Capcom fecha para el 30 de diciembre dos cosméticos gratuitos en Steam. Ambos muestran a Poogie haciendo equilibrio sobre una pelota, con un diseño floral de temporada y otro de estilo sakura."
+        ]
+      },
+      "en": {
+        "title": "Monster Hunter Wilds gets two free Poogie pendants on PC",
+        "body": [
+          "Capcom lists two free Steam cosmetics for December 30. Both feature Poogie balancing on a ball, with seasonal floral and sakura designs."
+        ]
+      }
+    }
+  },
+  {
+    "id": "the-survivalists-gratis-epic",
+    "date": "2026-12-30",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/897450/capsule_616x353.jpg?t=1784119159",
+    "source": {
+      "name": "Epic Games",
+      "url": "https://www.youtube.com/watch?v=0DT7zYIZhf4"
+    },
+    "text": {
+      "es": {
+        "title": "The Survivalists se puede reclamar gratis en Epic hasta esta tarde",
+        "body": [
+          "Epic ofrece el juego de supervivencia de Team17 hasta las 17:00, hora peninsular española. Se puede explorar el archipiélago en cooperativo con hasta tres amigos."
+        ]
+      },
+      "en": {
+        "title": "The Survivalists is free to claim on Epic until this afternoon",
+        "body": [
+          "Epic is giving away Team17’s survival game until 16:00 UTC. Players can explore its islands in co-op with up to three friends."
+        ]
+      }
+    }
+  },
+  {
+    "id": "meka-gakuen-steam",
+    "date": "2026-12-30",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5495910/821ef5e88461f2b748b93dff7422ca2e48cbb543/capsule_616x353.jpg?t=1798556828",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5495910/"
+    },
+    "text": {
+      "es": {
+        "title": "Meka Gakuen lleva a Steam su academia de pilotos y los combates por turnos",
+        "body": [
+          "Steam fecha para hoy este juego táctico. Además de gestionar la academia, diriges a sus cadetes en combate, donde cada baja es permanente."
+        ]
+      },
+      "en": {
+        "title": "Meka Gakuen brings its pilot academy and turn-based battles to Steam",
+        "body": [
+          "Steam lists the tactical game for today. Alongside managing the academy, you lead its cadets into battle, where casualties are permanent."
+        ]
+      }
+    }
+  },
+  {
+    "id": "while-the-fallen-sleep-steam",
+    "date": "2026-12-30",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5822630/d0debba7e32b71358f12fc8e2ac288ee6c0a1907/capsule_616x353.jpg?t=1797439682",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5822630/"
+    },
+    "text": {
+      "es": {
+        "title": "While The Fallen Sleep combina construcción y asedios nocturnos",
+        "body": [
+          "El juego de estrategia está previsto hoy en PC. De día construyes el asentamiento y de noche defiendes la fortaleza de un enemigo al que se suman tus soldados caídos."
+        ]
+      },
+      "en": {
+        "title": "While The Fallen Sleep combines settlement building and night sieges",
+        "body": [
+          "The strategy game is scheduled for PC today. Build your settlement by day and defend the fortress by night as fallen soldiers return on the enemy side."
+        ]
+      }
+    }
+  },
+  {
+    "id": "chess-of-the-hidden-gates-steam",
+    "date": "2026-12-30",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4981020/a351a1d03ba6a2a2d8503f686a6f44d781645993/capsule_616x353.jpg?t=1797509682",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4981020/"
+    },
+    "text": {
+      "es": {
+        "title": "Chess of the Hidden Gates convierte el ajedrez chino en un roguelike de cartas",
+        "body": [
+          "Steam lista para hoy este juego de estrategia. Las cartas reproducen movimientos del ajedrez chino y los enemigos marcan de antemano la casilla que van a atacar."
+        ]
+      },
+      "en": {
+        "title": "Chess of the Hidden Gates turns Chinese chess into a deckbuilding roguelike",
+        "body": [
+          "Steam lists the strategy game for today. Cards represent Chinese chess moves, and enemies telegraph the squares they are about to attack."
+        ]
+      }
+    }
+  },
+  {
+    "id": "northlight-steam",
+    "date": "2026-12-30",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833580/765feaa203f8e09ef60353712b180ae5e0c9b0e1/capsule_616x353.jpg?t=1797722088",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5833580/"
+    },
+    "text": {
+      "es": {
+        "title": "Northlight lleva a Steam un simulador de navegación costera",
+        "body": [
+          "El estreno está previsto hoy. Además de pilotar y atracar cada barco, el juego te permite reinvertir los ingresos en ampliar la flota y contratar patrones."
+        ]
+      },
+      "en": {
+        "title": "Northlight brings a coastal shipping simulator to Steam",
+        "body": [
+          "The game is scheduled for today. Players steer and dock each ship themselves, then reinvest their fares to expand the fleet and hire skippers."
+        ]
+      }
+    }
+  },
+  {
+    "id": "long-march-25000-li-steam",
+    "date": "2026-12-30",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5467170/307e447bfc184bae3814b2e85b8e495d150013fd/capsule_616x353.jpg?t=1797756940",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5467170/"
+    },
+    "text": {
+      "es": {
+        "title": "Long March: 25000 Li recrea la Larga Marcha con táctica por turnos",
+        "body": [
+          "La ficha de Steam fecha para hoy el juego para PC. Su campaña parte de 1934 y recorre episodios históricos como el cruce del río Chishui y el puente de Luding."
+        ]
+      },
+      "en": {
+        "title": "Long March: 25000 Li revisits the Long March through turn-based tactics",
+        "body": [
+          "Steam lists the PC game for today. Its campaign begins in 1934 and follows historical episodes including the Chishui River crossings and Luding Bridge."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pengulp-steam",
+    "date": "2026-12-30",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496430/ef6699fa465f2a943df2689e7f60558241d99fd7/capsule_616x353.jpg?t=1797918370",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5496430/"
+    },
+    "text": {
+      "es": {
+        "title": "PENGULP enfrenta a pingüinos y focas en partidas de hasta 20 jugadores",
+        "body": [
+          "Steam prevé hoy el estreno de este juego multijugador. Los dos equipos compiten en una variante del pilla-pilla en la que incluso puedes seguir hablando después de que te trague una foca."
+        ]
+      },
+      "en": {
+        "title": "PENGULP pits penguins against seals in matches for up to 20 players",
+        "body": [
+          "Steam lists the multiplayer game for today. Two teams play a variation on freeze tag in which you can keep talking even after a seal swallows you."
+        ]
+      }
+    }
+  },
+  {
+    "id": "the-waters-edge-steam",
+    "date": "2026-12-30",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5818960/0d23671ea9c471a1cb55d0895414a33579227efc/capsule_616x353.jpg?t=1797412273",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5818960/"
+    },
+    "text": {
+      "es": {
+        "title": "The Waters Edge propone investigar una desaparición en PC",
+        "body": [
+          "Steam fecha para hoy esta aventura detectivesca. La desaparición en un campamento junto al río se investiga a partir de entrevistas, informes y grabaciones de cámaras."
+        ]
+      },
+      "en": {
+        "title": "The Waters Edge brings a missing-person investigation to PC",
+        "body": [
+          "Steam lists the detective adventure for today. A disappearance at a riverside campsite is investigated through interviews, reports and camera footage."
+        ]
+      }
+    }
+  },
+  {
+    "id": "where-is-mabel-steam",
+    "date": "2026-12-30",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/5a0e46b5f0357cb83bb00a9406491ef97879f464/capsule_616x353.jpg?t=1797310383",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4228330/"
+    },
+    "text": {
+      "es": {
+        "title": "Where Is Mabel? convierte una biblioteca en un misterio de puzles",
+        "body": [
+          "El lanzamiento para PC está previsto hoy en Steam. Emily recorre una biblioteca, resuelve puzles y reúne pistas en busca de su hermana."
+        ]
+      },
+      "en": {
+        "title": "Where Is Mabel? turns a library into a puzzle mystery",
+        "body": [
+          "The PC release is scheduled for today on Steam. Emily explores a library, solves puzzles and gathers clues as she searches for her sister."
+        ]
+      }
+    }
+  },
+  {
     "id": "discopup-switch",
     "date": "2026-12-29",
     "editionSize": 10,
