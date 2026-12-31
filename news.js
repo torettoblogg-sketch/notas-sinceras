@@ -1,6 +1,237 @@
 // Archivo de noticias; edición actual y concurso en portada.
 const NEWS = [
   {
+    "id": "game-pass-ocho-salidas-fin-2026",
+    "date": "2026-12-31",
+    "editionSize": 10,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1173770/capsule_616x353.jpg?t=1796383648",
+    "source": {
+      "name": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+    },
+    "text": {
+      "es": {
+        "title": "Ocho juegos salen hoy de Game Pass, entre ellos Final Fantasy y tres Mana",
+        "body": [
+          "Xbox Wire fecha para el 31 de diciembre las salidas de Final Fantasy, Legend of Mana, Trials of Mana, Visions of Mana, House Flipper, Nickelodeon All-Star Brawl 2, Brews & Bastards y Arkheron (Game Preview). La retirada afecta a nube, consola y PC."
+        ]
+      },
+      "en": {
+        "title": "Eight games leave Game Pass today, including Final Fantasy and three Mana titles",
+        "body": [
+          "Xbox Wire lists Final Fantasy, Legend of Mana, Trials of Mana, Visions of Mana, House Flipper, Nickelodeon All-Star Brawl 2, Brews & Bastards and Arkheron (Game Preview) as leaving December 31 across cloud, console and PC."
+        ]
+      }
+    }
+  },
+  {
+    "id": "power-rangers-battle-grid-cierre-online",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1110100/capsule_616x353.jpg?t=1621987614",
+    "source": {
+      "name": "Comunicado oficial en Steam",
+      "url": "https://store.steampowered.com/news/app/1110100/view/698783137904201025?l=english"
+    },
+    "text": {
+      "es": {
+        "title": "Power Rangers: Battle for the Grid cierra sus servicios en línea",
+        "body": [
+          "La editora fijó el 31 de diciembre para el cierre del juego en línea. Quienes ya compraron el título o sus DLC podrán seguir descargándolos y jugando a los modos sin conexión."
+        ]
+      },
+      "en": {
+        "title": "Power Rangers: Battle for the Grid ends its online services",
+        "body": [
+          "The publisher scheduled the online shutdown for December 31. Owners can still download the game and purchased DLC and play offline modes."
+        ]
+      }
+    }
+  },
+  {
+    "id": "another-crabs-treasure-gratis-epic",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/capsule_616x353.jpg?t=1785949147",
+    "source": {
+      "name": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46"
+    },
+    "text": {
+      "es": {
+        "title": "Another Crab’s Treasure se puede reclamar gratis en Epic hasta las 17:00",
+        "body": [
+          "La tienda de Epic ofrece el juego de Aggro Crab para PC hasta las 17:00, hora peninsular española. La aventura sigue a un cangrejo ermitaño que busca un tesoro para recuperar su caparazón."
+        ]
+      },
+      "en": {
+        "title": "Another Crab’s Treasure is free to claim on Epic until 16:00 UTC",
+        "body": [
+          "Epic is giving away Aggro Crab’s PC game until 16:00 UTC. The adventure follows a hermit crab searching for treasure to buy back his shell."
+        ]
+      }
+    }
+  },
+  {
+    "id": "arkheron-cierre-servidores-bonfire",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3333850/3a1778ed0be11ffd6dc03d100107ea45e4e7d5a7/capsule_616x353.jpg?t=1796697311",
+    "source": {
+      "name": "Bonfire Studios",
+      "url": "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
+    },
+    "text": {
+      "es": {
+        "title": "Bonfire Studios apaga hoy los servidores de Arkheron",
+        "body": [
+          "Bonfire fijó el 31 de diciembre para el cierre de los servidores de su juego multijugador. El estudio anunció también su cierre y explicó que el estreno en acceso anticipado quedó por debajo de los ingresos y del número de jugadores que necesitaba."
+        ]
+      },
+      "en": {
+        "title": "Bonfire Studios shuts down Arkheron’s servers today",
+        "body": [
+          "Bonfire scheduled its multiplayer game’s server shutdown for December 31. The studio also announced it was closing, saying the early-access launch fell short of the player numbers and revenue it needed."
+        ]
+      }
+    }
+  },
+  {
+    "id": "steam-demos-mas-jugadas-2026",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/d1dbd37ec8ae2471bfd07f4235ea57dfc1f2a767/capsule_616x353.jpg?t=1797296491",
+    "source": {
+      "name": "Vandal",
+      "url": "https://vandal.elespanol.com/noticia/2026364009/estas-son-las-demos-mas-jugadas-de-steam-en-2026-solo-una-pertenece-a-un-juego-triple-a/"
+    },
+    "text": {
+      "es": {
+        "title": "Onimusha: Way of the Sword figura entre las demos más jugadas de Steam en 2026",
+        "body": [
+          "La demo de Capcom aparece en la selección anual de Valve dedicada a las pruebas más jugadas. El listado agrupa las demos destacadas sin asignarles un puesto individual."
+        ]
+      },
+      "en": {
+        "title": "Onimusha: Way of the Sword ranks among Steam’s most-played demos of 2026",
+        "body": [
+          "Capcom’s demo features in Valve’s annual roundup of the most-played demos. The list groups the highlighted demos without assigning individual ranks."
+        ]
+      }
+    }
+  },
+  {
+    "id": "unfit-steam-estreno",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5402540/869baace98fc24318401b45f4aa49d846b02ab3d/capsule_616x353.jpg?t=1798675892",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5402540/"
+    },
+    "text": {
+      "es": {
+        "title": "UNFIT lleva sus pruebas multijugador a Steam",
+        "body": [
+          "Steam fecha para hoy este juego para entre dos y ocho personas. Propone más de 40 pruebas cortas de supervivencia en las que los participantes pueden estorbarse entre sí."
+        ]
+      },
+      "en": {
+        "title": "UNFIT brings its multiplayer trials to Steam",
+        "body": [
+          "Steam lists the two-to-eight-player game for today. It offers more than 40 short survival trials where players can get in each other’s way."
+        ]
+      }
+    }
+  },
+  {
+    "id": "lone-city-steam-acceso-anticipado",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764180/ed8aaf50d018a031bec7e5fbf153d4a56167271e/capsule_616x353.jpg?t=1798574564",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3764180/"
+    },
+    "text": {
+      "es": {
+        "title": "Lone City fecha su acceso anticipado para hoy en PC",
+        "body": [
+          "Steam sitúa el estreno el 31 de diciembre. El juego combina exploración de una ciudad posapocalíptica, búsqueda de suministros y combates contra zombis y mutantes."
+        ]
+      },
+      "en": {
+        "title": "Lone City schedules its PC early-access launch for today",
+        "body": [
+          "Steam lists December 31 as the release date. The game combines exploration of a post-apocalyptic city, scavenging and fights against zombies and mutants."
+        ]
+      }
+    }
+  },
+  {
+    "id": "daisy-la-fleur-steam",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3959230/3d1693e57a88b08489e4f062b19f395fedd6bbaa/capsule_616x353.jpg?t=1798513237",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3959230/"
+    },
+    "text": {
+      "es": {
+        "title": "Daisy la Fleur lleva a Steam una aventura inspirada en la primera PlayStation",
+        "body": [
+          "La aventura de Hyacinth figura para el 31 de diciembre en acceso anticipado. Ambientada en la Francia de principios del siglo XX, mezcla estética art nouveau con gráficos de inspiración noventera y requiere mando en PC."
+        ]
+      },
+      "en": {
+        "title": "Daisy la Fleur brings a PlayStation-inspired adventure to Steam",
+        "body": [
+          "Hyacinth’s adventure is listed for early access on December 31. Set in early twentieth-century France, it combines art nouveau with nineties-inspired graphics and requires a controller on PC."
+        ]
+      }
+    }
+  },
+  {
+    "id": "epic-car-factory-2-steam",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4503200/e116a25b55073937b08ec5884d660a6715af1c5b/capsule_616x353.jpg?t=1798689050",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4503200/"
+    },
+    "text": {
+      "es": {
+        "title": "Epic Car Factory 2 propone dirigir una marca de coches desde 1900",
+        "body": [
+          "Steam fecha para hoy el simulador de gestión de Zwetan Letschew. Los jugadores diseñan vehículos, organizan su fabricación y expanden la empresa por Europa."
+        ]
+      },
+      "en": {
+        "title": "Epic Car Factory 2 lets players run a car company from 1900",
+        "body": [
+          "Steam lists Zwetan Letschew’s management sim for today. Players design cars, organize manufacturing and expand the company across Europe."
+        ]
+      }
+    }
+  },
+  {
+    "id": "tile-error-steam",
+    "date": "2026-12-31",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5041210/7939d6b1d55f956b4cafb864e4dc97c4df303470/capsule_616x353.jpg?t=1787209253",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5041210/"
+    },
+    "text": {
+      "es": {
+        "title": "Tile & Error mezcla puzles de palabras y progresión roguelite",
+        "body": [
+          "El juego de Mangodachs está previsto para hoy en Steam. Cada partida exige formar palabras para alcanzar objetivos de puntuación y permite modificar las fichas para cambiar sus efectos."
+        ]
+      },
+      "en": {
+        "title": "Tile & Error mixes word puzzles with roguelite progression",
+        "body": [
+          "Mangodachs’ game is scheduled for Steam today. Each run involves building words to reach score targets and modifying tiles to change their effects."
+        ]
+      }
+    }
+  },
+  {
     "id": "monster-hunter-wilds-poogie-diciembre",
     "date": "2026-12-30",
     "editionSize": 10,
