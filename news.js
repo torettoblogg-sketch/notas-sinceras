@@ -1,6 +1,237 @@
 // Archivo de noticias; edición actual y concurso en portada.
 const NEWS = [
   {
+    "id": "ps-plus-enero-2027-juegos-mensuales",
+    "date": "2027-01-01",
+    "editionSize": 10,
+    "image": "https://blog.playstation.com/tachyon/2026/12/28dedf9cdd3d160debca86f37d18345284a5d4c8.jpg",
+    "source": {
+      "name": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+    },
+    "text": {
+      "es": {
+        "title": "Ghost of Yōtei Legends y Kena encabezan los juegos de enero de PlayStation Plus",
+        "body": [
+          "Sony anunció cuatro juegos mensuales que se podrán reclamar del 5 de enero al 1 de febrero. Ghost of Yōtei Legends y Kena: Bridge of Spirits van acompañados de Party Animals y Tails of Iron 2: Whiskers of Winter."
+        ]
+      },
+      "en": {
+        "title": "Ghost of Yōtei Legends and Kena lead January’s PlayStation Plus lineup",
+        "body": [
+          "Sony announced four monthly games that subscribers can claim from January 5 through February 1. Ghost of Yōtei Legends and Kena: Bridge of Spirits join Party Animals and Tails of Iron 2: Whiskers of Winter."
+        ]
+      }
+    }
+  },
+  {
+    "id": "99-nights-apocalypse-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4362490/dde3b0f4a740de9e6ba56bf5c48f702f79e10fd9/capsule_616x353.jpg?t=1798723607",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4362490/"
+    },
+    "text": {
+      "es": {
+        "title": "99 Nights in the Apocalypse inicia su acceso anticipado en Steam",
+        "body": [
+          "El juego de supervivencia tiene previsto abrir su acceso anticipado el 1 de enero a las 09:00 en la España peninsular. Hasta cinco jugadores pueden preparar un campamento y defenderlo de las oleadas nocturnas."
+        ]
+      },
+      "en": {
+        "title": "99 Nights in the Apocalypse enters Steam Early Access",
+        "body": [
+          "The survival game is scheduled to enter Early Access on January 1 at 08:00 UTC. Up to five players can build a camp and defend it from waves of enemies at night."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sunwash-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5877630/43de7c4aeeb2605d3b6308f9a6ff68d951ec6448/capsule_616x353.jpg?t=1798782486",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5877630/"
+    },
+    "text": {
+      "es": {
+        "title": "Sunwash convierte la limpieza de una biblioteca en una aventura de PC",
+        "body": [
+          "Steam fecha para hoy este juego en primera persona. Además de restaurar una biblioteca, podrás entrar en los jardines de un libro ilustrado y limpiarlos."
+        ]
+      },
+      "en": {
+        "title": "Sunwash turns cleaning a library into a PC adventure",
+        "body": [
+          "Steam lists the first-person game for today. Along with restoring a library, players can step inside a picture book to clean the gardens within."
+        ]
+      }
+    }
+  },
+  {
+    "id": "nostalgiallo-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5127630/c2868fc90ed68c0ba988a50f24ad199232b359ba/capsule_616x353.jpg?t=1798146852",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5127630/"
+    },
+    "text": {
+      "es": {
+        "title": "Nostalgiallo lleva el terror inspirado en los tebeos españoles a Steam",
+        "body": [
+          "La aventura gráfica figura en Steam con fecha del 1 de enero. Su mundo deformado toma como referencia el humor físico de los tebeos españoles e incorpora combates que se resuelven por votación."
+        ]
+      },
+      "en": {
+        "title": "Nostalgiallo brings Spanish comic-inspired horror to Steam",
+        "body": [
+          "Steam lists the point-and-click adventure for January 1. Its distorted world draws on Spanish slapstick comics and includes vote-based combat."
+        ]
+      }
+    }
+  },
+  {
+    "id": "rifted-universe-new-beginnings-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626250/f23055609aae52250b83e75fdae7f1b9fa9a042d/capsule_616x353.jpg?t=1798472777",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5626250/"
+    },
+    "text": {
+      "es": {
+        "title": "Rifted Universe: New Beginnings propone explorar una galaxia generada por el juego",
+        "body": [
+          "Steam fecha hoy el estreno. La exploración combina combates por botín con la instalación de estaciones para obtener recursos y mejorar la nave."
+        ]
+      },
+      "en": {
+        "title": "Rifted Universe: New Beginnings offers a procedurally generated galaxy",
+        "body": [
+          "Steam lists the release for today. Exploration combines battles for loot with deploying stations to gather resources and upgrade your ship."
+        ]
+      }
+    }
+  },
+  {
+    "id": "forge-and-empire-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717460/0d01870509e00d4857e0ad2a87f3e445c2d67da7/capsule_616x353.jpg?t=1798697783",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5717460/"
+    },
+    "text": {
+      "es": {
+        "title": "Forge and Empire propone abastecer a un gremio desde una herrería",
+        "body": [
+          "Steam fecha hoy el estreno de este simulador de gestión. El jugador fabrica equipo, negocia con sus clientes y envía a los héroes a buscar materiales para nuevos encargos."
+        ]
+      },
+      "en": {
+        "title": "Forge and Empire puts players in charge of a guild’s blacksmith shop",
+        "body": [
+          "Steam lists the management sim for today. Players craft equipment, haggle with customers and send heroes out to gather materials for new commissions."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fleeting-escape-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4440440/99825b3cb85b704560140e8a479e108268359a05/capsule_616x353.jpg?t=1797330279",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/4440440/"
+    },
+    "text": {
+      "es": {
+        "title": "Fleeting Escape mezcla terror, oleadas y huida entre islas",
+        "body": [
+          "El título de PC figura entre los estrenos de hoy. Al final de cada oleada hay que abandonar la isla y buscar recursos en la siguiente para seguir con vida."
+        ]
+      },
+      "en": {
+        "title": "Fleeting Escape mixes survival horror with island escapes",
+        "body": [
+          "The PC title is listed for today. At the end of each wave, players must leave the island and look for resources on the next one to stay alive."
+        ]
+      }
+    }
+  },
+  {
+    "id": "kana-space-assault-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5817550/db1caa94fbcf00a08bb54556f30a1d523c1bd2c7/capsule_616x353.jpg?t=1797431862",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5817550/"
+    },
+    "text": {
+      "es": {
+        "title": "Kana Space Assault convierte la práctica del japonés en un arcade espacial",
+        "body": [
+          "Steam fecha hoy el estreno. Para derribar las naves, el jugador escribe en alfabeto latino las sílabas que aparecen en hiragana o katakana."
+        ]
+      },
+      "en": {
+        "title": "Kana Space Assault turns Japanese practice into a space arcade game",
+        "body": [
+          "Steam lists the release for today. Players shoot down ships by typing the romanized syllables shown in hiragana or katakana."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fizbits-kingdom-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3893490/9208ecbd871ec4ebade54c6815418ff0764699ce/capsule_616x353.jpg?t=1797889253",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/3893490/"
+    },
+    "text": {
+      "es": {
+        "title": "Fizbits Kingdom reúne misiones cooperativas y duelos en PC",
+        "body": [
+          "Steam sitúa hoy el estreno de este multijugador. El equipo conseguido se puede llevar entre sus modos, que incluyen misiones con amigos y una arena de uno contra uno."
+        ]
+      },
+      "en": {
+        "title": "Fizbits Kingdom brings co-op quests and duels to PC",
+        "body": [
+          "Steam lists the multiplayer game for today. Gear carries across modes, including quests with friends and a one-on-one arena."
+        ]
+      }
+    }
+  },
+  {
+    "id": "idle-fighter-steam",
+    "date": "2027-01-01",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830050/20a75b740b5b1a3b24cf8fc618c67ae82f00c5ce/capsule_616x353.jpg?t=1797843389",
+    "source": {
+      "name": "Steam",
+      "url": "https://store.steampowered.com/app/5830050/"
+    },
+    "text": {
+      "es": {
+        "title": "Idle Fighter lleva a Steam un RPG incremental gratuito de artes marciales",
+        "body": [
+          "El juego figura en Steam con fecha del 1 de enero. Ofrece tres disciplinas, karate, boxeo y taekwondo, y permite progresar también mientras estás desconectado."
+        ]
+      },
+      "en": {
+        "title": "Idle Fighter brings a free-to-play martial arts idle RPG to Steam",
+        "body": [
+          "Steam lists the game for January 1. It offers karate, boxing and taekwondo and lets players continue progressing while offline."
+        ]
+      }
+    }
+  },
+  {
     "id": "game-pass-ocho-salidas-fin-2026",
     "date": "2026-12-31",
     "editionSize": 10,
