@@ -1,5 +1,98 @@
 const GAMES = [
   {
+    "id": "lego-harry-potter-collection",
+    "trailer": "https://www.youtube.com/watch?v=eMTs0EDq9BA",
+    "photos": [
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000106142/a74ca17d99aa5dd974e679005da31246f5453ef3a40f090cad2b012790dcb6ee",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000106142/e40c1aef400712c653bcfc8dda91907558a8dd22cbad42096debe498278b72ab",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000106142/0024bfd919b89bac9e677dcabb0c2a507e279de5af372e90400b19c24f093b61",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000106142/bd1cb728d2952f6d84b3ead7d4113183d571d4195d563363146deda8b844d52c",
+      "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000106142/bd596327e503b1095871603e33070e8ed1f0b31b85bb313795b541108336cbac"
+    ],
+    "title": "LEGO Harry Potter Collection",
+    "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183541386/fee_786_587_png",
+    "homeImage": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000106142/b6572baf2c6dbe7cdb7b4ba7e28021a6bd5cad4dcd897b374cdfe58a024c246e",
+    "year": 2026,
+    "developer": "TT Games · Double Eleven · Cast Iron Games",
+    "publisher": "Warner Bros. Games",
+    "playedOn": "Nintendo Switch 2",
+    "platforms": "Nintendo Switch 2",
+    "genres": [
+      "action",
+      "adventure"
+    ],
+    "aka": "lego harry potter años 1-4 años 5-7 hogwarts",
+    "scores": {
+      "innovation": 6,
+      "graphics": 7,
+      "sound": 9,
+      "story": 8,
+      "gameplay": 7.5
+    },
+    "text": {
+      "es": {
+        "verdict": "Magia conocida, sí, pero magia que sigue funcionando.",
+        "review": [
+          "Introducción",
+          "Te lo digo desde el principio: volver a Hogwarts en versión LEGO sigue teniendo un encanto especial. Esta colección reúne «LEGO Harry Potter: Años 1-4» y «LEGO Harry Potter: Años 5-7», es decir, las ocho películas en dos campañas completas, junto con los packs descargables anteriores de personajes y hechizos.",
+          "La versión de Nintendo Switch 2 salió el 16 de octubre de 2026 en formato físico y digital, con un precio de lanzamiento de 49,99 euros en España. La edición física viene en una sola Game-Key Card, por lo que hay que descargar el juego, con un tamaño de 12,6 GB.",
+          "Innovación",
+          "Aquí no te voy a vender humo: innovar, lo que se dice innovar, innova muy poco. Es la misma recopilación que ya hemos visto en otras plataformas, ahora adaptada a Nintendo Switch 2 con mejoras visuales y de rendimiento. No hay niveles nuevos, ni una estructura distinta, ni mecánicas pensadas para aprovechar de verdad la nueva consola.",
+          "Eso no significa que sea un mal paquete. Tener las ocho películas, decenas de personajes, el cooperativo local y todos los extras en una sola edición sigue siendo muy atractivo, sobre todo si nunca jugaste a estos dos LEGO o si te apetece revivirlos en portátil. Pero si ya los tienes en otra plataforma, el salto no es tan grande como para justificar otra compra solo por las mejoras técnicas.",
+          "Gráficos",
+          "Visualmente se nota el lavado de cara. La iluminación está mejor trabajada, los escenarios se ven más limpios y Hogwarts conserva ese aspecto de maqueta que tan bien le sienta. Los pasillos oscuros, las velas, las vidrieras y las zonas exteriores ganan profundidad, y en modo portátil el juego luce especialmente bien.",
+          "Ahora bien, tampoco esperes un remake. Los modelos, las animaciones y muchos escenarios siguen delatando que estamos ante juegos con bastantes años a sus espaldas. La mejora existe, pero es una remasterización conservadora, no una reconstrucción completa.",
+          "En rendimiento, la experiencia es fluida y estable, sin caídas que rompan la partida. Eso sí, Warner Bros. Games no ha publicado una tabla técnica oficial con resolución y fotogramas por segundo para el modo televisor y el modo portátil, y tampoco consta confirmación oficial de HDR o VRR para esta versión. Prefiero decírtelo claro antes que repetir cifras de internet que nadie ha medido de forma fiable.",
+          "Sonido",
+          "Este apartado sigue siendo una maravilla. Escuchar los temas de John Williams mientras recorres Hogwarts te mete de lleno en las películas desde el primer minuto. La música tiene una fuerza que muchos juegos actuales ya quisieran, y acompaña perfectamente tanto los momentos emotivos como las escenas más cómicas.",
+          "Los personajes no tienen diálogos completos: se comunican con gestos, sonidos y ese humor físico tan característico de los primeros juegos LEGO. Los textos están en español, así que no tendrás problema para seguir las misiones ni los tutoriales. No hay doblaje como tal porque el juego no está planteado con conversaciones habladas, y en este caso no se echa en falta.",
+          "Historia",
+          "La colección recorre las ocho películas, desde la llegada de Harry a Hogwarts hasta la batalla final contra Voldemort. Si creciste con esta saga, vas a reconocer escenas, lugares y momentos constantemente, pero contados con el humor absurdo de LEGO.",
+          "Ese humor funciona muy bien porque no se limita a copiar las películas: exagera gestos, convierte situaciones serias en gags y le da a personajes secundarios momentos muy divertidos. Para un fan, es una forma preciosa de revivir la historia sin tomársela demasiado en serio.",
+          "El problema es que, si no conoces bien las películas, algunos saltos pueden resultarte confusos. El juego da por hecho que sabes quién es cada personaje y por qué ocurre cada cosa. No es una adaptación pensada para descubrir la historia desde cero, sino para disfrutarla con nostalgia.",
+          "Jugabilidad",
+          "Jugablemente sigue siendo el LEGO de siempre: explorar, romper objetos, construir, aprender hechizos, preparar pociones, resolver puzles y desbloquear personajes. Cada personaje tiene habilidades propias, así que volver a los niveles con otra plantilla sirve para abrir zonas y conseguir coleccionables que antes eran inaccesibles.",
+          "El cooperativo local para dos jugadores sigue siendo la mejor forma de disfrutarlo. En solitario también funciona, aunque a veces el compañero controlado por la consola se queda atrás o no ayuda tanto como debería. La cámara, en algunos momentos, tampoco colabora todo lo que debería, sobre todo cuando hay varios personajes y objetos en pantalla.",
+          "La cantidad de contenido es enorme. Completar las dos campañas ya te llevará muchas horas, y si quieres conseguir todos los personajes, ladrillos, escudos y secretos, tienes juego para rato. El reverso es la repetición: la fórmula se mantiene durante toda la colección y, si vienes de LEGO más modernos, notarás que la estructura es más antigua y menos variada.",
+          "Aun así, es un juego muy agradable de jugar por sesiones cortas. Entras, haces un nivel, desbloqueas algo, te ríes con una escena y sales con la sensación de haber avanzado. Para jugar en portátil, ese ritmo le sienta de maravilla.",
+          "Veredicto",
+          "«LEGO Harry Potter Collection» en Nintendo Switch 2 es una recopilación muy completa, divertida y cargada de nostalgia. Reúne las ocho películas, incluye los contenidos descargables, se ve mejor que en la primera Switch y rinde de forma fluida, especialmente en modo portátil. Su banda sonora sigue siendo espectacular y el cooperativo local le da mucha vida.",
+          "Sus principales pegas son la falta de novedades reales, una remasterización visual conservadora y una fórmula que ya muestra su edad en cámara, repetición y estructura. Si nunca jugaste a estos LEGO o quieres tener toda la saga en Switch 2, es una compra muy recomendable. Si ya los completaste en otra plataforma, el salto es más discutible. Para mí, se queda en un 7,5/10: magia conocida, sí, pero magia que sigue funcionando."
+        ]
+      },
+      "en": {
+        "verdict": "Familiar magic, yes, but magic that still works.",
+        "review": [
+          "Introduction",
+          "I'll say it right from the start: returning to Hogwarts in LEGO form still has a special charm. This collection brings together LEGO Harry Potter: Years 1–4 and LEGO Harry Potter: Years 5–7, covering all eight films across two complete campaigns, alongside the previously released character and spell DLC packs.",
+          "The Nintendo Switch 2 version launched on October 16, 2026, physically and digitally, at €49.99 in Spain. The physical edition comes on a single Game-Key Card, requiring a 12.6 GB game download.",
+          "Innovation",
+          "I'm not going to oversell it: in terms of innovation, there is very little. This is the same collection we have seen on other platforms, now adapted to Nintendo Switch 2 with visual and performance improvements. There are no new levels, a different structure or mechanics designed to truly take advantage of the new console.",
+          "That doesn't make it a bad package. Having all eight films, dozens of characters, local co-op and all the extras in one edition remains very appealing, especially if you've never played these two LEGO games or fancy revisiting them in handheld mode. But if you already own them elsewhere, the leap isn't big enough to justify another purchase on technical improvements alone.",
+          "Graphics",
+          "The visual facelift is noticeable. Lighting is more refined, environments look cleaner and Hogwarts retains that miniature-model aesthetic that suits it so well. Dark corridors, candles, stained-glass windows and outdoor areas gain depth, and the game looks particularly good in handheld mode.",
+          "Don't expect a remake, though. The models, animations and many environments still betray the age of these games. The improvement is real, but this is a conservative remaster rather than a complete rebuild.",
+          "Performance feels smooth and stable, with no drops that disrupt gameplay. However, Warner Bros. Games has not published an official resolution and frame-rate breakdown for TV and handheld modes, and there is no official confirmation of HDR or VRR for this version. I'd rather be clear about that than repeat figures from the internet that haven't been reliably measured.",
+          "Sound",
+          "This area remains wonderful. Hearing John Williams' themes while exploring Hogwarts draws you straight into the films from the first minute. The music has a power many modern games would envy, and perfectly complements both emotional moments and more comical scenes.",
+          "The characters have no full dialogue: they communicate through gestures, sounds and the physical comedy typical of early LEGO games. Spanish text is available, so Spanish-speaking players can follow missions and tutorials without difficulty. There is no conventional voice acting because the game isn't built around spoken conversations, and it isn't missed here.",
+          "Story",
+          "The collection covers all eight films, from Harry's arrival at Hogwarts to the final battle against Voldemort. If you grew up with the series, you'll constantly recognise scenes, places and moments, retold with LEGO's absurd humour.",
+          "That humour works brilliantly because it doesn't simply copy the films: it exaggerates gestures, turns serious situations into gags and gives supporting characters some very funny moments. For a fan, it's a lovely way to relive the story without taking it too seriously.",
+          "The problem is that if you don't know the films well, some jumps can be confusing. The game assumes you know who everyone is and why things happen. It's not an adaptation designed to introduce the story from scratch, but to enjoy it through nostalgia.",
+          "Gameplay",
+          "It plays like classic LEGO: explore, smash objects, build, learn spells, brew potions, solve puzzles and unlock characters. Each character has their own abilities, so revisiting levels with a different roster opens areas and collectibles that were previously inaccessible.",
+          "Local two-player co-op remains the best way to enjoy it. Solo play works too, although the AI-controlled partner sometimes falls behind or doesn't help as much as it should. The camera can also be uncooperative, particularly when several characters and objects are on screen.",
+          "There is an enormous amount of content. Finishing both campaigns already takes many hours, and if you want every character, brick, crest and secret, there's plenty to keep you busy. The downside is repetition: the formula stays the same throughout the collection, and if you're coming from newer LEGO games, you'll notice that its structure is older and less varied.",
+          "Even so, it's a very enjoyable game in short sessions. Jump in, finish a level, unlock something, laugh at a scene and leave feeling you've made progress. That rhythm suits handheld play wonderfully.",
+          "Verdict",
+          "LEGO Harry Potter Collection on Nintendo Switch 2 is a comprehensive, entertaining and nostalgic compilation. It brings together all eight films and the DLC, looks better than on the original Switch and runs smoothly, especially in handheld mode. Its soundtrack remains spectacular, and local co-op gives it plenty of life.",
+          "Its main drawbacks are the lack of genuine new content, a conservative visual remaster and a formula showing its age in its camera, repetition and structure. If you've never played these LEGO games or want the whole saga on Switch 2, it's an easy recommendation. If you've already completed them on another platform, the upgrade is more debatable. For me, it's a 7.5/10: familiar magic, yes, but magic that still works."
+        ]
+      }
+    }
+  },
+  {
     "id": "silent-hill-townfall",
     "trailer": "https://www.youtube.com/watch?v=QgVm1D1SmqQ",
     "photos": [
