@@ -1,6 +1,122 @@
 // Archivo de noticias; edición actual y concurso en portada.
 const NEWS = [
   {
+    "id": "payday-3-gratis-epic",
+    "date": "2027-01-02",
+    "editionSize": 5,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272080/09c5de97a56b64a13a8522f09d3ba9788ce6b816/capsule_616x353.jpg?t=1797524403",
+    "source": {
+      "name": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/payday-3"
+    },
+    "text": {
+      "es": {
+        "title": "Payday 3 se puede reclamar gratis en Epic hasta el 7 de enero",
+        "body": [
+          "Epic ofrece el juego base de Starbreeze para PC hasta el jueves 7 de enero a las 17:00, hora peninsular española. Su modo cooperativo permite preparar y ejecutar atracos con hasta cuatro jugadores."
+        ]
+      },
+      "en": {
+        "title": "Payday 3 is free to claim on Epic until January 7",
+        "body": [
+          "Epic is offering Starbreeze’s base game on PC until January 7 at 16:00 UTC. Its co-op mode lets up to four players plan and carry out heists."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fortnite-horas-infinitas-2-enero-2027",
+    "date": "2027-01-02",
+    "image": "https://thespike-strapi-cms.s3.us-east-1.amazonaws.com/How_to_get_every_Sprite_in_Fortnite_Chapter_7_Season_3_1_a62c06ed34.jpg",
+    "source": {
+      "name": "Epic Games",
+      "url": "https://www.fortnite.com/@epic"
+    },
+    "text": {
+      "es": {
+        "title": "Fortnite celebra hoy la primera sesión de Horas Infinitas del año",
+        "body": [
+          "La primera sesión comienza a las 20:00 del sábado en la España peninsular y la segunda a las 03:00 del domingo. Durante las sesiones, los jugadores empiezan con tres granadas de choque y los sprites congelados aparecen con mayor frecuencia en los cofres."
+        ]
+      },
+      "en": {
+        "title": "Fortnite holds its first Infinite Hours session of the year today",
+        "body": [
+          "The first session starts Saturday at 19:00 UTC and the second on Sunday at 02:00 UTC. Players start with three Shockwave Grenades, and Frozen Sprites appear more often in chests."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ea-sports-fc-27-running-riot",
+    "date": "2027-01-02",
+    "image": "https://drop-assets.ea.com/images/34dbI3weCYexVr3WNAxU08/fd2123ae20d3937fa85efce4d8189f9b/FC27_RUNNING_RIOT_SR_16x9.jpg",
+    "source": {
+      "name": "EA",
+      "url": "https://www.ea.com/es/games/ea-sports-fc/fc-27/news/fc-27-running-riot"
+    },
+    "text": {
+      "es": {
+        "title": "EA Sports FC 27 estrena Running Riot en Ultimate Team",
+        "body": [
+          "EA ha añadido a los sobres 30 cartas de futbolistas en buena racha. Otras 11 se pueden conseguir por vías como los desafíos de creación de plantillas y los objetivos de Ultimate Team."
+        ]
+      },
+      "en": {
+        "title": "EA Sports FC 27 launches Running Riot in Ultimate Team",
+        "body": [
+          "EA has added 30 in-form player items to packs. Another 11 can be earned through routes including Squad Building Challenges and Ultimate Team Objectives."
+        ]
+      }
+    }
+  },
+  {
+    "id": "popaholic-demo-steam",
+    "date": "2027-01-02",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5617740/b7974ef9be4f63d087cf8d3814c0b64b576ded84/capsule_616x353.jpg?t=1797074533",
+    "source": {
+      "name": "SteamDB",
+      "url": "https://steamdb.info/app/5820320/info/"
+    },
+    "text": {
+      "es": {
+        "title": "Popaholic prepara su demo gratuita para esta tarde en Steam",
+        "body": [
+          "SteamDB sitúa el lanzamiento de la demo el 2 de enero a las 20:00, hora peninsular española. En este juego en primera persona, los globos elevan cargas y hay que aprovechar el aire disponible para soltarlas."
+        ]
+      },
+      "en": {
+        "title": "Popaholic schedules its free Steam demo for this evening",
+        "body": [
+          "SteamDB lists the demo for January 2 at 19:00 UTC. In this first-person game, balloons lift cargo, and players must make the most of their air supply to drop it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "fourafts-xbox-estreno",
+    "date": "2027-01-02",
+    "image": "https://store-images.s-microsoft.com/image/apps.42634.14279331131680113.85a773cd-0ffb-4c1a-8671-9fb1d5cc746c.fa3c4a35-ce73-43b5-8003-35f83c2ad918?q=90&w=960&h=540",
+    "source": {
+      "name": "Xbox",
+      "url": "https://www.xbox.com/es-ES/games/store/fourafts/9pjvms02lx50"
+    },
+    "text": {
+      "es": {
+        "title": "FouRafts llega a Xbox por 4,99 €",
+        "body": [
+          "La tienda española de Xbox ya ofrece FouRafts, de Phoenix Reborn Games. La ficha lo clasifica como una mezcla de aventura y simulación y confirma una versión optimizada para Xbox Series X|S."
+        ]
+      },
+      "en": {
+        "title": "FouRafts arrives on Xbox for €4.99",
+        "body": [
+          "The Spanish Xbox store is now selling Phoenix Reborn Games’ FouRafts. The listing describes it as a mix of adventure and simulation and confirms Xbox Series X|S optimization."
+        ]
+      }
+    }
+  },
+  {
     "id": "ps-plus-enero-2027-juegos-mensuales",
     "date": "2027-01-01",
     "editionSize": 10,
