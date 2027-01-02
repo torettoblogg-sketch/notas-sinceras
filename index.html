@@ -656,7 +656,7 @@
       const host = document.getElementById("cg-featured");
       if (!host || typeof GAMES === "undefined" || typeof openReview !== "function") return;
       function renderFeatured() {
-        const featuredIds = ["silent-hill-townfall"];
+        const featuredIds = ["lego-harry-potter-collection", "silent-hill-townfall"];
         const games = featuredIds.map(id => GAMES.find(entry => entry && entry.id === id && entry.title && entry.text)).filter(Boolean);
         if (!games.length) { host.hidden = true; return; }
         const english = document.documentElement.lang === "en";
